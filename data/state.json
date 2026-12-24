@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:52+00:00",
+ "checked": "2026-12-24T22:03+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-24",
@@ -59,21 +59,28 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-24",
+      "what": "Extra 20% off"
+     }
+    ],
     "best": {
      "depth": 50,
-     "extra": 0,
+     "extra": 20,
      "further": true
     },
     "misses": 0,
     "source": "banner",
     "up_to": 50,
     "flat": null,
-    "extra": null,
+    "extra": 20,
     "further": true,
     "name": "Winter sale",
     "ends": null,
-    "codes": [],
+    "codes": [
+     "EXTRA20"
+    ],
     "share": 95,
     "typical": 50,
     "ends_on": null
@@ -188,7 +195,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 43,
+    "share": 42,
     "typical": 30,
     "ends_on": null
    }
@@ -245,7 +252,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 18,
+    "share": 17,
     "typical": 40,
     "ends_on": null
    }
@@ -276,8 +283,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 60,
-    "typical": 20,
+    "share": 57,
+    "typical": 25,
     "ends_on": null
    }
   },
@@ -356,7 +363,28 @@
   "Peggs & Son": {
    "last_read": "2026-12-24",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-24",
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 20,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 66,
+    "typical": 20
+   }
   },
   "Urban Industry": {
    "last_read": "2026-12-24",
@@ -571,7 +599,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 57,
+    "share": 56,
     "typical": 40,
     "ends_on": null
    }
@@ -710,8 +738,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 60,
-    "typical": 48,
+    "share": 59,
+    "typical": 47,
     "ends_on": null
    }
   },
@@ -819,22 +847,27 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-24",
+      "what": "Now up to 60% off"
+     }
+    ],
     "best": {
-     "depth": 15,
+     "depth": 60,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": null,
+    "up_to": 60,
     "flat": 15,
     "extra": null,
     "further": false,
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 64,
+    "share": 73,
     "typical": 15,
     "ends_on": null
    }
@@ -896,8 +929,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 6,
-    "typical": 33,
+    "share": 5,
+    "typical": 34,
     "ends_on": null
    }
   },
@@ -1132,7 +1165,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 68,
+    "share": 67,
     "typical": 26,
     "ends_on": null
    }
@@ -1189,7 +1222,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 61,
+    "share": 60,
     "typical": 41,
     "ends_on": null
    }
