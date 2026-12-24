@@ -302,6 +302,11 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       note.textContent = "Couldn't copy";
     }
   });
+  // A page left open, or saved to a home screen, fetches the latest results when it is looked at again.
+  const opened = Date.now();
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && Date.now() - opened > 15 * 6e4) location.reload();
+  });
   $("soon").textContent = rows.filter(row => [0, 1].includes(coming(row))).length || "";
   $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
   draw();

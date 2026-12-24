@@ -2,7 +2,8 @@ name: Scan shops
 
 on:
   schedule:
-    - cron: "23 6,17 * * *"  # UTC
+    # UTC. GitHub can start these hours late, so four a day keep the page fresh.
+    - cron: "37 5,10,15,20 * * *"
   workflow_dispatch:
     inputs:
       check:
