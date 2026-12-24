@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:12+00:00",
+ "checked": "2026-12-24T12:22+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-24",
@@ -22,8 +22,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 51,
+    "typical": 35
    }
   },
   "Oliver Spencer": {
@@ -47,8 +47,8 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 73,
+    "typical": 50
    }
   },
   "Albam": {
@@ -72,8 +72,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 95,
+    "typical": 50
    }
   },
   "Sunspel": {
@@ -97,8 +97,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 85,
+    "typical": 30
    }
   },
   "Percival": {
@@ -147,8 +147,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 35,
+    "typical": 29
    }
   },
   "Goodhood": {
@@ -182,8 +182,8 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 43,
+    "typical": 30
    }
   },
   "Trunk Clothiers": {
@@ -212,8 +212,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 36,
+    "typical": 38
    }
   },
   "Yards": {
@@ -237,8 +237,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 18,
+    "typical": 40
    }
   },
   "Stuarts London": {
@@ -267,8 +267,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 60,
+    "typical": 20
    }
   },
   "Son of a Stag": {
@@ -302,8 +302,8 @@
     "name": "Winter sale",
     "ends": "Boxing Day",
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 99,
+    "typical": 30
    }
   },
   "AndSons": {
@@ -327,8 +327,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 38,
+    "typical": 30
    }
   },
   "Blacksmith": {
@@ -367,8 +367,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 84,
+    "typical": 22
    }
   },
   "END.": {
@@ -552,8 +552,8 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 57,
+    "typical": 40
    }
   },
   "Folk": {
@@ -577,8 +577,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 56,
+    "typical": 38
    }
   },
   "Margaret Howell": {
@@ -682,8 +682,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 60,
+    "typical": 48
    }
   },
   "Tricker's": {
@@ -727,8 +727,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 96,
+    "typical": 15
    }
   },
   "The Conran Shop": {
@@ -752,8 +752,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 72,
+    "typical": 20
    }
   },
   "Heal's": {
@@ -777,8 +777,8 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 95,
+    "typical": 15
    }
   },
   "twentytwentyone": {
@@ -802,8 +802,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 64,
+    "typical": 15
    }
   },
   "Skandium": {
@@ -832,8 +832,8 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 55,
+    "typical": 15
    }
   },
   "Borough Kitchen": {
@@ -862,8 +862,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 5,
+    "typical": 34
    }
   },
   "New & Lingwood": {
@@ -887,8 +887,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 20,
+    "typical": 30
    }
   },
   "Studio Nicholson": {
@@ -912,8 +912,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 44,
+    "typical": 40
    }
   },
   "Gloverall": {
@@ -939,8 +939,8 @@
     "codes": [
      "FESTIVE10"
     ],
-    "share": null,
-    "typical": null
+    "share": 11,
+    "typical": 36
    }
   },
   "Barker": {
@@ -964,8 +964,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 70,
+    "typical": 40
    }
   },
   "Holloways of Ludlow": {
@@ -989,8 +989,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 98,
+    "typical": 20
    }
   },
   "Tom Dixon": {
@@ -1089,8 +1089,8 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 68,
+    "typical": 26
    }
   },
   "John Simons": {
@@ -1119,8 +1119,8 @@
     "name": "Seasonal sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 15,
+    "typical": 70
    }
   },
   "Toast": {
@@ -1144,8 +1144,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": null,
-    "typical": null
+    "share": 61,
+    "typical": 41
    }
   },
   "Loake": {
