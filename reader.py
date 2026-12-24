@@ -7,7 +7,7 @@ from datetime import date, timedelta
 from urllib.parse import urljoin, urlsplit
 
 import requests
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 from protego import Protego
 
 USER_AGENT = "sale-checker/0.1"
@@ -31,8 +31,9 @@ EXTRA = re.compile(r"\b(?:extra|further|additional) (\d{1,2})\s?%", re.I)
 FLAT = re.compile(r"(?<!\d)(\d{1,2})\s?% off\b", re.I)
 FURTHER = re.compile(r"\bfurther (?:reductions|markdowns)\b", re.I)
 SALE_ON = re.compile(r"\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)", re.I)
+# "Christmas offers" and "seasonal offers" are often gift pages, so they don't count.
 NAMED_SALE = re.compile(
-    r"\b(winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
+    r"\b(?!(?:christmas|seasonal) offers)(winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
     r"|new year|january|archive|black friday|cyber monday) (?:sale|offers)\b|\b(black friday)\b", re.I)
 # Months in which a sale's name can be true; old links stay on pages for months.
 IN_SEASON = {
@@ -66,6 +67,8 @@ ENDS = re.compile(
 OTHER_DEADLINE = re.compile(r"\b(?:delivery|shipping|returns?|exchanges?|dispatch|orders?)\b", re.I)
 
 CODE = re.compile(r"(?i:\bcode)\s*(?i:is\b)?\s*[:\-–]?\s*[\"'“‘]?([A-Z][A-Z0-9]{2,19})\b")
+# "50% off any candle" is a deal on one product, not a code for the shop.
+ONE_PRODUCT = re.compile(r"\boff (?:any|selected)\b", re.I)
 NOT_CODES = {"ALL", "AND", "APPLIED", "BELOW", "CHECKOUT", "FOR", "NEEDED", "NECESSARY", "REQUIRED",
              "THE", "WITH", "YOUR"}
 
@@ -260,8 +263,10 @@ def find_codes(soup):
     """Discount codes open to everyone, each with the words around it."""
     codes = {}
     for node in soup.find_all(string=re.compile(r"\bcode\b", re.I)):
+        if isinstance(node, Comment) or "<" in node:
+            continue  # hidden markup, not shown on the page
         around = surroundings(node)
-        if PERSONAL_OFFER.search(around) or not re.search(r"%|\boff\b|\bsale\b", around, re.I):
+        if PERSONAL_OFFER.search(around) or ONE_PRODUCT.search(around) or not re.search(r"%|\boff\b|\bsale\b", around, re.I):
             continue
         for code in CODE.findall(around):
             if code not in NOT_CODES and len(codes) < 3:
