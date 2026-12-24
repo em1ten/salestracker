@@ -1,0 +1,102 @@
+import json
+
+import pytest
+import requests
+from bs4 import BeautifulSoup
+
+import check
+
+HOME = "https://shop.test"
+FILLER = "<p>" + "Good clothes for men. " * 40 + "</p>"
+
+
+def reply(status=200, body="", location=None):
+    r = requests.Response()
+    r.status_code = status
+    r._content = body.encode()
+    r.encoding = "utf-8"
+    if location:
+        r.headers["Location"] = location
+    return r
+
+
+class FakeSession:
+    def __init__(self, pages):
+        self.pages, self.headers, self.seen = pages, {}, []
+
+    def get(self, url, **_):
+        self.seen.append(url)
+        r = self.pages.get(url, reply(404))
+        r.url = url
+        return r
+
+
+def shop(pages):
+    return check.Shop(FakeSession(pages), sleep=lambda _: None)
+
+
+def product(price, was, available=True, **extra):
+    return {"title": "Shirt", "variants": [
+        {"price": price, "compare_at_price": was, "available": available}], **extra}
+
+
+def offers(html):
+    return check.find_offers(BeautifulSoup(html, "html.parser"))
+
+
+@pytest.mark.parametrize("html,expected", [
+    ("<div>Up to <b>50% off</b></div>", ["Up to 50% off"]),
+    ("<p>Extra 20% off with code EXTRA20</p>", ["Extra 20% off with code EXTRA20"]),
+    ("<p>The Winter Sale</p>", ["The Winter Sale"]),
+    ("<p>30% off knitwear</p>", ["30% off knitwear"]),
+    ("<p>Sign up for 10% off</p>", []),
+    ("<div><h2>10% off</h2><p>when you join our newsletter</p></div>", []),
+    ("<p>15% off for students</p>", []),
+    ("<p>Get 10% off your first order</p>", []),
+    ("<a>Sale</a>", []),
+    ("<div><p>Up to 40% off</p><p>Sign up to our newsletter</p></div>", ["Up to 40% off"]),
+])
+def test_offers(html, expected):
+    assert offers(html) == expected
+
+
+def test_measure_ignores_womenswear_and_sold_out():
+    products = [product("50", "100"), product("100", None), product("10", "100", available=False),
+                product("10", "100", tags=["Women"]), product("80", "100", tags=["Women", "Men"])]
+    assert check.measure(products) == {
+        "in_stock_menswear": 3, "reduced": 2, "reduced_share": 67, "typical_discount": 35}
+
+
+def test_robots_disallow_stops_the_request():
+    s = shop({HOME + "/robots.txt": reply(body="User-agent: *\nDisallow: /")})
+    result = check.check({"name": "x", "url": HOME, "feed": True}, s)
+    assert result["homepage"]["reason"] == "robots.txt disallows it"
+    assert result["feed"]["reason"] == "robots.txt disallows it"
+    assert s.session.seen == [HOME + "/robots.txt"]
+
+
+def test_refusal_is_not_retried():
+    s = shop({HOME + "/robots.txt": reply(403)})
+    result = check.check({"name": "x", "url": HOME, "feed": True}, s)
+    assert "robots.txt refused" in result["homepage"]["reason"]
+    assert len(s.session.seen) == 1
+
+
+def test_redirect_checks_robots_on_the_new_host():
+    s = shop({HOME: reply(302, location="https://other.test/"),
+              "https://other.test/robots.txt": reply(body="User-agent: *\nDisallow: /")})
+    assert not check.attempt(check.read_homepage, s, HOME)["ok"]
+    assert "https://other.test/" not in s.session.seen
+
+
+def test_challenge_and_empty_pages_are_unreadable():
+    for body in ("<title>Just a moment...</title>" + FILLER, "<div id=root></div>"):
+        assert not check.attempt(check.read_homepage, shop({HOME: reply(body=body)}), HOME)["ok"]
+
+
+def test_whole_check_and_summary():
+    feed = json.dumps({"products": [product("50", "100")]})
+    s = shop({HOME: reply(body=FILLER + "<p>Up to 50% off</p>"),
+              HOME + "/products.json?limit=250&page=1": reply(body=feed)})
+    summary = check.summarise([check.check({"name": "x", "url": HOME, "feed": True}, s)])
+    assert "| x | Yes: 100% of 1 reduced, typically 50% off | Yes: Up to 50% off |" in summary
