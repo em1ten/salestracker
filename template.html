@@ -17,7 +17,7 @@
     document.documentElement.dataset.theme = theme;
     document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#1d1e20" : "#e4e3e0";
     const button = document.getElementById("theme");
-    if (button) button.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+    if (button) button.ariaLabel = button.title = theme === "dark" ? "Light mode" : "Dark mode";
   };
   apply();
   device.addEventListener("change", apply);
@@ -46,7 +46,11 @@ button, select { font: inherit; color: inherit; cursor: pointer; }
 header { padding: 28px 0 12px; }
 h1 { font-size: 2.6rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
 .title { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-#theme { flex: none; background: none; border: 1px solid var(--quiet); border-radius: 22px; min-height: 44px; padding: 0 15px; font-size: .95rem; font-weight: 500; }
+svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.icon { width: 1.15em; height: 1.15em; margin-right: .4em; vertical-align: -.22em; }
+#theme { flex: none; background: var(--fill); border: 0; border-radius: 50%; width: 46px; height: 46px; padding: 11px; }
+#theme svg { width: 24px; height: 24px; display: block; }
+[data-theme=dark] .moon, :root:not([data-theme=dark]) .sun { display: none !important; }
 header p { margin-top: 8px; font-size: 1rem; color: var(--quiet); }
 header p b { font-weight: 600; color: var(--ink); }
 #old { background: var(--fill); color: var(--ink); padding: 8px 12px; border-radius: 4px; font-weight: 600; }
@@ -82,6 +86,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
 .what p { font-size: 1rem; line-height: 1.3; margin-top: 7px; }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.art { display: none; }
 .pills b { background: var(--ink); color: var(--paper); font-size: .88rem; font-weight: 600; line-height: 1.25; border-radius: 5px; padding: 3px 8px; margin-top: 9px; }
 .star { position: absolute; z-index: 1; top: 4px; right: 4px; width: 44px; height: 44px; background: none; border: 0; padding: 10px; }
 .star svg { width: 24px; height: 24px; display: block; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; opacity: .7; }
@@ -104,6 +109,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
 .off .star { top: 0; }
 .top { background: var(--top); }
+.top .art { display: block; position: absolute; stroke-width: 1.1; opacity: .4; }
 .top h2 { font-size: 1.55rem; }
 .top p { font-size: 1.08rem; }
 .top .cut { font-size: 4.6rem; min-height: 0; justify-content: flex-start; }
@@ -112,12 +118,16 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
   .top { grid-column: 1 / -1; flex-direction: row; gap: 18px; padding: 18px 16px; }
   .top .what { margin-top: 0; }
   .top h2 { padding-right: 30px; }
-  .sale:not(.top) .meter + span { display: none; }
+  .top .art { width: 60px; height: 60px; left: 34px; top: 108px; }
+  .top { min-height: 184px; }
+  .sale:not(.top) .meter + .type span { display: none; }
+  .sale:not(.top) .meter + .type .icon { margin: 0; }
 }
 @media (min-width: 700px) {
   ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .shop { padding: 18px; }
   .top { padding: 22px; }
+  .top .art { width: 92px; height: 92px; right: 20px; top: 58px; }
   .top .cut { font-size: 5.6rem; }
 }
 @media (min-width: 1000px) {
@@ -135,8 +145,21 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 </style>
 </head>
 <body>
+<svg hidden>
+<symbol id="shirt" viewBox="0 0 24 24"><path d="M8.5 3 3 6l2 5 2-.8V21h10V10.2l2 .8 2-5-5.5-3c-.7 1.5-1.9 2.2-3.5 2.2S9.2 4.5 8.5 3z"/></symbol>
+<symbol id="shoe" viewBox="0 0 24 24"><path d="M3 7v10.5h18v-2c0-1.7-1.2-2.7-3-3.2l-3.8-1.1L10.2 6.5C8.3 8.3 5.3 8.4 3 7zM3 14.5h18M11.3 10.4l1.6-1.5M13.6 11.6l1.3-1.6"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4.5 8.5h15L21 20.5H3zM8.5 11V7a3.5 3.5 0 0 1 7 0v4"/></symbol>
+<symbol id="lamp" viewBox="0 0 24 24"><path d="M9 3h6l4 8.5H5zM12 11.5V20M8 20.5h8"/></symbol>
+<symbol id="store" viewBox="0 0 24 24"><path d="M4.5 12v8.5h15V12M5 3.5h14L21 9a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM10 20.5V15h4v5.5"/></symbol>
+<symbol id="tag" viewBox="0 0 24 24"><path d="M3.5 3.5h8l9 9-8 8-9-9zM7.8 7.8h.01"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V12l3 2"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><path d="M4 5.5h16v15H4zM4 10h16M8 3v4.5M16 3v4.5"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+</svg>
 <header><div class="in">
-<div class="title"><h1>On sale now</h1><button id="theme">Dark mode</button></div>
+<div class="title"><h1>On sale now</h1><button id="theme" aria-label="Dark mode"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button></div>
 <p><b>{{on}} of {{total}} shops.</b> Checked {{checked}}.</p>
 <p id="old" hidden>These results are more than a day old, so some may be out of date.</p>
 </div></header>
@@ -148,8 +171,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <button data-show="all">All</button>
 </nav>
 <div class="chips" role="group" aria-label="Narrow it down">
-<button id="mine" aria-pressed="false">My shops</button>
-<button id="coded" aria-pressed="false">Has a code</button>
+<button id="mine" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#star"/></svg>My shops</button>
+<button id="coded" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#tag"/></svg>Has a code</button>
 {{types}}
 </div>
 </div></div>

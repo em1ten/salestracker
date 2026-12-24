@@ -63,6 +63,8 @@ ENDS = re.compile(
     rf"\b(?:ends|ending|until|must end)(?: on| at)? ((?:{DAY})|midnight|(?:mon|tues|wednes|thurs|fri|satur|sun)day"
     r"|boxing day|new year's (?:day|eve))", re.I)
 
+OTHER_DEADLINE = re.compile(r"\b(?:delivery|shipping|returns?|exchanges?|dispatch|orders?)\b", re.I)
+
 CODE = re.compile(r"(?i:\bcode)\s*(?i:is\b)?\s*[:\-–]?\s*[\"'“‘]?([A-Z][A-Z0-9]{2,19})\b")
 NOT_CODES = {"ALL", "AND", "APPLIED", "BELOW", "CHECKOUT", "FOR", "NEEDED", "NECESSARY", "REQUIRED",
              "THE", "WITH", "YOUR"}
@@ -334,7 +336,8 @@ def judge(soup, today):
     if names and all(name == "Boxing day sale" for name in names) and date(today.year, 12, 1) <= today < boxing_day:
         upcoming = upcoming or boxing_day.isoformat()  # with no discount shown, the name is an announcement
     on = bool(up_to or extra or flat or (worded and not upcoming))
-    ends = next((found[1] for text in offers if (found := ENDS.search(text))), None)
+    parts = [part for text in offers for part in re.split(r"[|•/]|\. ", text) if not OTHER_DEADLINE.search(part)]
+    ends = next((found[1] for part in parts if (found := ENDS.search(part))), None)
     ends_on = parse_day(ends, today) if ends else None
     return {
         "on": on,

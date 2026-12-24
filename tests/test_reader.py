@@ -50,6 +50,7 @@ def judge(html, today=TODAY):
 @pytest.mark.parametrize("html,expected", [
     ("<div>Up to <b>50% off</b></div>", {"up_to": 50}),
     ("<p>WINTER SALE - UP TO 40% OFF - ends Boxing Day</p>", {"up_to": 40, "name": "Winter sale", "ends": "Boxing Day"}),
+    ("<p>UP TO 50% OFF SALE | FREE UK DELIVERY UNTIL 28 DEC</p>", {"up_to": 50, "ends": None, "ends_on": None}),
     ("<p>Extra 20% off with code EXTRA20</p>", {"extra": 20, "codes": ["EXTRA20"], "flat": None}),
     ("<div><p>Use code</p><b>WINTER</b><p>for 15% off</p></div>", {"flat": 15, "codes": ["WINTER"]}),
     ("<p>The Winter Sale: Further Reductions</p>", {"further": True}),
