@@ -22,7 +22,7 @@ def reply(status=200, body="", location=None):
 
 class FakeSession:
     def __init__(self, pages):
-        self.pages, self.headers, self.seen = pages, {}, []
+        self.pages, self.headers, self.cookies, self.seen = pages, {}, {}, []
 
     def get(self, url, **_):
         self.seen.append(url)
@@ -54,6 +54,10 @@ def offers(html):
     ("<p>15% off for students</p>", []),
     ("<p>Get 10% off your first order</p>", []),
     ("<a>Sale</a>", []),
+    ("<a>At least 30% off</a>", []),
+    ("<p>Bundles are not eligible for further reductions.</p>", []),
+    ("<p>Use code APP15 for 15% off your next app order</p>", []),
+    ("<a>Women's: up to 50% off</a>", []),
     ("<div><p>Up to 40% off</p><p>Sign up to our newsletter</p></div>", ["Up to 40% off"]),
 ])
 def test_offers(html, expected):
@@ -99,4 +103,23 @@ def test_whole_check_and_summary():
     s = shop({HOME: reply(body=FILLER + "<p>Up to 50% off</p>"),
               HOME + "/products.json?limit=250&page=1": reply(body=feed)})
     summary = check.summarise([check.check({"name": "x", "url": HOME, "feed": True}, s)])
-    assert "| x | Yes: 100% of 1 reduced, typically 50% off | Yes: Up to 50% off |" in summary
+    assert "| x | not stated | Yes: 100% of 1 reduced, typically 50% off | Yes: Up to 50% off |" in summary
+
+
+def test_feed_that_fails_part_way_is_kept_as_incomplete(monkeypatch):
+    monkeypatch.setattr(check, "FEED_PAGE_SIZE", 1)
+    url = HOME + "/products.json?limit=1&page="
+    s = shop({url + "1": reply(body=json.dumps({"products": [product("50", "100")]})),
+              url + "2": reply(429)})
+    feed = check.read_feed(s, HOME)
+    assert (feed["products"], feed["complete"]) == (1, False)
+
+
+@pytest.mark.parametrize("home,expected", [
+    ({"country": "GB", "currency": "GBP", "final_url": HOME}, "UK"),
+    ({"country": "US", "currency": "USD", "final_url": HOME + "/en-us"}, "US"),
+    ({"country": None, "currency": None, "final_url": HOME + "/GB/en/"}, "UK"),
+    ({"country": None, "currency": None, "final_url": HOME}, "not stated"),
+])
+def test_site_version(home, expected):
+    assert check.version_cell({"ok": True, **home}) == expected

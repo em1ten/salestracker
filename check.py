@@ -16,8 +16,11 @@ USER_AGENT = "sale-checker/0.1"
 TIMEOUT = 25
 MIN_DELAY = 2  # seconds between requests to one shop
 MAX_DELAY = 30  # a shop asking for a longer gap than this is skipped
-MAX_FEED_PAGES = 4
+MAX_FEED_PAGES = 40
 FEED_PAGE_SIZE = 250
+# The same choice a visitor makes in a Shopify country picker. GitHub's machines
+# are in the US, so without it most shops show their US site.
+UK_COOKIES = {"localization": "GB", "cart_currency": "GBP"}
 
 CHALLENGE = re.compile(
     r"<title>\s*(just a moment|access denied|attention required|pardon our interruption"
@@ -26,13 +29,16 @@ CHALLENGE = re.compile(
 
 STRONG_OFFER = re.compile(
     r"\bup to \d{1,2}\s?% (?:off|discount)|\b(?:extra|further|additional) \d{1,2}\s?%"
-    r"|\bfurther reductions\b|\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)"
+    r"|\bfurther (?:reductions|markdowns)\b|\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)"
     r"|\b(?:winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
     r"|new year|january|archive|black friday|cyber monday) sale\b|\bblack friday\b", re.I)
 WEAK_OFFER = re.compile(r"\b\d{1,2}\s?% off\b", re.I)
 PERSONAL_OFFER = re.compile(
     r"newsletter|sign(?:ing)?[ -]?up|subscri|mailing list|join (?:us|our|the)|first (?:order|purchase)"
-    r"|student|unidays|student beans|refer a friend|welcome offer|blue light|download (?:the|our) app", re.I)
+    r"|student|unidays|student beans|refer a friend|welcome offer|blue light|download (?:the|our) app|\bapp (?:orders?|only|exclusive)", re.I)
+SMALL_PRINT = re.compile(r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes)\b", re.I)
+# "At least 30% off" is a link to a price band, not a shop-wide offer.
+PRICE_BAND = re.compile(r"\bat least \d{1,2}\s?% off\b", re.I)
 
 WOMENS = re.compile(r"\b(?:women|womens|women's|womenswear|ladies)\b", re.I)
 MENS = re.compile(r"\b(?:men|mens|men's|menswear|unisex)\b", re.I)
@@ -49,6 +55,7 @@ class Shop:
     def __init__(self, session=None, sleep=time.sleep):
         self.session = session or requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en-GB,en;q=0.9"})
+        self.session.cookies.update(UK_COOKIES)
         self.sleep = sleep
         self.robots = {}
         self.requested = False
@@ -57,10 +64,13 @@ class Shop:
         if self.requested:
             self.sleep(delay)
         self.requested = True
-        try:
-            return self.session.get(url, timeout=TIMEOUT, allow_redirects=False)
-        except requests.RequestException as error:
-            raise Unreadable(f"no connection ({type(error).__name__})") from error
+        for retry in (True, False):
+            try:
+                return self.session.get(url, timeout=TIMEOUT, allow_redirects=False)
+            except requests.RequestException as error:
+                if not retry:
+                    raise Unreadable(f"no connection ({type(error).__name__})") from error
+                self.sleep(delay)
 
     def _rules(self, origin):
         if origin not in self.robots:
@@ -144,16 +154,24 @@ def measure(products):
     }
 
 
+def read_feed_page(shop, url):
+    try:
+        return shop.get(url).json()["products"]
+    except (ValueError, KeyError, TypeError) as error:
+        raise Unreadable("not a Shopify feed") from error
+
+
 def read_feed(shop, home):
     parts = urlsplit(home)
     base = f"{parts.scheme}://{parts.netloc}/products.json?limit={FEED_PAGE_SIZE}&page="
     products, complete = [], False
     for page in range(1, MAX_FEED_PAGES + 1):
-        response = shop.get(base + str(page))
         try:
-            batch = response.json()["products"]
-        except (ValueError, KeyError, TypeError) as error:
-            raise Unreadable("not a Shopify feed") from error
+            batch = read_feed_page(shop, base + str(page))
+        except Unreadable:
+            if not products:
+                raise
+            break  # keep what was read; the result says it is incomplete
         products += batch
         if len(batch) < FEED_PAGE_SIZE:
             complete = True
@@ -181,7 +199,13 @@ def find_offers(soup):
                 if len(around) > 250:
                     break
                 context = around
-        if not PERSONAL_OFFER.search(context) and text[:160] not in offers:
+        if PERSONAL_OFFER.search(context) or SMALL_PRINT.search(text):
+            continue
+        if PRICE_BAND.search(text) and not STRONG_OFFER.search(text):
+            continue
+        if WOMENS.search(text) and not MENS.search(text):
+            continue
+        if text[:160].casefold() not in (o.casefold() for o in offers):
             offers.append(text[:160])
     return offers
 
@@ -247,6 +271,18 @@ def home_cell(home):
     return "Yes: " + (" / ".join(home["offers"][:2]) or "no sale wording")
 
 
+def version_cell(home):
+    """Which country's site was served, from the shop's own page or its address."""
+    if not home["ok"]:
+        return "-"
+    if home["country"]:
+        return "UK" if home["country"] == "GB" else home["country"]
+    if home["currency"]:
+        return "UK" if home["currency"] == "GBP" else home["currency"]
+    path = urlsplit(home["final_url"]).path.lower().strip("/").split("/")
+    return "UK" if {"gb", "uk", "en-gb", "gbp"} & set(path) else "not stated"
+
+
 def summarise(results):
     feeds = sum(bool(r["feed"] and r["feed"]["ok"]) for r in results)
     homes = sum(r["homepage"]["ok"] for r in results)
@@ -254,18 +290,18 @@ def summarise(results):
     lines = [
         f"{either} of {len(results)} shops can be read: {homes} by homepage, {feeds} by feed.",
         "",
-        "| Shop | Feed | Homepage |",
-        "| --- | --- | --- |",
+        "| Shop | Site version | Feed | Homepage |",
+        "| --- | --- | --- | --- |",
     ]
     for r in results:
-        cells = [r["name"], feed_cell(r["feed"]), home_cell(r["homepage"])]
+        cells = [r["name"], version_cell(r["homepage"]), feed_cell(r["feed"]), home_cell(r["homepage"])]
         lines.append("| " + " | ".join(c.replace("|", "/") for c in cells) + " |")
     return "\n".join(lines) + "\n"
 
 
 def main():
     entries = json.loads(Path("shops.json").read_text())
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=16) as pool:
         results = list(pool.map(check, entries))
     summary = summarise(results)
     out = Path("out")
