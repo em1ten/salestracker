@@ -2,6 +2,7 @@
 
     python scan.py                 normal run
     python scan.py --check a.json  only print what can be read, saving nothing
+    python scan.py --page          only rebuild the page from the saved results
 """
 
 import json
@@ -24,7 +25,17 @@ def read_all(entries, today):
         return list(pool.map(lambda entry: read(entry, today), entries))
 
 
+def write_page(entries, shops, checked):
+    shutil.copytree("static", "site", dirs_exist_ok=True)
+    Path("site/index.html").write_text(page.build(entries, shops, checked))
+
+
 def main():
+    if sys.argv[1:] == ["--page"]:
+        state = json.loads(STATE.read_text())
+        entries = [e for e in json.loads(Path("shops.json").read_text()) if e["name"] in state["shops"]]
+        write_page(entries, state["shops"], datetime.fromisoformat(state["checked"]))
+        return
     now = datetime.now(ZoneInfo("Europe/London"))
     check = sys.argv[1:2] == ["--check"]
     entries = json.loads(Path(sys.argv[2] if check else "shops.json").read_text())
@@ -48,11 +59,9 @@ def main():
     STATE.parent.mkdir(exist_ok=True)
     STATE.write_text(json.dumps({"checked": now.isoformat(timespec="minutes"), "shops": shops},
                                 indent=1, ensure_ascii=False) + "\n")
-    for folder in ("out", "site"):
-        Path(folder).mkdir(exist_ok=True)
+    Path("out").mkdir(exist_ok=True)
     Path("out/alerts.json").write_text(json.dumps(alerts, ensure_ascii=False))
-    shutil.copytree("static", "site", dirs_exist_ok=True)
-    Path("site/index.html").write_text(page.build(entries, shops, now))
+    write_page(entries, shops, now)
     print(f"{len(alerts)} alerts")
 
 

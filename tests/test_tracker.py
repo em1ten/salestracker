@@ -89,7 +89,7 @@ def test_page_escapes_and_shows_codes():
     record, _ = run(OFF, reading(up_to=50, codes=["WINTER"]))
     html = page.build(entries, {"A & <b>": record, "New": run(UNKNOWN)[0]}, datetime(2026, 12, 25, 8))
     assert "A &amp; &lt;b&gt;" in html and 'data-code="WINTER"' in html
-    assert "1 of 2 shops" in html and "Started 25 Dec" in html and "Not read yet" in html and "{{" not in html
+    assert "1 of 2 shops" in html and "Started 25\u00a0Dec" in html and "Not read yet" in html and "{{" not in html
 
 
 def test_rating_rewards_depth_and_breadth():

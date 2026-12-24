@@ -7,6 +7,9 @@ on:
     inputs:
       check:
         description: Only test the shops in this file, saving nothing (optional)
+      page_only:
+        description: Only republish the page from the saved results
+        type: boolean
       test_alert:
         description: Also send a test alert
         type: boolean
@@ -35,11 +38,13 @@ jobs:
         run: python scan.py --check "$FILE"
         env:
           FILE: ${{ inputs.check }}
-      - if: ${{ !inputs.check }}
+      - if: inputs.page_only
+        run: python scan.py --page
+      - if: ${{ !inputs.check && !inputs.page_only }}
         run: python scan.py
       # Saved before alerting, so that a failed run can't send the same alert twice.
       - id: save
-        if: ${{ !inputs.check }}
+        if: ${{ !inputs.check && !inputs.page_only }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -53,7 +58,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       # Publishing starts by itself once Pages is switched on in the repository settings.
       - id: pages
-        if: ${{ !cancelled() && steps.save.outcome == 'success' }}
+        if: ${{ !cancelled() && (steps.save.outcome == 'success' || inputs.page_only) }}
         run: echo "on=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" >> "$GITHUB_OUTPUT"
         env:
           GH_TOKEN: ${{ github.token }}

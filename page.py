@@ -14,7 +14,7 @@ STAR = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.
 
 def short(day):
     day = date.fromisoformat(day)
-    return f"{day.day} {day:%b}"
+    return f"{day.day}\u00a0{day:%b}"
 
 
 def depth_shown(sale):
@@ -44,7 +44,7 @@ def notes(sale):
     line = f"{sale['name']}, {when}" if sale["name"] else when[0].upper() + when[1:]
     lines = [line + (f", ends {sale['ends']}" if sale["ends"] else "")]
     if sale["share"] and sale["typical"]:
-        lines.append(f"{sale['share']}% of the range, typically {sale['typical']}% off")
+        lines.append(f"{sale['share']}% of the range, typically {sale['typical']}%\u00a0off")
     if sale["source"] == "feed":
         lines.append("The homepage doesn't mention a sale")
     lines += [f"{d['what']}, {short(d['day'])}" for d in sale["deeper"]]
@@ -79,7 +79,8 @@ def row(entry, record):
         lines.append(f"Couldn't be read since {short(record['unread_since'])}, so this may be out of date")
     name = escape(entry["name"])
     body = "".join(f"<p>{escape(line)}</p>" for line in lines)
-    chips = "".join(f'<button class="code" data-code="{escape(c)}">Code <b>{escape(c)}</b><span>Copy</span></button>'
+    chips = "".join(f'<button class="code" data-code="{escape(c)}" aria-label="Copy code {escape(c)}">'
+                    f'<b>{escape(c)}</b><span>Copy</span></button>'
                     for c in codes)
     return (f'<li class="{kind}" data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
             f' data-changed="{day}"{" data-has-code" if codes else ""}>'
