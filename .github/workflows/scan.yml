@@ -1,13 +1,20 @@
 name: Scan shops
 
 on:
+  schedule:
+    - cron: "23 6,17 * * *"  # UTC
   workflow_dispatch:
     inputs:
       check:
         description: Only test the shops in this file, saving nothing (optional)
+      test_alert:
+        description: Also send a test alert
+        type: boolean
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency: scan-${{ inputs.check }}
 
@@ -15,6 +22,8 @@ jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    environment:
+      name: github-pages
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,15 +36,24 @@ jobs:
         env:
           FILE: ${{ inputs.check }}
       - if: ${{ !inputs.check }}
+        run: python scan.py
+      # Saved before alerting, so that a failed run can't send the same alert twice.
+      - id: save
+        if: ${{ !inputs.check }}
         run: |
-          python scan.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/state.json
           git commit -qm "Update sale state"
+          git pull -q --rebase
           git push
-      - if: ${{ !inputs.check }}
-        uses: actions/upload-artifact@v4
+      - if: ${{ !cancelled() && steps.save.outcome == 'success' }}
+        run: python notify.py ${{ inputs.test_alert && '--test' || '' }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - if: ${{ !cancelled() && steps.save.outcome == 'success' }}
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: page
           path: site/
+      - if: ${{ !cancelled() && steps.save.outcome == 'success' }}
+        uses: actions/deploy-pages@v4

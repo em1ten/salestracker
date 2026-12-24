@@ -20,3 +20,8 @@ code open to everyone. It doesn't list products.
 
 It identifies itself as a bot, obeys robots.txt and never retries a refusal.
 Shops that refuse are left out.
+
+The "Scan shops" workflow runs every morning and evening, saves the result to
+`data/state.json`, sends alerts and publishes the page to
+https://em1ten.github.io/salestracker/. To stop it, disable the workflow under
+Actions.
