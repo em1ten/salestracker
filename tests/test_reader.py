@@ -54,6 +54,10 @@ def judge(html, today=TODAY):
     ("<div><p>Use code</p><b>WINTER</b><p>for 15% off</p></div>", {"flat": 15, "codes": ["WINTER"]}),
     ("<p>The Winter Sale: Further Reductions</p>", {"further": True}),
     ("<p>SALE | Furniture 15% Off</p>", {"flat": 15}),
+    ("<p>SHOP WINTER SALE. SAVE UP TO 50%.</p>", {"up_to": 50}),
+    ("<p>Sale | Rugs up to 30% off</p><p>Clearance up to 85% off</p>", {"up_to": 30}),
+    ("<p>Now on sale, upto 50% off</p>", {"up_to": 50}),
+    ("<h2>Winter Sale</h2><p>20% off all lamps</p>", {"flat": 20, "up_to": None}),
     ("<p>Winter offers. NO CODE NEEDED</p>", {"codes": []}),
     ("<div><p>Up to 40% off</p><p>Sign up to our newsletter</p></div>", {"up_to": 40}),
 ])

@@ -24,7 +24,7 @@ def figure(sale):
 
 
 def notes(sale):
-    started = f"Started {short(sale['started'])}" if sale["started"] else f"On since before {short(sale['since'])}"
+    started = f"Started {short(sale['started'])}" if sale["started"] else f"Already on by {short(sale['since'])}"
     lines = [f"{sale['name']}. {started}" if sale["name"] else started]
     if sale["ends"]:
         lines[0] += f", ends {sale['ends']}"

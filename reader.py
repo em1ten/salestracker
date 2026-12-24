@@ -26,7 +26,7 @@ CHALLENGE = re.compile(
     r"|robot or human|are you a robot|verify you are human)|px-captcha|/_incapsula_resource"
     r"|captcha-delivery\.com|cf-chl-", re.I)
 
-UP_TO = re.compile(r"\bup to (\d{1,2})\s?% (?:off|discount)", re.I)
+UP_TO = re.compile(r"\b(?:up ?to (\d{1,2})\s?% (?:off|discount)|save up ?to (\d{1,2})\s?%)", re.I)
 EXTRA = re.compile(r"\b(?:extra|further|additional) (\d{1,2})\s?%", re.I)
 FLAT = re.compile(r"(?<!\d)(\d{1,2})\s?% off\b", re.I)
 FURTHER = re.compile(r"\bfurther (?:reductions|markdowns)\b", re.I)
@@ -299,12 +299,16 @@ def judge(soup, today):
     offers = find_offers(soup)
     codes = find_codes(soup)
     upcoming = find_upcoming(soup, today)
-    up_to = [int(n) for text in offers for n in UP_TO.findall(text)]
+    up_to = [int(a or b) for text in offers for a, b in UP_TO.findall(text)]
+    # "Clearance up to 85% off" further down is not the size of the sale itself.
+    of_sale = [int(a or b) for text in offers if re.search(r"\bsale\b", text, re.I)
+               for a, b in UP_TO.findall(text)]
+    up_to = of_sale or up_to
     extra = [int(n) for text in offers for n in EXTRA.findall(text)]
-    flat = [int(n) for text in offers if WHOLE_SHOP.search(text) or codes
+    names = [name for text in offers if (name := sale_name(text, today))]
+    flat = [int(n) for text in offers if WHOLE_SHOP.search(text) or codes or names
             for n in FLAT.findall(EXTRA.sub("", UP_TO.sub("", text)))]
     flat = [n for n in flat if n >= (10 if codes else 15)]
-    names = [name for text in offers if (name := sale_name(text, today))]
     further = any(FURTHER.search(text) for text in offers)
     worded = names or further or any(SALE_ON.search(text) for text in offers)
     on = bool(up_to or extra or flat or (worded and not upcoming))
@@ -345,7 +349,10 @@ def read(entry, today, shop=None):
         found = {"ok": True, "source": "banner", "share": None, "typical": None,
                  **read_homepage(shop, entry["url"], today)}
         if entry["feed"] and not found["on"]:
-            feed = read_feed(shop, found["final_url"])
+            try:
+                feed = read_feed(shop, found["final_url"])
+            except Unreadable as error:
+                raise Unreadable(f"feed: {error}") from error
             found.update(source="feed", share=feed["reduced_share"], typical=feed["typical_discount"])
         return found
     except Unreadable as error:

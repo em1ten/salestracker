@@ -51,5 +51,18 @@
   {"name": "twentytwentyone", "type": "Home", "url": "https://www.twentytwentyone.com/", "feed": true},
   {"name": "Skandium", "type": "Home", "url": "https://www.skandium.com/", "feed": true},
   {"name": "SCP", "type": "Home", "url": "https://www.scp.co.uk/", "feed": true},
-  {"name": "Borough Kitchen", "type": "Home", "url": "https://www.boroughkitchen.com/", "feed": true}
+  {"name": "Borough Kitchen", "type": "Home", "url": "https://www.boroughkitchen.com/", "feed": true},
+  {"name": "The Sporting Lodge", "type": "Menswear", "url": "https://www.thesportinglodge.com/", "feed": true},
+  {"name": "New & Lingwood", "type": "Menswear", "url": "https://www.newandlingwood.com/", "feed": true},
+  {"name": "Studio Nicholson", "type": "Menswear", "url": "https://www.studionicholson.com/", "feed": true},
+  {"name": "Gloverall", "type": "Menswear", "url": "https://www.gloverall.com/", "feed": true},
+  {"name": "Barker", "type": "Shoes", "url": "https://www.barkershoes.com/", "feed": true},
+  {"name": "Holloways of Ludlow", "type": "Home", "url": "https://www.hollowaysofludlow.com/", "feed": true},
+  {"name": "Tom Dixon", "type": "Home", "url": "https://www.tomdixon.net/", "feed": false},
+  {"name": "Chaplins", "type": "Home", "url": "https://www.chaplins.co.uk/", "feed": false},
+  {"name": "Anglepoise", "type": "Home", "url": "https://www.anglepoise.com/", "feed": false},
+  {"name": "Piglet in Bed", "type": "Home", "url": "https://www.pigletinbed.com/", "feed": true},
+  {"name": "John Simons", "type": "Menswear", "url": "https://www.johnsimons.co.uk/", "feed": true},
+  {"name": "The Local Merchants", "type": "Menswear", "url": "https://thelocalmerchants.co.uk/", "feed": true},
+  {"name": "Toast", "type": "Menswear", "url": "https://www.toa.st/", "feed": true}
 ]
