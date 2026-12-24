@@ -23,7 +23,6 @@
   {"name": "Urban Industry", "url": "https://www.urbanindustry.co.uk", "feed": true},
   {"name": "END.", "url": "https://www.endclothing.com/en-gb", "feed": false},
   {"name": "Selfridges", "url": "https://www.selfridges.com/GB/en/", "feed": false},
-  {"name": "Harvey Nichols", "url": "https://www.harveynichols.com", "feed": false},
   {"name": "Reiss", "url": "https://www.reiss.com", "feed": false},
   {"name": "AllSaints", "url": "https://www.allsaints.com", "feed": false},
   {"name": "The Cream Store", "url": "https://www.thecreamstore.com", "feed": true},

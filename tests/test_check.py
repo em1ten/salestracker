@@ -123,3 +123,15 @@ def test_feed_that_fails_part_way_is_kept_as_incomplete(monkeypatch):
 ])
 def test_site_version(home, expected):
     assert check.version_cell({"ok": True, **home}) == expected
+
+
+@pytest.mark.parametrize("html,expected", [
+    ("<p>Extra 20% off sale. Use code: EXTRA20</p>", ["EXTRA20"]),
+    ("<div><p>Use code</p><b>WINTER</b><p>for 15% off</p></div>", ["WINTER"]),
+    ("<p>NO CODE NEEDED</p>", []),
+    ("<p>Enter your code at checkout</p>", []),
+    ("<div><p>Join our newsletter</p><p>Use code HELLO10</p></div>", []),
+    ("<p>Use code APP15 for 15% off your next app order</p>", []),
+])
+def test_codes(html, expected):
+    assert list(check.find_codes(BeautifulSoup(html, "html.parser"))) == expected

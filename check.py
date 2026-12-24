@@ -40,6 +40,9 @@ PERSONAL_OFFER = re.compile(
 SMALL_PRINT = re.compile(r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes)\b", re.I)
 # "At least 30% off" is a link to a price band, not a shop-wide offer.
 PRICE_BAND = re.compile(r"\bat least \d{1,2}\s?% off\b", re.I)
+CODE = re.compile(r"(?i:\bcode)\s*(?i:is\b)?\s*[:\-–]?\s*[\"'“‘]?([A-Z][A-Z0-9]{2,19})\b")
+NOT_CODES = {"ALL", "AND", "APPLIED", "BELOW", "CHECKOUT", "FOR", "NEEDED", "NECESSARY", "REQUIRED",
+             "THE", "WITH", "YOUR"}
 
 WOMENS = re.compile(r"\b(?:women|womens|women's|womenswear|ladies)\b", re.I)
 MENS = re.compile(r"\b(?:men|mens|men's|menswear|unisex)\b", re.I)
@@ -211,6 +214,30 @@ def find_offers(soup):
     return offers
 
 
+def surroundings(node, limit=250):
+    """The text next to a piece of text, up to about a banner's length."""
+    around = str(node)
+    for parent in node.parents:
+        text = re.sub(r"\s+", " ", parent.get_text(" ", strip=True))
+        if len(text) > limit:
+            break
+        around = text
+    return around
+
+
+def find_codes(soup):
+    """Discount codes open to everyone, each with the banner it came from."""
+    codes = {}
+    for node in soup.find_all(string=re.compile(r"\bcode\b", re.I)):
+        around = surroundings(node)
+        if PERSONAL_OFFER.search(around):
+            continue
+        for code in CODE.findall(around):
+            if code not in NOT_CODES:
+                codes.setdefault(code, around[:160])
+    return codes
+
+
 def read_homepage(shop, url):
     response = shop.get(url)
     html = response.text
@@ -232,6 +259,7 @@ def read_homepage(shop, url):
         "country": country and country[1],
         "currency": currency and currency[1],
         "offers": find_offers(soup)[:5],
+        "codes": find_codes(soup),
     }
 
 
@@ -269,7 +297,8 @@ def feed_cell(feed):
 def home_cell(home):
     if not home["ok"]:
         return "No: " + home["reason"]
-    return "Yes: " + (" / ".join(home["offers"][:2]) or "no sale wording")
+    text = "Yes: " + (" / ".join(home["offers"][:2]) or "no sale wording")
+    return text + (f" (codes: {', '.join(home['codes'])})" if home["codes"] else "")
 
 
 def version_cell(home):
