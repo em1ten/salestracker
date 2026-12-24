@@ -8,7 +8,7 @@ code open to everyone. It doesn't list products.
     python scan.py --check more.json      # only tests whether shops can be read
     pip install pytest && python -m pytest
 
-- `shops.json`: the shops. To add one, add a line. Set `feed` to true if the
+- `shops.json`: the shops. To add one, add a line. `icon` is optional. Set `feed` to true if the
   shop has a Shopify `/products.json`.
 - `reader.py`: reads one shop. The homepage wording comes first. Only when it
   mentions no sale does a small sample of the feed decide.

@@ -10,15 +10,12 @@ from rating import rate
 
 RECENT_DAYS = 3
 OLD_DAYS = 7
-TYPE_ICONS = {"Menswear": "shirt", "Shoes": "shoe", "Bags": "bag", "Home": "lamp", "Department store": "store"}
+TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance": "bottle",
+              "Watches": "watch", "Department store": "store"}
 
 
 def icon(name, css="icon"):
     return f'<svg class="{css}" aria-hidden="true"><use href="#{name}"/></svg>'
-
-
-def type_icon(entry_type, css="icon"):
-    return icon(TYPE_ICONS.get(entry_type, "tag"), css)
 
 
 def short(day):
@@ -115,6 +112,7 @@ def row(entry, record, today):
     if record.get("unread_since") and "last_read" in record:
         lines.append(f"Couldn't be read since {short(record['unread_since'])}, so this may be out of date")
     name = escape(entry["name"])
+    picture = entry.get("icon") or TYPE_ICONS.get(entry["type"], "tag")
     body = "".join(f"<p>{escape(line)}</p>" for line in lines)
     pills = "".join(f"<b>{icon('clock') if label.startswith('Ends') else ''}{escape(label)}</b>" for label in labels)
     chips = "".join(f'<button class="code" data-code="{escape(c)}" aria-label="Copy code {escape(c)}">'
@@ -130,9 +128,9 @@ def row(entry, record, today):
     return (f'<li class="{kind} b{bars}"{dates} data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
             f' data-bars="{bars}" data-changed="{day}"{" data-has-code" if codes else ""}>'
             f'<div class="cut"><small>{icon("calendar") if kind == "soon" else ""}{escape(small)}</small>{escape(big)}</div>'
-            f'{type_icon(entry["type"], "art")}'
+            f'{icon(picture, "art")}'
             f'<div class="what"><h2><a href="{escape(entry["url"])}" target="_blank" rel="noreferrer">{name}</a></h2>'
-            f'<div class="tags">{meter}<span class="type">{type_icon(entry["type"])}<span>{escape(entry["type"])}</span></span></div>{body}'
+            f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}'
             f'<div class="pills">{pills}</div>{chips}</div>'
             f'<button class="star" aria-pressed="false" aria-label="{name} in my shops">{icon("star", "")}</button></li>')
 
@@ -158,7 +156,7 @@ def build(entries, shops, now):
         "{{checked_at}}": now.isoformat(timespec="minutes"),
         "{{recent}}": str(RECENT_DAYS),
         "{{moment}}": escape(next_moment(now.date())),
-        "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{type_icon(t)}{escape(t)}</button>'
+        "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{icon(TYPE_ICONS.get(t, "tag"))}{escape(t)}</button>'
                              for t in types),
         "{{rows}}": "\n".join(row(*pair, now.date()) for pair in pairs),
     }

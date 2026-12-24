@@ -48,7 +48,7 @@ PERSONAL_OFFER = re.compile(
     r"|student|unidays|student beans|refer a friend|welcome offer|blue light|\bmembers?\b"
     r"|\bapp\b", re.I)
 SMALL_PRINT = re.compile(
-    r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes|has (?:now )?ended)\b", re.I)
+    r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes|has (?:now )?ended|outlet|book sale)\b", re.I)
 # "At least 30% off" is a link to a price band, not a shop-wide offer.
 PRICE_BAND = re.compile(r"\b(?:at least|over) \d{1,2}\s?% off\b", re.I)
 PRICE = re.compile(r"[£$€]\s?\d")
@@ -69,6 +69,8 @@ CODE = re.compile(r"(?i:\bcode)\s*(?i:is\b)?\s*[:\-–]?\s*[\"'“‘]?([A-Z][A-
 NOT_CODES = {"ALL", "AND", "APPLIED", "BELOW", "CHECKOUT", "FOR", "NEEDED", "NECESSARY", "REQUIRED",
              "THE", "WITH", "YOUR"}
 
+JEWELLERY = re.compile(r"\b(?:jewellery|diamonds?|rings|necklaces|earrings)\b", re.I)
+WATCHES = re.compile(r"\bwatch(?:es)?\b", re.I)
 WOMENS = re.compile(r"\b(?:women|womens|women's|womenswear|ladies)\b", re.I)
 MENS = re.compile(r"\b(?:men|mens|men's|menswear|unisex)\b", re.I)
 NOT_CLOTHES = re.compile(r"gift ?card|voucher|shipping|insurance|homeware|candle|book", re.I)
@@ -244,6 +246,8 @@ def find_offers(soup, today):
             continue
         if WOMENS.search(text) and not MENS.search(text):
             continue
+        if JEWELLERY.search(text) and not WATCHES.search(text):
+            continue
         if NAMED_SALE.search(text) and not sale_name(text, today):
             continue  # left over from another season
         if plain and len(text) > 200:
@@ -253,14 +257,16 @@ def find_offers(soup, today):
 
 
 def find_codes(soup):
-    """Discount codes open to everyone."""
-    codes = []
+    """Discount codes open to everyone, each with the words around it."""
+    codes = {}
     for node in soup.find_all(string=re.compile(r"\bcode\b", re.I)):
         around = surroundings(node)
         if PERSONAL_OFFER.search(around) or not re.search(r"%|\boff\b|\bsale\b", around, re.I):
             continue
-        codes += [c for c in CODE.findall(around) if c not in NOT_CODES and c not in codes]
-    return codes[:3]
+        for code in CODE.findall(around):
+            if code not in NOT_CODES and len(codes) < 3:
+                codes.setdefault(code, around)
+    return codes
 
 
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -354,9 +360,9 @@ def judge(soup, today):
         "name": names[0] if names else None,
         "ends": ends if on else None,
         "ends_on": ends_on.isoformat() if on and ends_on else None,
-        "codes": codes,
+        "codes": list(codes),
         "upcoming": None if on else upcoming,
-        "wording": offers[:5],
+        "wording": offers[:5] + list(codes.values()),
     }
 
 

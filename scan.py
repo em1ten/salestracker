@@ -21,7 +21,7 @@ STATE = Path("data/state.json")
 
 
 def read_all(entries, today):
-    with ThreadPoolExecutor(max_workers=16) as pool:
+    with ThreadPoolExecutor(max_workers=32) as pool:
         return list(pool.map(lambda entry: read(entry, today), entries))
 
 
