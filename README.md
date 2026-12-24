@@ -1,16 +1,22 @@
 # salestracker
 
-Tracks which good UK menswear shops have a sale on.
-
-Only the first step exists so far: a check of which shops can be read from
-GitHub Actions. It sends no alerts and stores nothing between runs.
+Tracks which good UK shops have a sale on, how deep it is, and any discount
+code open to everyone. It doesn't list products.
 
     pip install -r requirements.txt
-    python check.py        # writes out/results.json and out/summary.md
-    python check.py shops.json Kestin "Paul Smith"   # only these shops
+    python scan.py                        # reads every shop, updates data/ and site/
+    python scan.py --check more.json      # only tests whether shops can be read
     pip install pytest && python -m pytest
 
-Shops are listed in `shops.json`; `candidates.json` holds possible additions.
-The workflow runs by hand, so that a code push never re-reads every shop. For each one, `check.py` reads robots.txt,
-the homepage and, where `feed` is true, the Shopify `/products.json` feed. It
-identifies itself as a bot, obeys robots.txt and never retries a refusal.
+- `shops.json`: the shops. To add one, add a line. Set `feed` to true if the
+  shop has a Shopify `/products.json`.
+- `reader.py`: reads one shop. The homepage wording comes first. Only when it
+  mentions no sale does a small sample of the feed decide.
+- `tracker.py`: keeps each sale's history and decides on alerts. A page that
+  can't be read changes nothing. A sale ends after two clean reads without it.
+  A shop's first read never alerts.
+- `page.py`, `template.html`: the page.
+- `notify.py`: sends alerts to the ntfy topic in `NTFY_TOPIC`.
+
+It identifies itself as a bot, obeys robots.txt and never retries a refusal.
+Shops that refuse are left out.

@@ -1,12 +1,9 @@
-"""Check which shops can be read, through the Shopify feed and the homepage."""
+"""Read one shop: is a sale on, how deep is it, and which codes are open to everyone?"""
 
-import json
 import re
 import statistics
-import sys
 import time
-from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
+from datetime import date
 from urllib.parse import urljoin, urlsplit
 
 import requests
@@ -14,10 +11,11 @@ from bs4 import BeautifulSoup
 from protego import Protego
 
 USER_AGENT = "sale-checker/0.1"
-TIMEOUT = 25
+TIMEOUT = 20
 MIN_DELAY = 2  # seconds between requests to one shop
 MAX_DELAY = 30  # a shop asking for a longer gap than this is skipped
-MAX_FEED_PAGES = 40
+# A spread of pages finds the older, reduced stock without reading everything.
+FEED_PAGES = (1, 2, 4, 8, 16)
 FEED_PAGE_SIZE = 250
 # The same choice a visitor makes in a Shopify country picker. GitHub's machines
 # are in the US, so without it most shops show their US site.
@@ -28,18 +26,43 @@ CHALLENGE = re.compile(
     r"|robot or human|are you a robot|verify you are human)|px-captcha|/_incapsula_resource"
     r"|captcha-delivery\.com|cf-chl-", re.I)
 
-STRONG_OFFER = re.compile(
-    r"\bup to \d{1,2}\s?% (?:off|discount)|\b(?:extra|further|additional) \d{1,2}\s?%"
-    r"|\bfurther (?:reductions|markdowns)\b|\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)"
-    r"|\b(?:winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
-    r"|new year|january|archive|black friday|cyber monday) sale\b|\bblack friday\b", re.I)
-WEAK_OFFER = re.compile(r"\b\d{1,2}\s?% off\b", re.I)
+UP_TO = re.compile(r"\bup to (\d{1,2})\s?% (?:off|discount)", re.I)
+EXTRA = re.compile(r"\b(?:extra|further|additional) (\d{1,2})\s?%", re.I)
+FLAT = re.compile(r"(?<!\d)(\d{1,2})\s?% off\b", re.I)
+FURTHER = re.compile(r"\bfurther (?:reductions|markdowns)\b", re.I)
+SALE_ON = re.compile(r"\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)", re.I)
+NAMED_SALE = re.compile(
+    r"\b(winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
+    r"|new year|january|archive|black friday|cyber monday) (?:sale|offers)\b|\b(black friday)\b", re.I)
+# Months in which a sale's name can be true; old links stay on pages for months.
+IN_SEASON = {
+    "winter": {11, 12, 1, 2, 3}, "christmas": {11, 12, 1}, "boxing day": {12, 1},
+    "new year": {12, 1}, "january": {12, 1, 2}, "summer": {5, 6, 7, 8, 9},
+    "spring": {3, 4, 5, 6}, "autumn": {8, 9, 10, 11}, "black friday": {11}, "cyber monday": {11, 12},
+}
+WHOLE_SHOP = re.compile(r"\bsale\b|\beverything\b|\bsite[- ]?wide\b|\bstore[- ]?wide\b|\bselected\b", re.I)
+ANY_OFFER = re.compile("|".join(p.pattern for p in (UP_TO, EXTRA, FLAT, FURTHER, SALE_ON, NAMED_SALE)), re.I)
+
 PERSONAL_OFFER = re.compile(
     r"newsletter|sign(?:ing)?[ -]?up|subscri|mailing list|join (?:us|our|the)|first (?:order|purchase)"
-    r"|student|unidays|student beans|refer a friend|welcome offer|blue light|download (?:the|our) app|\bapp (?:orders?|only|exclusive)", re.I)
-SMALL_PRINT = re.compile(r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes)\b", re.I)
+    r"|student|unidays|student beans|refer a friend|welcome offer|blue light|\bmembers?\b"
+    r"|download (?:the|our) app|\bapp (?:orders?|only|exclusive)", re.I)
+SMALL_PRINT = re.compile(
+    r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes|has (?:now )?ended)\b", re.I)
 # "At least 30% off" is a link to a price band, not a shop-wide offer.
-PRICE_BAND = re.compile(r"\bat least \d{1,2}\s?% off\b", re.I)
+PRICE_BAND = re.compile(r"\b(?:at least|over) \d{1,2}\s?% off\b", re.I)
+PRICE = re.compile(r"[£$€]\s?\d")
+
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+MONTH = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"
+DAY = rf"\d{{1,2}}(?:st|nd|rd|th)? (?:of )?{MONTH}|{MONTH} \d{{1,2}}(?!\d)"
+STARTS_LATER = re.compile(
+    r"\bsale\b[^.|]{0,40}?\b(?:begins?|starts?|starting|launche?s?|launching|coming soon|opens)\b(?! now)[^.|]{0,40}",
+    re.I)
+ENDS = re.compile(
+    rf"\b(?:ends|ending|until|must end)(?: on| at)? ((?:{DAY})|midnight|(?:mon|tues|wednes|thurs|fri|satur|sun)day"
+    r"|boxing day|new year's (?:day|eve))", re.I)
+
 CODE = re.compile(r"(?i:\bcode)\s*(?i:is\b)?\s*[:\-–]?\s*[\"'“‘]?([A-Z][A-Z0-9]{2,19})\b")
 NOT_CODES = {"ALL", "AND", "APPLIED", "BELOW", "CHECKOUT", "FOR", "NEEDED", "NECESSARY", "REQUIRED",
              "THE", "WITH", "YOUR"}
@@ -168,182 +191,164 @@ def read_feed_page(shop, url):
 def read_feed(shop, home):
     parts = urlsplit(home)
     base = f"{parts.scheme}://{parts.netloc}/products.json?limit={FEED_PAGE_SIZE}&page="
-    products, complete = [], False
-    for page in range(1, MAX_FEED_PAGES + 1):
+    products = {}
+    for page in FEED_PAGES:
         try:
             batch = read_feed_page(shop, base + str(page))
         except Unreadable:
             if not products:
                 raise
-            break  # keep what was read; the result says it is incomplete
-        products += batch
+            break
+        products.update((p.get("id", (page, i)), p) for i, p in enumerate(batch))
         if len(batch) < FEED_PAGE_SIZE:
-            complete = True
             break
     if not products:
         raise Unreadable("feed is empty")
-    return {"products": len(products), "complete": complete, **measure(products)}
+    return measure(products.values())
 
 
-def find_offers(soup):
-    """Shop-wide offers in the page's visible text, without personal ones."""
-    offers = []
-    for node in soup.find_all(string=WEAK_OFFER) + soup.find_all(string=STRONG_OFFER):
-        block = node.parent
-        while block.parent and block.name in ("span", "strong", "b", "em", "a", "u", "i"):
-            if len(block.parent.get_text(" ", strip=True)) > 200:
-                break
-            block = block.parent
-        text = re.sub(r"\s+", " ", block.get_text(" ", strip=True))
-        context = text
-        if not STRONG_OFFER.search(text):
-            # "10% off" alone is often a pop-up whose next line says "when you sign up".
-            for parent in block.parents:
-                around = parent.get_text(" ", strip=True)
-                if len(around) > 250:
-                    break
-                context = around
-        if PERSONAL_OFFER.search(context) or SMALL_PRINT.search(text):
-            continue
-        if PRICE_BAND.search(text) and not STRONG_OFFER.search(text):
-            continue
-        if WOMENS.search(text) and not MENS.search(text):
-            continue
-        if text[:160].casefold() not in (o.casefold() for o in offers):
-            offers.append(text[:160])
-    return offers
+def squash(text):
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def surroundings(node, limit=250):
     """The text next to a piece of text, up to about a banner's length."""
-    around = str(node)
+    around = squash(str(node))
     for parent in node.parents:
-        text = re.sub(r"\s+", " ", parent.get_text(" ", strip=True))
+        text = squash(parent.get_text(" ", strip=True))
         if len(text) > limit:
             break
         around = text
     return around
 
 
+def find_offers(soup):
+    """Sale wording in the page's visible text, without personal offers and small print."""
+    offers = []
+    for node in soup.find_all(string=re.compile(r"\bsale\b|%|\boffers\b|reductions|markdowns|black friday", re.I)):
+        block = node.parent
+        while block.parent and block.name in ("span", "strong", "b", "em", "a", "u", "i"):
+            if len(block.parent.get_text(" ", strip=True)) > 200:
+                break
+            block = block.parent
+        text = squash(block.get_text(" ", strip=True))[:300]
+        if not ANY_OFFER.search(text) or text in offers:
+            continue
+        # "10% off" alone is often a pop-up whose next line says "when you sign up".
+        plain = not (UP_TO.search(text) or EXTRA.search(text) or NAMED_SALE.search(text) or SALE_ON.search(text))
+        if PERSONAL_OFFER.search(surroundings(node) if plain else text) or SMALL_PRINT.search(text):
+            continue
+        if plain and (PRICE_BAND.search(text) or PRICE.search(text)):
+            continue
+        if WOMENS.search(text) and not MENS.search(text):
+            continue
+        offers.append(text)
+    return offers
+
+
 def find_codes(soup):
-    """Discount codes open to everyone, each with the banner it came from."""
-    codes = {}
+    """Discount codes open to everyone."""
+    codes = []
     for node in soup.find_all(string=re.compile(r"\bcode\b", re.I)):
         around = surroundings(node)
-        if PERSONAL_OFFER.search(around):
+        if PERSONAL_OFFER.search(around) or not re.search(r"%|\boff\b|\bsale\b", around, re.I):
             continue
-        for code in CODE.findall(around):
-            if code not in NOT_CODES:
-                codes.setdefault(code, around[:160])
-    return codes
+        codes += [c for c in CODE.findall(around) if c not in NOT_CODES and c not in codes]
+    return codes[:3]
 
 
-def read_homepage(shop, url):
+def parse_day(text, today):
+    """The date in "27th December", in whichever year is nearest to today."""
+    found = re.search(rf"(\d{{1,2}})(?:st|nd|rd|th)? (?:of )?({MONTH})|({MONTH}) (\d{{1,2}})(?!\d)", text, re.I)
+    if not found:
+        return None
+    day = int(found[1] or found[4])
+    month = MONTHS.index((found[2] or found[3])[:3].lower()) + 1
+    days = []
+    for year in (today.year - 1, today.year, today.year + 1):
+        try:
+            days.append(date(year, month, day))
+        except ValueError:
+            pass
+    return min(days, key=lambda d: abs(d - today), default=None)
+
+
+def find_upcoming(soup, today):
+    """A sale announced for later: its date, or "soon" when no date is given."""
+    for node in soup.find_all(string=re.compile(r"\bsale\b", re.I)):
+        found = STARTS_LATER.search(squash(node.parent.get_text(" ", strip=True))[:300])
+        if found and not PERSONAL_OFFER.search(found[0]):
+            day = parse_day(found[0], today)
+            if day is None:
+                return "soon"
+            if day > today:
+                return day.isoformat()
+    return None
+
+
+def sale_name(text, today):
+    for found in NAMED_SALE.finditer(text):
+        season = (found[1] or found[2]).lower()
+        if today.month in IN_SEASON.get(season, {today.month}):
+            return found[0].lower().capitalize()
+    return None
+
+
+def judge(soup, today):
+    """Turn the homepage's wording into one answer about the shop."""
+    offers = find_offers(soup)
+    codes = find_codes(soup)
+    upcoming = find_upcoming(soup, today)
+    up_to = [int(n) for text in offers for n in UP_TO.findall(text)]
+    extra = [int(n) for text in offers for n in EXTRA.findall(text)]
+    flat = [int(n) for text in offers if WHOLE_SHOP.search(text) or codes
+            for n in FLAT.findall(EXTRA.sub("", UP_TO.sub("", text)))]
+    flat = [n for n in flat if n >= (10 if codes else 15)]
+    names = [name for text in offers if (name := sale_name(text, today))]
+    further = any(FURTHER.search(text) for text in offers)
+    worded = names or further or any(SALE_ON.search(text) for text in offers)
+    on = bool(up_to or extra or flat or (worded and not upcoming))
+    ends = next((found[1] for text in offers if (found := ENDS.search(text))), None)
+    return {
+        "on": on,
+        "up_to": max(up_to, default=None),
+        "flat": max(flat, default=None),
+        "extra": max(extra, default=None),
+        "further": further,
+        "name": names[0] if names else None,
+        "ends": ends if on else None,
+        "codes": codes,
+        "upcoming": None if on else upcoming,
+        "wording": offers[:5],
+    }
+
+
+def read_homepage(shop, url, today):
     response = shop.get(url)
     html = response.text
     if CHALLENGE.search(html):
         raise Unreadable("bot challenge page")
     soup = BeautifulSoup(html, "html.parser")
-    title = soup.title.get_text(" ", strip=True) if soup.title else ""
     for tag in soup(["script", "style", "noscript", "template", "title"]):
         tag.decompose()
     text = soup.get_text(" ", strip=True)
     if len(text) < 500:
         raise Unreadable(f"almost no text without JavaScript ({len(text)} characters)")
     country = re.search(r'Shopify\.country\s*=\s*"(\w+)"', html)
-    currency = re.search(r'Shopify\.currency\s*=\s*\{"active":"(\w+)"', html)
-    return {
-        "final_url": response.url,
-        "title": title[:100],
-        "text_length": len(text),
-        "country": country and country[1],
-        "currency": currency and currency[1],
-        "offers": find_offers(soup)[:5],
-        "codes": find_codes(soup),
-    }
+    return {"final_url": response.url, "country": country and country[1], **judge(soup, today)}
 
 
-def attempt(read, *args):
+def read(entry, today, shop=None):
+    """One reading. "ok" is false when nothing can be concluded, which never means "no sale"."""
+    shop = shop or Shop()
     try:
-        return {"ok": True, **read(*args)}
+        found = {"ok": True, "source": "banner", "share": None, "typical": None,
+                 **read_homepage(shop, entry["url"], today)}
+        if entry["feed"] and not found["on"]:
+            feed = read_feed(shop, found["final_url"])
+            found.update(source="feed", share=feed["reduced_share"], typical=feed["typical_discount"])
+        return found
     except Unreadable as error:
         return {"ok": False, "reason": str(error)}
     except Exception as error:  # one odd shop must not lose the other results
         return {"ok": False, "reason": f"check failed: {type(error).__name__}: {error}"}
-
-
-def check(entry, shop=None):
-    shop = shop or Shop()
-    home = attempt(read_homepage, shop, entry["url"])
-    result = {"name": entry["name"], "url": entry["url"], "homepage": home, "feed": None}
-    if entry["feed"]:
-        result["feed"] = attempt(read_feed, shop, home.get("final_url") or entry["url"])
-    return result
-
-
-def feed_cell(feed):
-    if feed is None:
-        return "not tried"
-    if not feed["ok"]:
-        return "No: " + feed["reason"]
-    share = feed["reduced_share"]
-    text = "Yes: nothing in stock" if share is None else (
-        f"Yes: {share}% of {feed['in_stock_menswear']} reduced")
-    if feed["typical_discount"]:
-        text += f", typically {feed['typical_discount']}% off"
-    return text if feed["complete"] else text + f" (first {feed['products']} products only)"
-
-
-def home_cell(home):
-    if not home["ok"]:
-        return "No: " + home["reason"]
-    text = "Yes: " + (" / ".join(home["offers"][:2]) or "no sale wording")
-    return text + (f" (codes: {', '.join(home['codes'])})" if home["codes"] else "")
-
-
-def version_cell(home):
-    """Which country's site was served, from the shop's own page or its address."""
-    if not home["ok"]:
-        return "-"
-    if home["country"]:
-        return "UK" if home["country"] == "GB" else home["country"]
-    if home["currency"]:
-        return "UK" if home["currency"] == "GBP" else home["currency"]
-    path = urlsplit(home["final_url"]).path.lower().strip("/").split("/")
-    return "UK" if {"gb", "uk", "en-gb", "gbp"} & set(path) else "not stated"
-
-
-def summarise(results):
-    feeds = sum(bool(r["feed"] and r["feed"]["ok"]) for r in results)
-    homes = sum(r["homepage"]["ok"] for r in results)
-    either = sum(bool(r["homepage"]["ok"] or (r["feed"] and r["feed"]["ok"])) for r in results)
-    lines = [
-        f"{either} of {len(results)} shops can be read: {homes} by homepage, {feeds} by feed.",
-        "",
-        "| Shop | Site version | Feed | Homepage |",
-        "| --- | --- | --- | --- |",
-    ]
-    for r in results:
-        cells = [r["name"], version_cell(r["homepage"]), feed_cell(r["feed"]), home_cell(r["homepage"])]
-        lines.append("| " + " | ".join(c.replace("|", "/") for c in cells) + " |")
-    return "\n".join(lines) + "\n"
-
-
-def main():
-    path, *names = sys.argv[1:] or ["shops.json"]
-    entries = json.loads(Path(path).read_text())
-    if names:
-        entries = [e for e in entries if e["name"] in names]
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        results = list(pool.map(check, entries))
-    summary = summarise(results)
-    out = Path("out")
-    out.mkdir(exist_ok=True)
-    (out / "results.json").write_text(json.dumps(results, indent=2, ensure_ascii=False))
-    (out / "summary.md").write_text(summary)
-    print(summary)
-    print(json.dumps(results, ensure_ascii=False))
-
-
-if __name__ == "__main__":
-    main()

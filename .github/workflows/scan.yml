@@ -1,0 +1,41 @@
+name: Scan shops
+
+on:
+  workflow_dispatch:
+    inputs:
+      check:
+        description: Only test the shops in this file, saving nothing (optional)
+
+permissions:
+  contents: write
+
+concurrency: scan-${{ inputs.check }}
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - if: inputs.check
+        run: python scan.py --check "$FILE"
+        env:
+          FILE: ${{ inputs.check }}
+      - if: ${{ !inputs.check }}
+        run: |
+          python scan.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/state.json
+          git commit -qm "Update sale state"
+          git push
+      - if: ${{ !inputs.check }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: page
+          path: site/

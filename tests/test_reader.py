@@ -1,0 +1,136 @@
+import json
+from datetime import date
+
+import pytest
+import requests
+from bs4 import BeautifulSoup
+
+import reader
+
+HOME = "https://shop.test"
+TODAY = date(2026, 12, 24)
+ENTRY = {"name": "x", "url": HOME, "feed": True}
+FILLER = "<p>" + "Good clothes for men. " * 40 + "</p>"
+
+
+def reply(status=200, body="", location=None):
+    r = requests.Response()
+    r.status_code = status
+    r._content = body.encode()
+    r.encoding = "utf-8"
+    if location:
+        r.headers["Location"] = location
+    return r
+
+
+class FakeSession:
+    def __init__(self, pages):
+        self.pages, self.headers, self.cookies, self.seen = pages, {}, {}, []
+
+    def get(self, url, **_):
+        self.seen.append(url)
+        r = self.pages.get(url, reply(404))
+        r.url = url
+        return r
+
+
+def shop(pages):
+    return reader.Shop(FakeSession(pages), sleep=lambda _: None)
+
+
+def product(price, was, available=True, **extra):
+    return {"title": "Shirt", "variants": [
+        {"price": price, "compare_at_price": was, "available": available}], **extra}
+
+
+def judge(html, today=TODAY):
+    return reader.judge(BeautifulSoup(html, "html.parser"), today)
+
+
+@pytest.mark.parametrize("html,expected", [
+    ("<div>Up to <b>50% off</b></div>", {"up_to": 50}),
+    ("<p>WINTER SALE - UP TO 40% OFF - ends Boxing Day</p>", {"up_to": 40, "name": "Winter sale", "ends": "Boxing Day"}),
+    ("<p>Extra 20% off with code EXTRA20</p>", {"extra": 20, "codes": ["EXTRA20"], "flat": None}),
+    ("<div><p>Use code</p><b>WINTER</b><p>for 15% off</p></div>", {"flat": 15, "codes": ["WINTER"]}),
+    ("<p>The Winter Sale: Further Reductions</p>", {"further": True}),
+    ("<p>SALE | Furniture 15% Off</p>", {"flat": 15}),
+    ("<p>Winter offers. NO CODE NEEDED</p>", {"codes": []}),
+    ("<div><p>Up to 40% off</p><p>Sign up to our newsletter</p></div>", {"up_to": 40}),
+])
+def test_sale_wording(html, expected):
+    found = judge(html)
+    assert found["on"] and expected.items() <= found.items()
+
+
+@pytest.mark.parametrize("html", [
+    "<a>Sale</a>",
+    "<p>Sign up for 10% off</p>",
+    "<div><h2>20% off everything</h2><p>when you join our newsletter</p></div>",
+    "<p>15% off everything for students</p>",
+    "<p>Get 15% off everything on your first order</p>",
+    "<div><p>Join our newsletter</p><p>Use code HELLO10 for 10% off</p></div>",
+    "<p>Use code APP15 for 15% off your next app order</p>",
+    "<a>At least 30% off sale</a>",
+    "<p>Shirt £111 £185 40% off sale</p>",
+    "<p>Bundles are not eligible for further reductions.</p>",
+    "<a>Women's: up to 50% off</a>",
+    "<a>Summer Sale</a>",
+    "<a>Black Friday</a>",
+    "<p>One brand 20% off</p>",
+    "<p>The winter sale has now ended</p>",
+])
+def test_not_a_sale(html):
+    found = judge(html)
+    assert not found["on"] and not found["codes"]
+
+
+def test_announced_sale_is_not_on_until_its_day():
+    html = "<h2>Retail Winter Sale 2026</h2><p>The Winter Sale begins from Sunday 27th December onward.</p>"
+    found = judge(html)
+    assert (found["on"], found["upcoming"]) == (False, "2026-12-27")
+    found = judge(html, date(2026, 12, 27))
+    assert (found["on"], found["upcoming"]) == (True, None)
+
+
+def test_measure_ignores_womenswear_and_sold_out():
+    products = [product("50", "100"), product("100", None), product("10", "100", available=False),
+                product("10", "100", tags=["Women"]), product("80", "100", tags=["Women", "Men"])]
+    assert reader.measure(products) == {
+        "in_stock_menswear": 3, "reduced": 2, "reduced_share": 67, "typical_discount": 35}
+
+
+def test_robots_disallow_stops_the_request():
+    s = shop({HOME + "/robots.txt": reply(body="User-agent: *\nDisallow: /")})
+    assert reader.read(ENTRY, TODAY, s)["reason"] == "robots.txt disallows it"
+    assert s.session.seen == [HOME + "/robots.txt"]
+
+
+def test_refusal_is_not_retried():
+    s = shop({HOME + "/robots.txt": reply(403)})
+    assert "robots.txt refused" in reader.read(ENTRY, TODAY, s)["reason"]
+    assert len(s.session.seen) == 1
+
+
+def test_redirect_checks_robots_on_the_new_host():
+    s = shop({HOME: reply(302, location="https://other.test/"),
+              "https://other.test/robots.txt": reply(body="User-agent: *\nDisallow: /")})
+    assert not reader.read(ENTRY, TODAY, s)["ok"]
+    assert "https://other.test/" not in s.session.seen
+
+
+@pytest.mark.parametrize("body", ["<title>Just a moment...</title>" + FILLER, "<div id=root></div>"])
+def test_challenge_and_empty_pages_are_unreadable(body):
+    assert not reader.read(ENTRY, TODAY, shop({HOME: reply(body=body)}))["ok"]
+
+
+def test_feed_is_read_only_when_the_homepage_mentions_no_sale():
+    feed = HOME + "/products.json?limit=250&page=1"
+    pages = {feed: reply(body=json.dumps({"products": [product("50", "100")]}))}
+    s = shop({**pages, HOME: reply(body=FILLER + "<p>Up to 50% off</p>")})
+    assert reader.read(ENTRY, TODAY, s)["source"] == "banner" and feed not in s.session.seen
+    found = reader.read(ENTRY, TODAY, shop({**pages, HOME: reply(body=FILLER)}))
+    assert (found["source"], found["share"], found["typical"]) == ("feed", 100, 50)
+
+
+def test_unreadable_feed_is_unknown_not_no_sale():
+    assert not reader.read(ENTRY, TODAY, shop({HOME: reply(body=FILLER)}))["ok"]
