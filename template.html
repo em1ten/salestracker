@@ -68,8 +68,13 @@ function show(what) {
 }
 for (const b of buttons) b.addEventListener("click", () => show(b.dataset.show));
 for (const c of document.querySelectorAll(".code")) c.addEventListener("click", async () => {
-  await navigator.clipboard.writeText(c.dataset.code);
-  c.querySelector("span").textContent = "Copied";
+  const note = c.querySelector("span");
+  try {
+    await navigator.clipboard.writeText(c.dataset.code);
+    note.textContent = "Copied";
+  } catch {
+    note.textContent = "Couldn't copy";
+  }
 });
 show("sale");
 </script>

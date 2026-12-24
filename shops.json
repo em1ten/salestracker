@@ -45,7 +45,6 @@
   {"name": "Ettinger", "type": "Bags", "url": "https://ettingerlondon.com/", "feed": true},
   {"name": "Bennett Winch", "type": "Bags", "url": "https://www.bennettwinch.com/", "feed": true},
   {"name": "Aram", "type": "Home", "url": "https://www.aram.co.uk/", "feed": true},
-  {"name": "Nest", "type": "Home", "url": "https://www.nest.co.uk/", "feed": false},
   {"name": "The Conran Shop", "type": "Home", "url": "https://theconranshop.com/", "feed": true},
   {"name": "Heal's", "type": "Home", "url": "https://www.heals.com/", "feed": true},
   {"name": "twentytwentyone", "type": "Home", "url": "https://www.twentytwentyone.com/", "feed": true},
@@ -64,5 +63,7 @@
   {"name": "Piglet in Bed", "type": "Home", "url": "https://www.pigletinbed.com/", "feed": true},
   {"name": "John Simons", "type": "Menswear", "url": "https://www.johnsimons.co.uk/", "feed": true},
   {"name": "The Local Merchants", "type": "Menswear", "url": "https://thelocalmerchants.co.uk/", "feed": true},
-  {"name": "Toast", "type": "Menswear", "url": "https://www.toa.st/", "feed": true}
+  {"name": "Toast", "type": "Menswear", "url": "https://www.toa.st/", "feed": true},
+  {"name": "Loake", "type": "Shoes", "url": "https://www.loake.com/", "feed": false},
+  {"name": "Mulberry", "type": "Bags", "url": "https://www.mulberry.com/gb/", "feed": false}
 ]
