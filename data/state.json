@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:48+00:00",
+ "checked": "2026-12-24T12:52+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-24",
@@ -682,11 +682,11 @@
     "extra": null,
     "further": true,
     "name": "Winter sale",
-    "ends": "28 DEC",
+    "ends": null,
     "codes": [],
     "share": null,
     "typical": null,
-    "ends_on": "2026-12-28"
+    "ends_on": null
    }
   },
   "Herring Shoes": {
@@ -896,7 +896,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 5,
+    "share": 6,
     "typical": 33,
     "ends_on": null
    }
