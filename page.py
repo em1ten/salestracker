@@ -8,6 +8,7 @@ from pathlib import Path
 from rating import rate
 
 RECENT_DAYS = 3
+OLD_DAYS = 7
 STAR = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3'
         ' 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>')
 
@@ -39,54 +40,70 @@ def changed(sale):
     return max([sale["started"] or ""] + [d["day"] for d in sale["deeper"]])
 
 
-def notes(sale):
-    when = f"started {short(sale['started'])}" if sale["started"] else f"on by {short(sale['since'])}"
-    line = f"{sale['name']}, {when}" if sale["name"] else when[0].upper() + when[1:]
-    lines = [line + (f", ends {sale['ends']}" if sale["ends"] else "")]
-    if sale["share"] and sale["typical"]:
-        lines.append(f"{sale['share']}% of the range, typically {sale['typical']}%\u00a0off")
-    if sale["source"] == "feed":
-        lines.append("The homepage doesn't mention a sale")
-    lines += [f"{d['what']}, {short(d['day'])}" for d in sale["deeper"]]
+def breadth(share):
+    """How much of the shop is reduced, in words."""
+    for least, words in ((90, "Nearly everything"), (65, "Most of the shop"), (42, "About half the shop"),
+                         (28, "About a third of the shop"), (15, "Part of the shop")):
+        if share >= least:
+            return words
+    return "A few items"
+
+
+def notes(sale, today):
+    """(labels, lines): short labels for what is special about a sale, then the plain facts."""
+    labels, lines = [], []
+    if sale["ends"]:
+        labels.append(f"Ends {sale['ends']}")
     if sale["extra"] and depth_shown(sale) and not any("Extra" in d["what"] for d in sale["deeper"]):
-        lines.append(f"Extra {sale['extra']}% off")
+        labels.append(f"Extra {sale['extra']}% off")
     if sale["further"] and not any("Further" in d["what"] for d in sale["deeper"]):
-        lines.append("Further reductions")
-    return lines
+        labels.append("Further reductions")
+    if sale["share"] and sale["typical"]:
+        lines.append(f"{breadth(sale['share'])}, usually {sale['typical']}%\u00a0off")
+    if sale["source"] == "feed":
+        lines.append("Not mentioned on the homepage")
+    if sale["started"]:
+        lines.append(f"Started {short(sale['started'])}")
+    elif (today - date.fromisoformat(sale["since"])).days >= OLD_DAYS:
+        lines.append(f"On since before {short(sale['since'])}")
+    lines += [f"{d['what']} since {short(d['day'])}" for d in sale["deeper"]]
+    return labels, lines
 
 
-def row(entry, record):
+def row(entry, record, today):
     sale, upcoming = record.get("sale"), record.get("upcoming")
-    small, big, meter, day, codes, score = "", "", "", "", [], 0
+    small, big, meter, day, codes, labels, score, bars = "", "", "", "", [], [], 0, 0
     if sale:
         kind = "sale"
         small, big = figure(sale)
-        lines, codes, day = notes(sale), sale["codes"], changed(sale)
+        (labels, lines), codes, day = notes(sale, today), sale["codes"], changed(sale)
         score, words, bars = rate(sale)
         if bars:
             meter = f'<span class="meter m{bars}"><i></i><i></i><i></i>{words}</span>'
     elif upcoming:
         kind = "soon"
         small, big = ("from", short(upcoming)) if upcoming != "soon" else ("", "Soon")
-        lines = ["Sale announced, not started yet"]
+        lines = ["Sale announced"]
     elif "last_read" not in record:
         kind, lines = "off", ["Not read yet"]
     else:
         kind = "off"
         last = record.get("last_sale")
-        lines = [f"No sale. Last one ended {short(last['ended'])}" if last else "No sale"]
+        lines = [f"Last sale ended {short(last['ended'])}"] if last else []
     if record.get("unread_since") and "last_read" in record:
         lines.append(f"Couldn't be read since {short(record['unread_since'])}, so this may be out of date")
     name = escape(entry["name"])
     body = "".join(f"<p>{escape(line)}</p>" for line in lines)
+    pills = "".join(f"<b>{escape(label)}</b>" for label in labels)
     chips = "".join(f'<button class="code" data-code="{escape(c)}" aria-label="Copy code {escape(c)}">'
-                    f'<b>{escape(c)}</b><span>Copy</span></button>'
+                    f'<b>{escape(c)}</b><span>Copy code</span></button>'
                     for c in codes)
-    return (f'<li class="{kind}" data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
-            f' data-changed="{day}"{" data-has-code" if codes else ""}>'
+    return (f'<li class="{kind} b{bars}" data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
+            f' data-bars="{bars}" data-changed="{day}"{" data-has-code" if codes else ""}>'
             f'<div class="cut"><small>{escape(small)}</small>{escape(big)}</div>'
             f'<div class="what"><h2><a href="{escape(entry["url"])}" target="_blank" rel="noreferrer">{name}</a></h2>'
-            f'<div class="tags">{meter}<span>{escape(entry["type"])}</span></div>{body}{chips}</div>'
+            f'<div class="tags">{meter}<span>{escape(entry["type"])}</span></div>{body}'
+            f'<div class="pills">{pills}</div>{chips}</div>'
             f'<button class="star" aria-pressed="false" aria-label="{name} in my shops">{STAR}</button></li>')
 
 
@@ -104,13 +121,15 @@ def build(entries, shops, now):
     types = [t for t, _ in Counter(e["type"] for e in entries).most_common()]
     template = Path(__file__).with_name("template.html").read_text()
     values = {
+        "{{first}}": short(min((r["sale"]["since"] for _, r in pairs if r.get("sale") and not r["sale"]["started"]),
+                                default=now.date().isoformat())),
         "{{on}}": str(on), "{{total}}": str(len(pairs)),
         "{{checked}}": f"{now:%A} {now.day} {now:%B}, {now:%H:%M}",
         "{{checked_at}}": now.isoformat(timespec="minutes"),
         "{{recent}}": str(RECENT_DAYS),
         "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{escape(t)}</button>'
                              for t in types),
-        "{{rows}}": "\n".join(row(*pair) for pair in pairs),
+        "{{rows}}": "\n".join(row(*pair, now.date()) for pair in pairs),
     }
     for key, value in values.items():
         template = template.replace(key, value)

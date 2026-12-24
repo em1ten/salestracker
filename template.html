@@ -12,18 +12,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
 <style>
-:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #5b5d60; --line: #cfcdc9; --accent: #465a6e; --fill: #d8d6d2; --tile: #eeedea; color-scheme: light dark; }
+:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #3f566c; --fill: #d6d4cf; --tile: #efeeeb; --big: #c2ced9; --top: #34495d; --on-top: #f0efec; --soft-top: #cbd5de; color-scheme: light dark; }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #9b9c9e; --line: #333538; --accent: #9db0c2; --fill: #2a2c2f; --tile: #27292c; }
+  :root { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #9db0c2; --fill: #2d2f33; --tile: #282a2d; --big: #2c3c4b; --top: #43617c; --on-top: #f3f2ef; --soft-top: #d3dde6; }
 }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
-body { background: var(--paper); color: var(--ink); font: 16px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
+body { background: var(--paper); color: var(--ink); font: 17px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
 button, select { font: inherit; color: inherit; cursor: pointer; }
 .in { max-width: 76rem; margin: 0 auto; padding: 0 16px; }
 header { padding: 28px 0 12px; }
 h1 { font-size: 2.6rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
-header p { margin-top: 8px; font-size: .95rem; color: var(--quiet); }
+header p { margin-top: 8px; font-size: 1rem; color: var(--quiet); }
 header p b { font-weight: 600; color: var(--ink); }
 #old { background: var(--fill); color: var(--ink); padding: 8px 12px; border-radius: 4px; font-weight: 600; }
 .bar { position: sticky; top: 0; z-index: 2; background: var(--paper); border-bottom: 1px solid var(--line); }
@@ -33,50 +33,77 @@ nav button[aria-pressed=true] { color: var(--ink); border-color: var(--accent); 
 nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 .chips { display: flex; gap: 8px; overflow-x: auto; padding: 8px 16px 10px; margin: 0 -16px; scrollbar-width: none; }
 .chips::-webkit-scrollbar { display: none; }
-.chips button { flex: none; background: var(--fill); border: 0; border-radius: 20px; min-height: 40px; padding: 0 15px; font-size: .92rem; font-weight: 500; }
+.chips button { flex: none; background: var(--fill); border: 0; border-radius: 20px; min-height: 40px; padding: 0 15px; font-size: .95rem; font-weight: 500; }
 .chips button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
-.sort { display: flex; justify-content: space-between; align-items: center; color: var(--quiet); font-size: .88rem; padding-top: 10px; }
+.sort { display: flex; justify-content: space-between; align-items: center; color: var(--quiet); font-size: .95rem; padding-top: 10px; }
 select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px; min-height: 44px; }
-ul { list-style: none; padding: 6px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-li { position: relative; display: flex; flex-direction: column; background: var(--tile); border-radius: 10px; padding: 14px; }
-@media (hover: hover) { li:hover { background: var(--fill); } }
-.cut { min-height: 3.65rem; font-size: 2.6rem; font-stretch: 75%; font-weight: 700; line-height: .9; letter-spacing: -.02em; display: flex; flex-direction: column; justify-content: flex-end; }
-.cut small { color: var(--quiet); font-size: .85rem; font-stretch: 100%; font-weight: 600; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
+ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.head { grid-column: 1 / -1; font-size: 1.35rem; font-weight: 700; line-height: 1.2; padding: 26px 0 4px; }
+.head:first-child { padding-top: 8px; }
+.shop { position: relative; display: flex; flex-direction: column; background: var(--tile); border-radius: 12px; padding: 14px; }
+.cut { min-height: 3.9rem; font-size: 2.7rem; font-stretch: 75%; font-weight: 700; line-height: .9; letter-spacing: -.02em; display: flex; flex-direction: column; justify-content: flex-end; }
+.cut small { color: var(--quiet); font-size: .95rem; font-stretch: 100%; font-weight: 500; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
 .cut small:empty { display: none; }
-.soon .cut { font-size: 2rem; }
 .what { display: flex; flex-direction: column; flex: 1; margin-top: 12px; }
-h2 { font-size: 1.08rem; font-weight: 700; line-height: 1.2; overflow-wrap: break-word; }
+h2 { font-size: 1.2rem; font-weight: 700; line-height: 1.15; overflow-wrap: break-word; }
 a { color: inherit; text-decoration: none; }
 /* The whole tile opens the shop; the star and the code sit above that link. */
-h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
-.tags { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: .86rem; margin: 4px 0 6px; color: var(--quiet); }
+h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+@media (hover: hover) { .shop:hover h2 { text-decoration: underline; text-underline-offset: 3px; } }
+.tags { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: .95rem; margin-top: 5px; color: var(--quiet); }
 .meter { color: var(--ink); font-weight: 600; white-space: nowrap; }
-.meter i { display: inline-block; width: 5px; margin-right: 2px; background: var(--line); vertical-align: baseline; }
+.meter i { display: inline-block; width: 5px; margin-right: 2px; background: currentColor; opacity: .25; vertical-align: baseline; }
 .meter i:nth-child(1) { height: 6px; } .meter i:nth-child(2) { height: 9px; } .meter i:nth-child(3) { height: 12px; margin-right: 6px; }
-.m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { background: var(--accent); }
-.new { display: inline-block; background: var(--accent); color: var(--paper); font-size: .78rem; font-weight: 700; border-radius: 3px; padding: 1px 6px; margin-left: 6px; vertical-align: 1px; }
-.what p { color: var(--quiet); font-size: .86rem; line-height: 1.35; margin-top: 3px; }
-.off { background: none; box-shadow: inset 0 0 0 1px var(--line); }
+.m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
+.what p { font-size: 1rem; line-height: 1.3; margin-top: 7px; }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.pills b { background: var(--ink); color: var(--paper); font-size: .88rem; font-weight: 600; line-height: 1.25; border-radius: 5px; padding: 3px 8px; margin-top: 9px; }
+.star { position: absolute; z-index: 1; top: 4px; right: 4px; width: 44px; height: 44px; background: none; border: 0; padding: 10px; }
+.star svg { width: 24px; height: 24px; display: block; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; opacity: .7; }
+.star[aria-pressed=true] svg { fill: currentColor; opacity: 1; }
+.code { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 8px; width: 100%; background: var(--paper); color: var(--ink); border: 1.5px dashed var(--accent); border-radius: 6px; min-height: 48px; padding: 4px 10px; margin-top: 10px; }
+.code b { overflow-wrap: anywhere; }
+.code span { color: var(--quiet); font-size: .9rem; }
+
+/* The better the sale, the heavier its tile. */
+.b3 { background: var(--big); }
+.b3 .cut small, .b3 .tags { color: var(--ink); }
+.b1 { background: none; box-shadow: inset 0 0 0 1px var(--line); }
+.b1 .cut, .sale.b0 .cut { font-size: 2rem; min-height: 3.1rem; }
+.sale.b0, .soon { background: none; box-shadow: inset 0 0 0 1px var(--line); }
+.soon .cut { font-size: 2rem; min-height: 3.1rem; }
+.off { background: none; box-shadow: inset 0 0 0 1px var(--line); padding: 12px 14px; }
 .off .cut { display: none; }
 .off .what { margin-top: 0; }
-.off h2 { font-weight: 600; padding-right: 32px; }
-.star { position: absolute; z-index: 1; top: 4px; right: 4px; width: 44px; height: 44px; background: none; border: 0; padding: 10px; }
-.star svg { width: 24px; height: 24px; display: block; fill: none; stroke: var(--quiet); stroke-width: 1.6; stroke-linejoin: round; }
-.star[aria-pressed=true] svg { fill: var(--accent); stroke: var(--accent); }
-.code { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 8px; width: 100%; background: var(--paper); border: 1.5px dashed var(--accent); border-radius: 6px; min-height: 44px; padding: 4px 10px; margin-top: 10px; font-size: .92rem; }
-.code b { overflow-wrap: anywhere; }
-.code span { color: var(--quiet); font-size: .86rem; }
-.code:first-of-type { margin-top: auto; }
-.what p:last-of-type { margin-bottom: 10px; }
-@media (max-width: 699px) { .sale .meter + span { display: none; } }
+.off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
+.off .star { top: 0; }
+.top { background: var(--top); color: var(--on-top); }
+.top .cut small, .top .tags, .top .meter { color: var(--soft-top); }
+.top .pills b { background: var(--on-top); color: #26323d; }
+.top h2 { font-size: 1.55rem; }
+.top p { font-size: 1.08rem; }
+.top .cut { font-size: 4.6rem; min-height: 0; justify-content: flex-start; }
+.top .cut small { font-size: 1.05rem; }
+@media (max-width: 699px) {
+  .top { grid-column: 1 / -1; flex-direction: row; gap: 18px; padding: 18px 16px; }
+  .top .what { margin-top: 0; }
+  .top h2 { padding-right: 30px; }
+  .sale:not(.top) .meter + span { display: none; }
+}
 @media (min-width: 700px) {
-  ul { grid-template-columns: repeat(auto-fill, minmax(205px, 1fr)); gap: 14px; }
-  li { padding: 18px; }
-  .cut { font-size: 3rem; min-height: 4rem; }
+  ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .shop { padding: 18px; }
+  .top { padding: 22px; }
+  .top .cut { font-size: 5.6rem; }
+}
+@media (min-width: 1000px) {
+  ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .top { grid-column: span 2; }
+  .shop:not(.top) { padding: 16px; }
 }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #none { color: var(--quiet); padding: 32px 0; }
-details { color: var(--quiet); font-size: .92rem; padding: 14px 0 56px; }
+details { font-size: 1rem; padding: 26px 0 56px; }
 summary { color: var(--ink); font-weight: 600; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
 details p { margin-bottom: 10px; max-width: 60ch; }
 [hidden] { display: none !important; }
@@ -112,6 +139,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <p>This page works out the rating itself. It isn't the shop's claim or a review of the shop.</p>
 <p>It starts from the typical discount on reduced items, adds any extra percentage off, then marks the sale down when less than half of the range is reduced. A shop's "up to 50%" counts as about 30% off when its real prices can't be read.</p>
 <p>It relies on the "was" prices that shops give, so a shop that inflates them will rate too high.</p>
+<p>A sale with no start date was already on when tracking began on {{first}}.</p>
 </details>
 </main>
 <script>
@@ -119,6 +147,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const $ = id => document.getElementById(id);
   const list = document.querySelector("ul");
   const rows = [...list.children];
+  for (const row of rows) row.classList.add("shop");
   const tabs = [...document.querySelectorAll("nav button")];
   const types = [...document.querySelectorAll(".chips [data-type]")];
 
@@ -137,6 +166,11 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     recent,
     all: () => true,
   };
+  const TOP = 3;
+  const sections = ["Best right now", "More big sales", "Good sales", "Smaller sales", "Not enough detail to rate", "Starting soon", "No sale right now"]
+    .map(title => Object.assign(document.createElement("li"), { className: "head", textContent: title }));
+  const section = row => row.classList.contains("off") ? 6 : row.classList.contains("soon") ? 5
+    : [4, 3, 2, 1][row.dataset.bars];
   const group = row => row.classList.contains("sale") ? 0 : row.classList.contains("soon") ? 1 : 2;
   const byName = (a, b) => a.dataset.name.localeCompare(b.dataset.name);
   const sorts = {
@@ -158,7 +192,17 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       soon += !row.hidden && row.classList.contains("soon");
       row.querySelector(".star").setAttribute("aria-pressed", mine.has(row.dataset.name));
     }
-    list.append(...rows.sort(sorts[view.sort]));
+    rows.sort(sorts[view.sort]);
+    const grouped = view.sort === "best";
+    const best = grouped ? rows.filter(row => !row.hidden && section(row) === 1).slice(0, TOP) : [];
+    for (const row of rows) row.classList.toggle("top", best.includes(row));
+    const where = row => best.includes(row) ? 0 : section(row);
+    list.replaceChildren(...grouped
+      ? sections.flatMap((head, n) => {
+          const inside = rows.filter(row => where(row) === n);
+          return inside.some(row => !row.hidden) ? [head, ...inside] : inside;
+        })
+      : rows);
     for (const b of tabs) b.setAttribute("aria-pressed", b.dataset.show === view.show);
     for (const b of types) b.setAttribute("aria-pressed", b.dataset.type === view.type);
     $("mine").setAttribute("aria-pressed", view.mine);
@@ -179,7 +223,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   for (const key of ["mine", "coded"]) $(key).addEventListener("click", () => { view[key] = !view[key]; draw(); });
   $("sort").addEventListener("change", e => { view.sort = e.target.value; draw(); });
   for (const row of rows) {
-    if (recent(row)) row.querySelector("h2").insertAdjacentHTML("beforeend", '<span class="new">New</span>');
+    if (recent(row)) row.querySelector(".pills").insertAdjacentHTML("afterbegin", "<b>New</b>");
     row.querySelector(".star").addEventListener("click", () => {
       const name = row.dataset.name;
       mine.delete(name) || mine.add(name);
