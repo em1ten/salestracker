@@ -46,7 +46,7 @@ ANY_OFFER = re.compile("|".join(p.pattern for p in (UP_TO, EXTRA, FLAT, FURTHER,
 PERSONAL_OFFER = re.compile(
     r"newsletter|sign(?:ing)?[ -]?up|subscri|mailing list|join (?:us|our|the)|first (?:order|purchase)"
     r"|student|unidays|student beans|refer a friend|welcome offer|blue light|\bmembers?\b"
-    r"|download (?:the|our) app|\bapp (?:orders?|only|exclusive)", re.I)
+    r"|\bapp\b", re.I)
 SMALL_PRINT = re.compile(
     r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes|has (?:now )?ended)\b", re.I)
 # "At least 30% off" is a link to a price band, not a shop-wide offer.
@@ -224,7 +224,7 @@ def surroundings(node, limit=250):
     return around
 
 
-def find_offers(soup):
+def find_offers(soup, today):
     """Sale wording in the page's visible text, without personal offers and small print."""
     offers = []
     for node in soup.find_all(string=re.compile(r"\bsale\b|%|\boffers\b|reductions|markdowns|black friday", re.I)):
@@ -243,6 +243,10 @@ def find_offers(soup):
         if plain and (PRICE_BAND.search(text) or PRICE.search(text)):
             continue
         if WOMENS.search(text) and not MENS.search(text):
+            continue
+        if NAMED_SALE.search(text) and not sale_name(text, today):
+            continue  # left over from another season
+        if plain and len(text) > 200:
             continue
         offers.append(text)
     return offers
@@ -309,6 +313,8 @@ def find_upcoming(soup, today):
 
 def sale_name(text, today):
     for found in NAMED_SALE.finditer(text):
+        if found[0].lower().endswith("offers") and len(text) > 60:
+            continue  # "see our seasonal offers" in a paragraph is not a sale
         season = (found[1] or found[2]).lower()
         if today.month in IN_SEASON.get(season, {today.month}):
             return found[0].lower().capitalize()
@@ -317,7 +323,7 @@ def sale_name(text, today):
 
 def judge(soup, today):
     """Turn the homepage's wording into one answer about the shop."""
-    offers = find_offers(soup)
+    offers = find_offers(soup, today)
     codes = find_codes(soup)
     upcoming = find_upcoming(soup, today)
     up_to = [int(a or b) for text in offers for a, b in UP_TO.findall(text)]
@@ -379,7 +385,7 @@ def read(entry, today, shop=None):
             try:
                 feed = read_feed(shop, found["final_url"])
             except Unreadable as error:
-                raise Unreadable(f"feed: {error}") from error
+                return {**found, "ok": False, "reason": f"feed: {error}"}
             found.update(source="feed", share=feed["reduced_share"], typical=feed["typical_discount"])
         elif entry["feed"]:
             try:
