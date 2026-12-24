@@ -15,7 +15,8 @@ code open to everyone. It doesn't list products.
 - `tracker.py`: keeps each sale's history and decides on alerts. A page that
   can't be read changes nothing. A sale ends after two clean reads without it.
   A shop's first read never alerts.
-- `page.py`, `template.html`: the page.
+- `rating.py`: rates a sale big, good or small.
+- `page.py`, `template.html`, `static/`: the page.
 - `notify.py`: sends alerts to the ntfy topic in `NTFY_TOPIC`.
 
 It identifies itself as a bot, obeys robots.txt and never retries a refusal.

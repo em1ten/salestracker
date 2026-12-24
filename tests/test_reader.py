@@ -127,13 +127,19 @@ def test_challenge_and_empty_pages_are_unreadable(body):
     assert not reader.read(ENTRY, TODAY, shop({HOME: reply(body=body)}))["ok"]
 
 
-def test_feed_is_read_only_when_the_homepage_mentions_no_sale():
+def test_feed_decides_only_when_the_homepage_mentions_no_sale():
     feed = HOME + "/products.json?limit=250&page=1"
     pages = {feed: reply(body=json.dumps({"products": [product("50", "100")]}))}
     s = shop({**pages, HOME: reply(body=FILLER + "<p>Up to 50% off</p>")})
-    assert reader.read(ENTRY, TODAY, s)["source"] == "banner" and feed not in s.session.seen
+    found = reader.read(ENTRY, TODAY, s)
+    assert (found["source"], found["on"], found["share"], found["typical"]) == ("banner", True, 100, 50)
     found = reader.read(ENTRY, TODAY, shop({**pages, HOME: reply(body=FILLER)}))
     assert (found["source"], found["share"], found["typical"]) == ("feed", 100, 50)
+
+
+def test_announced_sale_survives_an_unreadable_feed():
+    found = reader.read(ENTRY, TODAY, shop({HOME: reply(body=FILLER + "<p>Up to 50% off</p>")}))
+    assert found["ok"] and found["on"] and found["share"] is None
 
 
 def test_unreadable_feed_is_unknown_not_no_sale():

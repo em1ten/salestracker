@@ -5,6 +5,7 @@
 """
 
 import json
+import shutil
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -50,6 +51,7 @@ def main():
     for folder in ("out", "site"):
         Path(folder).mkdir(exist_ok=True)
     Path("out/alerts.json").write_text(json.dumps(alerts, ensure_ascii=False))
+    shutil.copytree("static", "site", dirs_exist_ok=True)
     Path("site/index.html").write_text(page.build(entries, shops, now))
     print(f"{len(alerts)} alerts")
 

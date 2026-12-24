@@ -4,79 +4,186 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#c8102e">
 <title>On sale now</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
 <style>
-:root { --paper: #fff; --ink: #14201b; --quiet: #5d6963; --line: #dde2df; --tag: #c1121f; --chip: #f1f4f2; color-scheme: light dark; }
+:root { --red: #c8102e; --paper: #fff; --ink: #1a1416; --quiet: #675d60; --line: #e6dfe0; --cut: #c8102e; --fill: #f6f1f1; color-scheme: light dark; }
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #101613; --ink: #edf1ee; --quiet: #9aa7a0; --line: #28322d; --tag: #ff6b6b; --chip: #1c2521; }
+  :root { --red: #a50d26; --paper: #171214; --ink: #f5eeef; --quiet: #ae9fa3; --line: #362c2f; --cut: #ff7183; --fill: #261e21; }
 }
 * { box-sizing: border-box; margin: 0; }
-body { background: var(--paper); color: var(--ink); font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 40rem; margin: 0 auto; padding: 0 16px 48px; }
-header { padding: 28px 0 14px; }
-h1 { font-size: 2rem; line-height: 1.1; letter-spacing: -.02em; }
-header p { color: var(--quiet); font-size: .9rem; margin-top: 6px; }
-nav { position: sticky; top: 0; z-index: 1; background: var(--paper); display: flex; gap: 20px; border-bottom: 1px solid var(--line); }
-nav button { appearance: none; background: none; border: 0; border-bottom: 3px solid transparent; color: var(--quiet); font: inherit; font-weight: 600; min-height: 48px; padding: 3px 0 0; cursor: pointer; }
-nav button[aria-pressed=true] { color: var(--ink); border-color: var(--tag); }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--paper); color: var(--ink); font: 16px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
+button, select { font: inherit; color: inherit; cursor: pointer; }
+.in { max-width: 42rem; margin: 0 auto; padding: 0 16px; }
+header { background: var(--red); color: #fff; padding: 30px 0 22px; }
+h1 { font-size: clamp(3.1rem, 17vw, 5.4rem); font-stretch: 75%; font-weight: 800; line-height: .88; letter-spacing: -.02em; }
+header p { margin-top: 14px; font-size: .95rem; }
+header p b { font-weight: 700; }
+#old { background: #fff; color: #8d0b20; padding: 8px 12px; border-radius: 4px; font-weight: 600; }
+.bar { position: sticky; top: 0; z-index: 1; background: var(--paper); border-bottom: 1px solid var(--line); }
+nav { display: flex; gap: 22px; }
+nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--quiet); font-weight: 600; min-height: 48px; padding: 3px 0 0; white-space: nowrap; }
+nav button[aria-pressed=true] { color: var(--ink); border-color: var(--cut); }
+nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 8px 16px 10px; margin: 0 -16px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chips button { flex: none; background: var(--fill); border: 0; border-radius: 20px; min-height: 40px; padding: 0 15px; font-size: .92rem; font-weight: 500; }
+.chips button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.sort { display: flex; justify-content: space-between; align-items: center; color: var(--quiet); font-size: .88rem; padding-top: 10px; }
+select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px; min-height: 44px; }
 ul { list-style: none; padding: 0; }
-li { display: grid; grid-template-columns: 5.4rem 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-.cut { color: var(--tag); font-size: 1.75rem; font-weight: 750; line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
-.cut small { display: block; font-size: .78rem; font-weight: 600; letter-spacing: 0; line-height: 1.3; min-height: 1em; }
-.soon .cut { color: var(--ink); font-size: 1.3rem; }
-h2 { font-size: 1.08rem; line-height: 1.3; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-h2 span { color: var(--quiet); font-size: .8rem; font-weight: 400; white-space: nowrap; }
+li { display: grid; grid-template-columns: 5.3rem minmax(0, 1fr) 44px; gap: 0 12px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.cut { color: var(--cut); font-size: 2.75rem; font-stretch: 75%; font-weight: 800; line-height: .9; letter-spacing: -.02em; }
+.cut small { display: block; font-size: .85rem; font-stretch: 100%; font-weight: 600; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
+.cut small:empty { display: none; }
+.soon .cut { color: var(--ink); font-size: 1.9rem; }
+h2 { font-size: 1.2rem; font-weight: 700; line-height: 1.2; }
 a { color: inherit; text-decoration: none; }
-a:hover { text-decoration: underline; }
-.what p { color: var(--quiet); font-size: .9rem; margin-top: 2px; }
-.off { grid-template-columns: 1fr; padding: 11px 0; }
+.what a:hover { text-decoration: underline; }
+.tags { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: .88rem; margin: 5px 0 4px; color: var(--quiet); }
+.meter { color: var(--ink); font-weight: 600; }
+.meter i { display: inline-block; width: 5px; margin-right: 2px; background: var(--line); vertical-align: baseline; }
+.meter i:nth-child(1) { height: 6px; } .meter i:nth-child(2) { height: 9px; } .meter i:nth-child(3) { height: 12px; margin-right: 6px; }
+.m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { background: var(--cut); }
+.new { display: inline-block; background: var(--cut); color: var(--paper); font-size: .78rem; font-weight: 700; border-radius: 3px; padding: 1px 6px; margin-left: 8px; vertical-align: 2px; }
+.what p { color: var(--quiet); font-size: .92rem; margin-top: 2px; }
+.off { grid-template-columns: minmax(0, 1fr) 44px; padding: 10px 0; }
 .off .cut { display: none; }
-.off h2 { font-weight: 500; }
-.code { font: inherit; font-size: .9rem; color: var(--ink); background: var(--chip); border: 1px dashed var(--quiet); border-radius: 4px; min-height: 44px; padding: 0 12px; margin: 8px 8px 0 0; cursor: pointer; }
-.code span { color: var(--quiet); margin-left: 10px; }
-:focus-visible { outline: 2px solid var(--tag); outline-offset: 2px; }
+.off h2 { font-size: 1.05rem; font-weight: 600; }
+.off .tags { display: none; }
+.star { width: 44px; height: 44px; margin: -9px -10px 0 0; background: none; border: 0; padding: 10px; justify-self: end; }
+.star svg { width: 24px; height: 24px; display: block; fill: none; stroke: var(--quiet); stroke-width: 1.6; stroke-linejoin: round; }
+.star[aria-pressed=true] svg { fill: var(--cut); stroke: var(--cut); }
+.code { background: var(--fill); border: 1.5px dashed var(--cut); border-radius: 4px; min-height: 44px; padding: 0 14px; margin: 10px 8px 0 0; }
+.code span { color: var(--quiet); margin-left: 12px; font-size: .9rem; }
+:focus-visible { outline: 2px solid var(--cut); outline-offset: 2px; }
 #none { color: var(--quiet); padding: 32px 0; }
+details { color: var(--quiet); font-size: .92rem; padding: 14px 0 56px; }
+summary { color: var(--ink); font-weight: 600; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+details p { margin-bottom: 10px; max-width: 60ch; }
 [hidden] { display: none !important; }
 </style>
 </head>
 <body>
-<header>
+<header><div class="in">
 <h1>On sale now</h1>
-<p>{{on}} of {{total}} shops. Checked {{checked}}.</p>
-</header>
-<nav aria-label="Filter shops">
-<button data-show="sale" aria-pressed="true">On sale</button>
-<button data-show="recent" aria-pressed="false">Last {{recent}} days</button>
-<button data-show="all" aria-pressed="false">All shops</button>
+<p><b>{{on}} of {{total}} shops.</b> Checked {{checked}}.</p>
+<p id="old" hidden>These results are more than a day old, so some may be out of date.</p>
+</div></header>
+<div class="bar"><div class="in">
+<nav aria-label="Which shops">
+<button data-show="sale">On sale</button>
+<button data-show="recent">Last {{recent}} days</button>
+<button data-show="all">All shops</button>
 </nav>
-<main>
+<div class="chips" role="group" aria-label="Narrow it down">
+<button id="mine" aria-pressed="false">My shops</button>
+<button id="coded" aria-pressed="false">Has a code</button>
+{{types}}
+</div>
+</div></div>
+<main class="in">
+<div class="sort"><span id="count" aria-live="polite"></span>
+<label>Sort <select id="sort"><option value="best">Best sales</option><option value="new">Newest</option><option value="name">A to Z</option></select></label>
+</div>
 <ul>
 {{rows}}
 </ul>
-<p id="none" hidden>No sale has started or got deeper in the last {{recent}} days.</p>
+<p id="none" hidden></p>
+<details><summary>How sales are rated</summary>
+<p>This page works out the rating itself. It isn't the shop's claim or a review of the shop.</p>
+<p>It starts from the typical discount on reduced items, adds any extra percentage off, then marks the sale down when less than half of the range is reduced. A shop's "up to 50%" counts as about 30% when its real prices can't be read.</p>
+<p>It relies on the "was" prices that shops give, so a shop that inflates them will rate too high.</p>
+</details>
 </main>
 <script>
-const rows = [...document.querySelectorAll("li")];
-const buttons = [...document.querySelectorAll("nav button")];
-const since = new Date(Date.now() - {{recent}} * 864e5).toISOString().slice(0, 10);
-function show(what) {
+{
+  const $ = id => document.getElementById(id);
+  const list = document.querySelector("ul");
+  const rows = [...list.children];
+  const tabs = [...document.querySelectorAll("nav button")];
+  const types = [...document.querySelectorAll(".chips [data-type]")];
+
+  // Choices and starred shops stay in this browser only.
+  const load = (key, other) => { try { return JSON.parse(localStorage.getItem(key)) ?? other; } catch { return other; } };
+  const save = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
+  const mine = new Set(load("mine", []));
+  const view = { show: "sale", mine: false, coded: false, type: "", sort: "best", ...load("view", {}) };
+
+  const start = new Date();
+  start.setDate(start.getDate() - {{recent}});
+  const since = start.toLocaleDateString("sv");
+  const recent = row => row.dataset.changed >= since;
+  const inTab = {
+    sale: row => !row.classList.contains("off"),
+    recent,
+    all: () => true,
+  };
+  const group = row => row.classList.contains("sale") ? 0 : row.classList.contains("soon") ? 1 : 2;
+  const byName = (a, b) => a.dataset.name.localeCompare(b.dataset.name);
+  const sorts = {
+    best: (a, b) => group(a) - group(b) || b.dataset.score - a.dataset.score || byName(a, b),
+    new: (a, b) => group(a) - group(b) || b.dataset.changed.localeCompare(a.dataset.changed) || b.dataset.score - a.dataset.score || byName(a, b),
+    name: byName,
+  };
+  if (!inTab[view.show]) view.show = "sale";
+  if (!sorts[view.sort]) view.sort = "best";
+  if (!types.some(b => b.dataset.type === view.type)) view.type = "";
+
+  function draw() {
+    const fits = row => (!view.mine || mine.has(row.dataset.name))
+      && (!view.coded || "hasCode" in row.dataset) && (!view.type || row.dataset.type === view.type);
+    let shown = 0;
+    for (const row of rows) {
+      row.hidden = !(inTab[view.show](row) && fits(row));
+      shown += !row.hidden;
+      row.querySelector(".star").setAttribute("aria-pressed", mine.has(row.dataset.name));
+    }
+    list.append(...rows.sort(sorts[view.sort]));
+    for (const b of tabs) b.setAttribute("aria-pressed", b.dataset.show === view.show);
+    for (const b of types) b.setAttribute("aria-pressed", b.dataset.type === view.type);
+    $("mine").setAttribute("aria-pressed", view.mine);
+    $("coded").setAttribute("aria-pressed", view.coded);
+    $("sort").value = view.sort;
+    $("count").textContent = shown === 1 ? "1 shop" : `${shown} shops`;
+    $("none").hidden = shown > 0;
+    $("none").textContent = view.mine && !mine.size ? "Tap the star beside a shop to add it to My shops."
+      : view.show === "recent" && !view.mine && !view.coded && !view.type
+        ? "No sale has started or got deeper in the last {{recent}} days."
+        : "No shops match these filters.";
+    save("view", view);
+  }
+
+  for (const b of tabs) b.addEventListener("click", () => { view.show = b.dataset.show; draw(); });
+  for (const b of types) b.addEventListener("click", () => { view.type = view.type === b.dataset.type ? "" : b.dataset.type; draw(); });
+  for (const key of ["mine", "coded"]) $(key).addEventListener("click", () => { view[key] = !view[key]; draw(); });
+  $("sort").addEventListener("change", e => { view.sort = e.target.value; draw(); });
   for (const row of rows) {
-    row.hidden = what === "sale" ? row.classList.contains("off")
-      : what === "recent" ? !(row.dataset.changed && row.dataset.changed >= since) : false;
+    if (recent(row)) row.querySelector("h2").insertAdjacentHTML("beforeend", '<span class="new">New</span>');
+    row.querySelector(".star").addEventListener("click", () => {
+      const name = row.dataset.name;
+      mine.delete(name) || mine.add(name);
+      save("mine", [...mine]);
+      draw();
+    });
   }
-  for (const b of buttons) b.setAttribute("aria-pressed", b.dataset.show === what);
-  document.getElementById("none").hidden = rows.some(row => !row.hidden);
+  for (const c of document.querySelectorAll(".code")) c.addEventListener("click", async () => {
+    const note = c.querySelector("span");
+    try {
+      await navigator.clipboard.writeText(c.dataset.code);
+      note.textContent = "Copied";
+    } catch {
+      note.textContent = "Couldn't copy";
+    }
+  });
+  $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
+  draw();
 }
-for (const b of buttons) b.addEventListener("click", () => show(b.dataset.show));
-for (const c of document.querySelectorAll(".code")) c.addEventListener("click", async () => {
-  const note = c.querySelector("span");
-  try {
-    await navigator.clipboard.writeText(c.dataset.code);
-    note.textContent = "Copied";
-  } catch {
-    note.textContent = "Couldn't copy";
-  }
-});
-show("sale");
 </script>
 </body>
 </html>

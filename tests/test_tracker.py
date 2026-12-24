@@ -1,6 +1,7 @@
 from datetime import date, datetime, timedelta
 
 import page
+import rating
 import tracker
 
 DAY = date(2026, 12, 24)
@@ -89,3 +90,14 @@ def test_page_escapes_and_shows_codes():
     html = page.build(entries, {"A & <b>": record, "New": run(UNKNOWN)[0]}, datetime(2026, 12, 25, 8))
     assert "A &amp; &lt;b&gt;" in html and 'data-code="WINTER"' in html
     assert "1 of 2 shops" in html and "Started 25 Dec" in html and "Not read yet" in html and "{{" not in html
+
+
+def test_rating_rewards_depth_and_breadth():
+    def rate(**facts):
+        return rating.rate(reading(**facts))[1]
+    assert rate(up_to=50, share=60, typical=45) == "Big sale"
+    assert rate(up_to=70, share=5, typical=25) == "Small sale"
+    assert rate(up_to=50) == "Good sale"
+    assert rate(flat=15, share=90, typical=15) == "Small sale"
+    assert rate(flat=15, extra=20, share=90, typical=15) == "Big sale"
+    assert rating.rate(reading()) == (0, "Not rated", 0)
