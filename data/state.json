@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:22+00:00",
+ "checked": "2026-12-24T12:26+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-24",
@@ -642,18 +642,23 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-24",
+      "what": "Further reductions"
+     }
+    ],
     "best": {
      "depth": 50,
      "extra": 0,
-     "further": false
+     "further": true
     },
     "misses": 0,
     "source": "banner",
     "up_to": 50,
     "flat": null,
     "extra": null,
-    "further": false,
+    "further": true,
     "name": "Winter sale",
     "ends": null,
     "codes": [],
