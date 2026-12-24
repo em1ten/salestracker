@@ -100,4 +100,4 @@ def test_rating_rewards_depth_and_breadth():
     assert rate(up_to=50) == "Good sale"
     assert rate(flat=15, share=90, typical=15) == "Small sale"
     assert rate(flat=15, extra=20, share=90, typical=15) == "Big sale"
-    assert rating.rate(reading()) == (0, "Not rated", 0)
+    assert rate() == rate(extra=20) == "Not rated"

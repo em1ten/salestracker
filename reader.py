@@ -16,7 +16,6 @@ MIN_DELAY = 2  # seconds between requests to one shop
 MAX_DELAY = 30  # a shop asking for a longer gap than this is skipped
 # A spread of pages finds the older, reduced stock without reading everything.
 FEED_PAGES = (1, 2, 4, 8, 16)
-RATING_PAGES = FEED_PAGES[:3]  # enough to rate a sale that the homepage already announced
 FEED_PAGE_SIZE = 250
 # The same choice a visitor makes in a Shopify country picker. GitHub's machines
 # are in the US, so without it most shops show their US site.
@@ -189,11 +188,11 @@ def read_feed_page(shop, url):
         raise Unreadable("not a Shopify feed") from error
 
 
-def read_feed(shop, home, pages=FEED_PAGES):
+def read_feed(shop, home):
     parts = urlsplit(home)
     base = f"{parts.scheme}://{parts.netloc}/products.json?limit={FEED_PAGE_SIZE}&page="
     products = {}
-    for page in pages:
+    for page in FEED_PAGES:
         try:
             batch = read_feed_page(shop, base + str(page))
         except Unreadable:
@@ -357,7 +356,7 @@ def read(entry, today, shop=None):
             found.update(source="feed", share=feed["reduced_share"], typical=feed["typical_discount"])
         elif entry["feed"]:
             try:
-                feed = read_feed(shop, found["final_url"], RATING_PAGES)
+                feed = read_feed(shop, found["final_url"])
                 found.update(share=feed["reduced_share"], typical=feed["typical_discount"])
             except Unreadable:
                 pass  # the sale is known; it only goes without these two figures

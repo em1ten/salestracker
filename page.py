@@ -1,5 +1,6 @@
 """Build the phone page."""
 
+from collections import Counter
 from datetime import date
 from html import escape
 from pathlib import Path
@@ -39,11 +40,11 @@ def changed(sale):
 
 
 def notes(sale):
-    when = f"started {short(sale['started'])}" if sale["started"] else f"already on by {short(sale['since'])}"
-    line = f"{sale['name']}, {when}" if sale["name"] else when.capitalize()
+    when = f"started {short(sale['started'])}" if sale["started"] else f"on by {short(sale['since'])}"
+    line = f"{sale['name']}, {when}" if sale["name"] else when[0].upper() + when[1:]
     lines = [line + (f", ends {sale['ends']}" if sale["ends"] else "")]
     if sale["share"] and sale["typical"]:
-        lines.append(f"About {sale['share']}% of the range reduced, typically by {sale['typical']}%")
+        lines.append(f"{sale['share']}% of the range, typically {sale['typical']}% off")
     if sale["source"] == "feed":
         lines.append("The homepage doesn't mention a sale")
     lines += [f"{d['what']}, {short(d['day'])}" for d in sale["deeper"]]
@@ -99,7 +100,7 @@ def order(pair):
 def build(entries, shops, now):
     pairs = sorted(((e, shops[e["name"]]) for e in entries), key=order)
     on = sum(bool(record.get("sale")) for _, record in pairs)
-    types = list(dict.fromkeys(e["type"] for e in entries))
+    types = [t for t, _ in Counter(e["type"] for e in entries).most_common()]
     template = Path(__file__).with_name("template.html").read_text()
     values = {
         "{{on}}": str(on), "{{total}}": str(len(pairs)),
