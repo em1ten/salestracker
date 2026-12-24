@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:01+00:00",
+ "checked": "2026-12-24T12:12+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-24",
@@ -1156,7 +1156,27 @@
   "Mulberry": {
    "last_read": "2026-12-24",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-24",
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 30,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 30,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
   }
  }
 }
