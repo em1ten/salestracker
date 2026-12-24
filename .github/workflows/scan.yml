@@ -51,9 +51,15 @@ jobs:
         run: python notify.py ${{ inputs.test_alert && '--test' || '' }}
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-      - if: ${{ !cancelled() && steps.save.outcome == 'success' }}
+      # Publishing starts by itself once Pages is switched on in the repository settings.
+      - id: pages
+        if: ${{ !cancelled() && steps.save.outcome == 'success' }}
+        run: echo "on=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - if: ${{ !cancelled() && steps.pages.outputs.on == 'true' }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: site/
-      - if: ${{ !cancelled() && steps.save.outcome == 'success' }}
+      - if: ${{ !cancelled() && steps.pages.outputs.on == 'true' }}
         uses: actions/deploy-pages@v4
