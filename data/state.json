@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:26+00:00",
+ "checked": "2026-12-24T12:48+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-24",
@@ -23,7 +23,8 @@
     "ends": null,
     "codes": [],
     "share": 51,
-    "typical": 35
+    "typical": 35,
+    "ends_on": null
    }
   },
   "Oliver Spencer": {
@@ -48,7 +49,8 @@
     "ends": null,
     "codes": [],
     "share": 73,
-    "typical": 50
+    "typical": 50,
+    "ends_on": null
    }
   },
   "Albam": {
@@ -73,7 +75,8 @@
     "ends": null,
     "codes": [],
     "share": 95,
-    "typical": 50
+    "typical": 50,
+    "ends_on": null
    }
   },
   "Sunspel": {
@@ -98,7 +101,8 @@
     "ends": null,
     "codes": [],
     "share": 85,
-    "typical": 30
+    "typical": 30,
+    "ends_on": null
    }
   },
   "Percival": {
@@ -123,7 +127,8 @@
     "ends": null,
     "codes": [],
     "share": 25,
-    "typical": 40
+    "typical": 40,
+    "ends_on": null
    }
   },
   "Kestin": {
@@ -148,7 +153,8 @@
     "ends": null,
     "codes": [],
     "share": 35,
-    "typical": 29
+    "typical": 29,
+    "ends_on": null
    }
   },
   "Goodhood": {
@@ -183,7 +189,8 @@
     "ends": null,
     "codes": [],
     "share": 43,
-    "typical": 30
+    "typical": 30,
+    "ends_on": null
    }
   },
   "Trunk Clothiers": {
@@ -213,7 +220,8 @@
     "ends": null,
     "codes": [],
     "share": 36,
-    "typical": 38
+    "typical": 38,
+    "ends_on": null
    }
   },
   "Yards": {
@@ -238,7 +246,8 @@
     "ends": null,
     "codes": [],
     "share": 18,
-    "typical": 40
+    "typical": 40,
+    "ends_on": null
    }
   },
   "Stuarts London": {
@@ -268,7 +277,8 @@
     "ends": null,
     "codes": [],
     "share": 60,
-    "typical": 20
+    "typical": 20,
+    "ends_on": null
    }
   },
   "Son of a Stag": {
@@ -303,7 +313,8 @@
     "ends": "Boxing Day",
     "codes": [],
     "share": 99,
-    "typical": 30
+    "typical": 30,
+    "ends_on": "2026-12-26"
    }
   },
   "AndSons": {
@@ -328,7 +339,8 @@
     "ends": null,
     "codes": [],
     "share": 38,
-    "typical": 30
+    "typical": 30,
+    "ends_on": null
    }
   },
   "Blacksmith": {
@@ -368,7 +380,8 @@
     "ends": null,
     "codes": [],
     "share": 84,
-    "typical": 22
+    "typical": 22,
+    "ends_on": null
    }
   },
   "END.": {
@@ -393,7 +406,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Selfridges": {
@@ -418,7 +432,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Reiss": {
@@ -443,7 +458,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "AllSaints": {
@@ -468,7 +484,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "The Cream Store": {
@@ -498,7 +515,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Liberty": {
@@ -523,7 +541,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Rivet & Hide": {
@@ -553,7 +572,8 @@
     "ends": null,
     "codes": [],
     "share": 57,
-    "typical": 40
+    "typical": 40,
+    "ends_on": null
    }
   },
   "Folk": {
@@ -578,7 +598,8 @@
     "ends": null,
     "codes": [],
     "share": 56,
-    "typical": 38
+    "typical": 38,
+    "ends_on": null
    }
   },
   "Margaret Howell": {
@@ -633,7 +654,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Grenson": {
@@ -660,10 +682,11 @@
     "extra": null,
     "further": true,
     "name": "Winter sale",
-    "ends": null,
+    "ends": "28 DEC",
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": "2026-12-28"
    }
   },
   "Herring Shoes": {
@@ -688,7 +711,8 @@
     "ends": null,
     "codes": [],
     "share": 60,
-    "typical": 48
+    "typical": 48,
+    "ends_on": null
    }
   },
   "Tricker's": {
@@ -733,7 +757,8 @@
     "ends": null,
     "codes": [],
     "share": 96,
-    "typical": 15
+    "typical": 15,
+    "ends_on": null
    }
   },
   "The Conran Shop": {
@@ -758,7 +783,8 @@
     "ends": null,
     "codes": [],
     "share": 72,
-    "typical": 20
+    "typical": 20,
+    "ends_on": null
    }
   },
   "Heal's": {
@@ -783,7 +809,8 @@
     "ends": null,
     "codes": [],
     "share": 95,
-    "typical": 15
+    "typical": 15,
+    "ends_on": null
    }
   },
   "twentytwentyone": {
@@ -808,7 +835,8 @@
     "ends": null,
     "codes": [],
     "share": 64,
-    "typical": 15
+    "typical": 15,
+    "ends_on": null
    }
   },
   "Skandium": {
@@ -838,7 +866,8 @@
     "ends": null,
     "codes": [],
     "share": 55,
-    "typical": 15
+    "typical": 15,
+    "ends_on": null
    }
   },
   "Borough Kitchen": {
@@ -868,7 +897,8 @@
     "ends": null,
     "codes": [],
     "share": 5,
-    "typical": 34
+    "typical": 33,
+    "ends_on": null
    }
   },
   "New & Lingwood": {
@@ -893,7 +923,8 @@
     "ends": null,
     "codes": [],
     "share": 20,
-    "typical": 30
+    "typical": 30,
+    "ends_on": null
    }
   },
   "Studio Nicholson": {
@@ -918,7 +949,8 @@
     "ends": null,
     "codes": [],
     "share": 44,
-    "typical": 40
+    "typical": 40,
+    "ends_on": null
    }
   },
   "Gloverall": {
@@ -945,7 +977,8 @@
      "FESTIVE10"
     ],
     "share": 11,
-    "typical": 36
+    "typical": 36,
+    "ends_on": null
    }
   },
   "Barker": {
@@ -970,7 +1003,8 @@
     "ends": null,
     "codes": [],
     "share": 70,
-    "typical": 40
+    "typical": 40,
+    "ends_on": null
    }
   },
   "Holloways of Ludlow": {
@@ -995,7 +1029,8 @@
     "ends": null,
     "codes": [],
     "share": 98,
-    "typical": 20
+    "typical": 20,
+    "ends_on": null
    }
   },
   "Tom Dixon": {
@@ -1020,7 +1055,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Chaplins": {
@@ -1045,7 +1081,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Anglepoise": {
@@ -1070,7 +1107,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   },
   "Piglet in Bed": {
@@ -1095,7 +1133,8 @@
     "ends": null,
     "codes": [],
     "share": 68,
-    "typical": 26
+    "typical": 26,
+    "ends_on": null
    }
   },
   "John Simons": {
@@ -1125,7 +1164,8 @@
     "ends": null,
     "codes": [],
     "share": 15,
-    "typical": 70
+    "typical": 70,
+    "ends_on": null
    }
   },
   "Toast": {
@@ -1150,7 +1190,8 @@
     "ends": null,
     "codes": [],
     "share": 61,
-    "typical": 41
+    "typical": 41,
+    "ends_on": null
    }
   },
   "Loake": {
@@ -1180,7 +1221,8 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "ends_on": null
    }
   }
  }
