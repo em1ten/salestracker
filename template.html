@@ -4,31 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#c8102e">
+<meta name="theme-color" content="#e4e3e0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1e20" media="(prefers-color-scheme: dark)">
 <title>On sale now</title>
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
 <style>
-:root { --red: #c8102e; --paper: #fff; --ink: #1a1416; --quiet: #675d60; --line: #e6dfe0; --cut: #c8102e; --fill: #f6f1f1; color-scheme: light dark; }
+:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #5b5d60; --line: #cfcdc9; --accent: #465a6e; --fill: #d8d6d2; color-scheme: light dark; }
 @media (prefers-color-scheme: dark) {
-  :root { --red: #a50d26; --paper: #171214; --ink: #f5eeef; --quiet: #ae9fa3; --line: #362c2f; --cut: #ff7183; --fill: #261e21; }
+  :root { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #9b9c9e; --line: #333538; --accent: #9db0c2; --fill: #2a2c2f; }
 }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body { background: var(--paper); color: var(--ink); font: 16px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
 button, select { font: inherit; color: inherit; cursor: pointer; }
 .in { max-width: 42rem; margin: 0 auto; padding: 0 16px; }
-header { background: var(--red); color: #fff; padding: 30px 0 22px; }
-h1 { font-size: clamp(3.1rem, 17vw, 5.4rem); font-stretch: 75%; font-weight: 800; line-height: .88; letter-spacing: -.02em; }
-header p { margin-top: 14px; font-size: .95rem; }
-header p b { font-weight: 700; }
-#old { background: #fff; color: #8d0b20; padding: 8px 12px; border-radius: 4px; font-weight: 600; }
+header { padding: 28px 0 12px; }
+h1 { font-size: 2.6rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+header p { margin-top: 8px; font-size: .95rem; color: var(--quiet); }
+header p b { font-weight: 600; color: var(--ink); }
+#old { background: var(--fill); color: var(--ink); padding: 8px 12px; border-radius: 4px; font-weight: 600; }
 .bar { position: sticky; top: 0; z-index: 1; background: var(--paper); border-bottom: 1px solid var(--line); }
 nav { display: flex; gap: 22px; }
 nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--quiet); font-weight: 600; min-height: 48px; padding: 3px 0 0; white-space: nowrap; }
-nav button[aria-pressed=true] { color: var(--ink); border-color: var(--cut); }
+nav button[aria-pressed=true] { color: var(--ink); border-color: var(--accent); }
 nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 .chips { display: flex; gap: 8px; overflow-x: auto; padding: 8px 16px 10px; margin: 0 -16px; scrollbar-width: none; }
 .chips::-webkit-scrollbar { display: none; }
@@ -38,10 +39,10 @@ nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px; min-height: 44px; }
 ul { list-style: none; padding: 0; }
 li { display: grid; position: relative; grid-template-columns: 5.3rem minmax(0, 1fr); gap: 0 12px; padding: 18px 0; border-bottom: 1px solid var(--line); }
-.cut { color: var(--cut); font-size: 2.75rem; font-stretch: 75%; font-weight: 800; line-height: .9; letter-spacing: -.02em; }
-.cut small { display: block; font-size: .85rem; font-stretch: 100%; font-weight: 600; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
+.cut { font-size: 2.6rem; font-stretch: 75%; font-weight: 700; line-height: .9; letter-spacing: -.02em; }
+.cut small { display: block; color: var(--quiet); font-size: .85rem; font-stretch: 100%; font-weight: 600; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
 .cut small:empty { display: none; }
-.soon .cut { color: var(--ink); font-size: 1.9rem; }
+.soon .cut { font-size: 1.9rem; }
 h2 { padding-right: 44px; font-size: 1.2rem; font-weight: 700; line-height: 1.2; }
 a { color: inherit; text-decoration: none; }
 .what a:hover { text-decoration: underline; }
@@ -49,8 +50,8 @@ a { color: inherit; text-decoration: none; }
 .meter { color: var(--ink); font-weight: 600; }
 .meter i { display: inline-block; width: 5px; margin-right: 2px; background: var(--line); vertical-align: baseline; }
 .meter i:nth-child(1) { height: 6px; } .meter i:nth-child(2) { height: 9px; } .meter i:nth-child(3) { height: 12px; margin-right: 6px; }
-.m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { background: var(--cut); }
-.new { display: inline-block; background: var(--cut); color: var(--paper); font-size: .78rem; font-weight: 700; border-radius: 3px; padding: 1px 6px; margin-left: 8px; vertical-align: 2px; }
+.m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { background: var(--accent); }
+.new { display: inline-block; background: var(--accent); color: var(--paper); font-size: .78rem; font-weight: 700; border-radius: 3px; padding: 1px 6px; margin-left: 8px; vertical-align: 2px; }
 .what p { color: var(--quiet); font-size: .92rem; margin-top: 2px; }
 .off { grid-template-columns: minmax(0, 1fr); padding: 10px 0; }
 .off .cut { display: none; }
@@ -59,10 +60,10 @@ a { color: inherit; text-decoration: none; }
 .star { position: absolute; top: 8px; right: -10px; width: 44px; height: 44px; background: none; border: 0; padding: 10px; }
 .off .star { top: 1px; }
 .star svg { width: 24px; height: 24px; display: block; fill: none; stroke: var(--quiet); stroke-width: 1.6; stroke-linejoin: round; }
-.star[aria-pressed=true] svg { fill: var(--cut); stroke: var(--cut); }
-.code { background: var(--fill); border: 1.5px dashed var(--cut); border-radius: 4px; min-height: 44px; padding: 0 14px; margin: 10px 8px 0 0; }
+.star[aria-pressed=true] svg { fill: var(--accent); stroke: var(--accent); }
+.code { background: var(--fill); border: 1.5px dashed var(--accent); border-radius: 4px; min-height: 44px; padding: 0 14px; margin: 10px 8px 0 0; }
 .code span { color: var(--quiet); margin-left: 12px; font-size: .9rem; }
-:focus-visible { outline: 2px solid var(--cut); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #none { color: var(--quiet); padding: 32px 0; }
 details { color: var(--quiet); font-size: .92rem; padding: 14px 0 56px; }
 summary { color: var(--ink); font-weight: 600; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
