@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T11:59+00:00",
+ "checked": "2026-12-24T12:01+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-24",
@@ -731,10 +731,6 @@
     "typical": null
    }
   },
-  "Nest": {
-   "unread_since": "2026-12-24",
-   "reason": "robots.txt refused (HTTP 403)"
-  },
   "The Conran Shop": {
    "last_read": "2026-12-24",
    "upcoming": null,
@@ -1151,6 +1147,16 @@
     "share": null,
     "typical": null
    }
+  },
+  "Loake": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Mulberry": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
   }
  }
 }
