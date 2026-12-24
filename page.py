@@ -85,7 +85,7 @@ def row(entry, record):
     return (f'<li class="{kind}" data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
             f' data-changed="{day}"{" data-has-code" if codes else ""}>'
             f'<div class="cut"><small>{escape(small)}</small>{escape(big)}</div>'
-            f'<div class="what"><h2><a href="{escape(entry["url"])}" rel="noreferrer">{name}</a></h2>'
+            f'<div class="what"><h2><a href="{escape(entry["url"])}" target="_blank" rel="noreferrer">{name}</a></h2>'
             f'<div class="tags">{meter}<span>{escape(entry["type"])}</span></div>{body}{chips}</div>'
             f'<button class="star" aria-pressed="false" aria-label="{name} in my shops">{STAR}</button></li>')
 
