@@ -3,6 +3,7 @@
 import json
 import re
 import statistics
+import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -300,7 +301,10 @@ def summarise(results):
 
 
 def main():
-    entries = json.loads(Path("shops.json").read_text())
+    path, *names = sys.argv[1:] or ["shops.json"]
+    entries = json.loads(Path(path).read_text())
+    if names:
+        entries = [e for e in entries if e["name"] in names]
     with ThreadPoolExecutor(max_workers=16) as pool:
         results = list(pool.map(check, entries))
     summary = summarise(results)
