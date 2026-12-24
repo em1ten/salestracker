@@ -4,18 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#e4e3e0" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1d1e20" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#e4e3e0">
 <title>On sale now</title>
+<script>
+// Set before the page draws, so that it never flashes the wrong colours.
+{
+  const device = matchMedia("(prefers-color-scheme: dark)");
+  let chosen = null;
+  try { chosen = localStorage.getItem("theme"); } catch {}
+  const apply = () => {
+    const theme = chosen === "dark" || chosen === "light" ? chosen : device.matches ? "dark" : "light";
+    document.documentElement.dataset.theme = theme;
+    document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#1d1e20" : "#e4e3e0";
+    const button = document.getElementById("theme");
+    if (button) button.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+  };
+  apply();
+  device.addEventListener("change", apply);
+  document.addEventListener("DOMContentLoaded", () => {
+    apply();
+    document.getElementById("theme").addEventListener("click", () => {
+      chosen = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", chosen); } catch {}
+      apply();
+    });
+  });
+}
+</script>
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
 <style>
-:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #3f566c; --fill: #d6d4cf; --tile: #efeeeb; --big: #c2ced9; --top: #34495d; --on-top: #f0efec; --soft-top: #cbd5de; color-scheme: light dark; }
-@media (prefers-color-scheme: dark) {
-  :root { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #9db0c2; --fill: #2d2f33; --tile: #282a2d; --big: #2c3c4b; --top: #43617c; --on-top: #f3f2ef; --soft-top: #d3dde6; }
-}
+:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #3f566c; --fill: #d6d4cf; --tile: #efeeeb; --big: #c2ced9; --top: #34495d; --on-top: #f0efec; --soft-top: #cbd5de; color-scheme: light; }
+:root[data-theme=dark] { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #9db0c2; --fill: #2d2f33; --tile: #282a2d; --big: #2c3c4b; --top: #43617c; --on-top: #f3f2ef; --soft-top: #d3dde6;  color-scheme: dark; }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body { background: var(--paper); color: var(--ink); font: 17px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -23,6 +45,8 @@ button, select { font: inherit; color: inherit; cursor: pointer; }
 .in { max-width: 76rem; margin: 0 auto; padding: 0 16px; }
 header { padding: 28px 0 12px; }
 h1 { font-size: 2.6rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+.title { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+#theme { flex: none; background: none; border: 1px solid var(--quiet); border-radius: 22px; min-height: 44px; padding: 0 15px; font-size: .95rem; font-weight: 500; }
 header p { margin-top: 8px; font-size: 1rem; color: var(--quiet); }
 header p b { font-weight: 600; color: var(--ink); }
 #old { background: var(--fill); color: var(--ink); padding: 8px 12px; border-radius: 4px; font-weight: 600; }
@@ -111,7 +135,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 </head>
 <body>
 <header><div class="in">
-<h1>On sale now</h1>
+<div class="title"><h1>On sale now</h1><button id="theme">Dark mode</button></div>
 <p><b>{{on}} of {{total}} shops.</b> Checked {{checked}}.</p>
 <p id="old" hidden>These results are more than a day old, so some may be out of date.</p>
 </div></header>
