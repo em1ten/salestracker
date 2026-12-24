@@ -1,7 +1,7 @@
 """Build the phone page."""
 
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 
@@ -49,6 +49,18 @@ def breadth(share):
     return "A few items"
 
 
+def next_moment(today):
+    """The next date on which many shops start or deepen sales, if it is within a month."""
+    thursdays = [date(today.year, 11, d) for d in range(1, 31) if date(today.year, 11, d).weekday() == 3]
+    moments = [(thursdays[3] + timedelta(days=1), "Black Friday"), (date(today.year, 12, 26), "Boxing Day"),
+               (date(today.year + 1, 1, 1), "New Year's Day")]
+    for day, name in moments:
+        if timedelta(0) <= day - today <= timedelta(days=30):
+            return (f"Next date to watch: {name}, {day:%A} {short(day.isoformat())}. Many shops start or deepen"
+                    " sales around then. That's the usual pattern, not an announcement.")
+    return ""
+
+
 def notes(sale, today):
     """(labels, lines): short labels for what is special about a sale, then the plain facts."""
     labels, lines = [], []
@@ -83,7 +95,8 @@ def row(entry, record, today):
     elif upcoming:
         kind = "soon"
         small, big = ("from", short(upcoming)) if upcoming != "soon" else ("", "Soon")
-        lines = ["Sale announced"]
+        lines = ["Sale announced" if upcoming == "soon"
+                 else f"Sale starts {date.fromisoformat(upcoming):%A}"]
     elif "last_read" not in record:
         kind, lines = "off", ["Not read yet"]
     else:
@@ -98,7 +111,14 @@ def row(entry, record, today):
     chips = "".join(f'<button class="code" data-code="{escape(c)}" aria-label="Copy code {escape(c)}">'
                     f'<b>{escape(c)}</b><span>Copy code</span></button>'
                     for c in codes)
-    return (f'<li class="{kind} b{bars}" data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
+    dates = ""
+    if upcoming and not sale:
+        dates = f' data-starts="{upcoming}"'
+    elif sale and sale.get("ends_on"):
+        dates = f' data-ends="{sale["ends_on"]}"'
+    elif kind == "off" and "last_read" in record and not record.get("last_sale"):
+        dates = " data-waiting"
+    return (f'<li class="{kind} b{bars}"{dates} data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
             f' data-bars="{bars}" data-changed="{day}"{" data-has-code" if codes else ""}>'
             f'<div class="cut"><small>{escape(small)}</small>{escape(big)}</div>'
             f'<div class="what"><h2><a href="{escape(entry["url"])}" target="_blank" rel="noreferrer">{name}</a></h2>'
@@ -127,6 +147,7 @@ def build(entries, shops, now):
         "{{checked}}": f"{now:%A} {now.day} {now:%B}, {now:%H:%M}",
         "{{checked_at}}": now.isoformat(timespec="minutes"),
         "{{recent}}": str(RECENT_DAYS),
+        "{{moment}}": escape(next_moment(now.date())),
         "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{escape(t)}</button>'
                              for t in types),
         "{{rows}}": "\n".join(row(*pair, now.date()) for pair in pairs),

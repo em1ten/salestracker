@@ -144,3 +144,22 @@ def test_announced_sale_survives_an_unreadable_feed():
 
 def test_unreadable_feed_is_unknown_not_no_sale():
     assert not reader.read(ENTRY, TODAY, shop({HOME: reply(body=FILLER)}))["ok"]
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Sunday 27th December", date(2026, 12, 27)), ("January 2", date(2027, 1, 2)),
+    ("Boxing Day", date(2026, 12, 26)), ("New Year’s Day", date(2027, 1, 1)),
+    ("tomorrow", date(2026, 12, 25)), ("Sunday", date(2026, 12, 27)), ("a while", None),
+])
+def test_parse_day(text, expected):
+    assert reader.parse_day(text, TODAY) == expected
+
+
+@pytest.mark.parametrize("html,expected", [
+    ("<p>Our winter sale starts Boxing Day</p>", "2026-12-26"),
+    ("<h2>Boxing Day Sale</h2>", "2026-12-26"),
+    ("<p>Winter sale coming soon</p>", "soon"),
+])
+def test_announcements(html, expected):
+    found = judge(html)
+    assert (found["on"], found["upcoming"]) == (False, expected)

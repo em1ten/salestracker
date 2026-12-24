@@ -36,8 +36,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
 <style>
-:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #3f566c; --fill: #d6d4cf; --tile: #efeeeb; --big: #c2ced9; --top: #34495d; --on-top: #f0efec; --soft-top: #cbd5de; color-scheme: light; }
-:root[data-theme=dark] { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #9db0c2; --fill: #2d2f33; --tile: #282a2d; --big: #2c3c4b; --top: #43617c; --on-top: #f3f2ef; --soft-top: #d3dde6;  color-scheme: dark; }
+:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #74263b; --fill: #d6d4cf; --top: #74263b; --big: #2d5562; --good: #dbc69c; --small: #c9d2bf; --soon: #cbc1d6; --light: #f5f1ec; --soft: #e3d9d6; color-scheme: light; }
+:root[data-theme=dark] { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #d58c9d; --fill: #2d2f33; --top: #82304a; --big: #2b5361; --good: #57482a; --small: #3a4634; --soon: #473d57; --light: #f5f1ec; --soft: #e6dcd9;  color-scheme: dark; }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body { background: var(--paper); color: var(--ink); font: 17px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -51,7 +51,8 @@ header p { margin-top: 8px; font-size: 1rem; color: var(--quiet); }
 header p b { font-weight: 600; color: var(--ink); }
 #old { background: var(--fill); color: var(--ink); padding: 8px 12px; border-radius: 4px; font-weight: 600; }
 .bar { position: sticky; top: 0; z-index: 2; background: var(--paper); border-bottom: 1px solid var(--line); }
-nav { display: flex; gap: 22px; }
+nav { display: flex; gap: clamp(12px, 4.4vw, 26px); }
+@media (max-width: 374px) { nav { font-size: .92rem; } nav button { font-size: inherit; } }
 nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--quiet); font-weight: 600; min-height: 48px; padding: 3px 0 0; white-space: nowrap; }
 nav button[aria-pressed=true] { color: var(--ink); border-color: var(--accent); }
 nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
@@ -64,9 +65,9 @@ select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px;
 ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .head { grid-column: 1 / -1; font-size: 1.35rem; font-weight: 700; line-height: 1.2; padding: 26px 0 4px; }
 .head:first-child { padding-top: 8px; }
-.shop { position: relative; display: flex; flex-direction: column; background: var(--tile); border-radius: 12px; padding: 14px; }
+.shop { position: relative; display: flex; flex-direction: column; background: var(--good); border-radius: 12px; padding: 14px; }
 .cut { min-height: 3.9rem; font-size: 2.7rem; font-stretch: 75%; font-weight: 700; line-height: .9; letter-spacing: -.02em; display: flex; flex-direction: column; justify-content: flex-end; }
-.cut small { color: var(--quiet); font-size: .95rem; font-stretch: 100%; font-weight: 500; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
+.cut small { font-size: .95rem; font-stretch: 100%; font-weight: 500; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
 .cut small:empty { display: none; }
 .what { display: flex; flex-direction: column; flex: 1; margin-top: 12px; }
 h2 { font-size: 1.2rem; font-weight: 700; line-height: 1.15; overflow-wrap: break-word; }
@@ -74,8 +75,8 @@ a { color: inherit; text-decoration: none; }
 /* The whole tile opens the shop; the star and the code sit above that link. */
 h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 @media (hover: hover) { .shop:hover h2 { text-decoration: underline; text-underline-offset: 3px; } }
-.tags { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: .95rem; margin-top: 5px; color: var(--quiet); }
-.meter { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.tags { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: .95rem; margin-top: 5px; }
+.meter { font-weight: 600; white-space: nowrap; }
 .meter i { display: inline-block; width: 5px; margin-right: 2px; background: currentColor; opacity: .25; vertical-align: baseline; }
 .meter i:nth-child(1) { height: 6px; } .meter i:nth-child(2) { height: 9px; } .meter i:nth-child(3) { height: 12px; margin-right: 6px; }
 .m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
@@ -89,21 +90,20 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .code b { overflow-wrap: anywhere; }
 .code span { color: var(--quiet); font-size: .9rem; }
 
-/* The better the sale, the heavier its tile. */
-.b3 { background: var(--big); }
-.b3 .cut small, .b3 .tags { color: var(--ink); }
-.b1 { background: none; box-shadow: inset 0 0 0 1px var(--line); }
-.b1 .cut, .sale.b0 .cut { font-size: 2rem; min-height: 3.1rem; }
-.sale.b0, .soon { background: none; box-shadow: inset 0 0 0 1px var(--line); }
-.soon .cut { font-size: 2rem; min-height: 3.1rem; }
+/* Each group has its own colour; the better the sale, the deeper it is. */
+.b3 { background: var(--big); color: var(--light); }
+.b3 .cut small, .b3 .tags { color: var(--soft); }
+.b3 .pills b { background: var(--light); color: #2b2d30; }
+.b1 { background: var(--small); }
+.soon { background: var(--soon); }
+.sale.b0 { background: var(--fill); }
+.b1 .cut, .sale.b0 .cut, .soon .cut { font-size: 2.1rem; min-height: 3.2rem; }
 .off { background: none; box-shadow: inset 0 0 0 1px var(--line); padding: 12px 14px; }
 .off .cut { display: none; }
 .off .what { margin-top: 0; }
 .off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
 .off .star { top: 0; }
-.top { background: var(--top); color: var(--on-top); }
-.top .cut small, .top .tags, .top .meter { color: var(--soft-top); }
-.top .pills b { background: var(--on-top); color: #26323d; }
+.top { background: var(--top); }
 .top h2 { font-size: 1.55rem; }
 .top p { font-size: 1.08rem; }
 .top .cut { font-size: 4.6rem; min-height: 0; justify-content: flex-start; }
@@ -126,6 +126,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
   .shop:not(.top) { padding: 16px; }
 }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#moment { padding-top: 16px; max-width: 60ch; }
 #none { color: var(--quiet); padding: 32px 0; }
 details { font-size: 1rem; padding: 26px 0 56px; }
 summary { color: var(--ink); font-weight: 600; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
@@ -143,7 +144,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <nav aria-label="Which shops">
 <button data-show="sale">On sale</button>
 <button data-show="recent">Last {{recent}} days</button>
-<button data-show="all">All shops</button>
+<button data-show="coming">Coming up<small id="soon"></small></button>
+<button data-show="all">All</button>
 </nav>
 <div class="chips" role="group" aria-label="Narrow it down">
 <button id="mine" aria-pressed="false">My shops</button>
@@ -152,6 +154,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 </div>
 </div></div>
 <main class="in">
+<p id="moment" hidden>{{moment}}</p>
 <div class="sort"><span id="count" aria-live="polite"></span>
 <label>Sort <select id="sort"><option value="best">Best sales</option><option value="new">Newest</option><option value="name">A to Z</option></select></label>
 </div>
@@ -185,14 +188,23 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   start.setDate(start.getDate() - {{recent}});
   const since = start.toLocaleDateString("sv");
   const recent = row => row.dataset.changed >= since;
+  const today = new Date().toLocaleDateString("sv");
+  const nextWeek = new Date();
+  nextWeek.setDate(nextWeek.getDate() + 7);
+  const week = nextWeek.toLocaleDateString("sv");
+  // Which part of "Coming up" a shop belongs to, or -1.
+  const coming = ({ dataset: d }) => d.starts ? 0 : d.ends && d.ends >= today && d.ends <= week ? 1 : "waiting" in d ? 2 : -1;
   const inTab = {
-    sale: row => !row.classList.contains("off"),
+    sale: row => row.classList.contains("sale"),
     recent,
+    coming: row => coming(row) >= 0,
     all: () => true,
   };
   const TOP = 3;
-  const sections = ["Best right now", "More big sales", "Good sales", "Smaller sales", "Not enough detail to rate", "Starting soon", "No sale right now"]
-    .map(title => Object.assign(document.createElement("li"), { className: "head", textContent: title }));
+  const headings = titles => titles.map(title =>
+    Object.assign(document.createElement("li"), { className: "head", textContent: title }));
+  const sections = headings(["Best right now", "More big sales", "Good sales", "Smaller sales", "Not enough detail to rate", "Starting soon", "No sale right now"]);
+  const comingSections = headings(["Starting soon", "Ending this week", "No sale yet"]);
   const section = row => row.classList.contains("off") ? 6 : row.classList.contains("soon") ? 5
     : [4, 3, 2, 1][row.dataset.bars];
   const group = row => row.classList.contains("sale") ? 0 : row.classList.contains("soon") ? 1 : 2;
@@ -209,30 +221,33 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   function draw() {
     const fits = row => (!view.mine || mine.has(row.dataset.name))
       && (!view.coded || "hasCode" in row.dataset) && (!view.type || row.dataset.type === view.type);
-    let shown = 0, soon = 0;
+    let shown = 0;
     for (const row of rows) {
       row.hidden = !(inTab[view.show](row) && fits(row));
       shown += !row.hidden;
-      soon += !row.hidden && row.classList.contains("soon");
       row.querySelector(".star").setAttribute("aria-pressed", mine.has(row.dataset.name));
     }
-    rows.sort(sorts[view.sort]);
-    const grouped = view.sort === "best";
+    const ahead = view.show === "coming";
+    const when = row => row.dataset.starts || row.dataset.ends || "";
+    rows.sort(ahead ? (a, b) => when(a).localeCompare(when(b)) || byName(a, b) : sorts[view.sort]);
+    const grouped = !ahead && view.sort === "best";
     const best = grouped ? rows.filter(row => !row.hidden && section(row) === 1).slice(0, TOP) : [];
     for (const row of rows) row.classList.toggle("top", best.includes(row));
-    const where = row => best.includes(row) ? 0 : section(row);
-    list.replaceChildren(...grouped
-      ? sections.flatMap((head, n) => {
-          const inside = rows.filter(row => where(row) === n);
-          return inside.some(row => !row.hidden) ? [head, ...inside] : inside;
-        })
-      : rows);
+    const place = (heads, where) => heads.flatMap((head, n) => {
+      const inside = rows.filter(row => !row.hidden && where(row) === n);
+      return inside.length ? [head, ...inside] : [];
+    });
+    list.replaceChildren(...ahead ? place(comingSections, coming)
+      : grouped ? place(sections, row => best.includes(row) ? 0 : section(row))
+      : rows.filter(row => !row.hidden));
+    $("sort").parentElement.hidden = ahead;
+    $("moment").hidden = !ahead || !$("moment").textContent;
     for (const b of tabs) b.setAttribute("aria-pressed", b.dataset.show === view.show);
     for (const b of types) b.setAttribute("aria-pressed", b.dataset.type === view.type);
     $("mine").setAttribute("aria-pressed", view.mine);
     $("coded").setAttribute("aria-pressed", view.coded);
     $("sort").value = view.sort;
-    $("count").textContent = view.show === "sale" ? `${shown - soon} on sale${soon ? `, ${soon} announced` : ""}`
+    $("count").textContent = view.show === "sale" ? `${shown} on sale`
       : shown === 1 ? "1 shop" : `${shown} shops`;
     $("none").hidden = shown > 0;
     $("none").textContent = view.mine && !mine.size ? "Tap the star beside a shop to add it to My shops."
@@ -255,7 +270,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       draw();
     });
   }
-  for (const c of document.querySelectorAll(".code")) c.addEventListener("click", async () => {
+  for (const c of list.querySelectorAll(".code")) c.addEventListener("click", async () => {
     const note = c.querySelector("span");
     try {
       await navigator.clipboard.writeText(c.dataset.code);
@@ -264,6 +279,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       note.textContent = "Couldn't copy";
     }
   });
+  $("soon").textContent = rows.filter(row => [0, 1].includes(coming(row))).length || "";
   $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
   draw();
 }

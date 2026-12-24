@@ -3,7 +3,7 @@
 import re
 import statistics
 import time
-from datetime import date
+from datetime import date, timedelta
 from urllib.parse import urljoin, urlsplit
 
 import requests
@@ -257,13 +257,32 @@ def find_codes(soup):
     return codes[:3]
 
 
+WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+HOLIDAYS = {"boxing day": "26 december", "christmas eve": "24 december", "christmas day": "25 december",
+            "new year's eve": "31 december", "new year's day": "1 january", "new year": "1 january"}
+
+
 def parse_day(text, today):
-    """The date in "27th December", in whichever year is nearest to today."""
-    found = re.search(rf"(\d{{1,2}})(?:st|nd|rd|th)? (?:of )?({MONTH})|({MONTH}) (\d{{1,2}})(?!\d)", text, re.I)
+    """The date meant by "27th December", "Boxing Day", "tomorrow" or "Sunday", or None.
+
+    A day and month fall in whichever year is nearest to today.
+    """
+    text = text.lower().replace("’", "'")
+    found = re.search(rf"(\d{{1,2}})(?:st|nd|rd|th)? (?:of )?({MONTH})|({MONTH}) (\d{{1,2}})(?!\d)", text)
     if not found:
+        for name, day in HOLIDAYS.items():
+            if name in text:
+                return parse_day(day, today)
+        if re.search(r"\btomorrow\b", text):
+            return today + timedelta(days=1)
+        if re.search(r"\b(?:today|tonight|midnight)\b", text):
+            return today
+        for n, name in enumerate(WEEKDAYS):
+            if name in text:
+                return today + timedelta(days=(n - today.weekday()) % 7)
         return None
     day = int(found[1] or found[4])
-    month = MONTHS.index((found[2] or found[3])[:3].lower()) + 1
+    month = MONTHS.index((found[2] or found[3])[:3]) + 1
     days = []
     for year in (today.year - 1, today.year, today.year + 1):
         try:
@@ -311,8 +330,12 @@ def judge(soup, today):
     flat = [n for n in flat if n >= (10 if codes else 15)]
     further = any(FURTHER.search(text) for text in offers)
     worded = names or further or any(SALE_ON.search(text) for text in offers)
+    boxing_day = date(today.year, 12, 26)
+    if names and all(name == "Boxing day sale" for name in names) and date(today.year, 12, 1) <= today < boxing_day:
+        upcoming = upcoming or boxing_day.isoformat()  # with no discount shown, the name is an announcement
     on = bool(up_to or extra or flat or (worded and not upcoming))
     ends = next((found[1] for text in offers if (found := ENDS.search(text))), None)
+    ends_on = parse_day(ends, today) if ends else None
     return {
         "on": on,
         "up_to": max(up_to, default=None),
@@ -321,6 +344,7 @@ def judge(soup, today):
         "further": further,
         "name": names[0] if names else None,
         "ends": ends if on else None,
+        "ends_on": ends_on.isoformat() if on and ends_on else None,
         "codes": codes,
         "upcoming": None if on else upcoming,
         "wording": offers[:5],

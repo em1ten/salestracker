@@ -99,7 +99,7 @@ def update(record, reading, today):
             "best": {"depth": max(best["depth"], depth(reading)),
                      "extra": max(best["extra"], reading["extra"] or 0),
                      "further": best["further"] or reading["further"]}}
-    for key in ("source", "up_to", "flat", "extra", "further", "name", "ends", "codes", "share", "typical"):
+    for key in ("source", "up_to", "flat", "extra", "further", "name", "ends", "ends_on", "codes", "share", "typical"):
         sale[key] = reading[key]
     record["sale"] = sale
     return record, alert

@@ -9,7 +9,7 @@ DAY = date(2026, 12, 24)
 
 def reading(**facts):
     return {"ok": True, "source": "banner", "on": True, "up_to": None, "flat": None, "extra": None,
-            "further": False, "name": None, "ends": None, "codes": [], "upcoming": None,
+            "further": False, "name": None, "ends": None, "ends_on": None, "codes": [], "upcoming": None,
             "share": None, "typical": None, **facts}
 
 
@@ -101,3 +101,19 @@ def test_rating_rewards_depth_and_breadth():
     assert rate(flat=15, share=90, typical=15) == "Small sale"
     assert rate(flat=15, extra=20, share=90, typical=15) == "Big sale"
     assert rate() == rate(extra=20) == "Not rated"
+
+
+def test_page_marks_what_is_coming_up():
+    entries = [{"name": n, "type": "Shoes", "url": "https://a.test"} for n in ("Later", "Ending", "Quiet")]
+    shops = {"Later": run(reading(on=False, upcoming="2026-12-27"))[0],
+             "Ending": run(reading(up_to=50, ends="Boxing Day", ends_on="2026-12-26"))[0],
+             "Quiet": run(OFF)[0]}
+    html = page.build(entries, shops, datetime(2026, 12, 24, 8))
+    assert 'data-starts="2026-12-27"' in html and "Sale starts Sunday" in html
+    assert 'data-ends="2026-12-26"' in html and html.count(" data-waiting>") + html.count(" data-waiting ") == 1
+    assert "Boxing Day, Saturday 26\u00a0Dec" in html
+
+
+def test_no_date_to_watch_in_spring():
+    assert page.next_moment(date(2026, 4, 1)) == ""
+    assert "Black Friday, Friday 27\u00a0Nov" in page.next_moment(date(2026, 11, 10))
