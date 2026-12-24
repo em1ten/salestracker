@@ -1,0 +1,1156 @@
+{
+ "checked": "2026-12-24T11:59+00:00",
+ "shops": {
+  "Wax London": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Oliver Spencer": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Albam": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": true
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": true,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Sunspel": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Percival": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": 25,
+    "typical": 40
+   }
+  },
+  "Kestin": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Goodhood": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Drake's": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Belstaff": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Trunk Clothiers": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Universal Works": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Yards": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 70,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 70,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Stuarts London": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Jeanstore": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Son of a Stag": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Clutch Cafe": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Label Menswear": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": 53,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": "Boxing Day",
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "AndSons": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Blacksmith": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Service Works": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Peggs & Son": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Urban Industry": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 60,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 60,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "END.": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 60,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 60,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Selfridges": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Reiss": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "AllSaints": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 20,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": 20,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "The Cream Store": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Paul Smith": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": true
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": true,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Liberty": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Rivet & Hide": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Private White V.C.": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Folk": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Margaret Howell": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "The Bureau Belfast": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Dick's Edinburgh": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "The Hambledon": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Norse Projects": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Crockett & Jones": {
+   "last_read": "2026-12-24",
+   "upcoming": "2026-12-27",
+   "sale": null
+  },
+  "Cheaney": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Grenson": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Herring Shoes": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Tricker's": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Tusting": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Ettinger": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Bennett Winch": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "Aram": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 20,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Nest": {
+   "unread_since": "2026-12-24",
+   "reason": "robots.txt refused (HTTP 403)"
+  },
+  "The Conran Shop": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 20,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Heal's": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "twentytwentyone": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 15,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 15,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Skandium": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "SCP": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 85,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 85,
+    "flat": 15,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Borough Kitchen": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "The Sporting Lodge": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 70,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 70,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "New & Lingwood": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 30,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 30,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Studio Nicholson": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": 40,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Gloverall": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 85,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 85,
+    "flat": 55,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [
+     "FESTIVE10"
+    ],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Barker": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Holloways of Ludlow": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": 55,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Tom Dixon": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Chaplins": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Anglepoise": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 20,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Piglet in Bed": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "John Simons": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": null
+  },
+  "The Local Merchants": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Seasonal sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Toast": {
+   "last_read": "2026-12-24",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  }
+ }
+}
