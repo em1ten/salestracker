@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-24T22:32+00:00",
+ "checked": "2026-12-25T12:34+00:00",
  "shops": {
   "Wax London": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -28,7 +28,7 @@
    }
   },
   "Oliver Spencer": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -54,7 +54,7 @@
    }
   },
   "Albam": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -87,7 +87,7 @@
    }
   },
   "Sunspel": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -113,7 +113,7 @@
    }
   },
   "Percival": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -139,7 +139,7 @@
    }
   },
   "Kestin": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -165,17 +165,17 @@
    }
   },
   "Goodhood": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Drake's": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Belstaff": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -195,18 +195,18 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 42,
+    "share": 41,
     "typical": 30,
     "ends_on": null
    }
   },
   "Trunk Clothiers": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Universal Works": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -232,7 +232,7 @@
    }
   },
   "Yards": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -258,12 +258,12 @@
    }
   },
   "Stuarts London": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Jeanstore": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -289,17 +289,17 @@
    }
   },
   "Son of a Stag": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Clutch Cafe": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Label Menswear": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -325,7 +325,7 @@
    }
   },
   "AndSons": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -351,17 +351,17 @@
    }
   },
   "Blacksmith": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Service Works": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Peggs & Son": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": "2026-12-24",
@@ -387,7 +387,7 @@
    }
   },
   "Urban Industry": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -413,7 +413,7 @@
    }
   },
   "END.": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -439,7 +439,7 @@
    }
   },
   "Selfridges": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -465,7 +465,7 @@
    }
   },
   "Reiss": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -491,7 +491,7 @@
    }
   },
   "AllSaints": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -517,12 +517,12 @@
    }
   },
   "The Cream Store": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Paul Smith": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -548,7 +548,7 @@
    }
   },
   "Liberty": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -574,12 +574,12 @@
    }
   },
   "Rivet & Hide": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Private White V.C.": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -599,13 +599,13 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 56,
+    "share": 55,
     "typical": 40,
     "ends_on": null
    }
   },
   "Folk": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -631,37 +631,37 @@
    }
   },
   "Margaret Howell": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "The Bureau Belfast": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Dick's Edinburgh": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "The Hambledon": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Norse Projects": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Crockett & Jones": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": "2026-12-27",
    "sale": null
   },
   "Cheaney": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -687,7 +687,7 @@
    }
   },
   "Grenson": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -718,7 +718,7 @@
    }
   },
   "Herring Shoes": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -744,12 +744,12 @@
    }
   },
   "Tricker's": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "The Sporting Lodge": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -775,7 +775,7 @@
    }
   },
   "New & Lingwood": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -801,7 +801,7 @@
    }
   },
   "Studio Nicholson": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -827,7 +827,7 @@
    }
   },
   "Gloverall": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -855,7 +855,7 @@
    }
   },
   "Barker": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -881,12 +881,12 @@
    }
   },
   "John Simons": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "The Local Merchants": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -912,7 +912,7 @@
    }
   },
   "Toast": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -932,18 +932,18 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 60,
+    "share": 59,
     "typical": 41,
     "ends_on": null
    }
   },
   "Loake": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Footpatrol": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -969,7 +969,7 @@
    }
   },
   "Consortium": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -995,12 +995,12 @@
    }
   },
   "Offspring": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Flatspot": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1026,7 +1026,7 @@
    }
   },
   "Natterjacks": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1052,7 +1052,7 @@
    }
   },
   "Sneakersnstuff": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1078,7 +1078,7 @@
    }
   },
   "Stepney Workers Club": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1104,22 +1104,22 @@
    }
   },
   "Crown Northampton": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Karhu": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Veja": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Dr. Martens": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1145,17 +1145,17 @@
    }
   },
   "Solovair": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Blundstone": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Clarks Originals": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1181,37 +1181,37 @@
    }
   },
   "R.M.Williams": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Sanders": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "William Lennon": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Padmore & Barnes": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Morjas": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Paraboot": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Oliver Sweeney": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1237,7 +1237,7 @@
    }
   },
   "Duke + Dexter": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1263,12 +1263,12 @@
    }
   },
   "G.H.Bass": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Goral": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1294,17 +1294,17 @@
    }
   },
   "Shipton & Heneage": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "A Fine Pair of Shoes": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Rough Trade": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1330,72 +1330,72 @@
    }
   },
   "Resident": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Honest Jon's": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Piccadilly Records": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Banquet Records": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Stranger Than Paradise": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Jumbo Records": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Monorail Music": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Drift Records": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Assai Records": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Sister Ray": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Mr Bongo": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Recordstore": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "World of Echo": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Richer Sounds": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1421,42 +1421,42 @@
    }
   },
   "Sevenoaks": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Peter Tyson": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Audio Affair": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "KEF": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Bowers & Wilkins": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Rega": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Audio-Technica": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Sonos": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1482,17 +1482,17 @@
    }
   },
   "Bang & Olufsen": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Marshall": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Roberts": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1513,32 +1513,32 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 26,
-    "typical": 23
+    "share": 15,
+    "typical": 22
    }
   },
   "Teenage Engineering": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Nothing": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Fairphone": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Keychron": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Native Union": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1564,17 +1564,17 @@
    }
   },
   "Peak Design": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Les Senteurs": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Miller Harris": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1600,12 +1600,12 @@
    }
   },
   "Ormonde Jayne": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Floris": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1631,47 +1631,47 @@
    }
   },
   "Experimental Perfume Club": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "4160 Tuesdays": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Perfumer H": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Escentric Molecules": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Shy Mimosa": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Roullier White": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Laboratory Perfumes": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Creed": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Molton Brown": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1697,82 +1697,82 @@
    }
   },
   "Czech & Speake": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Malin+Goetz": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Diptyque": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Christopher Ward": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Farer": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Studio Underd0g": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Mr Jones Watches": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Fears": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Bremont": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Vertex": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "anOrdain": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Marloe": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Bamford": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "WatchGecko": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Watches of Switzerland": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Goldsmiths": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1798,12 +1798,12 @@
    }
   },
   "Mappin & Webb": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": null
   },
   "Jura Watches": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1829,7 +1829,7 @@
    }
   },
   "C W Sellors": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1857,7 +1857,7 @@
    }
   },
   "First Class Watches": {
-   "last_read": "2026-12-24",
+   "last_read": "2026-12-25",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1871,13 +1871,16 @@
     "misses": 0,
     "source": "banner",
     "up_to": 50,
-    "flat": null,
+    "flat": 10,
     "extra": null,
     "further": false,
-    "name": "Christmas sale",
+    "name": "Boxing day sale",
     "ends": null,
     "ends_on": null,
-    "codes": [],
+    "codes": [
+     "WS15",
+     "WS10"
+    ],
     "share": null,
     "typical": null
    }
