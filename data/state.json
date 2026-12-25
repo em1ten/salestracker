@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T12:34+00:00",
+ "checked": "2026-12-25T20:50+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-25",
@@ -346,7 +346,7 @@
     "ends": null,
     "codes": [],
     "share": 38,
-    "typical": 30,
+    "typical": 29,
     "ends_on": null
    }
   },
@@ -875,7 +875,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 70,
+    "share": 69,
     "typical": 40,
     "ends_on": null
    }
@@ -1810,32 +1810,6 @@
     "since": "2026-12-24",
     "deeper": [],
     "best": {
-     "depth": 0,
-     "extra": 0,
-     "further": false
-    },
-    "misses": 0,
-    "source": "banner",
-    "up_to": null,
-    "flat": null,
-    "extra": null,
-    "further": false,
-    "name": "Christmas sale",
-    "ends": null,
-    "ends_on": null,
-    "codes": [],
-    "share": 2,
-    "typical": 25
-   }
-  },
-  "C W Sellors": {
-   "last_read": "2026-12-25",
-   "upcoming": null,
-   "sale": {
-    "started": null,
-    "since": "2026-12-24",
-    "deeper": [],
-    "best": {
      "depth": 15,
      "extra": 0,
      "further": false
@@ -1846,11 +1820,45 @@
     "flat": 15,
     "extra": null,
     "further": false,
-    "name": "Christmas sale",
+    "name": "Boxing day sale",
     "ends": null,
     "ends_on": null,
     "codes": [
-     "XMAS15"
+     "BOX15"
+    ],
+    "share": 2,
+    "typical": 25
+   }
+  },
+  "C W Sellors": {
+   "last_read": "2026-12-25",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-24",
+    "deeper": [
+     {
+      "day": "2026-12-25",
+      "what": "Extra 10% off"
+     }
+    ],
+    "best": {
+     "depth": 15,
+     "extra": 10,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 15,
+    "extra": 10,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [
+     "BOX15",
+     "EXTRA10"
     ],
     "share": 5,
     "typical": 25
