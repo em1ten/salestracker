@@ -10,15 +10,21 @@ SIMPLE = re.compile(
     r"sale(?: now on| on now| now live)?[!.]*", re.I)
 NOT_THE_SALE = re.compile(
     r"terms|conditions|policy|policies|outlet|pre[- ]?sale|pre[- ]?owned|after[- ]?sales?|for sale|book|gift|kids|child"
-    r"|points? of sale|womens?\b|women's|ladies|black friday", re.I)
+    r"|points? of sale|sales? (?:enquir|partner|team|rep)|retailer|contact|womens?\b|women's|ladies|black friday", re.I)
 ONE_ITEM = re.compile(r"/(?:products?|blogs?|news|articles?|policies)/", re.I)
 
 STRUCK = ["s", "del", "strike"]
 WAS_CLASS = re.compile(
     r"compare|(?:^|[-_])was(?:$|[-_])|was-?price|old[-_]*price|price[-_]*old|price[-_]*was|(?:^|[-_])rrp|strike|line-through", re.I)
 MONEY = re.compile(r"(?:£|€|\$|GBP|EUR)\s?(\d[\d,.]*\d|\d)|(\d[\d,.]*\d|\d)\s?(?:£|€|GBP|EUR)|(?<![\d.,])(\d{1,4}\.\d\d)(?![\d%])")
+LABEL = re.compile(r"(?:-|–|save |sale )?(\d\d?)\s?%(?: ?off)?", re.I)
 # Fewer reduced items than this is a leftover corner, not a sale.
-FEWEST_ITEMS = 8
+FEWEST_ITEMS = 5
+
+
+# Reduced, but not what anyone comes to a sale for.
+POOR_EXAMPLE = re.compile(
+    r"second\b|seconds\b|refurb|ex[- ]display|open box|sample|gift|swatch|\bstraps?\b|cable|voucher|\bset\b|\bsocks?\b|mystery", re.I)
 
 
 def words_of(link):
@@ -26,13 +32,16 @@ def words_of(link):
 
 
 def find_link(soup, home):
-    """The homepage's link to its sale, or None. A plain "Sale" for everyone or men comes first."""
-    best, best_score = None, 0
+    """The homepage's link to its sale and that link's words, or (None, ""). A plain "Sale" comes first."""
+    best, best_score, best_words = None, 0, ""
     host = urlsplit(home).netloc.removeprefix("www.")
+    outlets = {link["href"] for link in soup.find_all("a", href=True) if re.search(r"\boutlet\b", words_of(link), re.I)}
     for link in soup.find_all("a", href=True):
         url = urldefrag(urljoin(home, link["href"].strip()))[0]
         parts = urlsplit(url)
-        if parts.scheme not in ("http", "https") or parts.netloc.removeprefix("www.") != host or ONE_ITEM.search(parts.path):
+        if parts.scheme not in ("http", "https") or not f".{parts.netloc}".endswith(f".{host}"):
+            continue
+        if parts.path in ("", "/") or ONE_ITEM.search(parts.path) or link["href"] in outlets:
             continue
         words = words_of(link)
         path = re.sub(r"[-_/.]+", " ", parts.path)
@@ -43,8 +52,8 @@ def find_link(soup, home):
         score += 6 * bool(SIMPLE.fullmatch(words)) + 4 * bool(re.search(r"/sale/?$", parts.path))
         score += 2 * bool(re.search(r"\bmens?\b", f"{words} {path}", re.I)) - 5 * bool(re.search(r"\bwomens?\b", path, re.I))
         if score > best_score:
-            best, best_score = url, score
-    return best
+            best, best_score, best_words = url, score, words
+    return best, best_words
 
 
 def amounts(text):
@@ -59,8 +68,21 @@ def amounts(text):
     return [n for n in found if n > 0]
 
 
+def old_and_new(box):
+    """(was, now) from the prices in one item, or None, and whether that is certain. The "you save" amount and monthly payments are not prices."""
+    text = re.sub(r"£\s?[\d.,]+\s?(?:/|x|per|a|p)\s?(?:month|mth|mo|m)\b", " ", box.get_text(" ", strip=True), flags=re.I)
+    text = re.sub(r"\b(?:save|saving)\W{0,3}£\s?[\d.,]+", " ", text, flags=re.I)
+    prices = set(amounts(text))
+    if len(prices) < 2:
+        return None
+    was = max(prices)
+    lower = prices - {was}
+    saved = [n for n in lower if any(abs(was - n - other) < 0.02 for other in lower)]
+    return was, max(saved or lower), len(prices) == 2
+
+
 def reductions(soup):
-    """[(percent off, element)] for each item that shows an old and a new price."""
+    """[(percent off, element)] for each item that shows an old and a new price, or a "-20%" label."""
     found, seen = [], set()
     for old in soup.find_all(lambda t: t.name in STRUCK or any(WAS_CLASS.search(c) for c in t.get("class") or [])):
         box = old
@@ -72,10 +94,22 @@ def reductions(soup):
         if id(box) in seen or not 1 < len(set(prices)) or len(prices) > 6:
             continue  # more prices than one item has
         seen.add(id(box))
-        cut = 100 * (max(prices) - min(prices)) / max(prices)
+        pair = old_and_new(box)
+        if not pair:
+            continue
+        cut = 100 * (pair[0] - pair[1]) / pair[0]
         if 5 <= cut <= 90 and not any(id(parent) in seen for parent in box.parents):
             found.append((cut, box))
+    if len(found) < FEWEST_ITEMS:
+        labels = [(node, LABEL.fullmatch(re.sub(r"\s+", " ", node).strip())) for node in soup.find_all(string=re.compile("%"))]
+        labels = [(int(label[1]), node.parent) for node, label in labels if label and 5 <= int(label[1]) <= 90]
+        found = max(found, labels, key=len)
     return found
+
+
+def good_name(words):
+    return (8 <= len(words) <= 90 and " " in words and words[0].isalnum() and not MONEY.search(words)
+            and not re.search(r"% ?off|add to|quick|wish|view|sale|colou?rs?\b|review|from ", words, re.I))
 
 
 def item_around(box, base):
@@ -88,11 +122,11 @@ def item_around(box, base):
             source = image.get("data-src") or image.get("src") or (image.get("srcset") or "").split(" ")[0]
             if source and not source.startswith("data:") and ".svg" not in source:
                 item["picture"] = item["picture"] or urljoin(base, source.replace("{width}", "400"))
-        for link in parent.find_all("a", href=True):
-            words = words_of(link)
-            if 8 <= len(words) <= 90 and not MONEY.search(words) and not re.search(r"% ?off|add to|quick|wish|view|sale", words, re.I):
-                item["title"] = item["title"] or words
-                item["url"] = item["url"] or urljoin(base, link["href"])
+        names = parent.find_all(["h2", "h3", "h4", "h5"]) + parent.find_all("a", href=True)
+        item["title"] = item["title"] or next((w for tag in names if good_name(w := words_of(tag))), None)
+        link = parent.find("a", href=True)
+        if link and not re.match(r"#|javascript", link["href"]):
+            item["url"] = item["url"] or urljoin(base, link["href"])
         if item["title"] and item["picture"]:
             break
     return item
@@ -103,10 +137,10 @@ def measure_page(soup, url):
     found = reductions(soup)
     known = []
     for cut, box in found[:60]:
-        prices = amounts(box.get_text(" ", strip=True))
+        pair = old_and_new(box)
         item = item_around(box, url)
-        if 10 <= cut <= 80 and item["title"] and "£" in box.get_text():
-            known.append({"title": item["title"], "off": round(cut), "now": min(prices), "was": max(prices),
+        if pair and pair[2] and 10 <= cut <= 80 and item["title"] and not POOR_EXAMPLE.search(item["title"]) and "£" in box.get_text():
+            known.append({"title": item["title"], "off": round(cut), "now": pair[1], "was": pair[0],
                           "url": item["url"], "picture": item["picture"]})
     usual = statistics.median(d["was"] for d in known) if known else 0
     return {"items": len(found),

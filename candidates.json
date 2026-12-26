@@ -1,0 +1,375 @@
+[
+ {
+  "name": "Selfridges",
+  "type": "Department store",
+  "url": "https://www.selfridges.com/GB/en/",
+  "feed": false
+ },
+ {
+  "name": "Reiss",
+  "type": "Menswear",
+  "url": "https://www.reiss.com",
+  "feed": false
+ },
+ {
+  "name": "AllSaints",
+  "type": "Menswear",
+  "url": "https://www.allsaints.com",
+  "feed": false
+ },
+ {
+  "name": "The Cream Store",
+  "type": "Menswear",
+  "url": "https://www.thecreamstore.com",
+  "feed": false
+ },
+ {
+  "name": "Paul Smith",
+  "type": "Menswear",
+  "url": "https://www.paulsmith.com/uk",
+  "feed": false
+ },
+ {
+  "name": "The Bureau Belfast",
+  "type": "Menswear",
+  "url": "https://www.thebureaubelfast.com/",
+  "feed": false
+ },
+ {
+  "name": "Cheaney",
+  "type": "Menswear",
+  "url": "https://www.cheaney.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Grenson",
+  "type": "Menswear",
+  "url": "https://www.grenson.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Loake",
+  "type": "Menswear",
+  "url": "https://www.loake.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Consortium",
+  "type": "Menswear",
+  "url": "https://www.consortium.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Offspring",
+  "type": "Menswear",
+  "url": "https://www.offspring.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Karhu",
+  "type": "Menswear",
+  "url": "https://karhu.com/?country=GB",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Veja",
+  "type": "Menswear",
+  "url": "https://www.veja-store.com/en_uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Dr. Martens",
+  "type": "Menswear",
+  "url": "https://www.drmartens.com/uk/en_gb/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Clarks Originals",
+  "type": "Menswear",
+  "url": "https://www.clarks.com/en-gb/originals",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Sanders",
+  "type": "Menswear",
+  "url": "https://www.sanders-uk.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Padmore & Barnes",
+  "type": "Menswear",
+  "url": "https://www.padmore-barnes.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Shipton & Heneage",
+  "type": "Menswear",
+  "url": "https://www.shipton.com/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Rough Trade",
+  "type": "Music",
+  "url": "https://www.roughtrade.com/en-gb",
+  "feed": false
+ },
+ {
+  "name": "Stranger Than Paradise",
+  "type": "Music",
+  "url": "https://www.strangerthanparadiserecords.com/",
+  "feed": false
+ },
+ {
+  "name": "Richer Sounds",
+  "type": "Tech",
+  "url": "https://www.richersounds.com/",
+  "feed": false
+ },
+ {
+  "name": "Audio Affair",
+  "type": "Tech",
+  "url": "https://www.audioaffair.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Audio-Technica",
+  "type": "Tech",
+  "url": "https://www.audio-technica.com/en-gb/",
+  "feed": false
+ },
+ {
+  "name": "Bang & Olufsen",
+  "type": "Tech",
+  "url": "https://www.bang-olufsen.com/en/gb",
+  "feed": false
+ },
+ {
+  "name": "Fairphone",
+  "type": "Tech",
+  "url": "https://shop.fairphone.com/",
+  "feed": false
+ },
+ {
+  "name": "Native Union",
+  "type": "Tech",
+  "url": "https://www.nativeunion.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Shy Mimosa",
+  "type": "Fragrance",
+  "url": "https://www.shymimosa.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Molton Brown",
+  "type": "Fragrance",
+  "url": "https://www.moltonbrown.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Watches of Switzerland",
+  "type": "Watches",
+  "url": "https://www.watches-of-switzerland.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Goldsmiths",
+  "type": "Watches",
+  "url": "https://www.goldsmiths.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Mappin & Webb",
+  "type": "Watches",
+  "url": "https://www.mappinandwebb.com/",
+  "feed": false
+ },
+ {
+  "name": "C W Sellors",
+  "type": "Watches",
+  "url": "https://www.cwsellors.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "First Class Watches",
+  "type": "Watches",
+  "url": "https://www.firstclasswatches.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "The Fragrance Shop",
+  "type": "Fragrance",
+  "url": "https://www.thefragranceshop.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Perfume Click",
+  "type": "Fragrance",
+  "url": "https://www.perfume-click.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Mankind",
+  "type": "Fragrance",
+  "url": "https://www.mankind.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Pie & Vinyl",
+  "type": "Music",
+  "url": "https://www.pandvrecords.co.uk",
+  "feed": false
+ },
+ {
+  "name": "On",
+  "type": "Menswear",
+  "url": "https://www.on.com/en-gb/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Nudie Jeans",
+  "type": "Menswear",
+  "url": "https://www.nudiejeans.com/en-GB",
+  "feed": false
+ },
+ {
+  "name": "Edwin",
+  "type": "Menswear",
+  "url": "https://edwin-europe.com/gb-en/",
+  "feed": false
+ },
+ {
+  "name": "Working Class Heroes",
+  "type": "Menswear",
+  "url": "https://www.workingclassheroes.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Hifix",
+  "type": "Tech",
+  "url": "https://www.hifix.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Audio T",
+  "type": "Tech",
+  "url": "https://www.audiot.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Rivet & Hide",
+  "type": "Menswear",
+  "url": "https://rivetandhide.com",
+  "feed": false,
+  "sale": "https://rivetandhide.com/product-category/sale/"
+ },
+ {
+  "name": "R.M.Williams",
+  "type": "Menswear",
+  "url": "https://www.rmwilliams.com/uk",
+  "feed": false,
+  "icon": "shoe",
+  "sale": "https://www.rmwilliams.com/uk/sale"
+ },
+ {
+  "name": "William Lennon",
+  "type": "Menswear",
+  "url": "https://williamlennon.co.uk/",
+  "feed": false,
+  "icon": "shoe",
+  "sale": "https://williamlennon.co.uk/product-category/sale/"
+ },
+ {
+  "name": "Morjas",
+  "type": "Menswear",
+  "url": "https://www.morjas.com/uk/",
+  "feed": false,
+  "icon": "shoe",
+  "sale": "https://www.morjas.com/uk/archive"
+ },
+ {
+  "name": "Resident",
+  "type": "Music",
+  "url": "https://www.resident-music.com/",
+  "feed": false,
+  "sale": "https://www.resident-music.com/collection/sale"
+ },
+ {
+  "name": "Piccadilly Records",
+  "type": "Music",
+  "url": "https://www.piccadillyrecords.com/",
+  "feed": false,
+  "sale": "https://www.piccadillyrecords.com/sale"
+ },
+ {
+  "name": "Banquet Records",
+  "type": "Music",
+  "url": "https://www.banquetrecords.com/",
+  "feed": false,
+  "sale": "https://www.banquetrecords.com/sale"
+ },
+ {
+  "name": "Jumbo Records",
+  "type": "Music",
+  "url": "https://www.jumborecords.co.uk/",
+  "feed": false,
+  "sale": "https://www.jumborecords.co.uk/sale.asp"
+ },
+ {
+  "name": "Bowers & Wilkins",
+  "type": "Tech",
+  "url": "https://www.bowerswilkins.com/en-gb/",
+  "feed": false,
+  "sale": "https://www.bowerswilkins.com/en-gb/offers"
+ },
+ {
+  "name": "Christopher Ward",
+  "type": "Watches",
+  "url": "https://www.christopherward.com/",
+  "feed": false,
+  "sale": "https://www.christopherward.com/sale"
+ },
+ {
+  "name": "Action Records",
+  "type": "Music",
+  "url": "https://www.actionrecords.co.uk",
+  "feed": false,
+  "sale": "https://www.actionrecords.co.uk/sale"
+ },
+ {
+  "name": "Carhartt WIP",
+  "type": "Menswear",
+  "url": "https://www.carhartt-wip.com/en-gb",
+  "feed": false,
+  "sale": "https://www.carhartt-wip.com/en-gb/sale"
+ },
+ {
+  "name": "Canopy",
+  "type": "Menswear",
+  "url": "https://www.canopyonline.co.uk",
+  "feed": false,
+  "sale": "https://canopyonline.co.uk/product-category/sale/"
+ },
+ {
+  "name": "Church's",
+  "type": "Menswear",
+  "url": "https://www.church-footwear.com/gb/en.html",
+  "feed": false,
+  "icon": "shoe",
+  "sale": "https://www.church-footwear.com/gb/en/sale.html"
+ }
+]

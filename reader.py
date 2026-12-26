@@ -199,7 +199,7 @@ def pick_deal(products, home, currency):
         variants = product.get("variants") or []
         in_stock = [v for v in variants if v.get("available", True)]
         cut = discount(product)
-        if not cut or not 10 <= cut <= 80 or not is_menswear(product) or 2 * len(in_stock) < len(variants):
+        if not cut or not 10 <= cut <= 80 or not is_menswear(product) or salepage.POOR_EXAMPLE.search(product.get("title") or "") or 2 * len(in_stock) < len(variants):
             continue
         variant = max(in_stock, key=lambda v: 1 - float(v.get("price") or 0) / (float(v.get("compare_at_price") or 0) or 1))
         known.append((cut, float(variant["compare_at_price"]), float(variant["price"]), product))
@@ -421,10 +421,13 @@ def read_homepage(shop, url, today):
     country = re.search(r'Shopify\.country\s*=\s*"(\w+)"', html)
     # Prices in a feed are in the shop's own currency, whatever country is chosen.
     money = re.search(r'Shopify\.currency\s*=\s*\{"active":"(\w+)","rate":"([\d.]+)"', html)
+    link, words = salepage.find_link(soup, response.url)
+    address = re.sub(r"[-_/]+", " ", urlsplit(link or "").path)
     preview = soup.find("meta", property="og:image")
     return {"currency": money[1] if money and float(money[2]) == 1 else None,
             "picture": urljoin(response.url, preview["content"]) if preview and preview.get("content") else None,
-            "link": salepage.find_link(soup, response.url), "final_url": response.url, "country": country and country[1], "title": title, **judge(soup, today)}
+            "link": link, "calls_it_sale": bool(link and (salepage.SIMPLE.fullmatch(words) or sale_name(words + " " + address, today))),
+            "final_url": response.url, "country": country and country[1], "title": title, **judge(soup, today)}
 
 
 def read_sale_page(shop, url, today, home, currency):
@@ -435,7 +438,7 @@ def read_sale_page(shop, url, today, home, currency):
             products = read_feed_page(shop, collection[1] + f"/products.json?limit={FEED_PAGE_SIZE}")
             found = measure(products)
             deal = pick_deal(products, home, currency)
-            return {"items": found["reduced"], "typical": found["typical_discount"], "deal": deal, "picture": None}
+            return {"items": found["reduced"], "exact": True, "typical": found["typical_discount"], "deal": deal, "picture": None}
         except Unreadable:
             pass
     response = shop.get(url)
@@ -444,7 +447,7 @@ def read_sale_page(shop, url, today, home, currency):
     soup = BeautifulSoup(response.text, "html.parser")
     for tag in soup(["script", "style", "noscript", "template"]):
         tag.decompose()
-    return salepage.measure_page(soup, response.url)
+    return {"exact": False, **salepage.measure_page(soup, response.url)}
 
 
 def read(entry, today, shop=None):
@@ -454,6 +457,7 @@ def read(entry, today, shop=None):
         found = {"ok": True, "source": "banner", "share": None, "typical": None, "deal": None,
                  **read_homepage(shop, entry["url"], today)}
         home, currency, link = found["final_url"], found.pop("currency"), entry.get("sale", found.pop("link"))
+        calls_it_sale = found.pop("calls_it_sale") or bool(entry.get("sale"))
         problems = []
         if entry["feed"]:
             try:
@@ -474,7 +478,9 @@ def read(entry, today, shop=None):
             link = link or urljoin(home, "/collections/sale")
             found.update({key: section[key] for key in ("typical", "deal", "picture") if section[key]})
         if not found["on"]:
-            if in_section:
+            # Some sale pages fill in their products later. The shop still says that it has a sale.
+            hidden = section is not None and not section["exact"] and not section["items"] and calls_it_sale
+            if in_section or hidden:
                 found.update(on=True, source="section", upcoming=None)
             elif problems:
                 return {**found, "ok": False, "reason": "; ".join(problems)}

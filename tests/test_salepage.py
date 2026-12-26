@@ -26,7 +26,7 @@ def items(count, was=100, now=60):
     ('<a href="https://other.test/sale">Sale</a>', None),
 ])
 def test_find_link(links, expected):
-    assert salepage.find_link(soup(links), HOME) == (expected and HOME + expected)
+    assert salepage.find_link(soup(links), HOME)[0] == (expected and HOME + expected)
 
 
 def test_measure_page_gives_depth_and_an_example():
@@ -57,6 +57,11 @@ def test_a_few_leftovers_are_not_a_sale():
     assert not read('<a href="/sale">Sale</a>', reply(body=items(3)))["on"]
 
 
+def test_a_sale_page_that_shows_no_prices_still_counts_when_the_menu_says_sale():
+    assert read('<a href="/sale">Sale</a>', reply(body=FILLER))["on"]
+    assert not read('<a href="/sale-info">How our sales work</a>', reply(body=FILLER))["on"]
+
+
 def test_unreadable_sale_page_is_unknown_not_no_sale():
     assert not read('<a href="/sale">Sale</a>', reply(503))["ok"]
     assert read('<a href="/sale">Winter Sale</a>', reply(503))["on"]
@@ -64,3 +69,14 @@ def test_unreadable_sale_page_is_unknown_not_no_sale():
 
 def test_banner_that_is_a_picture():
     assert read('<img alt="970x400-january-sale-banner" src="a.jpg">', reply(404))["on"]
+
+
+@pytest.mark.parametrize("prices,expected", [
+    ("Was £100 now £40 you save £60", (100, 40, True)), ("£500 £400 £100 or £12.50 per month", (500, 400, False)),
+])
+def test_old_and_new_ignores_savings_and_monthly_payments(prices, expected):
+    assert salepage.old_and_new(soup(f"<p>{prices}</p>")) == expected
+
+
+def test_percent_labels_count_when_old_prices_are_not_marked():
+    assert salepage.measure_page(soup("<li><b>-30%</b> Coat £70</li>" * 6), HOME)["items"] == 6
