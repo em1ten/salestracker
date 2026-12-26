@@ -377,13 +377,14 @@ def read_homepage(shop, url, today):
     if CHALLENGE.search(html):
         raise Unreadable("bot challenge page")
     soup = BeautifulSoup(html, "html.parser")
+    title = squash(soup.title.get_text())[:80] if soup.title else None
     for tag in soup(["script", "style", "noscript", "template", "title"]):
         tag.decompose()
     text = soup.get_text(" ", strip=True)
     if len(text) < 500:
         raise Unreadable(f"almost no text without JavaScript ({len(text)} characters)")
     country = re.search(r'Shopify\.country\s*=\s*"(\w+)"', html)
-    return {"final_url": response.url, "country": country and country[1], **judge(soup, today)}
+    return {"final_url": response.url, "country": country and country[1], "title": title, **judge(soup, today)}
 
 
 def read(entry, today, shop=None):
