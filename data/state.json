@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T00:27+00:00",
+ "checked": "2026-12-26T11:54+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-26",
@@ -22,7 +22,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 51,
+    "share": 52,
     "typical": 35,
     "ends_on": null
    }
@@ -92,18 +92,23 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-26",
+      "what": "Now up to 50% off"
+     }
+    ],
     "best": {
-     "depth": 40,
+     "depth": 50,
      "extra": 0,
-     "further": false
+     "further": true
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 40,
+    "up_to": 50,
     "flat": null,
     "extra": null,
-    "further": false,
+    "further": true,
     "name": "Winter sale",
     "ends": null,
     "codes": [],
@@ -133,7 +138,7 @@
     "name": "Boxing day sale",
     "ends": null,
     "codes": [],
-    "share": 40,
+    "share": 39,
     "typical": 40,
     "ends_on": null
    }
@@ -195,7 +200,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 41,
+    "share": 40,
     "typical": 30,
     "ends_on": null
    }
@@ -283,7 +288,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 57,
+    "share": 56,
     "typical": 25,
     "ends_on": null
    }
@@ -346,19 +351,61 @@
     "ends": null,
     "codes": [],
     "share": 38,
-    "typical": 29,
+    "typical": 30,
     "ends_on": null
    }
   },
   "Blacksmith": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 55,
+    "typical": 30
+   }
   },
   "Service Works": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 63,
+    "typical": 30
+   }
   },
   "Peggs & Son": {
    "last_read": "2026-12-26",
@@ -407,7 +454,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 84,
+    "share": 83,
     "typical": 22,
     "ends_on": null
    }
@@ -418,17 +465,22 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-26",
+      "what": "Extra 10% off"
+     }
+    ],
     "best": {
      "depth": 60,
-     "extra": 0,
+     "extra": 10,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 60,
+    "up_to": null,
     "flat": null,
-    "extra": null,
+    "extra": 10,
     "further": false,
     "name": null,
     "ends": null,
@@ -519,9 +571,7 @@
   "The Cream Store": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2026-12-26",
-   "reason": "almost no text without JavaScript (51 characters)"
+   "sale": null
   },
   "Paul Smith": {
    "last_read": "2026-12-26",
@@ -600,8 +650,8 @@
      "further": false
     },
     "misses": 0,
-    "source": "banner",
-    "up_to": 40,
+    "source": "feed",
+    "up_to": null,
     "flat": null,
     "extra": null,
     "further": false,
@@ -775,7 +825,7 @@
     "flat": null,
     "extra": null,
     "further": false,
-    "name": "Winter sale",
+    "name": "Boxing day sale",
     "ends": null,
     "codes": [],
     "share": 5,
@@ -941,7 +991,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 59,
+    "share": 58,
     "typical": 41,
     "ends_on": null
    }
@@ -949,7 +999,28 @@
   "Loake": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
   },
   "Footpatrol": {
    "last_read": "2026-12-26",
@@ -1056,7 +1127,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 4,
+    "share": 3,
     "typical": 50
    }
   },
@@ -1115,7 +1186,28 @@
   "Crown Northampton": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Archive sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 30,
+    "typical": 20
+   }
   },
   "Karhu": {
    "last_read": "2026-12-26",
@@ -1133,22 +1225,29 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-26",
+      "what": "Extra 10% off"
+     }
+    ],
     "best": {
      "depth": 40,
-     "extra": 0,
+     "extra": 10,
      "further": false
     },
     "misses": 0,
     "source": "banner",
     "up_to": 40,
     "flat": null,
-    "extra": null,
+    "extra": 10,
     "further": false,
     "name": null,
     "ends": null,
     "ends_on": null,
-    "codes": [],
+    "codes": [
+     "EXTRA10"
+    ],
     "share": null,
     "typical": null
    }
@@ -1187,9 +1286,7 @@
     "codes": [],
     "share": null,
     "typical": null
-   },
-   "unread_since": "2026-12-26",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "R.M.Williams": {
    "last_read": "2026-12-26",
@@ -1269,14 +1366,35 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 65,
+    "share": 66,
     "typical": 41
    }
   },
   "G.H.Bass": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 39,
+    "typical": 30
+   }
   },
   "Goral": {
    "last_read": "2026-12-26",
@@ -1300,14 +1418,37 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 28,
+    "share": 26,
     "typical": 30
    }
   },
   "Shipton & Heneage": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 25,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 25,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [
+     "BD26"
+    ],
+    "share": 5,
+    "typical": 31
+   }
   },
   "A Fine Pair of Shoes": {
    "last_read": "2026-12-26",
@@ -1353,7 +1494,9 @@
   "Piccadilly Records": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "unread_since": "2026-12-26",
+   "reason": "no connection (ConnectionError)"
   },
   "Banquet Records": {
    "last_read": "2026-12-26",
@@ -1765,7 +1908,28 @@
   "Marloe": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 18,
+    "typical": 49
+   }
   },
   "Bamford": {
    "last_read": "2026-12-26",
@@ -1938,21 +2102,21 @@
     "since": "2026-12-26",
     "deeper": [],
     "best": {
-     "depth": 20,
+     "depth": 25,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 20,
-    "flat": 20,
+    "up_to": null,
+    "flat": 25,
     "extra": null,
     "further": false,
     "name": null,
     "ends": null,
     "ends_on": null,
     "codes": [
-     "TREAT"
+     "FLASH25"
     ],
     "share": null,
     "typical": null
@@ -1981,7 +2145,7 @@
     "flat": null,
     "extra": null,
     "further": false,
-    "name": "Winter sale",
+    "name": "Boxing day sale",
     "ends": null,
     "ends_on": null,
     "codes": [],
@@ -2303,7 +2467,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 28,
+    "share": 26,
     "typical": 33
    }
   },
@@ -2358,8 +2522,9 @@
    "sale": null
   },
   "Pie & Vinyl": {
-   "unread_since": "2026-12-26",
-   "reason": "almost no text without JavaScript (51 characters)"
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
   },
   "On": {
    "last_read": "2026-12-26",
@@ -2414,7 +2579,7 @@
      "extra": 0,
      "further": false
     },
-    "misses": 0,
+    "misses": 1,
     "source": "banner",
     "up_to": null,
     "flat": null,
@@ -2501,8 +2666,30 @@
    }
   },
   "Hifix": {
-   "unread_since": "2026-12-26",
-   "reason": "HTTP 202"
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 70,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 70,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Christmas sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
   },
   "Smart Home Sounds": {
    "last_read": "2026-12-26",
@@ -2538,7 +2725,28 @@
   "Bose": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-26",
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
   },
   "Elliot Brown": {
    "last_read": "2026-12-26",
