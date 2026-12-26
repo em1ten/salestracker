@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T00:20+00:00",
+ "checked": "2026-12-26T00:27+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-26",
@@ -519,7 +519,9 @@
   "The Cream Store": {
    "last_read": "2026-12-26",
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "unread_since": "2026-12-26",
+   "reason": "almost no text without JavaScript (51 characters)"
   },
   "Paul Smith": {
    "last_read": "2026-12-26",
@@ -1185,7 +1187,9 @@
     "codes": [],
     "share": null,
     "typical": null
-   }
+   },
+   "unread_since": "2026-12-26",
+   "reason": "robots.txt refused (HTTP 403)"
   },
   "R.M.Williams": {
    "last_read": "2026-12-26",
@@ -1898,6 +1902,673 @@
     ],
     "share": null,
     "typical": null
+   }
+  },
+  "Just My Look": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 70,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 70,
+    "flat": 25,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 81,
+    "typical": 25
+   }
+  },
+  "Lookfantastic": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 20,
+    "flat": 20,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [
+     "TREAT"
+    ],
+    "share": null,
+    "typical": null
+   }
+  },
+  "The Fragrance Shop": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Allbeauty": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 89,
+    "typical": 30
+   }
+  },
+  "Escentual": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 55,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 55,
+    "flat": 69,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [
+     "WINTER20"
+    ],
+    "share": 32,
+    "typical": 25
+   }
+  },
+  "Space NK": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Cult Beauty": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": 40,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Perfume Click": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 75,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 75,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Beauty Flash": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 59,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 59,
+    "flat": 20,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Beauty Base": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Mankind": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 20,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [
+     "SPEND10",
+     "SPEND20"
+    ],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Electimuss": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Gallivant": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Clive Christian": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "The Sound of Vinyl": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 50,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 1,
+    "typical": 37
+   }
+  },
+  "Rarewaves": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 20,
+    "flat": 10,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [
+     "RWXMAS10"
+    ],
+    "share": 1,
+    "typical": 8
+   }
+  },
+  "Crash Records": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Ninja Tune": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Flashback Records": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Christmas sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Bear Tree Records": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 28,
+    "typical": 33
+   }
+  },
+  "Badlands": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Action Records": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "uDiscover Music": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Proper Music": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Sound Knowledge": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Vinyl Tap": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Clocktower Records": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Domino": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "RareVinyl": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Vinyl Exchange": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Pie & Vinyl": {
+   "unread_since": "2026-12-26",
+   "reason": "almost no text without JavaScript (51 characters)"
+  },
+  "On": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Carhartt WIP": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Edwin": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Triads": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Working Class Heroes": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Canopy": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Finisterre": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 35,
+    "typical": 30
+   }
+  },
+  "Turnbull & Asser": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Church's": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Mackintosh": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Couverture & The Garbstore": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 36,
+    "typical": 50
+   }
+  },
+  "Hifix": {
+   "unread_since": "2026-12-26",
+   "reason": "HTTP 202"
+  },
+  "Smart Home Sounds": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 25,
+     "extra": 20,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 25,
+    "flat": 50,
+    "extra": 20,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null
+   }
+  },
+  "Audio T": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Bose": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Elliot Brown": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": null
+  },
+  "Fenwick": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": 20,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 33,
+    "typical": 30
    }
   }
  }
