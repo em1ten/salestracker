@@ -53,12 +53,3 @@ def fetch_all(shops):
         problems = [p for p in pool.map(lambda pair: fetch(*pair), wanted) if p]
     print(f"{len(wanted) - len(problems)} of {len(wanted)} pictures made")
     print("\n".join(problems))
-    import base64  # temporary: a sheet of all pictures in the log, to look them over
-    files = sorted(FOLDER.glob("*.webp"))
-    sheet = Image.new("RGB", (15 * 100, 100 * (len(files) // 15 + 1)))
-    for n, file in enumerate(files):
-        sheet.paste(ImageOps.fit(Image.open(file), (98, 70), centering=(0.5, 0.3)), (n % 15 * 100, n // 15 * 100))
-    out = BytesIO()
-    sheet.save(out, "JPEG", quality=60)
-    print("SHEET", base64.b64encode(out.getvalue()).decode())
-    print("NAMES", " ".join(file.stem for file in files))
