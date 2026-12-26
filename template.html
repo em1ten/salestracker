@@ -36,7 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
 <style>
-:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #74263b; --fill: #d6d4cf; --top: #74263b; --big: #2d5562; --good: #dbc69c; --small: #c9d2bf; --soon: #cbc1d6; --light: #f5f1ec; --soft: #e3d9d6; color-scheme: light; }
+:root { --gold: #ecc35c; --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #74263b; --fill: #d6d4cf; --top: #74263b; --big: #2d5562; --good: #dbc69c; --small: #c9d2bf; --soon: #cbc1d6; --light: #f5f1ec; --soft: #e3d9d6; color-scheme: light; }
 :root[data-theme=dark] { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #d58c9d; --fill: #2d2f33; --top: #82304a; --big: #2b5361; --good: #57482a; --small: #3a4634; --soon: #473d57; --light: #f5f1ec; --soft: #e6dcd9;  color-scheme: dark; }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
@@ -66,6 +66,14 @@ nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 .chips button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
 .chips { padding-right: 40px; -webkit-mask: linear-gradient(to left, transparent, #000 44px); mask: linear-gradient(to left, transparent, #000 44px); }
 .chips small { font-size: .85rem; margin-left: 6px; opacity: .75; }
+.head small { font-size: 1rem; font-weight: 500; color: var(--quiet); margin-left: 8px; }
+#panel { max-height: 58vh; overflow-y: auto; padding: 2px 0 12px; }
+#panel fieldset { border: 0; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+#panel legend { font-size: .92rem; font-weight: 600; padding: 4px 0 6px; }
+#panel button { background: var(--fill); border: 0; border-radius: 9px; min-height: 42px; padding: 0 13px; font-size: .95rem; font-weight: 500; }
+#panel button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+#panel .done { width: 100%; font-weight: 600; background: var(--top); color: var(--light); }
+@media (min-width: 700px) { #panel { display: flex; flex-wrap: wrap; gap: 4px 34px; align-items: end; } #panel .done { width: auto; margin-bottom: 10px; } }
 .chips .empty:not([aria-pressed=true]) { opacity: .55; }
 #filtered { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--top); color: var(--light); border-radius: 10px; padding: 4px 4px 4px 14px; margin-bottom: 10px; line-height: 1.25; }
 #filtered button { flex: none; background: var(--light); color: #2b2d30; border: 0; border-radius: 7px; min-height: 44px; padding: 0 16px; font-weight: 600; }
@@ -103,6 +111,8 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .what p { font-size: .95rem; line-height: 1.3; margin-top: 4px; }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .pills b { background: var(--ink); color: var(--paper); font-size: .88rem; font-weight: 600; line-height: 1.25; border-radius: 5px; padding: 3px 8px; margin-top: 9px; }
+.b3 .meter { position: absolute; top: 9px; left: 9px; background: var(--gold); color: #2b2412; border-radius: 6px; padding: 3px 9px 3px 7px; font-size: .95rem; font-weight: 700; box-shadow: 0 1px 4px rgb(0 0 0 / .3); }
+.top .meter { font-size: 1.1rem; padding: 5px 12px 5px 9px; }
 .star { position: absolute; z-index: 1; top: 2px; right: 2px; width: 44px; height: 44px; background: none; border: 0; padding: 7px; }
 .star svg { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: var(--paper); color: var(--ink); display: block; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
 .star[aria-pressed=true] svg { fill: currentColor; opacity: 1; }
@@ -162,6 +172,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <symbol id="bottle" viewBox="0 0 24 24"><path d="M6 10h12v10.5H6zM9.5 10V7h5v3M10.5 7V3.5h3V7M9 14.5h6"/></symbol>
 <symbol id="watch" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM9 7.5 9.5 3h5l.5 4.5M9 16.5l.5 4.5h5l.5-4.500M12 9.8V12l1.5 1"/></symbol>
 <symbol id="store" viewBox="0 0 24 24"><path d="M4.5 12v8.5h15V12M5 3.5h14L21 9a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM10 20.5V15h4v5.5"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M4 7h8.800M17.200 7H20M4 17h2.800M11.200 17H20M15 4.800a2.200 2.200 0 1 0 0 4.400 2.200 2.200 0 0 0 0-4.400zM9 14.800a2.200 2.200 0 1 0 0 4.400 2.200 2.200 0 0 0 0-4.400z"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M5 20v-5M12 20V10M19 20V4" stroke-width="4" stroke-linecap="butt"/></symbol>
 <symbol id="tag" viewBox="0 0 24 24"><path d="M3.5 3.5h8l9 9-8 8-9-9zM7.8 7.8h.01"/></symbol>
 <symbol id="clock" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V12l3 2"/></symbol>
 <symbol id="calendar" viewBox="0 0 24 24"><path d="M4 5.5h16v15H4zM4 10h16M8 3v4.5M16 3v4.5"/></symbol>
@@ -182,9 +194,17 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <button data-show="all">All</button>
 </nav>
 <div class="chips" role="group" aria-label="Narrow it down">
+<button id="open" aria-expanded="false" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#sliders"/></svg>Filters<small></small></button>
+<button id="big" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#bars"/></svg>Big sales<small></small></button>
 <button id="mine" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#star"/></svg>My shops<small></small></button>
 <button id="coded" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#tag"/></svg>Has a code<small></small></button>
 {{types}}
+</div>
+<div id="panel" hidden>
+<fieldset data-key="depth"><legend>Discount</legend><button data-value="0">Any</button><button data-value="30">30%+</button><button data-value="40">40%+</button><button data-value="50">50%+</button><button data-value="60">60%+</button></fieldset>
+<fieldset data-key="share"><legend>How much is reduced</legend><button data-value="0">Any</button><button data-value="28">A third or more</button><button data-value="42">Half or more</button></fieldset>
+<fieldset data-key="when"><legend>Timing</legend><button data-value="">Any</button><button data-value="new">New</button><button data-value="ending">Ends within a week</button></fieldset>
+<button class="done"></button>
 </div>
 <div id="filtered" hidden><span id="filters" role="status"></span><button class="clear">Clear</button></div>
 </div></div>
@@ -192,7 +212,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <p id="moment" hidden>{{moment}}</p>
 <input id="search" type="search" placeholder="Find a shop" aria-label="Find a shop" autocomplete="off" hidden>
 <div class="sort"><span id="count" aria-live="polite"></span>
-<label>Sort <select id="sort"><option value="best">Best sales</option><option value="new">Newest</option><option value="name">A to Z</option></select></label>
+<label>Sort <select id="sort"><option value="best">Best sales</option><option value="depth">Biggest discount</option><option value="share">Most of the shop</option><option value="new">Newest</option><option value="ending">Ending soonest</option><option value="name">A to Z</option></select></label>
 </div>
 <ul>
 {{rows}}
@@ -213,6 +233,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const list = document.querySelector("ul");
   const rows = [...list.children];
   for (const row of rows) row.classList.add("shop");
+  const panel = $("panel");
   const tabs = [...document.querySelectorAll("nav button")];
   const types = [...document.querySelectorAll(".chips [data-type]")];
 
@@ -221,7 +242,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const load = (key, other, where = "localStorage") => { try { return JSON.parse(window[where].getItem(key)) ?? other; } catch { return other; } };
   const save = (key, value, where = "localStorage") => { try { window[where].setItem(key, JSON.stringify(value)); } catch {} };
   const mine = new Set(load("mine", []));
-  const view = { show: "sale", mine: false, coded: false, type: "", sort: load("sort", "best"), ...load("view", {}, "sessionStorage") };
+  const none = { big: false, mine: false, coded: false, types: [], depth: 0, share: 0, when: "" };
+  const view = { show: "sale", ...none, sort: load("sort", "best"), ...load("view", {}, "sessionStorage") };
   let wanted = "";
   const plain = text => text.normalize("NFD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
 
@@ -264,21 +286,28 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     : row.fresh ? 0 : [5, 4, 3, 2][row.dataset.bars];
   const group = row => row.classList.contains("sale") ? 0 : row.classList.contains("soon") ? 1 : 2;
   const byName = (a, b) => a.dataset.name.localeCompare(b.dataset.name);
+  const ending = ({ dataset: d }) => d.ends >= today ? d.ends : "";
   const sorts = {
     best: (a, b) => group(a) - group(b) || b.dataset.score - a.dataset.score || byName(a, b),
     new: (a, b) => group(a) - group(b) || b.dataset.changed.localeCompare(a.dataset.changed) || b.dataset.score - a.dataset.score || byName(a, b),
+    depth: (a, b) => group(a) - group(b) || b.dataset.depth - a.dataset.depth || b.dataset.score - a.dataset.score || byName(a, b),
+    share: (a, b) => group(a) - group(b) || b.dataset.share - a.dataset.share || b.dataset.score - a.dataset.score || byName(a, b),
+    ending: (a, b) => group(a) - group(b) || (ending(a) || "9").localeCompare(ending(b) || "9") || b.dataset.score - a.dataset.score || byName(a, b),
     name: byName,
   };
   if (!inTab[view.show]) view.show = "sale";
   if (!sorts[view.sort]) view.sort = "best";
-  if (!types.some(b => b.dataset.type === view.type)) view.type = "";
 
   function draw() {
-    const passes = (row, { mine: starred, coded, type }) => (!starred || mine.has(row.dataset.name))
-      && (!coded || "hasCode" in row.dataset) && (!type || row.dataset.type === type);
+    const passes = (row, f) => (!f.mine || mine.has(row.dataset.name)) && (!f.big || row.dataset.bars === "3")
+      && (!f.coded || "hasCode" in row.dataset) && (!f.types.length || f.types.includes(row.dataset.type))
+      && +row.dataset.depth >= f.depth && +row.dataset.share >= f.share
+      && (!f.when || (f.when === "new" ? row.fresh || recent(row) : ending(row) && ending(row) <= week));
     const searching = view.show === "all" ? plain(wanted) : "";
     const fits = row => passes(row, view) && plain(row.dataset.name).includes(searching);
-    const filters = [view.mine && "My shops", view.coded && "Has a code", view.type].filter(Boolean);
+    const filters = [view.big && "Big sales", view.mine && "My shops", view.coded && "Has a code", view.types.join(" or "),
+      view.depth && `${view.depth}% or more`, { 28: "A third or more reduced", 42: "Half or more reduced" }[view.share],
+      { new: "New", ending: "Ends within a week" }[view.when]].filter(Boolean);
     const inThisTab = rows.filter(inTab[view.show]);
     let shown = 0;
     for (const row of rows) {
@@ -295,6 +324,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const place = (heads, where) => heads.flatMap((head, n) => {
       const inside = rows.filter(row => !row.hidden && where(row) === n);
       if (!inside.length) return [];
+      head.dataset.title ??= head.textContent;
+      head.replaceChildren(head.dataset.title, Object.assign(document.createElement("small"), { textContent: inside.length }));
       // A long run of weaker sales is folded, so that the page stays quick to look through.
       if (ahead || filters.length || searching || n < 2 || unfolded.has(head) || inside.length <= FOLD + 3) return [head, ...inside];
       const more = Object.assign(document.createElement("button"), { className: "more", textContent: `Show ${inside.length - FOLD} more` });
@@ -310,7 +341,12 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     $("sort").parentElement.hidden = ahead;
     $("moment").hidden = !ahead || !$("moment").textContent;
     for (const b of tabs) b.setAttribute("aria-pressed", b.dataset.show === view.show);
-    for (const b of types) b.setAttribute("aria-pressed", b.dataset.type === view.type);
+    for (const b of types) b.setAttribute("aria-pressed", view.types.includes(b.dataset.type));
+    $("open").querySelector("small").textContent = [view.depth, view.share, view.when].filter(Boolean).length || "";
+    for (const b of panel.querySelectorAll("[data-value]"))
+      b.setAttribute("aria-pressed", String(view[b.parentElement.dataset.key]) === b.dataset.value);
+    panel.querySelector(".done").textContent = shown === 1 ? "Show 1 shop" : `Show ${shown} shops`;
+    $("big").setAttribute("aria-pressed", view.big);
     $("mine").setAttribute("aria-pressed", view.mine);
     $("coded").setAttribute("aria-pressed", view.coded);
     $("sort").value = view.sort;
@@ -322,19 +358,20 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       button.querySelector("small").textContent = left;
       button.classList.toggle("empty", !left);
     };
-    for (const b of types) label(b, { type: b.dataset.type });
+    for (const b of types) label(b, { types: [b.dataset.type] });
+    label($("big"), { big: true });
     label($("mine"), { mine: true });
     label($("coded"), { coded: true });
     $("count").hidden = filters.length > 0;
     $("filtered").hidden = $("more").hidden = !filters.length;
-    $("filters").textContent = `Showing ${shown} of ${inThisTab.length}: ${filters.join(" + ")}`;
+    $("filters").textContent = `Showing ${shown} of ${inThisTab.length}: ${filters.join(", ")}`;
     const whole = rows.filter(row => passes(row, view)).length;
     $("whole").hidden = view.show === "all" || whole <= shown;
     $("whole").textContent = `See all ${whole}, on sale or not`;
     $("search").hidden = view.show !== "all";
     $("none").hidden = shown > 0;
     $("none").textContent = view.mine && !mine.size ? "Tap the star beside a shop to add it to My shops."
-      : view.show === "recent" && !view.mine && !view.coded && !view.type
+      : view.show === "recent" && !filters.length
         ? "No sale has started or got deeper in the last {{recent}} days."
         : searching ? `No shop called "${wanted.trim()}"${filters.length ? " in these filters" : ""}.` : "No shops match these filters.";
     const { sort, ...rest } = view;
@@ -350,9 +387,16 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     if (scrollY > top) scrollTo(0, top);
   }
   for (const b of tabs) b.addEventListener("click", () => change({ show: b.dataset.show }));
-  for (const b of types) b.addEventListener("click", () => change({ type: view.type === b.dataset.type ? "" : b.dataset.type }));
-  for (const key of ["mine", "coded"]) $(key).addEventListener("click", () => change({ [key]: !view[key] }));
-  for (const b of document.querySelectorAll(".clear")) b.addEventListener("click", () => change({ mine: false, coded: false, type: "" }));
+  for (const b of types) b.addEventListener("click", () => change({ types: view.types.includes(b.dataset.type) ? view.types.filter(t => t !== b.dataset.type) : [...view.types, b.dataset.type] }));
+  for (const key of ["big", "mine", "coded"]) $(key).addEventListener("click", () => change({ [key]: !view[key] }));
+  for (const b of document.querySelectorAll(".clear")) b.addEventListener("click", () => change(none));
+  const unfold = open => { panel.hidden = !open; $("open").setAttribute("aria-expanded", open); };
+  $("open").addEventListener("click", () => unfold(panel.hidden));
+  panel.querySelector(".done").addEventListener("click", () => unfold(false));
+  for (const b of panel.querySelectorAll("[data-value]")) b.addEventListener("click", () => {
+    const key = b.parentElement.dataset.key;
+    change({ [key]: key === "when" ? b.dataset.value : +b.dataset.value });
+  });
   $("whole").addEventListener("click", () => {
     $("search").value = wanted = "";
     change({ show: "all" });
@@ -389,7 +433,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   $("soon").textContent = rows.filter(row => [0, 1].includes(coming(row))).length || "";
   $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
   draw();
-  const chosen = document.querySelector(".chips [aria-pressed=true]");
+  const chosen = document.querySelector(".chips [data-type][aria-pressed=true]");
   if (chosen) chosen.parentElement.scrollLeft = chosen.offsetLeft - 16;
 }
 </script>
