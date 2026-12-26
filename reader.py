@@ -46,7 +46,7 @@ ANY_OFFER = re.compile("|".join(p.pattern for p in (UP_TO, EXTRA, FLAT, FURTHER,
 
 PERSONAL_OFFER = re.compile(
     r"newsletter|sign(?:ing)?[ -]?up|subscri|mailing list|join (?:us|our|the)|first (?:order|purchase)"
-    r"|student|unidays|student beans|refer a friend|welcome offer|blue light|\bmembers?\b"
+    r"|new here|new customers?|student|unidays|student beans|refer a friend|welcome offer|blue light|\bmembers?\b"
     r"|\bapp\b", re.I)
 SMALL_PRINT = re.compile(
     r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes|has (?:now )?ended|outlet|book sale)\b", re.I)
@@ -68,7 +68,9 @@ OTHER_DEADLINE = re.compile(r"\b(?:delivery|shipping|returns?|exchanges?|dispatc
 
 CODE = re.compile(r"(?i:\bcode)\s*(?i:is\b)?\s*[:\-–]?\s*[\"'“‘]?([A-Z][A-Z0-9]{2,19})\b")
 # "50% off any candle" is a deal on one product, not a code for the shop.
-ONE_PRODUCT = re.compile(r"\boff (?:any|selected)\b", re.I)
+ONE_PRODUCT = re.compile(r"\boff any\b", re.I)
+# "Up to 75% off RRP" describes a discount shop all year round.
+OFF_RRP = re.compile(r"\boff (?:the )?RRP\b", re.I)
 NOT_CODES = {"ALL", "AND", "APPLIED", "BELOW", "CHECKOUT", "FOR", "NEEDED", "NECESSARY", "REQUIRED",
              "THE", "WITH", "YOUR"}
 
@@ -247,6 +249,8 @@ def find_offers(soup, today):
             continue
         if plain and (PRICE_BAND.search(text) or PRICE.search(text)):
             continue
+        if OFF_RRP.search(text) and not re.search(r"\bsale\b", text, re.I):
+            continue
         if WOMENS.search(text) and not MENS.search(text):
             continue
         if JEWELLERY.search(text) and not WATCHES.search(text):
@@ -393,13 +397,13 @@ def read(entry, today, shop=None):
     try:
         found = {"ok": True, "source": "banner", "share": None, "typical": None,
                  **read_homepage(shop, entry["url"], today)}
-        if entry["feed"] and not found["on"]:
+        if entry["feed"] is True and not found["on"]:
             try:
                 feed = read_feed(shop, found["final_url"])
             except Unreadable as error:
                 return {**found, "ok": False, "reason": f"feed: {error}"}
             found.update(source="feed", share=feed["reduced_share"], typical=feed["typical_discount"])
-        elif entry["feed"]:
+        elif entry["feed"] and found["on"]:
             try:
                 feed = read_feed(shop, found["final_url"])
                 found.update(share=feed["reduced_share"], typical=feed["typical_discount"])

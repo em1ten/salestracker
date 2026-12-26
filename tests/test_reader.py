@@ -59,6 +59,8 @@ def judge(html, today=TODAY):
     ("<p>Sale | Rugs up to 30% off</p><p>Clearance up to 85% off</p>", {"up_to": 30}),
     ("<p>Now on sale, upto 50% off</p>", {"up_to": 50}),
     ("<h2>Winter Sale</h2><p>20% off all lamps</p>", {"flat": 20, "up_to": None}),
+    ("<p>Up to 20% off selected | Use code: TREAT</p>", {"up_to": 20, "codes": ["TREAT"]}),
+    ("<p>Boxing Day Sale up to 70% off RRP</p>", {"up_to": 70}),
     ("<p>Winter offers. NO CODE NEEDED</p>", {"codes": []}),
     ("<div><p>Up to 40% off</p><p>Sign up to our newsletter</p></div>", {"up_to": 40}),
 ])
@@ -84,6 +86,8 @@ def test_sale_wording(html, expected):
     "<p>Up to 50% off jewellery</p>",
     "<p>Enjoy 50% off any reeds when you spend £60. Use code: REEDS</p>",
     "<a>Christmas offers</a>",
+    "<p>We stock hundreds of brands with up to 75% off RRP</p>",
+    "<p>New here? Enjoy 20% off. Code: CBNEW</p>",
     "<!-- 20% off with code HIDDEN20 -->",
     "<textarea>&lt;p&gt;20% off with code HIDDEN20&lt;/p&gt;</textarea>",
     "<p>Black Friday sale: up to 50% off</p>",
@@ -145,6 +149,13 @@ def test_feed_decides_only_when_the_homepage_mentions_no_sale():
     assert (found["source"], found["on"], found["share"], found["typical"]) == ("banner", True, 100, 50)
     found = reader.read(ENTRY, TODAY, shop({**pages, HOME: reply(body=FILLER)}))
     assert (found["source"], found["share"], found["typical"]) == ("feed", 100, 50)
+
+
+def test_rating_only_feed_never_starts_a_sale():
+    feed = HOME + "/products.json?limit=250&page=1"
+    pages = {feed: reply(body=json.dumps({"products": [product("50", "100")]}))}
+    pages[HOME] = reply(body=FILLER)
+    assert not reader.read({**ENTRY, "feed": "rating"}, TODAY, shop(pages))["on"]
 
 
 def test_announced_sale_survives_an_unreadable_feed():

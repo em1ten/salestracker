@@ -11,7 +11,8 @@ code open to everyone. It doesn't list products.
 - `shops.json`: the shops. To add one, add a line. `icon` is optional. Set `feed` to true if the
   shop has a Shopify `/products.json`.
 - `reader.py`: reads one shop. The homepage wording comes first. Only when it
-  mentions no sale does a small sample of the feed decide.
+  mentions no sale does a small sample of the feed decide. Use `"rating"` for a shop that is
+  discounted all year: its feed then helps to rate a sale but never decides that one is on.
 - `tracker.py`: keeps each sale's history and decides on alerts. A page that
   can't be read changes nothing. A sale ends after two clean reads without it.
   A shop's first read never alerts.
