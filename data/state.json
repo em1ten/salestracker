@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T18:26+00:00",
+ "checked": "2026-12-26T18:31+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-26",
@@ -1012,7 +1012,7 @@
     "ends": null,
     "codes": [],
     "share": 56,
-    "typical": 38,
+    "typical": 37,
     "ends_on": null,
     "sale_url": "https://www.folkclothing.com/collections/sale",
     "deal": {
@@ -1057,8 +1057,8 @@
     "deal": {
      "title": "and wander",
      "off": 50,
-     "now": 147.5,
-     "was": 295.0,
+     "now": 122.92,
+     "was": 245.83,
      "url": null
     },
     "picture": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/listing/09c3ab156a379a3198694300f14a434f.jpg"
@@ -1918,7 +1918,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 36,
+    "typical": 35,
     "sale_url": "https://www.clarks.com/en-gb/mens/mens-sale/m_sale_uk-c",
     "deal": null,
     "picture": "https://cdn.media.amplience.net/i/clarks/SaleFurthersIE?fmt=auto&img404=imageNotFound&w=2088&qlt=75"
@@ -3051,9 +3051,7 @@
     "name": "Christmas sale",
     "ends": null,
     "ends_on": null,
-    "codes": [
-     "WED20"
-    ],
+    "codes": [],
     "share": null,
     "typical": 50,
     "sale_url": "https://www.goldsmiths.co.uk/c/SALE",
@@ -3083,10 +3081,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 40,
+    "typical": 34,
     "sale_url": "https://www.mappinandwebb.com/c/SALE",
     "deal": null,
-    "picture": "https://content.thewosgroup.com/productimage/12143492/12143492_1.jpg?impolicy=lister&imwidth=298"
+    "picture": "https://content.thewosgroup.com/productimage/37341504/37341504_1.jpg?impolicy=lister&imwidth=298"
    },
    "last_read": "2026-12-26"
   },
@@ -4312,8 +4310,8 @@
     "deal": {
      "title": "CANFORD: 202-024",
      "off": 41,
-     "now": 208.33,
-     "was": 354.17,
+     "now": null,
+     "was": null,
      "url": "https://elliotbrownwatches.com/products/canford-202-024-n08"
     },
     "picture": "https://cdn.shopify.com/s/files/1/0110/7142/2560/files/202-024-N08_Straight_on.png?v=1765464810"
