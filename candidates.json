@@ -1,0 +1,653 @@
+[
+ {
+  "name": "Goodhood",
+  "type": "Menswear",
+  "url": "https://goodhoodstore.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Drake's",
+  "type": "Menswear",
+  "url": "https://www.drakes.com",
+  "feed": true
+ },
+ {
+  "name": "Trunk Clothiers",
+  "type": "Menswear",
+  "url": "https://www.trunkclothiers.com",
+  "feed": true
+ },
+ {
+  "name": "Stuarts London",
+  "type": "Menswear",
+  "url": "https://www.stuartslondon.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Son of a Stag",
+  "type": "Menswear",
+  "url": "https://www.sonofastag.com",
+  "feed": true
+ },
+ {
+  "name": "Clutch Cafe",
+  "type": "Menswear",
+  "url": "https://clutch-cafe.com",
+  "feed": true
+ },
+ {
+  "name": "The Cream Store",
+  "type": "Menswear",
+  "url": "https://www.thecreamstore.com",
+  "feed": false
+ },
+ {
+  "name": "Rivet & Hide",
+  "type": "Menswear",
+  "url": "https://rivetandhide.com",
+  "feed": false
+ },
+ {
+  "name": "Margaret Howell",
+  "type": "Menswear",
+  "url": "https://www.margarethowell.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "The Bureau Belfast",
+  "type": "Menswear",
+  "url": "https://www.thebureaubelfast.com/",
+  "feed": false
+ },
+ {
+  "name": "Dick's Edinburgh",
+  "type": "Menswear",
+  "url": "https://dicks-edinburgh.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "The Hambledon",
+  "type": "Department store",
+  "url": "https://thehambledon.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Norse Projects",
+  "type": "Menswear",
+  "url": "https://norseprojects.com/",
+  "feed": true
+ },
+ {
+  "name": "Crockett & Jones",
+  "type": "Menswear",
+  "url": "https://www.crockettandjones.com/?country=GB",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Tricker's",
+  "type": "Menswear",
+  "url": "https://trickers.com/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "John Simons",
+  "type": "Menswear",
+  "url": "https://www.johnsimons.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Offspring",
+  "type": "Menswear",
+  "url": "https://www.offspring.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Karhu",
+  "type": "Menswear",
+  "url": "https://karhu.com/?country=GB",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Veja",
+  "type": "Menswear",
+  "url": "https://www.veja-store.com/en_uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Solovair",
+  "type": "Menswear",
+  "url": "https://nps-solovair.com/?country=GB",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Blundstone",
+  "type": "Menswear",
+  "url": "https://www.blundstone.co.uk/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "R.M.Williams",
+  "type": "Menswear",
+  "url": "https://www.rmwilliams.com/uk",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Sanders",
+  "type": "Menswear",
+  "url": "https://www.sanders-uk.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "William Lennon",
+  "type": "Menswear",
+  "url": "https://williamlennon.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Padmore & Barnes",
+  "type": "Menswear",
+  "url": "https://www.padmore-barnes.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Morjas",
+  "type": "Menswear",
+  "url": "https://www.morjas.com/uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Paraboot",
+  "type": "Menswear",
+  "url": "https://www.paraboot.com/en/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "A Fine Pair of Shoes",
+  "type": "Menswear",
+  "url": "https://www.afinepairofshoes.co.uk/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Resident",
+  "type": "Music",
+  "url": "https://www.resident-music.com/",
+  "feed": false
+ },
+ {
+  "name": "Honest Jon's",
+  "type": "Music",
+  "url": "https://honestjons.com/",
+  "feed": false
+ },
+ {
+  "name": "Piccadilly Records",
+  "type": "Music",
+  "url": "https://www.piccadillyrecords.com/",
+  "feed": false
+ },
+ {
+  "name": "Banquet Records",
+  "type": "Music",
+  "url": "https://www.banquetrecords.com/",
+  "feed": false
+ },
+ {
+  "name": "Stranger Than Paradise",
+  "type": "Music",
+  "url": "https://www.strangerthanparadiserecords.com/",
+  "feed": false
+ },
+ {
+  "name": "Jumbo Records",
+  "type": "Music",
+  "url": "https://www.jumborecords.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Monorail Music",
+  "type": "Music",
+  "url": "https://monorailmusic.com/",
+  "feed": true
+ },
+ {
+  "name": "Drift Records",
+  "type": "Music",
+  "url": "https://driftrecords.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Assai Records",
+  "type": "Music",
+  "url": "https://assai.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Sister Ray",
+  "type": "Music",
+  "url": "https://sisterray.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Mr Bongo",
+  "type": "Music",
+  "url": "https://www.mrbongo.com/",
+  "feed": true
+ },
+ {
+  "name": "Recordstore",
+  "type": "Music",
+  "url": "https://recordstore.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "World of Echo",
+  "type": "Music",
+  "url": "https://worldofechomusic.com/",
+  "feed": true
+ },
+ {
+  "name": "Sevenoaks",
+  "type": "Tech",
+  "url": "https://www.sevenoakssoundandvision.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Peter Tyson",
+  "type": "Tech",
+  "url": "https://www.petertyson.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Audio Affair",
+  "type": "Tech",
+  "url": "https://www.audioaffair.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "KEF",
+  "type": "Tech",
+  "url": "https://uk.kef.com/",
+  "feed": true
+ },
+ {
+  "name": "Bowers & Wilkins",
+  "type": "Tech",
+  "url": "https://www.bowerswilkins.com/en-gb/",
+  "feed": false
+ },
+ {
+  "name": "Rega",
+  "type": "Tech",
+  "url": "https://www.rega.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Audio-Technica",
+  "type": "Tech",
+  "url": "https://www.audio-technica.com/en-gb/",
+  "feed": false
+ },
+ {
+  "name": "Bang & Olufsen",
+  "type": "Tech",
+  "url": "https://www.bang-olufsen.com/en/gb",
+  "feed": false
+ },
+ {
+  "name": "Marshall",
+  "type": "Tech",
+  "url": "https://www.marshall.com/gb/en",
+  "feed": false
+ },
+ {
+  "name": "Teenage Engineering",
+  "type": "Tech",
+  "url": "https://teenage.engineering/",
+  "feed": false
+ },
+ {
+  "name": "Nothing",
+  "type": "Tech",
+  "url": "https://nothing.tech/?country=GB",
+  "feed": false
+ },
+ {
+  "name": "Fairphone",
+  "type": "Tech",
+  "url": "https://shop.fairphone.com/",
+  "feed": false
+ },
+ {
+  "name": "Keychron",
+  "type": "Tech",
+  "url": "https://www.keychron.uk/",
+  "feed": true
+ },
+ {
+  "name": "Peak Design",
+  "type": "Tech",
+  "url": "https://www.peakdesign.com/?country=GB",
+  "feed": false
+ },
+ {
+  "name": "Les Senteurs",
+  "type": "Fragrance",
+  "url": "https://www.lessenteurs.com/",
+  "feed": true
+ },
+ {
+  "name": "Ormonde Jayne",
+  "type": "Fragrance",
+  "url": "https://ormondejayne.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Experimental Perfume Club",
+  "type": "Fragrance",
+  "url": "https://experimentalperfumeclub.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "4160 Tuesdays",
+  "type": "Fragrance",
+  "url": "https://www.4160tuesdays.com/",
+  "feed": false
+ },
+ {
+  "name": "Perfumer H",
+  "type": "Fragrance",
+  "url": "https://www.perfumerh.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Escentric Molecules",
+  "type": "Fragrance",
+  "url": "https://www.escentric.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Shy Mimosa",
+  "type": "Fragrance",
+  "url": "https://www.shymimosa.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Roullier White",
+  "type": "Fragrance",
+  "url": "https://www.roullierwhite.com/",
+  "feed": true
+ },
+ {
+  "name": "Laboratory Perfumes",
+  "type": "Fragrance",
+  "url": "https://www.laboratoryperfumes.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Creed",
+  "type": "Fragrance",
+  "url": "https://www.creedfragrances.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Czech & Speake",
+  "type": "Fragrance",
+  "url": "https://czechandspeake.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Malin+Goetz",
+  "type": "Fragrance",
+  "url": "https://www.malinandgoetz.co.uk/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Diptyque",
+  "type": "Fragrance",
+  "url": "https://uk.diptyqueparis.com/en-uk/",
+  "feed": true
+ },
+ {
+  "name": "Christopher Ward",
+  "type": "Watches",
+  "url": "https://www.christopherward.com/",
+  "feed": false
+ },
+ {
+  "name": "Farer",
+  "type": "Watches",
+  "url": "https://farer.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Studio Underd0g",
+  "type": "Watches",
+  "url": "https://underd0g.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Mr Jones Watches",
+  "type": "Watches",
+  "url": "https://mrjoneswatches.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Fears",
+  "type": "Watches",
+  "url": "https://www.fearswatches.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Bremont",
+  "type": "Watches",
+  "url": "https://www.bremont.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Vertex",
+  "type": "Watches",
+  "url": "https://vertex-watches.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "anOrdain",
+  "type": "Watches",
+  "url": "https://anordain.com/",
+  "feed": true
+ },
+ {
+  "name": "Bamford",
+  "type": "Watches",
+  "url": "https://bamfordlondon.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "WatchGecko",
+  "type": "Watches",
+  "url": "https://www.watchgecko.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Watches of Switzerland",
+  "type": "Watches",
+  "url": "https://www.watches-of-switzerland.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Mappin & Webb",
+  "type": "Watches",
+  "url": "https://www.mappinandwebb.com/",
+  "feed": false
+ },
+ {
+  "name": "The Fragrance Shop",
+  "type": "Fragrance",
+  "url": "https://www.thefragranceshop.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Beauty Base",
+  "type": "Fragrance",
+  "url": "https://www.beautybase.com",
+  "feed": "rating"
+ },
+ {
+  "name": "Electimuss",
+  "type": "Fragrance",
+  "url": "https://electimuss.com",
+  "feed": true
+ },
+ {
+  "name": "Gallivant",
+  "type": "Fragrance",
+  "url": "https://gallivant-perfumes.com",
+  "feed": true
+ },
+ {
+  "name": "Clive Christian",
+  "type": "Fragrance",
+  "url": "https://www.clivechristian.com",
+  "feed": false
+ },
+ {
+  "name": "Crash Records",
+  "type": "Music",
+  "url": "https://www.crashrecords.co.uk",
+  "feed": true
+ },
+ {
+  "name": "Badlands",
+  "type": "Music",
+  "url": "https://www.badlands.co.uk",
+  "feed": true
+ },
+ {
+  "name": "Action Records",
+  "type": "Music",
+  "url": "https://www.actionrecords.co.uk",
+  "feed": false
+ },
+ {
+  "name": "uDiscover Music",
+  "type": "Music",
+  "url": "https://store.udiscovermusic.com",
+  "feed": true
+ },
+ {
+  "name": "Proper Music",
+  "type": "Music",
+  "url": "https://www.propermusic.com",
+  "feed": true
+ },
+ {
+  "name": "Sound Knowledge",
+  "type": "Music",
+  "url": "https://www.sound-knowledge.co.uk",
+  "feed": true
+ },
+ {
+  "name": "Vinyl Tap",
+  "type": "Music",
+  "url": "https://www.vinyltap.co.uk",
+  "feed": true
+ },
+ {
+  "name": "Clocktower Records",
+  "type": "Music",
+  "url": "https://clocktowerrecords.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Domino",
+  "type": "Music",
+  "url": "https://www.dominomusic.com/uk",
+  "feed": false
+ },
+ {
+  "name": "RareVinyl",
+  "type": "Music",
+  "url": "https://eil.com/",
+  "feed": true
+ },
+ {
+  "name": "Vinyl Exchange",
+  "type": "Music",
+  "url": "https://www.vinylexchange.co.uk",
+  "feed": true
+ },
+ {
+  "name": "Pie & Vinyl",
+  "type": "Music",
+  "url": "https://www.pandvrecords.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Carhartt WIP",
+  "type": "Menswear",
+  "url": "https://www.carhartt-wip.com/en-gb",
+  "feed": false
+ },
+ {
+  "name": "Edwin",
+  "type": "Menswear",
+  "url": "https://edwin-europe.com/gb-en/",
+  "feed": false
+ },
+ {
+  "name": "Triads",
+  "type": "Menswear",
+  "url": "https://triadsclothing.co.uk",
+  "feed": "rating"
+ },
+ {
+  "name": "Canopy",
+  "type": "Menswear",
+  "url": "https://www.canopyonline.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Turnbull & Asser",
+  "type": "Menswear",
+  "url": "https://turnbullandasser.co.uk",
+  "feed": true
+ },
+ {
+  "name": "Church's",
+  "type": "Menswear",
+  "url": "https://www.church-footwear.com/gb/en.html",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Mackintosh",
+  "type": "Menswear",
+  "url": "https://www.mackintosh.com/en-gb?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Audio T",
+  "type": "Tech",
+  "url": "https://www.audiot.co.uk",
+  "feed": false
+ },
+ {
+  "name": "Elliot Brown",
+  "type": "Watches",
+  "url": "https://elliotbrownwatches.com/?country=GB",
+  "feed": true
+ }
+]

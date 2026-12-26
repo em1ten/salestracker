@@ -375,6 +375,44 @@ def judge(soup, today):
     }
 
 
+SALE_WORD = re.compile(r"\b(?:sale|clearance|reduc|markdown|offers?|discount|soldes|archive|last chance|up to|% off)\b|\d%", re.I)
+
+
+def look_for_clues(shop, url, soup, today):
+    """Temporary: what a shop with no detected sale shows elsewhere."""
+    links = {}
+    for a in soup.find_all("a", href=True):
+        words = squash(a.get_text(" ", strip=True))[:60]
+        path = urlsplit(urljoin(url, a["href"])).path
+        if re.search(r"\bsale\b|clearance|outlet|offers|reduc", words + " " + re.sub(r"[-_/]", " ", path), re.I):
+            links.setdefault(urljoin(url, a["href"]).split("?")[0], words)
+    alts = [i.get("alt")[:80] for i in soup.find_all(alt=True) if SALE_WORD.search(i.get("alt"))][:4]
+    texts = []
+    for node in soup.find_all(string=SALE_WORD):
+        words = squash(str(node))[:90]
+        if words not in texts:
+            texts.append(words)
+    found = {"links": list(links.items())[:8], "alts": alts, "texts": texts[:10]}
+    best = next((u for u, w in links.items() if re.fullmatch(r"(?:shop |view |the |all |mens? |winter |boxing day |christmas )*sale(?: now on)?", w, re.I)), None) \
+        or next((u for u in links if re.search(r"/(?:mens-|winter-|all-)?sale/?$", u)), None)
+    if best and urlsplit(best).netloc == urlsplit(url).netloc:
+        try:
+            page = shop.get(best)
+            s2 = BeautifulSoup(page.text, "html.parser")
+            for tag in s2(["script", "style", "noscript", "template"]):
+                tag.decompose()
+            body = s2.get_text(" ", strip=True)
+            found["page"] = {"url": page.url, "h1": [squash(h.get_text(" ", strip=True))[:60] for h in s2.find_all("h1")][:2],
+                "offers": [o[:80] for o in find_offers(s2, today)[:4]], "chars": len(body),
+                "count": re.findall(r"\b\d[\d,]* (?:products?|items?|results?|styles?)\b", body, re.I)[:3],
+                "struck": len(s2.find_all(["s", "del", "strike"])),
+                "was": len(s2.find_all(class_=re.compile(r"compare|was-?price|old-?price|price-?-?old|rrp|strike|line-through|on-sale", re.I))),
+                "prices": len(re.findall(r"£\s?\d", body)), "badges": len(re.findall(r"\d\d?% ?off|-\d\d?%", body, re.I))}
+        except Unreadable as error:
+            found["page"] = {"url": best, "error": str(error)}
+    return found
+
+
 def read_homepage(shop, url, today):
     response = shop.get(url)
     html = response.text
@@ -384,11 +422,12 @@ def read_homepage(shop, url, today):
     title = squash(soup.title.get_text())[:80] if soup.title else None
     for tag in soup(["script", "style", "noscript", "template", "title"]):
         tag.decompose()
+    clues = look_for_clues(shop, response.url, soup, today)
     text = soup.get_text(" ", strip=True)
     if len(text) < 500:
         raise Unreadable(f"almost no text without JavaScript ({len(text)} characters)")
     country = re.search(r'Shopify\.country\s*=\s*"(\w+)"', html)
-    return {"final_url": response.url, "country": country and country[1], "title": title, **judge(soup, today)}
+    return {"final_url": response.url, "country": country and country[1], "title": title, "clues": clues, **judge(soup, today)}
 
 
 def read(entry, today, shop=None):
