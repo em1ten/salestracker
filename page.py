@@ -156,7 +156,7 @@ def build(entries, shops, now):
         "{{checked_at}}": now.isoformat(timespec="minutes"),
         "{{recent}}": str(RECENT_DAYS),
         "{{moment}}": escape(next_moment(now.date())),
-        "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{icon(TYPE_ICONS.get(t, "tag"))}{escape(t)}</button>'
+        "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{icon(TYPE_ICONS.get(t, "tag"))}{escape(t)}<small></small></button>'
                              for t in types),
         "{{rows}}": "\n".join(row(*pair, now.date()) for pair in pairs),
     }

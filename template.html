@@ -64,6 +64,16 @@ nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 .chips::-webkit-scrollbar { display: none; }
 .chips button { flex: none; background: var(--fill); border: 0; border-radius: 20px; min-height: 40px; padding: 0 15px; font-size: .95rem; font-weight: 500; }
 .chips button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.chips { padding-right: 40px; -webkit-mask: linear-gradient(to left, transparent, #000 44px); mask: linear-gradient(to left, transparent, #000 44px); }
+.chips small { font-size: .85rem; margin-left: 6px; opacity: .75; }
+.chips .empty:not([aria-pressed=true]) { opacity: .55; }
+#filtered { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--top); color: var(--light); border-radius: 10px; padding: 4px 4px 4px 14px; margin-bottom: 10px; line-height: 1.25; }
+#filtered button { flex: none; background: var(--light); color: #2b2d30; border: 0; border-radius: 7px; min-height: 44px; padding: 0 16px; font-weight: 600; }
+#search { width: 100%; font: inherit; color: inherit; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 14px; margin-top: 14px; }
+#search::placeholder { color: var(--quiet); opacity: 1; }
+#more { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 22px; }
+#more button { background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 18px; font-weight: 600; }
+.sort label { margin-left: auto; }
 .sort { display: flex; justify-content: space-between; align-items: center; color: var(--quiet); font-size: .95rem; padding-top: 10px; }
 select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px; min-height: 44px; }
 ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -173,13 +183,15 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <button data-show="all">All</button>
 </nav>
 <div class="chips" role="group" aria-label="Narrow it down">
-<button id="mine" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#star"/></svg>My shops</button>
-<button id="coded" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#tag"/></svg>Has a code</button>
+<button id="mine" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#star"/></svg>My shops<small></small></button>
+<button id="coded" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#tag"/></svg>Has a code<small></small></button>
 {{types}}
 </div>
+<div id="filtered" hidden><span id="filters" role="status"></span><button class="clear">Clear</button></div>
 </div></div>
 <main class="in">
 <p id="moment" hidden>{{moment}}</p>
+<input id="search" type="search" placeholder="Find a shop" aria-label="Find a shop" autocomplete="off" hidden>
 <div class="sort"><span id="count" aria-live="polite"></span>
 <label>Sort <select id="sort"><option value="best">Best sales</option><option value="new">Newest</option><option value="name">A to Z</option></select></label>
 </div>
@@ -187,6 +199,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 {{rows}}
 </ul>
 <p id="none" hidden></p>
+<div id="more" hidden><button id="whole"></button><button class="clear">Clear filters</button></div>
 <details><summary>How sales are rated</summary>
 <p>This page works out the rating itself. It isn't the shop's claim or a review of the shop.</p>
 <p>It starts from the typical discount on reduced items, adds any extra percentage off, then marks the sale down when less than half of the range is reduced. A shop's "up to 50%" counts as about 30% off when its real prices can't be read.</p>
@@ -203,11 +216,14 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const tabs = [...document.querySelectorAll("nav button")];
   const types = [...document.querySelectorAll(".chips [data-type]")];
 
-  // Choices and starred shops stay in this browser only.
-  const load = (key, other) => { try { return JSON.parse(localStorage.getItem(key)) ?? other; } catch { return other; } };
-  const save = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} };
+  // Starred shops and the sort order are remembered in this browser. The tab and filters
+  // last only until the page is closed, so that a forgotten filter never hides sales later.
+  const load = (key, other, where = "localStorage") => { try { return JSON.parse(window[where].getItem(key)) ?? other; } catch { return other; } };
+  const save = (key, value, where = "localStorage") => { try { window[where].setItem(key, JSON.stringify(value)); } catch {} };
   const mine = new Set(load("mine", []));
-  const view = { show: "sale", mine: false, coded: false, type: "", sort: "best", ...load("view", {}) };
+  const view = { show: "sale", mine: false, coded: false, type: "", sort: load("sort", "best"), ...load("view", {}, "sessionStorage") };
+  let wanted = "";
+  const plain = text => text.normalize("NFD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
 
   const start = new Date();
   start.setDate(start.getDate() - {{recent}});
@@ -244,8 +260,11 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   if (!types.some(b => b.dataset.type === view.type)) view.type = "";
 
   function draw() {
-    const fits = row => (!view.mine || mine.has(row.dataset.name))
-      && (!view.coded || "hasCode" in row.dataset) && (!view.type || row.dataset.type === view.type);
+    const passes = (row, { mine: starred, coded, type }) => (!starred || mine.has(row.dataset.name))
+      && (!coded || "hasCode" in row.dataset) && (!type || row.dataset.type === type);
+    const searching = view.show === "all" ? plain(wanted) : "";
+    const fits = row => passes(row, view) && plain(row.dataset.name).includes(searching);
+    const inThisTab = rows.filter(inTab[view.show]);
     let shown = 0;
     for (const row of rows) {
       row.hidden = !(inTab[view.show](row) && fits(row));
@@ -274,18 +293,50 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     $("sort").value = view.sort;
     $("count").textContent = view.show === "sale" ? `${shown} on sale`
       : shown === 1 ? "1 shop" : `${shown} shops`;
+    // Each filter says how many shops it would leave.
+    const label = (button, choice) => {
+      const left = inThisTab.filter(row => passes(row, { ...view, ...choice })).length;
+      button.querySelector("small").textContent = left;
+      button.classList.toggle("empty", !left);
+    };
+    for (const b of types) label(b, { type: b.dataset.type });
+    label($("mine"), { mine: true });
+    label($("coded"), { coded: true });
+    const filters = [view.mine && "My shops", view.coded && "Has a code", view.type].filter(Boolean);
+    $("count").hidden = filters.length > 0;
+    $("filtered").hidden = $("more").hidden = !filters.length;
+    $("filters").textContent = `Showing ${shown} of ${inThisTab.length}: ${filters.join(" + ")}`;
+    const whole = rows.filter(row => passes(row, view)).length;
+    $("whole").hidden = view.show === "all" || whole <= shown;
+    $("whole").textContent = `See all ${whole}, on sale or not`;
+    $("search").hidden = view.show !== "all";
     $("none").hidden = shown > 0;
     $("none").textContent = view.mine && !mine.size ? "Tap the star beside a shop to add it to My shops."
       : view.show === "recent" && !view.mine && !view.coded && !view.type
         ? "No sale has started or got deeper in the last {{recent}} days."
-        : "No shops match these filters.";
-    save("view", view);
+        : searching ? `No shop called "${wanted.trim()}"${filters.length ? " in these filters" : ""}.` : "No shops match these filters.";
+    const { sort, ...rest } = view;
+    save("sort", sort);
+    save("view", rest, "sessionStorage");
   }
 
-  for (const b of tabs) b.addEventListener("click", () => { view.show = b.dataset.show; draw(); });
-  for (const b of types) b.addEventListener("click", () => { view.type = view.type === b.dataset.type ? "" : b.dataset.type; draw(); });
-  for (const key of ["mine", "coded"]) $(key).addEventListener("click", () => { view[key] = !view[key]; draw(); });
-  $("sort").addEventListener("change", e => { view.sort = e.target.value; draw(); });
+  // Change what is shown and start again from the first shop.
+  function change(choice) {
+    Object.assign(view, choice);
+    draw();
+    const top = document.querySelector("header").offsetHeight;
+    if (scrollY > top) scrollTo(0, top);
+  }
+  for (const b of tabs) b.addEventListener("click", () => change({ show: b.dataset.show }));
+  for (const b of types) b.addEventListener("click", () => change({ type: view.type === b.dataset.type ? "" : b.dataset.type }));
+  for (const key of ["mine", "coded"]) $(key).addEventListener("click", () => change({ [key]: !view[key] }));
+  for (const b of document.querySelectorAll(".clear")) b.addEventListener("click", () => change({ mine: false, coded: false, type: "" }));
+  $("whole").addEventListener("click", () => {
+    $("search").value = wanted = "";
+    change({ show: "all" });
+  });
+  $("sort").addEventListener("change", e => change({ sort: e.target.value }));
+  $("search").addEventListener("input", e => { wanted = e.target.value; draw(); });
   for (const row of rows) {
     if (recent(row)) row.querySelector(".pills").insertAdjacentHTML("afterbegin", "<b>New</b>");
     row.querySelector(".star").addEventListener("click", () => {
@@ -312,6 +363,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   $("soon").textContent = rows.filter(row => [0, 1].includes(coming(row))).length || "";
   $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
   draw();
+  const chosen = document.querySelector(".chips [aria-pressed=true]");
+  if (chosen) chosen.parentElement.scrollLeft = chosen.offsetLeft - 16;
 }
 </script>
 </body>
