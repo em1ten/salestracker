@@ -189,5 +189,16 @@
   {"name": "Audio T", "type": "Tech", "url": "https://www.audiot.co.uk", "feed": false},
   {"name": "Bose", "type": "Tech", "url": "https://www.bose.co.uk", "feed": false},
   {"name": "Elliot Brown", "type": "Watches", "url": "https://elliotbrownwatches.com/?country=GB", "feed": true},
-  {"name": "Fenwick", "type": "Department store", "url": "https://www.fenwick.co.uk", "feed": true}
+  {"name": "Fenwick", "type": "Department store", "url": "https://www.fenwick.co.uk", "feed": true},
+  {"name": "size?", "type": "Menswear", "url": "https://www.size.co.uk/", "feed": false, "icon": "shoe"},
+  {"name": "Footasylum", "type": "Menswear", "url": "https://www.footasylum.com/", "feed": false, "icon": "shoe"},
+  {"name": "Office", "type": "Menswear", "url": "https://www.office.co.uk/", "feed": false, "icon": "shoe"},
+  {"name": "JD Sports", "type": "Menswear", "url": "https://www.jdsports.co.uk/", "feed": false, "icon": "shoe"},
+  {"name": "Foot Locker", "type": "Menswear", "url": "https://www.footlocker.co.uk/", "feed": false, "icon": "shoe"},
+  {"name": "Kick Game", "type": "Menswear", "url": "https://www.kickgame.co.uk/?country=GB", "feed": true, "icon": "shoe"},
+  {"name": "Nike", "type": "Menswear", "url": "https://www.nike.com/gb/", "feed": false, "icon": "shoe"},
+  {"name": "Puma", "type": "Menswear", "url": "https://uk.puma.com/uk/en", "feed": false, "icon": "shoe"},
+  {"name": "Onitsuka Tiger", "type": "Menswear", "url": "https://www.onitsukatiger.com/gb/en-gb/", "feed": false, "icon": "shoe"},
+  {"name": "Diadora", "type": "Menswear", "url": "https://www.diadora.com/en/gb/", "feed": false, "icon": "shoe"},
+  {"name": "Filling Pieces", "type": "Menswear", "url": "https://www.fillingpieces.com/?country=GB", "feed": true, "icon": "shoe"}
 ]
