@@ -61,6 +61,7 @@ def judge(html, today=TODAY):
     ("<h2>Winter Sale</h2><p>20% off all lamps</p>", {"flat": 20, "up_to": None}),
     ("<p>Up to 20% off selected | Use code: TREAT</p>", {"up_to": 20, "codes": ["TREAT"]}),
     ("<p>Boxing Day Sale up to 70% off RRP</p>", {"up_to": 70}),
+    ("<p>Sales are live | Up to -50% off</p>", {"up_to": 50, "flat": None}),
     ("<p>Winter offers. NO CODE NEEDED</p>", {"codes": []}),
     ("<div><p>Up to 40% off</p><p>Sign up to our newsletter</p></div>", {"up_to": 40}),
 ])
@@ -86,6 +87,7 @@ def test_sale_wording(html, expected):
     "<p>Up to 50% off jewellery</p>",
     "<p>Enjoy 50% off any reeds when you spend £60. Use code: REEDS</p>",
     "<a>Christmas offers</a>",
+    "<p>Up to 0% off</p>",
     "<p>20% off platinum wedding rings, use code WED20</p>",
     "<p>We stock hundreds of brands with up to 75% off RRP</p>",
     "<p>New here? Enjoy 20% off. Code: CBNEW</p>",
