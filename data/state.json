@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T11:54+00:00",
+ "checked": "2026-12-26T18:26+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-26",
@@ -24,7 +24,16 @@
     "codes": [],
     "share": 52,
     "typical": 35,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://waxlondon.com/collections/winter-sale",
+    "deal": {
+     "title": "Didcot - Taupe And Ecru Diamond Lace Short-Sleeve Shirt",
+     "off": 60,
+     "now": 90.0,
+     "was": 225.0,
+     "url": "https://waxlondon.com/products/didcot-taupe-and-ecru-diamond-lace-short-sleeve-shirt"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0575/9575/6709/files/didcot-taupe-and-ecru-diamond-lace-short-sleeve-shirt.jpg?v=1771624110"
    }
   },
   "Oliver Spencer": {
@@ -50,7 +59,16 @@
     "codes": [],
     "share": 72,
     "typical": 50,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://oliverspencer.co.uk/collections/sale",
+    "deal": {
+     "title": "Witley Jacket Tillman Cream",
+     "off": 66,
+     "now": 95.0,
+     "was": 279.0,
+     "url": "https://oliverspencer.co.uk/products/witley-jacket-tillman-cream"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0272/3338/6538/files/OSMJ375B-TIL01CREFRONT_6ea4a7c8-ab5c-4b39-94d1-59ebb66fa4d5.jpg?v=1777455380"
    }
   },
   "Albam": {
@@ -83,7 +101,16 @@
     ],
     "share": 95,
     "typical": 50,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.albamclothing.com/collections/sale",
+    "deal": {
+     "title": "Derby Seersucker Shirt in Dark Navy",
+     "off": 60,
+     "now": 52.0,
+     "was": 130.0,
+     "url": "https://www.albamclothing.com/products/derby-seersucker-overshirt-dark-navy"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1429/1636/files/DERBYSEERSUCKERFRONT.jpg?v=1778163755"
    }
   },
   "Sunspel": {
@@ -114,7 +141,16 @@
     "codes": [],
     "share": 85,
     "typical": 30,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.sunspel.com/collections/sale-mens",
+    "deal": {
+     "title": "Men's Sea Island Cashmere Knitted Polo in Bark",
+     "off": 50,
+     "now": 182.0,
+     "was": 365.0,
+     "url": "https://www.sunspel.com/products/mens-sea-island-cashmere-polo-shirt-in-bark-mpol8328-brgc"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0636/5154/5319/files/mpol8204-brgc-1.jpg?v=1764761654"
    }
   },
   "Percival": {
@@ -140,7 +176,16 @@
     "codes": [],
     "share": 39,
     "typical": 40,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.percivalclo.com/collections/sale",
+    "deal": {
+     "title": "Relaxed Tailored Linen Blazer | White",
+     "off": 75,
+     "now": 57.5,
+     "was": 230.0,
+     "url": "https://www.percivalclo.com/products/relaxed-tailored-linen-blazer-white"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1479/8488/files/PERCIVAL_MENSWEAR__3_1fd571f5-8976-4d4f-86df-99f5d5ed7a38.jpg?v=1774449598"
    }
   },
   "Kestin": {
@@ -165,17 +210,58 @@
     "ends": null,
     "codes": [],
     "share": 35,
-    "typical": 29,
-    "ends_on": null
+    "typical": 30,
+    "ends_on": null,
+    "sale_url": "https://www.kestin.co/collections/winter-sale",
+    "deal": {
+     "title": "Tyndrum Jacket in Navy Jacquard Ripstop Cotton",
+     "off": 35,
+     "now": 195.0,
+     "was": 299.0,
+     "url": "https://www.kestin.co/products/tyndrum-jacket-gd-jacquard-ripstop-navy"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0258/6001/4152/files/AW26-FINAL-11copy.jpg?v=1786967760"
    }
   },
   "Goodhood": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 11,
+    "typical": 40,
+    "sale_url": "https://goodhoodstore.com/collections/sale",
+    "deal": {
+     "title": "Sunflower Winter Field Jacket - Khaki",
+     "off": 50,
+     "now": 205.0,
+     "was": 410.0,
+     "url": "https://goodhoodstore.com/products/sunflower-winter-field-jacket-khaki"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Sunflower_Winter_Field_Jacket_-_Khaki_b65166c5-4848-44ab-a545-f8cec8821ec4.jpg?v=1787223038"
+   },
+   "last_read": "2026-12-26"
   },
   "Drake's": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Belstaff": {
    "last_read": "2026-12-26",
@@ -200,12 +286,52 @@
     "codes": [],
     "share": 40,
     "typical": 30,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://belstaff.com/collections/mens-sale",
+    "deal": {
+     "title": "WATCH CREWNECK JUMPER",
+     "off": 45,
+     "now": 151.0,
+     "was": 275.0,
+     "url": "https://belstaff.com/products/watch-crewneck-jumper-dark-ink"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0653/1504/5470/files/WATCH_CREWNECK_JUMPER_DARK_INK-102937DKINK_1.jpg?v=1780246553"
    }
   },
   "Trunk Clothiers": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 23,
+    "typical": 50,
+    "sale_url": null,
+    "deal": {
+     "title": "Trunk Walbrook Cotton Suit Jacket: Beige",
+     "off": 50,
+     "now": 397.5,
+     "was": 795.0,
+     "url": "https://www.trunkclothiers.com/products/trunk-walbrook-cotton-suit-jacket-beige"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0041/9548/3683/files/Trunk-Walbrook-Cotton-Suit-Jacket-Beige-1.jpg?v=1744121107"
+   },
+   "last_read": "2026-12-26"
   },
   "Universal Works": {
    "last_read": "2026-12-26",
@@ -230,7 +356,16 @@
     "codes": [],
     "share": 36,
     "typical": 38,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://universalworks.com/pages/sale",
+    "deal": {
+     "title": "Indigo Reworked Jean Cloth Rose Bowl Jacket",
+     "off": 61,
+     "now": 105.0,
+     "was": 270.0,
+     "url": "https://universalworks.com/products/universal-works-rose-bowl-jacket-in-indigo-reworked-jean-cloth-1"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1831/8429/files/p32080_reworked-jean-cloth-indigo_1_82dc4597-4c04-470b-8f85-1c3d27c382af.jpg?v=1774521000"
    }
   },
   "Yards": {
@@ -256,12 +391,52 @@
     "codes": [],
     "share": 17,
     "typical": 40,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.yardsstore.com/collections/sale",
+    "deal": {
+     "title": "Puma Puma X Pleasures Zip-Off Jacket Puma Black",
+     "off": 77,
+     "now": 50.0,
+     "was": 220.0,
+     "url": "https://www.yardsstore.com/products/puma-puma-x-pleasures-zip-off-jacket-puma-black"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0423/7875/6245/files/PumaPumaXPleasuresZip-OffJacketPumaBlack_1.jpg?v=1697789515"
    }
   },
   "Stuarts London": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 25,
+    "typical": 30,
+    "sale_url": "https://www.stuartslondon.com/collections/sale",
+    "deal": {
+     "title": "Heimat Virgin Wool Eiger Cardigan - Tannen Gruen",
+     "off": 35,
+     "now": 200.85,
+     "was": 309.0,
+     "url": "https://www.stuartslondon.com/products/heimat-virgin-wool-eiger-cardigan-tannen-gruen"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0943/8307/9771/files/5_0bace7ad-0895-4520-a75e-145759113145.jpg?v=1791975269"
+   },
+   "last_read": "2026-12-26"
   },
   "Jeanstore": {
    "last_read": "2026-12-26",
@@ -284,18 +459,59 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 56,
+    "share": 55,
     "typical": 25,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://jeanstore.co.uk/collections/sale",
+    "deal": {
+     "title": "Naked & Famous Denim Dobby Bands Aloha Shirt - Natural",
+     "off": 50,
+     "now": 87.5,
+     "was": 175.0,
+     "url": "https://jeanstore.co.uk/products/naked-famous-dobby-bands-aloha-shirt-natural"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/2577/9994/files/120139831_567e1205-dae9-48ec-a54b-6fa88ecf4616.jpg?v=1777470235"
    }
   },
   "Son of a Stag": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Clutch Cafe": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 2,
+    "typical": 30,
+    "sale_url": "https://clutch-cafe.com/collections/eoloffers",
+    "deal": {
+     "title": "Haversack Military Vest Khaki",
+     "off": 50,
+     "now": 247.5,
+     "was": 495.0,
+     "url": "https://clutch-cafe.com/products/haversack-military-vest-khaki"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/2549/6314/files/Haversack-Military-Vest-Khaki-Vest-Clutch-Cafe-London.jpg?v=1696601059"
+   },
+   "last_read": "2026-12-26"
   },
   "Label Menswear": {
    "last_read": "2026-12-26",
@@ -320,7 +536,16 @@
     "codes": [],
     "share": 99,
     "typical": 30,
-    "ends_on": "2026-12-26"
+    "ends_on": "2026-12-26",
+    "sale_url": "https://label-menswear.com/collections/winter-sale",
+    "deal": {
+     "title": "C.P. Company Stretch Sateen Lens Cargo Pants in Silver Birch",
+     "off": 46,
+     "now": 175.0,
+     "was": 325.0,
+     "url": "https://label-menswear.com/products/c-p-company-stretch-sateen-lens-cargo-pants-in-silver-birch"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0269/5433/4306/files/c-p-company-stretch-sateen-regular-cargo-pants-21cmpa090a005529g-120.jpg?v=1789558624"
    }
   },
   "AndSons": {
@@ -344,9 +569,18 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 38,
-    "typical": 30,
-    "ends_on": null
+    "share": 37,
+    "typical": 29,
+    "ends_on": null,
+    "sale_url": "https://andsons.co.uk/collections/sale",
+    "deal": {
+     "title": "Kitsune Legend Swim Shorts",
+     "off": 46,
+     "now": 75.0,
+     "was": 140.0,
+     "url": "https://andsons.co.uk/products/kitsune-legend-swim-short"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1330/2573/files/1SwimshortLegendLSMOBILE.jpg?v=1777631285"
    }
   },
   "Blacksmith": {
@@ -362,7 +596,7 @@
      "further": false
     },
     "misses": 0,
-    "source": "feed",
+    "source": "section",
     "up_to": null,
     "flat": null,
     "extra": null,
@@ -372,7 +606,16 @@
     "ends_on": null,
     "codes": [],
     "share": 55,
-    "typical": 30
+    "typical": 30,
+    "sale_url": "https://blacksmith.london/collections/sale",
+    "deal": {
+     "title": "Blacksmith - Lined Work Jacket - Ecru",
+     "off": 50,
+     "now": 47.5,
+     "was": 95.0,
+     "url": "https://blacksmith.london/products/blacksmith-lined-work-jacket-ecru"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1242/5594/files/LinedWorkJacket-Ecru-1_490f1e1e-d5c2-4081-b4ec-bb9e0e9566cc.jpg?v=1763997248"
    }
   },
   "Service Works": {
@@ -388,7 +631,7 @@
      "further": false
     },
     "misses": 0,
-    "source": "feed",
+    "source": "section",
     "up_to": null,
     "flat": null,
     "extra": null,
@@ -398,7 +641,16 @@
     "ends_on": null,
     "codes": [],
     "share": 63,
-    "typical": 30
+    "typical": 30,
+    "sale_url": "https://serviceworks.xyz/collections/sale",
+    "deal": {
+     "title": "Seersucker Server Suit Jacket - Sage",
+     "off": 50,
+     "now": 47.5,
+     "was": 95.0,
+     "url": "https://serviceworks.xyz/products/seersucker-server-suit-jacket-sage"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0301/2031/2916/files/Suit-Seersucker-Sage-01.jpg?v=1770287771"
    }
   },
   "Peggs & Son": {
@@ -423,8 +675,17 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 66,
-    "typical": 20
+    "share": 65,
+    "typical": 20,
+    "sale_url": "https://www.peggsandson.com/pages/sale",
+    "deal": {
+     "title": "Sisar Jacket - Weathered Stone",
+     "off": 40,
+     "now": 168.0,
+     "was": 280.0,
+     "url": "https://www.peggsandson.com/products/products-sisar-jacket-weathered-stone-25562"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/1K3C0111_68841bcd-50d5-4148-8b03-320fdad99454.jpg?v=1784884967"
    }
   },
   "Urban Industry": {
@@ -450,7 +711,16 @@
     "codes": [],
     "share": 83,
     "typical": 22,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.urbanindustry.co.uk/collections/sale",
+    "deal": {
+     "title": "Mellow Clo Amble Jacket",
+     "off": 41,
+     "now": 94.95,
+     "was": 159.95,
+     "url": "https://www.urbanindustry.co.uk/products/mellow-clo-amble-jacket-onyx-grey-2261114"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1213/2346/files/mellow-clo-amble-jacket-onyx-grey-2261114_01_portrait.jpg?v=1797693597"
    }
   },
   "END.": {
@@ -480,8 +750,17 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null,
-    "ends_on": null
+    "typical": 40,
+    "ends_on": null,
+    "sale_url": "https://www.endclothing.com/en-us/collections/sale",
+    "deal": {
+     "title": "MKI Translucent Hooded Bubble Jacket Presented By END.",
+     "off": 60,
+     "now": null,
+     "was": null,
+     "url": "https://www.endclothing.com/products/mki-translucent-hooded-bubble-jacket-presented-by-end-mki-pbetrnhobubjk-um"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1011/8339/0034/files/c274347e78061b60030318891613cffcae8f6253.jpg?v=1788611234"
    }
   },
   "Selfridges": {
@@ -507,7 +786,10 @@
     "codes": [],
     "share": null,
     "typical": null,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.selfridges.com/GB/en/cat/on_sale/",
+    "deal": null,
+    "picture": null
    }
   },
   "Reiss": {
@@ -533,7 +815,10 @@
     "codes": [],
     "share": null,
     "typical": null,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.reiss.com/sales",
+    "deal": null,
+    "picture": null
    }
   },
   "AllSaints": {
@@ -544,27 +829,55 @@
     "since": "2026-12-24",
     "deeper": [],
     "best": {
-     "depth": 0,
+     "depth": 20,
      "extra": 20,
      "further": false
     },
     "misses": 0,
     "source": "banner",
     "up_to": null,
-    "flat": null,
+    "flat": 20,
     "extra": 20,
     "further": false,
     "name": "Winter sale",
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null,
-    "ends_on": null
+    "typical": 40,
+    "ends_on": null,
+    "sale_url": "https://www.allsaints.com/men/sale",
+    "deal": null,
+    "picture": null
    }
   },
   "The Cream Store": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 50,
+    "sale_url": "https://thecreamstore.com/product-category/outlet/",
+    "deal": null,
+    "picture": "https://thecreamstore.com/wp-content/uploads/2024/10/Columbia-Landroamer-Sherpa-Lined-Regular-Fit-Jacket-Dark-Stone-3-450x450.jpg"
+   },
+   "last_read": "2026-12-26"
   },
   "Paul Smith": {
    "last_read": "2026-12-26",
@@ -595,8 +908,11 @@
      "EXTRA15"
     ],
     "share": null,
-    "typical": null,
-    "ends_on": null
+    "typical": 50,
+    "ends_on": null,
+    "sale_url": "https://www.paulsmith.com/uk/sale",
+    "deal": null,
+    "picture": "https://assets.paulsmith.com/paul-smith-products/f_jpg,q_auto,ar_5:7,c_fill,w_900/v1780396300/STILL/M1R/M1R-249Z-P02094-38C/M1R-249Z-P02094-38C_10"
    }
   },
   "Liberty": {
@@ -621,13 +937,23 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null,
-    "ends_on": null
+    "typical": 20,
+    "ends_on": null,
+    "sale_url": "https://www.libertylondon.com/uk/department/sale/",
+    "deal": {
+     "title": "Iphis Mini Marlborough Tote Bag",
+     "off": 53,
+     "now": 200.0,
+     "was": 425.0,
+     "url": "https://www.libertylondon.com/uk/iphis-mini-marlborough-tote-bag-000854283.html"
+    },
+    "picture": "https://cdn.media.amplience.net/i/liberty/261224-PDP-Banner-Sale-Cardholder-Desktop.png?fmt=auto"
    }
   },
   "Rivet & Hide": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Private White V.C.": {
    "last_read": "2026-12-26",
@@ -652,7 +978,16 @@
     "codes": [],
     "share": 55,
     "typical": 40,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": null,
+    "deal": {
+     "title": "The Diplomat - Indigo Ink",
+     "off": 50,
+     "now": 348.0,
+     "was": 695.0,
+     "url": "https://www.privatewhitevc.com/products/the-diplomat-indigo-ink"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0042/4266/9632/files/THEDIPLOMAT_INDIGOINK_0098_05.02.26.jpg?v=1772107464"
    }
   },
   "Folk": {
@@ -678,32 +1013,77 @@
     "codes": [],
     "share": 56,
     "typical": 38,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.folkclothing.com/collections/sale",
+    "deal": {
+     "title": "Assembly Pant - Deep Green Moleskin",
+     "off": 45,
+     "now": 85.0,
+     "was": 155.0,
+     "url": "https://www.folkclothing.com/products/folk-assembly-pant-deep-green-moleskin"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1010/6206/files/FOLK-ASSEMBLYPANT-DEEPGREENMOLESKIN208.jpg?v=1762788888"
    }
   },
   "Margaret Howell": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "The Bureau Belfast": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 25,
+    "sale_url": "https://www.thebureaubelfast.com/shop/sale",
+    "deal": {
+     "title": "and wander",
+     "off": 50,
+     "now": 147.5,
+     "was": 295.0,
+     "url": null
+    },
+    "picture": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/listing/09c3ab156a379a3198694300f14a434f.jpg"
+   },
+   "last_read": "2026-12-26"
   },
   "Dick's Edinburgh": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "The Hambledon": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Norse Projects": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Crockett & Jones": {
    "upcoming": "2026-12-27",
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Cheaney": {
    "last_read": "2026-12-26",
@@ -727,8 +1107,17 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null,
-    "ends_on": null
+    "typical": 17,
+    "ends_on": null,
+    "sale_url": "https://www.cheaney.co.uk/sale-c253/mens-c254",
+    "deal": {
+     "title": "Liverpool III Derby in Bitter Chocolate Suede",
+     "off": 17,
+     "now": 412.5,
+     "was": 495.0,
+     "url": "https://www.cheaney.co.uk/liverpool-iii-derby-in-bitter-chocolate-suede-p1911"
+    },
+    "picture": "https://www.cheaney.co.uk/images/liverpool-iii-derby-in-bitter-chocolate-suede-p1911-13899_thumb.jpg"
    }
   },
   "Grenson": {
@@ -758,8 +1147,11 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": null,
-    "ends_on": null
+    "typical": 40,
+    "ends_on": null,
+    "sale_url": "https://www.grenson.com/featured/mens-footwear-sale/",
+    "deal": null,
+    "picture": "https://grenson.sirv.com/s-nomnt8gvvb/images/stencil/original/products/4288/15224/115678-rutherford-1x1__28050.1796736504.jpg?w=80"
    }
   },
   "Herring Shoes": {
@@ -785,12 +1177,22 @@
     "codes": [],
     "share": 59,
     "typical": 47,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://herringshoes.co.uk/collections/sale",
+    "deal": {
+     "title": "Wildsmith Model 8 mens rubber-soled loafers in conker calf",
+     "off": 59,
+     "now": 99.0,
+     "was": 240.0,
+     "url": "https://herringshoes.co.uk/products/wildsmith-model-8-mens-rubber-soled-loafers-in-conker-calf"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0931/9147/1433/files/wildsmith_model_8_in_conker_calf_1.jpg?v=1785852350"
    }
   },
   "Tricker's": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "The Sporting Lodge": {
    "last_read": "2026-12-26",
@@ -815,7 +1217,16 @@
     "codes": [],
     "share": 5,
     "typical": 34,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.thesportinglodge.com/collections/sale",
+    "deal": {
+     "title": "Adidas Terrex Utilitas Rr Jacket Black",
+     "off": 64,
+     "now": 65.0,
+     "was": 180.0,
+     "url": "https://www.thesportinglodge.com/products/adidas-terrex-utilitas-rr-jacket-black"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0600/7789/9946/products/AdidasUtilitasRrJacketBlack.jpg?v=1785905169"
    }
   },
   "New & Lingwood": {
@@ -841,7 +1252,16 @@
     "codes": [],
     "share": 20,
     "typical": 30,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://newandlingwood.com/collections/sale",
+    "deal": {
+     "title": "Khaki Cotton Drawstring Trousers",
+     "off": 51,
+     "now": 145.0,
+     "was": 295.0,
+     "url": "https://newandlingwood.com/products/cotton-drawstring-trousers-khaki"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0663/4055/2854/files/1321261-AW25-mens-KhakiCottonDrawstringTrousers-Hero.jpg?v=1776265143"
    }
   },
   "Studio Nicholson": {
@@ -867,7 +1287,16 @@
     "codes": [],
     "share": 44,
     "typical": 40,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.studionicholson.com/collections/sale",
+    "deal": {
+     "title": "Hobo Type 2 Leather Bag in Elephant",
+     "off": 40,
+     "now": 835.0,
+     "was": 1395.0,
+     "url": "https://www.studionicholson.com/products/hobo-type-2-leather-bag-in-elephant"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1070/4650/files/HOBOTYPE2SN-764PALMELLATOLEATHERELEPHANT_2807.jpg?v=1731337673"
    }
   },
   "Gloverall": {
@@ -895,7 +1324,16 @@
     ],
     "share": 11,
     "typical": 36,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": null,
+    "deal": {
+     "title": "Men's Graphic T-Shirt",
+     "off": 60,
+     "now": 22.0,
+     "was": 55.0,
+     "url": "https://www.gloverall.com/products/mens-graphic-t-shirt"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0086/5114/5274/files/MJ1003_GRAPHIC_TOP_GREY_FRONT.jpg?v=1784755389"
    }
   },
   "Barker": {
@@ -921,12 +1359,52 @@
     "codes": [],
     "share": 69,
     "typical": 40,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.barkershoes.com/collections/winter-sale",
+    "deal": {
+     "title": "McClean - Cedar Calf / Paisley Laser",
+     "off": 37,
+     "now": 220.0,
+     "was": 350.0,
+     "url": "https://www.barkershoes.com/products/mcclean-cedar-calf-paisley-laser"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0046/9139/4658/products/McClean_382986_CedarCalfPaisleyLaser.png?v=1758195007"
    }
   },
   "John Simons": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 13,
+    "typical": 40,
+    "sale_url": "https://johnsimons.co.uk/collections/sale-ss26",
+    "deal": {
+     "title": "Ecru Sadelflex",
+     "off": 47,
+     "now": 120.0,
+     "was": 225.0,
+     "url": "https://johnsimons.co.uk/products/ecru-sadelflex"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0859/7028/8913/files/ASTORFLEX_SADELFLEX_ECRU_01.jpg?v=1724850118"
+   },
+   "last_read": "2026-12-26"
   },
   "The Local Merchants": {
    "last_read": "2026-12-26",
@@ -951,7 +1429,16 @@
     "codes": [],
     "share": 15,
     "typical": 70,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://thelocalmerchants.co.uk/collections/on-sale",
+    "deal": {
+     "title": "Navy Open Neck Knitted Polo",
+     "off": 70,
+     "now": 88.5,
+     "was": 295.0,
+     "url": "https://thelocalmerchants.co.uk/products/navy-open-neck-knitted-polo"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0566/6868/4420/files/Doppiaa_AW25_4.jpg?v=1767627917"
    }
   },
   "Toast": {
@@ -975,9 +1462,18 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 58,
+    "share": 57,
     "typical": 41,
-    "ends_on": null
+    "ends_on": null,
+    "sale_url": "https://www.toa.st/collections/sale",
+    "deal": {
+     "title": "Shetland Wool Graphic Jacquard Sweater | Natural/Multi",
+     "off": 70,
+     "now": 85.0,
+     "was": 285.0,
+     "url": "https://www.toa.st/products/shetland-wool-graphic-jacquard-sweater-natural-multi"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0282/5050/5250/files/MKNVW04_naturalmulti_0.jpg?v=1755693153"
    }
   },
   "Loake": {
@@ -1003,7 +1499,16 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 32,
+    "sale_url": "https://www.loake.com/category/sale/?orderby=availability",
+    "deal": {
+     "title": "Crete Sandals",
+     "off": 59,
+     "now": 49.0,
+     "was": 119.0,
+     "url": "https://www.loake.com/product/crete-black/"
+    },
+    "picture": "https://www.loake.com/wp-content/themes/loake/images/transparent.png"
    }
   },
   "Footpatrol": {
@@ -1029,7 +1534,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://www.footpatrol.com/collections/sale",
+    "deal": null,
+    "picture": "http://www.footpatrol.com/cdn/shop/files/FP_Logo.png?crop=center&height=630&v=1755595189&width=1200"
    }
   },
   "Consortium": {
@@ -1055,12 +1563,52 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 30,
+    "sale_url": "https://www.consortium.co.uk/sale.html",
+    "deal": {
+     "title": "Carhartt WIP Boreal Parka",
+     "off": 30,
+     "now": 215.99,
+     "was": 308.99,
+     "url": "https://www.consortium.co.uk/catalog/product/view/id/240978/s/carhartt-wip-boreal-parka-hamilton-brown-stone-canvas-i037057-3tg-4o-03/"
+    },
+    "picture": "https://www.consortium.co.uk/media/catalog/product/cache/1/small_image/600x600/9df78eab33525d08d6e5fb8d27136e95/c/a/carhartt-wip-boreal-parka-hamilton-brown-stone-canvas-i037057-3tg-4o-03_0000_cat.jpg"
    }
   },
   "Offspring": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 30,
+    "sale_url": "https://www.offspring.co.uk/sale",
+    "deal": {
+     "title": "Nike Air Max 95 Trainers White Emerald Green Lake Blue",
+     "off": 43,
+     "now": 100.0,
+     "was": 175.0,
+     "url": "https://www.offspring.co.uk/view/product/offspring_catalog/6/4142719230"
+    },
+    "picture": "https://cdn.media.amplience.net/i/office/4142719230_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
+   },
+   "last_read": "2026-12-26"
   },
   "Flatspot": {
    "last_read": "2026-12-26",
@@ -1085,7 +1633,16 @@
     "ends_on": null,
     "codes": [],
     "share": 35,
-    "typical": 25
+    "typical": 25,
+    "sale_url": "https://www.flatspot.com/collections/sale",
+    "deal": {
+     "title": "Obey Andre Knitted Polo Shirt - Toffee Brown",
+     "off": 65,
+     "now": 42.0,
+     "was": 120.0,
+     "url": "https://www.flatspot.com/products/obey-andre-knitted-polo-shirt-toffee-brown"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1202/6102/files/obey-andre-polo-short-sleeve-sweatshirt-toffee-brown--1.jpg?v=1743771252"
    }
   },
   "Natterjacks": {
@@ -1111,7 +1668,16 @@
     "ends_on": null,
     "codes": [],
     "share": 3,
-    "typical": 50
+    "typical": 50,
+    "sale_url": "https://www.natterjacks.com/pages/sale",
+    "deal": {
+     "title": "INTL. Team Jacket City - Black",
+     "off": 50,
+     "now": 70.0,
+     "was": 139.99,
+     "url": "https://www.natterjacks.com/products/thisisneverthat-intl-team-jacket-city-p126414-black"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0982/8719/0400/files/1740835152-32148000.jpg?v=1784837079"
    }
   },
   "Sneakersnstuff": {
@@ -1137,7 +1703,16 @@
     "ends_on": null,
     "codes": [],
     "share": 28,
-    "typical": 20
+    "typical": 20,
+    "sale_url": "https://www.sneakersnstuff.com/en-gb/collections/uk-sale",
+    "deal": {
+     "title": "Megaride F50",
+     "off": 60,
+     "now": null,
+     "was": null,
+     "url": "https://www.sneakersnstuff.com/products/adidas-megaride-f50-ki3647"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/KI3647_01.jpg?v=1788184734"
    }
   },
   "Stepney Workers Club": {
@@ -1163,7 +1738,16 @@
     "ends_on": null,
     "codes": [],
     "share": 99,
-    "typical": 60
+    "typical": 60,
+    "sale_url": "https://stepneyworkersclub.com/collections/sale",
+    "deal": {
+     "title": "OM1c - Dellow Omni - Calf Leather - White",
+     "off": 60,
+     "now": 100.0,
+     "was": 250.0,
+     "url": "https://stepneyworkersclub.com/products/omni-dellow-calf-leather-white"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0739/0003/2316/files/OM01500OMNIDELLOWCALFLEATHERWHITEMain.jpg?v=1756220075"
    }
   },
   "Crown Northampton": {
@@ -1188,17 +1772,52 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 30,
-    "typical": 20
+    "share": 29,
+    "typical": 20,
+    "sale_url": null,
+    "deal": {
+     "title": "Harlestone Derby - Off White Veg Tan Calf - UK 11.5 - SRE5 88",
+     "off": 40,
+     "now": 255.0,
+     "was": 425.0,
+     "url": "https://crownnorthampton.com/products/harlestone-derby-off-white-veg-tan-calf-uk-11-5-sre5-88"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1579/9205/files/IMG_1149.png?v=1797521352"
    }
   },
   "Karhu": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Veja": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 60,
+    "sale_url": "https://www.veja-store.com/en_gb/sales-last-chance",
+    "deal": null,
+    "picture": null
+   },
+   "last_read": "2026-12-26"
   },
   "Dr. Martens": {
    "last_read": "2026-12-26",
@@ -1230,16 +1849,51 @@
      "EXTRA10"
     ],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://www.drmartens.com/uk/en_gb/c/08000000",
+    "deal": null,
+    "picture": null
    }
   },
   "Solovair": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 9,
+    "typical": 25,
+    "sale_url": "https://nps-solovair.com/collections/sale",
+    "deal": {
+     "title": "Green Hi-Shine Tassel Loafer",
+     "off": 25,
+     "now": 119.0,
+     "was": 159.0,
+     "url": "https://nps-solovair.com/products/s0-1022-gn-g"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0849/2915/1197/files/S0-1022-GN-GGreenHi-ShineTasselLoaferwithLongFringe_1.jpg?v=1787528174"
+   },
+   "last_read": "2026-12-26"
   },
   "Blundstone": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Clarks Originals": {
    "last_read": "2026-12-26",
@@ -1264,32 +1918,41 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 36,
+    "sale_url": "https://www.clarks.com/en-gb/mens/mens-sale/m_sale_uk-c",
+    "deal": null,
+    "picture": "https://cdn.media.amplience.net/i/clarks/SaleFurthersIE?fmt=auto&img404=imageNotFound&w=2088&qlt=75"
    }
   },
   "R.M.Williams": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Sanders": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "William Lennon": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Padmore & Barnes": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Morjas": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Paraboot": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Oliver Sweeney": {
    "last_read": "2026-12-26",
@@ -1314,7 +1977,16 @@
     "ends_on": null,
     "codes": [],
     "share": 54,
-    "typical": 34
+    "typical": 34,
+    "sale_url": "https://www.oliversweeney.com/collections/sale",
+    "deal": {
+     "title": "Videmonte Chocolate",
+     "off": 50,
+     "now": 199.0,
+     "was": 399.0,
+     "url": "https://www.oliversweeney.com/products/videmonte-chocolate-boots"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0521/9693/3824/files/VIDESDCHO-1.jpg?v=1785494729"
    }
   },
   "Duke + Dexter": {
@@ -1325,22 +1997,31 @@
     "since": "2026-12-24",
     "deeper": [],
     "best": {
-     "depth": 0,
+     "depth": 60,
      "extra": 0,
      "further": false
     },
     "misses": 0,
-    "source": "feed",
-    "up_to": null,
+    "source": "banner",
+    "up_to": 60,
     "flat": null,
     "extra": null,
     "further": false,
-    "name": null,
+    "name": "Winter sale",
     "ends": null,
     "ends_on": null,
     "codes": [],
     "share": 66,
-    "typical": 41
+    "typical": 41,
+    "sale_url": "https://dukeanddexter.com/collections/sale",
+    "deal": {
+     "title": "Wilde Maple Nubuck Lug Loafer - Men's",
+     "off": 61,
+     "now": 105.0,
+     "was": 270.0,
+     "url": "https://dukeanddexter.com/products/wilde-maple-nubuck-lug-loafer-mens"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1279/7839/files/WildeMapleNubuckLugLoafer-Men_s-2.jpg?v=1790940135"
    }
   },
   "G.H.Bass": {
@@ -1356,7 +2037,7 @@
      "further": false
     },
     "misses": 0,
-    "source": "feed",
+    "source": "section",
     "up_to": null,
     "flat": null,
     "extra": null,
@@ -1366,7 +2047,16 @@
     "ends_on": null,
     "codes": [],
     "share": 39,
-    "typical": 30
+    "typical": 30,
+    "sale_url": "https://www.ghbass-eu.com/collections/men-sale",
+    "deal": {
+     "title": "Benson Combat Boots",
+     "off": 50,
+     "now": 140.0,
+     "was": 280.0,
+     "url": "https://www.ghbass-eu.com/products/benson-combat-boot-black-leather"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0589/4936/9956/files/BAZ5K569-000-SIDE.jpg?v=1755594544"
    }
   },
   "Goral": {
@@ -1391,8 +2081,17 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 26,
-    "typical": 30
+    "share": 21,
+    "typical": 30,
+    "sale_url": "https://www.goral-shoes.co.uk/collections/workshop-archive",
+    "deal": {
+     "title": "Rose Anvil X GORAL SMUGS High Top Sneaker 2.0 - Shell Cordovan Black - Archive Sale",
+     "off": 30,
+     "now": 696.0,
+     "was": 995.0,
+     "url": "https://www.goral-shoes.co.uk/products/rose-anvil-x-goral-smugs-high-top-sneaker-2-0-shell-cordovan-black-archive-sale"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0102/1345/7984/files/P1-Black.jpg?v=1759931643"
    }
   },
   "Shipton & Heneage": {
@@ -1420,12 +2119,22 @@
      "BD26"
     ],
     "share": 5,
-    "typical": 31
+    "typical": 31,
+    "sale_url": "https://www.shipton.com/collections/clearance-mens-shoe-sale-mens-oxford-sale",
+    "deal": {
+     "title": "BUDAPEST - Men's Black Derby Shoe with Rubber Sole",
+     "off": 34,
+     "now": 249.0,
+     "was": 375.0,
+     "url": "https://www.shipton.com/products/budapest-men-s-black-derby-shoe-with-rubber-sole"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0795/3544/0056/files/p-budapest-blk-commando-stud-side.jpg?v=1736442359"
    }
   },
   "A Fine Pair of Shoes": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Rough Trade": {
    "last_read": "2026-12-26",
@@ -1450,62 +2159,196 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://www.roughtrade.com/en-gb/browse/winter-sale",
+    "deal": null,
+    "picture": null
    }
   },
   "Resident": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Honest Jon's": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Piccadilly Records": {
    "upcoming": null,
    "sale": null,
-   "unread_since": "2026-12-26",
-   "reason": "no connection (ConnectionError)"
+   "last_read": "2026-12-26"
   },
   "Banquet Records": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Stranger Than Paradise": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 36,
+    "sale_url": "https://www.strangerthanparadiserecords.com/sale/",
+    "deal": {
+     "title": "Bob Seger & The Silver Bullet Band - Night Moves [RSD Black Friday 2026]",
+     "off": 49,
+     "now": 18.0,
+     "was": 34.99,
+     "url": "https://www.strangerthanparadiserecords.com/bob-seger-the-silver-bullet-band-night-moves.html"
+    },
+    "picture": "https://cdn.webshopapp.com/shops/252051/files/506469188/524x552x1/ume-bob-seger-the-silver-bullet-band-night-moves-r.jpg"
+   },
+   "last_read": "2026-12-26"
   },
   "Jumbo Records": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Monorail Music": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 4,
+    "typical": 38,
+    "sale_url": "https://monorailmusic.com/collections/sale-1",
+    "deal": {
+     "title": "DAVID EUGENE EDWARDS - MERCURIAL SILENCE",
+     "off": 53,
+     "now": 14.99,
+     "was": 31.99,
+     "url": "https://monorailmusic.com/products/david-eugene-edwards-mercurial-silence"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1000/6088/9430/files/e9206c2c6dd483ec9768150bedbf0f40.jpg?v=1776426778"
+   },
+   "last_read": "2026-12-26"
   },
   "Drift Records": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Assai Records": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 4,
+    "typical": 38,
+    "sale_url": "https://assai.co.uk/collections/merch-sale",
+    "deal": {
+     "title": "Metallica 72 Seasons Squared Cover Black Small T-Shirt",
+     "off": 50,
+     "now": 9.99,
+     "was": 19.99,
+     "url": "https://assai.co.uk/products/metallica-72-seasons-black-small-unisex-t-shirt"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1565/5653/files/ea206a40-f3dd-410c-af6d-7186a6c886c5_f9424e07-6a08-4fb3-9eb7-e939b584d1cb.jpg?v=1769794893"
+   },
+   "last_read": "2026-12-26"
   },
   "Sister Ray": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Mr Bongo": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 10,
+    "typical": 38,
+    "sale_url": "https://www.mrbongo.com/collections/sale",
+    "deal": {
+     "title": "Timekeeper – Vinyl LP",
+     "off": 65,
+     "now": 6.99,
+     "was": 19.99,
+     "url": "https://www.mrbongo.com/products/celia-hollander-timekeeper-vinyl-lp"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0165/3366/products/Celia-Hollander-sqaure.jpg?v=1666276154"
+   },
+   "last_read": "2026-12-26"
   },
   "Recordstore": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "World of Echo": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Richer Sounds": {
    "last_read": "2026-12-26",
@@ -1530,36 +2373,100 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://www.richersounds.com/sale",
+    "deal": null,
+    "picture": null
    }
   },
   "Sevenoaks": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.sevenoakssoundandvision.co.uk/c-367-sale.aspx",
+    "deal": null,
+    "picture": null
+   },
+   "last_read": "2026-12-26"
   },
   "Peter Tyson": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "January sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 35,
+    "sale_url": "https://petertyson.co.uk/sale",
+    "deal": {
+     "title": "Mission ZX-C1 Centre Speaker - Black",
+     "off": 60,
+     "now": 199.0,
+     "was": 499.0,
+     "url": "https://petertyson.co.uk/mission-zx-c1-black"
+    },
+    "picture": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/z/x/zx-c1-black-front-view.webp"
+   },
+   "last_read": "2026-12-26"
   },
   "Audio Affair": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "KEF": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Bowers & Wilkins": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Rega": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Audio-Technica": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Sonos": {
    "last_read": "2026-12-26",
@@ -1584,16 +2491,45 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 20,
+    "sale_url": "https://www.sonos.com/en-gb/shop/promotional-offers",
+    "deal": null,
+    "picture": "https://media.sonos.com/images/znqtjj88/production/aeef058f77415f1bfe6152310817e227fee8e078-2480x2480.png?w=3840&q=100&fit=clip&auto=format"
    }
   },
   "Bang & Olufsen": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Marshall": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Holiday sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.marshall.com/gb/en/sale/holiday",
+    "deal": null,
+    "picture": "https://www.marshall.com/mobify/bundle/3615/static/img/Marshall-logo.png"
+   },
+   "last_read": "2026-12-26"
   },
   "Roberts": {
    "last_read": "2026-12-26",
@@ -1618,24 +2554,67 @@
     "ends_on": null,
     "codes": [],
     "share": 15,
-    "typical": 22
+    "typical": 22,
+    "sale_url": null,
+    "deal": {
+     "title": "Vintage Radio",
+     "off": 13,
+     "now": 129.99,
+     "was": 149.99,
+     "url": "https://www.robertsradio.com/products/vintage-radio"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1088/6126/0121/files/img_seil5csbnqcd6daP-rjUMHJ5U.png?v=1793860988"
    }
   },
   "Teenage Engineering": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Nothing": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 26,
+    "sale_url": "https://nothing.tech/collections/sale",
+    "deal": {
+     "title": "Nothing Overall",
+     "off": 73,
+     "now": 35.0,
+     "was": 130.0,
+     "url": "https://nothing.tech/products/nothing-overall?Colour=Black&Size=S"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0086_Apparel-Nothing-Overall.png?v=1753436327&width=100&height=100&crop=center"
+   },
+   "last_read": "2026-12-26"
   },
   "Fairphone": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Keychron": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Native Union": {
    "last_read": "2026-12-26",
@@ -1660,16 +2639,27 @@
     "ends_on": null,
     "codes": [],
     "share": 40,
-    "typical": 30
+    "typical": 30,
+    "sale_url": null,
+    "deal": {
+     "title": "W.F.A Folio for iPad Air 13\"",
+     "off": 50,
+     "now": null,
+     "was": null,
+     "url": "https://www.nativeunion.com/products/w-f-a-folio-for-ipad-air-13"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0066/9050/4822/products/RecycleIcon_ipad_folio_black_13_pencil.png?v=1697611915"
    }
   },
   "Peak Design": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Les Senteurs": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Miller Harris": {
    "last_read": "2026-12-26",
@@ -1693,13 +2683,23 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 37,
-    "typical": 35
+    "share": 36,
+    "typical": 35,
+    "sale_url": "https://www.millerharris.com/collections/winter-sale",
+    "deal": {
+     "title": "L'Eau Magnetic",
+     "off": 60,
+     "now": 56.0,
+     "was": 140.0,
+     "url": "https://www.millerharris.com/products/leau-magnetic-eau-de-parfum-100ml"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0028/4606/4709/files/L_EauMagnetic.png?v=1786013638"
    }
   },
   "Ormonde Jayne": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Floris": {
    "last_read": "2026-12-26",
@@ -1724,40 +2724,87 @@
     "ends_on": null,
     "codes": [],
     "share": 25,
-    "typical": 50
+    "typical": 50,
+    "sale_url": null,
+    "deal": {
+     "title": "Malmaison Encore",
+     "off": 50,
+     "now": 110.0,
+     "was": 220.0,
+     "url": "https://www.florislondon.com/products/malmaison-encore-xmas"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0250/8482/1600/files/MalmaisonEncoreEDP100mlBottlecopy.png?v=1792508661"
    }
   },
   "Experimental Perfume Club": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "4160 Tuesdays": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Perfumer H": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Escentric Molecules": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Shy Mimosa": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Roullier White": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 2,
+    "typical": 31,
+    "sale_url": "https://www.roullierwhite.com/collections/sale",
+    "deal": {
+     "title": "Cashmere Scarf - Two Tone Waffle - Yellow & Black",
+     "off": 52,
+     "now": 80.0,
+     "was": 165.0,
+     "url": "https://www.roullierwhite.com/products/cashmere-scarf-two-tone-waffle-yellow-black"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0799/7059/9239/files/cashmere-scarf-two-tone-waffle-various-colours-available-_3_-34007-p.jpg?v=1750858360"
+   },
+   "last_read": "2026-12-26"
   },
   "Laboratory Perfumes": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Creed": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Molton Brown": {
    "last_read": "2026-12-26",
@@ -1782,52 +2829,102 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 30,
+    "sale_url": "https://www.moltonbrown.co.uk/store/sale/cat250018",
+    "deal": {
+     "title": "Re-charge Black Pepper Eau de Parfum Limited Edition Design 100ml",
+     "off": 30,
+     "now": 104.3,
+     "was": 149.0,
+     "url": "https://www.moltonbrown.co.uk/store/christmas/christmas-limited-editions/re-charge-black-pepper-eau-de-parfum-limited-edition-design-100ml/RMR373"
+    },
+    "picture": "https://media.moltonbrown.co.uk/i/moltonbrown/RMR373_uk_ltd-edp-black-pepper-new_image_01"
    }
   },
   "Czech & Speake": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Malin+Goetz": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Diptyque": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Christopher Ward": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Farer": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Studio Underd0g": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 23,
+    "typical": 17,
+    "sale_url": null,
+    "deal": {
+     "title": "Herb Washed Suede",
+     "off": 17,
+     "now": 95.0,
+     "was": 115.0,
+     "url": "https://underd0g.com/products/herb-suede"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0564/6784/9378/files/18mm_Herb_Strap-Product-Card.png?v=1788265768"
+   },
+   "last_read": "2026-12-26"
   },
   "Mr Jones Watches": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Fears": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Bremont": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Vertex": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "anOrdain": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Marloe": {
    "last_read": "2026-12-26",
@@ -1852,20 +2949,86 @@
     "ends_on": null,
     "codes": [],
     "share": 18,
-    "typical": 49
+    "typical": 49,
+    "sale_url": "https://www.marloewatchcompany.com/collections/winter-sale",
+    "deal": {
+     "title": "Morar 310 - Destroyer",
+     "off": 33,
+     "now": 399.0,
+     "was": 599.0,
+     "url": "https://www.marloewatchcompany.com/products/morar-310-destroyer"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1166/8658/files/M310_DESTROYER_TROPIC_GREY.png?v=1762953408"
    }
   },
   "Bamford": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "WatchGecko": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 17,
+    "typical": 44,
+    "sale_url": "https://www.watchgecko.com/collections/special-offers",
+    "deal": {
+     "title": "FORZO Mechanical Drive King Green Dial LIKE NEW",
+     "off": 65,
+     "now": 299.0,
+     "was": 849.0,
+     "url": "https://www.watchgecko.com/products/forzo-mechanical-drive-king-green-dial-like-new"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0609/1636/7523/products/watches-forzo-st19-drive-king-mechanical-green-dial-ss-b01-b-36716747980963.jpg?v=1784394473"
+   },
+   "last_read": "2026-12-26"
   },
   "Watches of Switzerland": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 20,
+    "sale_url": "https://www.watches-of-switzerland.co.uk/c/SALE",
+    "deal": null,
+    "picture": "https://content.thewosgroup.com/productimage/17331966/17331966_1.jpg?impolicy=lister&imwidth=298"
+   },
+   "last_read": "2026-12-26"
   },
   "Goldsmiths": {
    "last_read": "2026-12-26",
@@ -1888,14 +3051,44 @@
     "name": "Christmas sale",
     "ends": null,
     "ends_on": null,
-    "codes": [],
+    "codes": [
+     "WED20"
+    ],
     "share": null,
-    "typical": null
+    "typical": 50,
+    "sale_url": "https://www.goldsmiths.co.uk/c/SALE",
+    "deal": null,
+    "picture": "https://content.thewosgroup.com/productimage/18280137/18280137_1.jpg"
    }
   },
   "Mappin & Webb": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 40,
+    "sale_url": "https://www.mappinandwebb.com/c/SALE",
+    "deal": null,
+    "picture": "https://content.thewosgroup.com/productimage/12143492/12143492_1.jpg?impolicy=lister&imwidth=298"
+   },
+   "last_read": "2026-12-26"
   },
   "Jura Watches": {
    "last_read": "2026-12-26",
@@ -1922,7 +3115,16 @@
      "BOX15"
     ],
     "share": 2,
-    "typical": 25
+    "typical": 25,
+    "sale_url": "https://www.jurawatches.co.uk/collections/christmas-sale",
+    "deal": {
+     "title": "Bell & Ross BR 03 Skeleton Black Ceramic Watch",
+     "off": 30,
+     "now": 3850.0,
+     "was": 5500.0,
+     "url": "https://www.jurawatches.co.uk/products/bell-ross-watch-br-03-skeleton-black-ceramic-br03a-bl-skce-srb"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0125/7792/files/Bell_amp_RossWatchBR03SkeletonBlackCeramicBR03A-BL-SKCE_SRB1.jpg?v=1797858310"
    }
   },
   "C W Sellors": {
@@ -1956,7 +3158,16 @@
      "EXTRA10"
     ],
     "share": 5,
-    "typical": 25
+    "typical": 25,
+    "sale_url": "https://www.cwsellors.co.uk/collections/christmas-sale",
+    "deal": {
+     "title": "Shaun Leane Hook 18ct Yellow Gold Plated Sterling Silver Cufflinks",
+     "off": 60,
+     "now": 150.0,
+     "was": 375.0,
+     "url": "https://www.cwsellors.co.uk/products/shaun-leane-hook-yellow-gold-vermeil-cufflinks-ht032-yvnacos"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0248/7892/files/Shaun_Leane_Hook_Yellow_Gold_Vermeil_Cufflinks_HT032.YVNACOS..jpg?v=1758054969"
    }
   },
   "First Class Watches": {
@@ -1965,16 +3176,21 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-26",
+      "what": "Now up to 60% off"
+     }
+    ],
     "best": {
-     "depth": 50,
+     "depth": 60,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 50,
-    "flat": 10,
+    "up_to": 60,
+    "flat": 15,
     "extra": null,
     "further": false,
     "name": "Boxing day sale",
@@ -1985,7 +3201,10 @@
      "WS10"
     ],
     "share": null,
-    "typical": null
+    "typical": 20,
+    "sale_url": "https://www.firstclasswatches.co.uk/boxing-day-winter-sale-watches/",
+    "deal": null,
+    "picture": "https://images.firstclasswatches.co.uk/IhRZNTk5DBRwpKr_TGhNuu4TtpeQFkWTveZ3ifOgUJE/rs:fit:400:400/bg:f9f7f5/trim:0/bG9jYWw6Ly8vaW1hZ2VzL3Byb2R1Y3RzL3Byb2R1Y3Q4MTcxNC04MzI5X2Nyb3BwZWQuanBn.jpg"
    }
   },
   "Just My Look": {
@@ -2011,7 +3230,16 @@
     "ends_on": null,
     "codes": [],
     "share": 81,
-    "typical": 25
+    "typical": 25,
+    "sale_url": "https://www.justmylook.com/collections/boxing-day-sale",
+    "deal": {
+     "title": "Olaplex No 4 Bond Maintenance Shampoo & No 5 Conditioner Twin 2 x 1000ml",
+     "off": 61,
+     "now": 69.99,
+     "was": 180.0,
+     "url": "https://www.justmylook.com/products/olaplex-no-4-bond-maintenance-shampoo-no-5-conditioner-twin-2-x-1000ml"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0844/3861/4342/files/olaplex-no-4-bond-maintenance-shampoo-no-5-conditioner-for-repairing-hydrating-all-hair-types-twin-2-x-1000ml-p30102-78052_image.jpg?v=1722958062"
    }
   },
   "Lookfantastic": {
@@ -2039,12 +3267,46 @@
      "FLASH25"
     ],
     "share": null,
-    "typical": null
+    "typical": 25,
+    "sale_url": "https://www.lookfantastic.com/c/offers/sale/men-s/",
+    "deal": {
+     "title": "Givenchy Gentleman Eau de Parfum Reserve Privee 100ml",
+     "off": 50,
+     "now": 51.5,
+     "was": 103.0,
+     "url": "https://www.lookfantastic.com/p/givenchy-gentleman-eau-de-parfum-reserve-privee-100ml/13716484/?variation=13716484"
+    },
+    "picture": "https://www.lookfantastic.com/images?url=https://static.thcdn.com/productimg/original/13716484-5005318193036690.jpg&format=webp&auto=avif&width=640&height=853&fit=cover"
    }
   },
   "The Fragrance Shop": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 40,
+    "sale_url": "https://www.thefragranceshop.co.uk/sale/l",
+    "deal": null,
+    "picture": "https://images.thefragranceshop.co.uk/products/3614272648418_1.jpg"
+   },
+   "last_read": "2026-12-26"
   },
   "Allbeauty": {
    "last_read": "2026-12-26",
@@ -2069,7 +3331,16 @@
     "ends_on": null,
     "codes": [],
     "share": 89,
-    "typical": 30
+    "typical": 30,
+    "sale_url": "https://allbeauty.com/collections/sale",
+    "deal": {
+     "title": "Calvin Klein Obsession For Men Eau de Toilette 125ml",
+     "off": 77,
+     "now": 18.95,
+     "was": 82.0,
+     "url": "https://allbeauty.com/products/p-calvin-klein-obsession-for-men-eau-de-toilette-125ml-11079263"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0648/0121/0518/files/3326.jpg?v=1755875385"
    }
   },
   "Escentual": {
@@ -2091,13 +3362,22 @@
     "extra": null,
     "further": false,
     "name": "Winter sale",
-    "ends": null,
-    "ends_on": null,
+    "ends": "11th Jan",
+    "ends_on": "2027-01-11",
     "codes": [
      "WINTER20"
     ],
     "share": 32,
-    "typical": 25
+    "typical": 25,
+    "sale_url": "https://escentual.com/collections/sale-event",
+    "deal": {
+     "title": "Shiseido Revitalessence Skin Glow Foundation",
+     "off": 71,
+     "now": 15.3,
+     "was": 53.0,
+     "url": "https://escentual.com/products/shiseido-revitalessence-skin-glow-foundation"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/110_alabaster.png?v=1729190624"
    }
   },
   "Space NK": {
@@ -2123,7 +3403,16 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 50,
+    "sale_url": "https://www.spacenk.com/uk/sale-1",
+    "deal": {
+     "title": "D.S. & DURGA",
+     "off": 50,
+     "now": 35.0,
+     "was": 70.0,
+     "url": "https://www.spacenk.com/uk/fragrance/personal-fragrance/fragrance/pistachio-rollerball-MUK200050865.html"
+    },
+    "picture": "https://www.spacenk.com/dw/image/v2/ABCE_PRD/on/demandware.static/-/Sites-spacenkmastercatalog/default/dw10f3a2fd/products/D.S_DURGA/UK200050865_D.S_DURGA.jpg?sw=292&sh=292"
    }
   },
   "Cult Beauty": {
@@ -2149,7 +3438,16 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 30,
+    "sale_url": "https://www.cultbeauty.co.uk/c/sale/",
+    "deal": {
+     "title": "Cult Beauty Black Travel Organiser Bag",
+     "off": 50,
+     "now": 12.5,
+     "was": 25.0,
+     "url": "https://www.cultbeauty.co.uk/p/cult-beauty-black-travel-organiser-bag/17712810/"
+    },
+    "picture": "https://www.cultbeauty.co.uk/images?url=https://static.thcdn.com/productimg/original/17712810-1225336785687374.jpg&format=webp&auto=avif&width=640&height=640&fit=crop"
    }
   },
   "Perfume Click": {
@@ -2175,7 +3473,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": null,
+    "deal": null,
+    "picture": null
    }
   },
   "Beauty Flash": {
@@ -2201,12 +3502,52 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 31,
+    "sale_url": "https://www.beautyflash.co.uk/sale",
+    "deal": {
+     "title": "Sigma Beauty Ivy Eyeshadow Palette",
+     "off": 70,
+     "now": 9.0,
+     "was": 30.0,
+     "url": "https://www.beautyflash.co.uk/sigma-beauty-ivy-eyeshadow-palette"
+    },
+    "picture": "https://www.beautyflash.co.uk/media/catalog/product/cache/466d5ac48a6f8c4affc0a3d5568f1afa/1/0/1080_2024_pdps_ivy_255.jpg"
    }
   },
   "Beauty Base": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 70,
+    "typical": 34,
+    "sale_url": "https://www.beautybase.com/collections/sale",
+    "deal": {
+     "title": "FCUK Friction Him Eau De Toilette 100ml Spray",
+     "off": 73,
+     "now": 11.99,
+     "was": 45.0,
+     "url": "https://www.beautybase.com/products/fcuk-friction-him-eau-de-toilette-100ml-spray"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0955/5469/9612/files/1555347083-34223800.jpg?v=1763391072"
+   },
+   "last_read": "2026-12-26"
   },
   "Mankind": {
    "last_read": "2026-12-26",
@@ -2234,20 +3575,26 @@
      "SPEND20"
     ],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": null,
+    "deal": null,
+    "picture": null
    }
   },
   "Electimuss": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Gallivant": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Clive Christian": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "The Sound of Vinyl": {
    "last_read": "2026-12-26",
@@ -2272,7 +3619,16 @@
     "ends_on": null,
     "codes": [],
     "share": 1,
-    "typical": 37
+    "typical": 37,
+    "sale_url": "https://thesoundofvinyl.com/collections/sale?filter.v.availability=1",
+    "deal": {
+     "title": "Zappa ’80: Munich: Exclusive Transparent Orange Vinyl 3LP + Iron-On Transfer",
+     "off": 37,
+     "now": 35.99,
+     "was": 56.99,
+     "url": "https://thesoundofvinyl.com/products/zappa-80-munich-exclusive-transparent-orange-vinyl-3lp-iron-on-transfer-1"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0685/4842/8061/files/SharedImage-146896_1.png?v=1745450351"
    }
   },
   "Rarewaves": {
@@ -2293,19 +3649,59 @@
     "flat": 10,
     "extra": null,
     "further": false,
-    "name": null,
+    "name": "Holiday sale",
     "ends": null,
     "ends_on": null,
     "codes": [
      "RWXMAS10"
     ],
     "share": 1,
-    "typical": 8
+    "typical": 8,
+    "sale_url": "https://www.rarewaves.com/collections/mega-music-sale",
+    "deal": {
+     "title": "Live in Verona",
+     "off": 66,
+     "now": 8.7,
+     "was": 25.26,
+     "url": "https://www.rarewaves.com/products/4029759130147-live-in-verona"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0092/7504/8033/products/stand_10286830_jpg.jpg?v=1705474720"
    }
   },
   "Crash Records": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 4,
+    "typical": 20,
+    "sale_url": "https://www.crashrecords.co.uk/collections/sale",
+    "deal": {
+     "title": "Teenage Mutant Ninja Turtles: Out Of The Shadows - Original Soundtrack",
+     "off": 65,
+     "now": 14.99,
+     "was": 42.99,
+     "url": "https://www.crashrecords.co.uk/products/teenage-mutant-ninja-turtles-out-of-the-shadows-original-soundtrack-pre-order"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0348/2704/2955/files/unnamed_10c24d74-7d48-4924-9b1f-17f62365e56b.jpg?v=1748532403"
+   },
+   "last_read": "2026-12-26"
   },
   "Ninja Tune": {
    "last_read": "2026-12-26",
@@ -2330,7 +3726,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://ninjatune.net/winter-sale",
+    "deal": null,
+    "picture": "https://ninjatune.net/images/ui/ninja-tune-logo.jpg"
    }
   },
   "Flashback Records": {
@@ -2356,7 +3755,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://flashback.co.uk/collections/used-cd-dvd-christmas-sale-2026",
+    "deal": null,
+    "picture": "http://flashback.co.uk/cdn/shop/files/Flashback-LOGO-IFro-Web.jpg?v=1669202681"
    }
   },
   "Bear Tree Records": {
@@ -2372,7 +3774,7 @@
      "further": false
     },
     "misses": 0,
-    "source": "feed",
+    "source": "section",
     "up_to": null,
     "flat": null,
     "extra": null,
@@ -2381,53 +3783,133 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 26,
-    "typical": 33
+    "share": 25,
+    "typical": 33,
+    "sale_url": "https://beartreerecords.com/collections/eoy26-sale",
+    "deal": {
+     "title": "Dalhous 'The Composite Moods Collection Vol.2: Point Blank Range' 2xLP",
+     "off": 71,
+     "now": 9.99,
+     "was": 33.99,
+     "url": "https://beartreerecords.com/products/dalhous-the-composite-moods-collection-vol-2-point-blank-range-2xlp"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0932/6872/products/ScreenShot2021-09-14at11.34.58.png?v=1631615721"
    }
   },
   "Badlands": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 5,
+    "typical": 17,
+    "sale_url": "https://badlands.co.uk/collections/sale",
+    "deal": {
+     "title": "Paul Weller - Fat Pop",
+     "off": 50,
+     "now": 52.5,
+     "was": 104.99,
+     "url": "https://badlands.co.uk/products/paul-weller-fat-pop"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0841/2738/3884/files/9c9c63424ed7e8dead7ace416b369441.jpg?v=1729734488"
+   },
+   "last_read": "2026-12-26"
   },
   "Action Records": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "uDiscover Music": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Proper Music": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Sound Knowledge": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Vinyl Tap": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Clocktower Records": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Domino": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "RareVinyl": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Vinyl Exchange": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Pie & Vinyl": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 32,
+    "sale_url": "http://pandvrecords.co.uk/product-category/sale/",
+    "deal": {
+     "title": "The New Eves – The New Eve Is Rising (Released 6th February 2026)",
+     "off": 40,
+     "now": 17.99,
+     "was": 29.99,
+     "url": null
+    },
+    "picture": "https://pandvrecords.co.uk/wp-content/uploads/2025/12/Alt-artwork-Dinked-cover-300x300.jpg"
+   },
+   "last_read": "2026-12-26"
   },
   "On": {
    "last_read": "2026-12-26",
@@ -2452,20 +3934,109 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": null,
+    "deal": null,
+    "picture": null
    }
   },
   "Carhartt WIP": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
+  },
+  "Nudie Jeans": {
+   "last_read": "2026-12-26",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 30,
+    "sale_url": "https://www.nudiejeans.com/en-GB/selection/sale-men",
+    "deal": null,
+    "picture": "https://nudie.centracdn.net/client/dynamic/images/7989_5bec30c031-114493-04-gritty-jackson-dry-old-hover-flatshot-2400.jpg"
+   }
   },
   "Edwin": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 40,
+    "sale_url": "https://edwin-europe.com/gb-en/sale",
+    "deal": null,
+    "picture": "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034254_01_99-st-01.jpg"
+   },
+   "last_read": "2026-12-26"
   },
   "Triads": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 90,
+    "typical": 50,
+    "sale_url": "https://triadsclothing.co.uk/collections/sale",
+    "deal": {
+     "title": "Market Long Bois Varsity Jacket - Coconut",
+     "off": 70,
+     "now": 65.69,
+     "was": 218.95,
+     "url": "https://triadsclothing.co.uk/products/389000085"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0661/2382/5375/files/1685459040_013051_COCUNUT.jpg?v=1685459255"
+   },
+   "last_read": "2026-12-26"
   },
   "Working Class Heroes": {
    "last_read": "2026-12-26",
@@ -2479,23 +4050,27 @@
      "extra": 0,
      "further": false
     },
-    "misses": 1,
-    "source": "banner",
+    "misses": 0,
+    "source": "section",
     "up_to": null,
     "flat": null,
     "extra": null,
     "further": false,
-    "name": "Boxing day sale",
+    "name": null,
     "ends": null,
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 55,
+    "sale_url": "https://www.workingclassheroes.co.uk/male/onsale",
+    "deal": null,
+    "picture": "https://www.workingclassheroes.co.uk/images/products/M/MK/mkn1726ny91-m.jpg?width=440&height=440&quality=90&format=webp&bgcolor=ffffff&scale=both"
    }
   },
   "Canopy": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Finisterre": {
    "last_read": "2026-12-26",
@@ -2520,20 +4095,62 @@
     "ends_on": null,
     "codes": [],
     "share": 35,
-    "typical": 30
+    "typical": 30,
+    "sale_url": "https://finisterre.com/collections/sale",
+    "deal": {
+     "title": "Men's Coastland Insulated Parka",
+     "off": 50,
+     "now": 118.0,
+     "was": 235.0,
+     "url": "https://finisterre.com/products/mens-recycled-coastland-insulated-parka-timber-green"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1074/5128/files/coastland-insulated-parka-timber-green.jpg?v=1759501169"
    }
   },
   "Turnbull & Asser": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 2,
+    "typical": 50,
+    "sale_url": "https://turnbullandasser.co.uk/collections/sale",
+    "deal": {
+     "title": "Port Cashmere V-Neck Jumper",
+     "off": 65,
+     "now": 190.0,
+     "was": 545.0,
+     "url": "https://turnbullandasser.co.uk/products/port-cashmere-v-neck-jumper"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0267/6254/3149/files/ZZKC4251_205000_2009_F.jpg?v=1697828142"
+   },
+   "last_read": "2026-12-26"
   },
   "Church's": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Mackintosh": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Couverture & The Garbstore": {
    "last_read": "2026-12-26",
@@ -2548,7 +4165,7 @@
      "further": false
     },
     "misses": 0,
-    "source": "feed",
+    "source": "section",
     "up_to": null,
     "flat": null,
     "extra": null,
@@ -2558,7 +4175,16 @@
     "ends_on": null,
     "codes": [],
     "share": 36,
-    "typical": 50
+    "typical": 50,
+    "sale_url": "https://www.couvertureandthegarbstore.com/collections/mens-sale",
+    "deal": {
+     "title": "x Tomas Gittins Type 2+3 Hemp Denim Jacket Rinse",
+     "off": 50,
+     "now": 175.0,
+     "was": 350.0,
+     "url": "https://www.couvertureandthegarbstore.com/products/x-tomas-gittins-type-2-3-hemp-denim-jacket-rinse"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0552/9269/0532/files/TOMAS_GITTINS_TDR_JACKET-1.jpg?v=1769439338"
    }
   },
   "Hifix": {
@@ -2584,7 +4210,16 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": 35,
+    "sale_url": "https://www.hifix.co.uk/product-tag/deals/",
+    "deal": {
+     "title": "Polk Reserve R600 Floorstanding Speakers",
+     "off": 44,
+     "now": 899.0,
+     "was": 1599.0,
+     "url": "https://www.hifix.co.uk/product/polk-reserve-r600-floorstanding-speakers/"
+    },
+    "picture": "https://www.hifix.co.uk/wp-content/uploads/2023/12/products-49485-2_3.jpg"
    }
   },
   "Smart Home Sounds": {
@@ -2610,12 +4245,16 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://www.smarthomesounds.co.uk/flash-sale",
+    "deal": null,
+    "picture": "https://www.smarthomesounds.co.uk/static/version1798011392/frontend/Sozo/smarthomesounds/en_GB/images/logo.svg"
    }
   },
   "Audio T": {
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "last_read": "2026-12-26"
   },
   "Bose": {
    "last_read": "2026-12-26",
@@ -2640,12 +4279,46 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null
+    "typical": null,
+    "sale_url": "https://www.bose.co.uk/c/boxing-day-sale",
+    "deal": null,
+    "picture": "https://www.bose.co.uk/on/demandware.static/Sites-Bose_UK-Site/-/default/dwd12d3ccc/images/logo.png"
    }
   },
   "Elliot Brown": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-26",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 16,
+    "typical": 40,
+    "sale_url": null,
+    "deal": {
+     "title": "CANFORD: 202-024",
+     "off": 41,
+     "now": 208.33,
+     "was": 354.17,
+     "url": "https://elliotbrownwatches.com/products/canford-202-024-n08"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0110/7142/2560/files/202-024-N08_Straight_on.png?v=1765464810"
+   },
+   "last_read": "2026-12-26"
   },
   "Fenwick": {
    "last_read": "2026-12-26",
@@ -2670,7 +4343,16 @@
     "ends_on": null,
     "codes": [],
     "share": 33,
-    "typical": 30
+    "typical": 30,
+    "sale_url": "https://fenwick.co.uk/collections/sale-men",
+    "deal": {
+     "title": "Small Arch Logo Cotton Crewneck Sweatshirt Black",
+     "off": 50,
+     "now": 60.0,
+     "was": 120.0,
+     "url": "https://fenwick.co.uk/products/billionaire-boys-club-small-arch-logo-crewneck-black-bc004"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A521029_000_001.jpg?v=1773319964"
    }
   }
  }
