@@ -86,6 +86,7 @@ def test_sale_wording(html, expected):
     "<p>Up to 50% off jewellery</p>",
     "<p>Enjoy 50% off any reeds when you spend £60. Use code: REEDS</p>",
     "<a>Christmas offers</a>",
+    "<p>20% off platinum wedding rings, use code WED20</p>",
     "<p>We stock hundreds of brands with up to 75% off RRP</p>",
     "<p>New here? Enjoy 20% off. Code: CBNEW</p>",
     "<!-- 20% off with code HIDDEN20 -->",
@@ -184,3 +185,12 @@ def test_parse_day(text, expected):
 def test_announcements(html, expected):
     found = judge(html)
     assert (found["on"], found["upcoming"]) == (False, expected)
+
+
+def test_example_deal_is_in_stock_and_hides_prices_without_tax():
+    def item(was, now, title="Wool coat", **extra):
+        return {**product(str(now), str(was), **extra), "title": title, "handle": "coat"}
+    deal = reader.pick_deal([item(100, 60), item(20, 5, "Gift set"), item(100, 40, available=False)], HOME, "GBP")
+    assert (deal["title"], deal["off"], deal["now"], deal["url"]) == ("Wool coat", 40, 60, HOME + "/products/coat")
+    assert reader.pick_deal([item(354.17, 208.33)], HOME, "GBP")["now"] is None
+    assert reader.pick_deal([item(100, 60)], HOME, "EUR")["now"] is None

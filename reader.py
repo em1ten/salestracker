@@ -208,7 +208,9 @@ def pick_deal(products, home, currency):
     usual = statistics.median(was for _, was, _, _ in known)
     cut, was, now, product = max((k for k in known if k[1] >= usual), key=lambda k: (round(k[0]), k[1]))
     images = product.get("images") or []
-    pounds = currency == "GBP"
+    # £354.17 is £425 without VAT: such a feed leaves the tax off, so its prices would mislead.
+    without_tax = sum(was % 1 > 0.01 and abs(was * 1.2 - round(was * 1.2)) < 0.011 for _, was, _, _ in known)
+    pounds = currency == "GBP" and 5 * without_tax < len(known)
     return {"title": squash(product.get("title") or "")[:90], "off": round(cut),
             "now": now if pounds else None, "was": was if pounds else None,
             "url": urljoin(home, f"/products/{product['handle']}") if product.get("handle") else None,
@@ -295,7 +297,7 @@ def find_codes(soup):
         if isinstance(node, Comment) or "<" in node:
             continue  # hidden markup, not shown on the page
         around = surroundings(node)
-        if PERSONAL_OFFER.search(around) or ONE_PRODUCT.search(around) or not re.search(r"%|\boff\b|\bsale\b", around, re.I):
+        if PERSONAL_OFFER.search(around) or ONE_PRODUCT.search(around) or JEWELLERY.search(around) and not WATCHES.search(around) or not re.search(r"%|\boff\b|\bsale\b", around, re.I):
             continue
         for code in CODE.findall(around):
             if code not in NOT_CODES and len(codes) < 3:
