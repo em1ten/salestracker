@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Schuh",
+  "type": "Menswear",
+  "url": "https://www.schuh.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "size?",
+  "type": "Menswear",
+  "url": "https://www.size.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Footasylum",
+  "type": "Menswear",
+  "url": "https://www.footasylum.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Office",
+  "type": "Menswear",
+  "url": "https://www.office.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "JD Sports",
+  "type": "Menswear",
+  "url": "https://www.jdsports.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Foot Locker",
+  "type": "Menswear",
+  "url": "https://www.footlocker.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "The Hip Store",
+  "type": "Menswear",
+  "url": "https://www.thehipstore.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Sole Trader",
+  "type": "Menswear",
+  "url": "https://www.soletrader.co.uk/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Kick Game",
+  "type": "Menswear",
+  "url": "https://www.kickgame.co.uk/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Scotts Menswear",
+  "type": "Menswear",
+  "url": "https://www.scottsmenswear.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Tessuti",
+  "type": "Menswear",
+  "url": "https://www.tessuti.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Pro:Direct",
+  "type": "Menswear",
+  "url": "https://www.prodirectsport.com/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Adidas",
+  "type": "Menswear",
+  "url": "https://www.adidas.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Nike",
+  "type": "Menswear",
+  "url": "https://www.nike.com/gb/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Converse",
+  "type": "Menswear",
+  "url": "https://www.converse.com/uk/en/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Vans",
+  "type": "Menswear",
+  "url": "https://www.vans.co.uk/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Puma",
+  "type": "Menswear",
+  "url": "https://uk.puma.com/uk/en",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Reebok",
+  "type": "Menswear",
+  "url": "https://www.reebok.co.uk/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Onitsuka Tiger",
+  "type": "Menswear",
+  "url": "https://www.onitsukatiger.com/gb/en-gb/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Saucony",
+  "type": "Menswear",
+  "url": "https://www.saucony.com/en-gb/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Salomon",
+  "type": "Menswear",
+  "url": "https://www.salomon.com/en-gb",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Hoka",
+  "type": "Menswear",
+  "url": "https://www.hoka.com/en/gb/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Diadora",
+  "type": "Menswear",
+  "url": "https://www.diadora.com/en/gb/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Superga",
+  "type": "Menswear",
+  "url": "https://www.superga.co.uk/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Gola",
+  "type": "Menswear",
+  "url": "https://www.gola.co.uk/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Courir",
+  "type": "Menswear",
+  "url": "https://www.courir.com/en/",
+  "feed": false,
+  "icon": "shoe"
+ },
+ {
+  "name": "Filling Pieces",
+  "type": "Menswear",
+  "url": "https://www.fillingpieces.com/",
+  "feed": true,
+  "icon": "shoe"
+ },
+ {
+  "name": "Common Projects",
+  "type": "Menswear",
+  "url": "https://www.commonprojects.com/",
+  "feed": true,
+  "icon": "shoe"
+ }
+]
