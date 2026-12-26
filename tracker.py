@@ -6,7 +6,7 @@ CLEAN_READS_TO_END = 2
 DEEPER_BY = 10  # points on the headline discount
 EXTRA_DEEPER_BY = 5  # points on an "extra N% off"
 RESUME_WITHIN = 5  # days; a sale back this soon is the same sale
-FEED_ON, FEED_STAYS_ON = 25, 15  # percent of the range reduced
+FEED_ON, FEED_STAYS_ON = 15, 10  # percent of the range reduced
 
 
 def days_since(day, today):
@@ -86,7 +86,7 @@ def update(record, reading, today):
                     "best": {"depth": depth(reading), "extra": reading["extra"] or 0,
                              "further": reading["further"]}}
             alert = None if first else "start"
-    elif sale["source"] == "feed" and reading["source"] == "banner" and days_since(sale["since"], today) > 7:
+    elif sale["source"] != "banner" and reading["source"] == "banner" and days_since(sale["since"], today) > 7:
         # Reduced stock was there for a while; only now does the shop call it a sale.
         sale = {**sale, "started": day, "since": day}
         alert = "start"
@@ -99,7 +99,8 @@ def update(record, reading, today):
             "best": {"depth": max(best["depth"], depth(reading)),
                      "extra": max(best["extra"], reading["extra"] or 0),
                      "further": best["further"] or reading["further"]}}
-    for key in ("source", "up_to", "flat", "extra", "further", "name", "ends", "ends_on", "codes", "share", "typical"):
+    for key in ("source", "up_to", "flat", "extra", "further", "name", "ends", "ends_on", "codes", "share", "typical",
+                "sale_url", "deal", "picture"):
         sale[key] = reading[key]
     record["sale"] = sale
     return record, alert

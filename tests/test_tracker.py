@@ -10,7 +10,7 @@ DAY = date(2026, 12, 24)
 def reading(**facts):
     return {"ok": True, "source": "banner", "on": True, "up_to": None, "flat": None, "extra": None,
             "further": False, "name": None, "ends": None, "ends_on": None, "codes": [], "upcoming": None,
-            "share": None, "typical": None, **facts}
+            "share": None, "typical": None, "sale_url": None, "deal": None, "picture": None, **facts}
 
 
 OFF = reading(on=False)

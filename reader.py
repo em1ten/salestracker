@@ -10,6 +10,8 @@ import requests
 from bs4 import BeautifulSoup, Comment
 from protego import Protego
 
+import salepage
+
 USER_AGENT = "sale-checker/0.1"
 TIMEOUT = 20
 MIN_DELAY = 2  # seconds between requests to one shop
@@ -33,13 +35,13 @@ FURTHER = re.compile(r"\bfurther (?:reductions|markdowns)\b", re.I)
 SALE_ON = re.compile(r"\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)", re.I)
 # "Christmas offers" and "seasonal offers" are often gift pages, so they don't count.
 NAMED_SALE = re.compile(
-    r"\b(?!(?:christmas|seasonal) offers)(winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
-    r"|new year|january|archive|black friday|cyber monday) (?:sale|offers)\b|\b(black friday)\b", re.I)
+    r"\b(?!(?:christmas|seasonal|holiday) offers)(winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
+    r"|new year|january|archive|holiday|black friday|cyber monday) (?:sale|offers)\b|\b(black friday)\b", re.I)
 # Months in which a sale's name can be true; old links stay on pages for months.
 IN_SEASON = {
     "winter": {11, 12, 1, 2, 3}, "christmas": {11, 12, 1}, "boxing day": {12, 1},
     "new year": {12, 1}, "january": {12, 1, 2}, "summer": {5, 6, 7, 8, 9},
-    "spring": {3, 4, 5, 6}, "autumn": {8, 9, 10, 11}, "black friday": {11}, "cyber monday": {11, 12},
+    "holiday": {11, 12, 1}, "spring": {3, 4, 5, 6}, "autumn": {8, 9, 10, 11}, "black friday": {11}, "cyber monday": {11, 12},
 }
 WHOLE_SHOP = re.compile(r"\bsale\b|\beverything\b|\bsite[- ]?wide\b|\bstore[- ]?wide\b|\bselected\b", re.I)
 ANY_OFFER = re.compile("|".join(p.pattern for p in (UP_TO, EXTRA, FLAT, FURTHER, SALE_ON, NAMED_SALE)), re.I)
@@ -190,6 +192,29 @@ def measure(products):
     }
 
 
+def pick_deal(products, home, currency):
+    """One good reduced product: a real discount on something of at least usual price, still well in stock."""
+    known = []
+    for product in products:
+        variants = product.get("variants") or []
+        in_stock = [v for v in variants if v.get("available", True)]
+        cut = discount(product)
+        if not cut or not 10 <= cut <= 80 or not is_menswear(product) or 2 * len(in_stock) < len(variants):
+            continue
+        variant = max(in_stock, key=lambda v: 1 - float(v.get("price") or 0) / (float(v.get("compare_at_price") or 0) or 1))
+        known.append((cut, float(variant["compare_at_price"]), float(variant["price"]), product))
+    if not known:
+        return None
+    usual = statistics.median(was for _, was, _, _ in known)
+    cut, was, now, product = max((k for k in known if k[1] >= usual), key=lambda k: (round(k[0]), k[1]))
+    images = product.get("images") or []
+    pounds = currency == "GBP"
+    return {"title": squash(product.get("title") or "")[:90], "off": round(cut),
+            "now": now if pounds else None, "was": was if pounds else None,
+            "url": urljoin(home, f"/products/{product['handle']}") if product.get("handle") else None,
+            "picture": images[0].get("src") if images else None}
+
+
 def read_feed_page(shop, url):
     try:
         return shop.get(url).json()["products"]
@@ -213,7 +238,7 @@ def read_feed(shop, home):
             break
     if not products:
         raise Unreadable("feed is empty")
-    return measure(products.values())
+    return {**measure(products.values()), "products": list(products.values())}
 
 
 def squash(text):
@@ -375,44 +400,6 @@ def judge(soup, today):
     }
 
 
-SALE_WORD = re.compile(r"\b(?:sale|clearance|reduc|markdown|offers?|discount|soldes|archive|last chance|up to|% off)\b|\d%", re.I)
-
-
-def look_for_clues(shop, url, soup, today):
-    """Temporary: what a shop with no detected sale shows elsewhere."""
-    links = {}
-    for a in soup.find_all("a", href=True):
-        words = squash(a.get_text(" ", strip=True))[:60]
-        path = urlsplit(urljoin(url, a["href"])).path
-        if re.search(r"\bsale\b|clearance|outlet|offers|reduc", words + " " + re.sub(r"[-_/]", " ", path), re.I):
-            links.setdefault(urljoin(url, a["href"]).split("?")[0], words)
-    alts = [i.get("alt")[:80] for i in soup.find_all(alt=True) if SALE_WORD.search(i.get("alt"))][:4]
-    texts = []
-    for node in soup.find_all(string=SALE_WORD):
-        words = squash(str(node))[:90]
-        if words not in texts:
-            texts.append(words)
-    found = {"links": list(links.items())[:8], "alts": alts, "texts": texts[:10]}
-    best = next((u for u, w in links.items() if re.fullmatch(r"(?:shop |view |the |all |mens? |winter |boxing day |christmas )*sale(?: now on)?", w, re.I)), None) \
-        or next((u for u in links if re.search(r"/(?:mens-|winter-|all-)?sale/?$", u)), None)
-    if best and urlsplit(best).netloc == urlsplit(url).netloc:
-        try:
-            page = shop.get(best)
-            s2 = BeautifulSoup(page.text, "html.parser")
-            for tag in s2(["script", "style", "noscript", "template"]):
-                tag.decompose()
-            body = s2.get_text(" ", strip=True)
-            found["page"] = {"url": page.url, "h1": [squash(h.get_text(" ", strip=True))[:60] for h in s2.find_all("h1")][:2],
-                "offers": [o[:80] for o in find_offers(s2, today)[:4]], "chars": len(body),
-                "count": re.findall(r"\b\d[\d,]* (?:products?|items?|results?|styles?)\b", body, re.I)[:3],
-                "struck": len(s2.find_all(["s", "del", "strike"])),
-                "was": len(s2.find_all(class_=re.compile(r"compare|was-?price|old-?price|price-?-?old|rrp|strike|line-through|on-sale", re.I))),
-                "prices": len(re.findall(r"£\s?\d", body)), "badges": len(re.findall(r"\d\d?% ?off|-\d\d?%", body, re.I))}
-        except Unreadable as error:
-            found["page"] = {"url": best, "error": str(error)}
-    return found
-
-
 def read_homepage(shop, url, today):
     response = shop.get(url)
     html = response.text
@@ -422,32 +409,81 @@ def read_homepage(shop, url, today):
     title = squash(soup.title.get_text())[:80] if soup.title else None
     for tag in soup(["script", "style", "noscript", "template", "title"]):
         tag.decompose()
-    clues = look_for_clues(shop, response.url, soup, today)
+    for image in soup.find_all("img", alt=True):
+        words = re.sub(r"[-_]+", " ", image["alt"])
+        if ANY_OFFER.search(words):  # a banner that is a picture, described for people who can't see it
+            banner = soup.new_tag("p")
+            banner.string = words
+            image.insert_after(banner)
     text = soup.get_text(" ", strip=True)
     if len(text) < 500:
         raise Unreadable(f"almost no text without JavaScript ({len(text)} characters)")
     country = re.search(r'Shopify\.country\s*=\s*"(\w+)"', html)
-    return {"final_url": response.url, "country": country and country[1], "title": title, "clues": clues, **judge(soup, today)}
+    # Prices in a feed are in the shop's own currency, whatever country is chosen.
+    money = re.search(r'Shopify\.currency\s*=\s*\{"active":"(\w+)","rate":"([\d.]+)"', html)
+    preview = soup.find("meta", property="og:image")
+    return {"currency": money[1] if money and float(money[2]) == 1 else None,
+            "picture": urljoin(response.url, preview["content"]) if preview and preview.get("content") else None,
+            "link": salepage.find_link(soup, response.url), "final_url": response.url, "country": country and country[1], "title": title, **judge(soup, today)}
+
+
+def read_sale_page(shop, url, today, home, currency):
+    """Open the shop's sale page once and measure it. Shopify gives the same page as data."""
+    collection = re.search(r"^(.*/collections/[^/?]+)", url)
+    if collection:
+        try:
+            products = read_feed_page(shop, collection[1] + f"/products.json?limit={FEED_PAGE_SIZE}")
+            found = measure(products)
+            deal = pick_deal(products, home, currency)
+            return {"items": found["reduced"], "typical": found["typical_discount"], "deal": deal, "picture": None}
+        except Unreadable:
+            pass
+    response = shop.get(url)
+    if CHALLENGE.search(response.text):
+        raise Unreadable("bot challenge page")
+    soup = BeautifulSoup(response.text, "html.parser")
+    for tag in soup(["script", "style", "noscript", "template"]):
+        tag.decompose()
+    return salepage.measure_page(soup, response.url)
 
 
 def read(entry, today, shop=None):
     """One reading. "ok" is false when nothing can be concluded, which never means "no sale"."""
     shop = shop or Shop()
     try:
-        found = {"ok": True, "source": "banner", "share": None, "typical": None,
+        found = {"ok": True, "source": "banner", "share": None, "typical": None, "deal": None,
                  **read_homepage(shop, entry["url"], today)}
-        if entry["feed"] is True and not found["on"]:
+        home, currency, link = found["final_url"], found.pop("currency"), entry.get("sale", found.pop("link"))
+        problems = []
+        if entry["feed"]:
             try:
-                feed = read_feed(shop, found["final_url"])
+                feed = read_feed(shop, home)
+                found.update(share=feed["reduced_share"], typical=feed["typical_discount"],
+                             deal=pick_deal(feed["products"], home, currency))
             except Unreadable as error:
-                return {**found, "ok": False, "reason": f"feed: {error}"}
-            found.update(source="feed", share=feed["reduced_share"], typical=feed["typical_discount"])
-        elif entry["feed"] and found["on"]:
+                problems.append(f"feed: {error}")
+        section = None
+        if link or entry["feed"] and link is not False:
             try:
-                feed = read_feed(shop, found["final_url"])
-                found.update(share=feed["reduced_share"], typical=feed["typical_discount"])
-            except Unreadable:
-                pass  # the sale is known; it only goes without these two figures
+                section = read_sale_page(shop, link or urljoin(home, "/collections/sale"), today, home, currency)
+            except Unreadable as error:
+                if link and "robots.txt disallows" not in str(error):
+                    problems.append(f"sale page: {error}")
+        in_section = section is not None and section["items"] >= salepage.FEWEST_ITEMS
+        if in_section:
+            link = link or urljoin(home, "/collections/sale")
+            found.update({key: section[key] for key in ("typical", "deal", "picture") if section[key]})
+        if not found["on"]:
+            if in_section:
+                found.update(on=True, source="section", upcoming=None)
+            elif problems:
+                return {**found, "ok": False, "reason": "; ".join(problems)}
+            elif entry["feed"] is True:
+                found["source"] = "feed"
+        found["sale_url"] = link or None
+        found["items"] = section and section["items"]
+        if found["deal"]:
+            found["picture"] = found["deal"].pop("picture") or found["picture"]
         return found
     except Unreadable as error:
         return {"ok": False, "reason": str(error)}
