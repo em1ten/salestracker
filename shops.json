@@ -65,7 +65,7 @@
   {"name": "Blundstone", "type": "Menswear", "url": "https://www.blundstone.co.uk/", "feed": true, "icon": "shoe"},
   {"name": "Clarks Originals", "type": "Menswear", "url": "https://www.clarks.com/en-gb/originals", "feed": false, "icon": "shoe"},
   {"name": "R.M.Williams", "type": "Menswear", "url": "https://www.rmwilliams.com/uk", "feed": false, "icon": "shoe"},
-  {"name": "Sanders", "type": "Menswear", "url": "https://www.sanders-uk.com/", "feed": false, "icon": "shoe"},
+  {"name": "Sanders", "type": "Menswear", "url": "https://www.sanders-uk.com/", "feed": false, "icon": "shoe", "sale": false},
   {"name": "William Lennon", "type": "Menswear", "url": "https://williamlennon.co.uk/", "feed": false, "icon": "shoe"},
   {"name": "Padmore & Barnes", "type": "Menswear", "url": "https://www.padmore-barnes.com/", "feed": false, "icon": "shoe"},
   {"name": "Morjas", "type": "Menswear", "url": "https://www.morjas.com/uk/", "feed": false, "icon": "shoe"},

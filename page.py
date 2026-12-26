@@ -47,8 +47,8 @@ def changed(sale):
 
 def breadth(share):
     """How much of the shop is reduced, in words."""
-    for least, words in ((90, "Nearly everything"), (65, "Most of the shop"), (42, "About half the shop"),
-                         (28, "About a third of the shop"), (15, "Part of the shop")):
+    for least, words in ((90, "Nearly everything"), (65, "Most of the shop"), (42, "Half the shop"),
+                         (28, "A third of the shop"), (15, "Part of the shop")):
         if share >= least:
             return words
     return "A few items"
@@ -78,8 +78,8 @@ def notes(sale, today):
         labels.append("Further reductions")
     if sale["share"] and sale["typical"]:
         lines.append(f"{breadth(sale['share'])}, usually {sale['typical']}%\u00a0off")
-    if sale["source"] == "feed":
-        lines.append("Not mentioned on the homepage")
+    elif sale["typical"] and depth_shown(sale):
+        lines.append(f"Usually {sale['typical']}%\u00a0off")
     if sale["started"]:
         lines.append(f"Started {short(sale['started'])}")
     elif (today - date.fromisoformat(sale["since"])).days >= OLD_DAYS:
@@ -88,7 +88,20 @@ def notes(sale, today):
     return labels, lines
 
 
-def row(entry, record, today):
+def money(amount):
+    return f"£{amount:,.0f}" if amount == int(amount) else f"£{amount:,.2f}"
+
+
+def example(deal):
+    """One reduced item, with its own link when the shop's page gave one."""
+    price = f"<b>{money(deal['now'])}</b> <s>{money(deal['was'])}</s>" if deal["now"] else f"<b>{deal['off']}% off</b>"
+    inside = f'<span>e.g. {escape(deal["title"])}</span> {price}'
+    if not deal["url"]:
+        return f'<p class="deal">{inside}</p>'
+    return f'<a class="deal" href="{escape(deal["url"])}" target="_blank" rel="noreferrer">{inside}</a>'
+
+
+def row(entry, record, today, pic=None):
     sale, upcoming = record.get("sale"), record.get("upcoming")
     small, big, meter, day, codes, labels, score, bars = "", "", "", "", [], [], 0, 0
     if sale:
@@ -118,6 +131,11 @@ def row(entry, record, today):
     chips = "".join(f'<button class="code" data-code="{escape(c)}" aria-label="Copy code {escape(c)}">'
                     f'<b>{icon("tag")}{escape(c)}</b><span>Copy code</span></button>'
                     for c in codes)
+    deal = example(sale["deal"]) if sale and sale.get("deal") else ""
+    address = sale and sale.get("sale_url") or entry["url"]
+    photo = f'<img src="{escape(pic)}" alt="" loading="lazy">' if pic else icon(picture, "art")
+    # What a visitor saw last time, so that the page can point out what has changed since.
+    seen = escape(f"{depth_shown(sale) or 0}|{sale['extra'] or 0}|{','.join(sale['codes'])}") if sale else ""
     dates = ""
     if upcoming and not sale:
         dates = f' data-starts="{upcoming}"'
@@ -126,11 +144,10 @@ def row(entry, record, today):
     elif kind == "off" and "last_read" in record and not record.get("last_sale"):
         dates = " data-waiting"
     return (f'<li class="{kind} b{bars}"{dates} data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
-            f' data-bars="{bars}" data-changed="{day}"{" data-has-code" if codes else ""}>'
-            f'<div class="cut"><small>{icon("calendar") if kind == "soon" else ""}{escape(small)}</small>{escape(big)}</div>'
-            f'{icon(picture, "art")}'
-            f'<div class="what"><h2><a href="{escape(entry["url"])}" target="_blank" rel="noreferrer">{name}</a></h2>'
-            f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}'
+            f' data-bars="{bars}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}>'
+            f'<div class="photo">{photo}</div><div class="cut"><small>{icon("calendar") if kind == "soon" else ""}{escape(small)}</small>{escape(big)}</div>'
+            f'<div class="what"><h2><a href="{escape(address)}" target="_blank" rel="noreferrer">{name}</a></h2>'
+            f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}{deal}'
             f'<div class="pills">{pills}</div>{chips}</div>'
             f'<button class="star" aria-pressed="false" aria-label="{name} in my shops">{icon("star", "")}</button></li>')
 
@@ -143,7 +160,7 @@ def order(pair):
     return group, -rate(sale)[0] if sale else 0, entry["name"].casefold()
 
 
-def build(entries, shops, now):
+def build(entries, shops, now, pics=None):
     pairs = sorted(((e, shops[e["name"]]) for e in entries), key=order)
     on = sum(bool(record.get("sale")) for _, record in pairs)
     types = [t for t, _ in Counter(e["type"] for e in entries).most_common()]
@@ -158,7 +175,7 @@ def build(entries, shops, now):
         "{{moment}}": escape(next_moment(now.date())),
         "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{icon(TYPE_ICONS.get(t, "tag"))}{escape(t)}<small></small></button>'
                              for t in types),
-        "{{rows}}": "\n".join(row(*pair, now.date()) for pair in pairs),
+        "{{rows}}": "\n".join(row(*pair, now.date(), (pics or {}).get(pair[0]["name"])) for pair in pairs),
     }
     for key, value in values.items():
         template = template.replace(key, value)

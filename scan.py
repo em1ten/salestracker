@@ -14,6 +14,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import page
+import pictures
 import tracker
 from reader import read
 
@@ -27,7 +28,11 @@ def read_all(entries, today):
 
 def write_page(entries, shops, checked):
     shutil.copytree("static", "site", dirs_exist_ok=True)
-    Path("site/index.html").write_text(page.build(entries, shops, checked))
+    pictures.fetch_all(shops)
+    names = {e["name"]: pictures.file_name(e["name"]) for e in entries}
+    pics = {name: f"pics/{file}" for name, file in names.items()
+            if shops[name].get("sale") and (pictures.FOLDER / file).exists()}
+    Path("site/index.html").write_text(page.build(entries, shops, checked, pics))
 
 
 def main():

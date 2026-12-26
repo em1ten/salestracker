@@ -13,6 +13,9 @@ code open to everyone. It doesn't list products.
 - `reader.py`: reads one shop. The homepage wording comes first. Only when it
   mentions no sale does a small sample of the feed decide. Use `"rating"` for a shop that is
   discounted all year: its feed then helps to rate a sale but never decides that one is on.
+- `salepage.py`: finds the shop's sale page from its menu, measures what is reduced
+  there and picks one example. In `shops.json`, `"sale": false` skips this for a shop.
+- `pictures.py`: makes a small picture for each sale.
 - `tracker.py`: keeps each sale's history and decides on alerts. A page that
   can't be read changes nothing. A sale ends after two clean reads without it.
   A shop's first read never alerts.

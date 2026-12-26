@@ -457,7 +457,7 @@ def read(entry, today, shop=None):
         found = {"ok": True, "source": "banner", "share": None, "typical": None, "deal": None,
                  **read_homepage(shop, entry["url"], today)}
         home, currency, link = found["final_url"], found.pop("currency"), entry.get("sale", found.pop("link"))
-        calls_it_sale = found.pop("calls_it_sale") or bool(entry.get("sale"))
+        calls_it_sale = found.pop("calls_it_sale")
         problems = []
         if entry["feed"]:
             try:
@@ -476,7 +476,8 @@ def read(entry, today, shop=None):
         in_section = section is not None and section["items"] >= salepage.FEWEST_ITEMS
         if in_section:
             link = link or urljoin(home, "/collections/sale")
-            found.update({key: section[key] for key in ("typical", "deal", "picture") if section[key]})
+            found.update({key: section[key] for key in ("deal", "picture") if section[key]})
+            found["typical"] = found["typical"] or section["typical"]
         if not found["on"]:
             # Some sale pages fill in their products later. The shop still says that it has a sale.
             hidden = section is not None and not section["exact"] and not section["items"] and calls_it_sale

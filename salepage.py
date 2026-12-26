@@ -24,7 +24,7 @@ FEWEST_ITEMS = 5
 
 # Reduced, but not what anyone comes to a sale for.
 POOR_EXAMPLE = re.compile(
-    r"second\b|seconds\b|refurb|ex[- ]display|open box|sample|gift|swatch|\bstraps?\b|cable|voucher|\bset\b|\bsocks?\b|mystery", re.I)
+    r"second\b|seconds\b|refurb|ex[- ]display|open box|sample|gift|swatch|\bstraps?\b|cable|voucher|\bset\b|\bsocks?\b|mystery|pendant|earrings?|necklace|bracelet", re.I)
 
 
 def words_of(link):

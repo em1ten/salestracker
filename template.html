@@ -79,27 +79,32 @@ select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px;
 ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .head { grid-column: 1 / -1; font-size: 1.35rem; font-weight: 700; line-height: 1.2; padding: 26px 0 4px; }
 .head:first-child { padding-top: 8px; }
-.shop { position: relative; display: flex; flex-direction: column; background: var(--good); border-radius: 12px; padding: 14px; }
-.cut { min-height: 3.9rem; font-size: 2.7rem; font-stretch: 75%; font-weight: 700; line-height: .9; letter-spacing: -.02em; display: flex; flex-direction: column; justify-content: flex-end; }
-.cut small { font-size: .95rem; font-stretch: 100%; font-weight: 500; letter-spacing: 0; line-height: 1.2; margin-bottom: 3px; }
+.shop { position: relative; display: flex; flex-direction: column; background: var(--good); border-radius: 12px; overflow: hidden; }
+.photo { height: 124px; background: rgb(128 128 128 / .16); display: grid; place-items: center; overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; background: #fff; }
+.art { width: 46px; height: 46px; stroke-width: 1.2; opacity: .45; }
+.cut { position: absolute; left: 0; top: 80px; background: inherit; border-radius: 0 12px 0 0; padding: 7px 12px 0 12px; font-size: 2.1rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; height: 45px; display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.cut small { font-size: .88rem; font-stretch: 100%; font-weight: 500; letter-spacing: 0; }
 .cut small:empty { display: none; }
-.what { display: flex; flex-direction: column; flex: 1; margin-top: 12px; }
-h2 { font-size: 1.2rem; font-weight: 700; line-height: 1.15; overflow-wrap: break-word; }
+.what { display: flex; flex-direction: column; flex: 1; padding: 3px 12px 12px; }
+h2 { font-size: 1.15rem; font-weight: 700; line-height: 1.15; overflow-wrap: break-word; }
 a { color: inherit; text-decoration: none; }
-/* The whole tile opens the shop; the star and the code sit above that link. */
+/* The whole tile opens the sale; the star, the example and the code sit above that link. */
 h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
-@media (hover: hover) { .shop:hover h2 { text-decoration: underline; text-underline-offset: 3px; } }
-.tags { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: .95rem; margin-top: 5px; }
+@media (hover: hover) { .shop:hover h2, .deal:hover span { text-decoration: underline; text-underline-offset: 3px; } }
+.tags { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: .92rem; margin-top: 4px; }
 .meter { font-weight: 600; white-space: nowrap; }
 .meter i { display: inline-block; width: 5px; margin-right: 2px; background: currentColor; opacity: .25; vertical-align: baseline; }
 .meter i:nth-child(1) { height: 6px; } .meter i:nth-child(2) { height: 9px; } .meter i:nth-child(3) { height: 12px; margin-right: 6px; }
 .m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
-.what p { font-size: 1rem; line-height: 1.3; margin-top: 7px; }
+.what .deal { position: relative; z-index: 1; display: block; margin-top: auto; padding-top: 9px; font-size: .92rem; line-height: 1.3; }
+.deal span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.deal s { opacity: .75; margin-left: 4px; }
+.what p { font-size: .95rem; line-height: 1.3; margin-top: 4px; }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
-.art { display: none; }
 .pills b { background: var(--ink); color: var(--paper); font-size: .88rem; font-weight: 600; line-height: 1.25; border-radius: 5px; padding: 3px 8px; margin-top: 9px; }
-.star { position: absolute; z-index: 1; top: 4px; right: 4px; width: 44px; height: 44px; background: none; border: 0; padding: 10px; }
-.star svg { width: 24px; height: 24px; display: block; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; opacity: .7; }
+.star { position: absolute; z-index: 1; top: 2px; right: 2px; width: 44px; height: 44px; background: none; border: 0; padding: 7px; }
+.star svg { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: var(--paper); color: var(--ink); display: block; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
 .star[aria-pressed=true] svg { fill: currentColor; opacity: 1; }
 .code { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 8px; width: 100%; background: var(--paper); color: var(--ink); border: 1.5px dashed var(--accent); border-radius: 6px; min-height: 48px; padding: 4px 10px; margin-top: 10px; }
 .code b { overflow-wrap: anywhere; }
@@ -112,38 +117,33 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .b1 { background: var(--small); }
 .soon { background: var(--soon); }
 .sale.b0 { background: var(--fill); }
-.b1 .cut, .sale.b0 .cut, .soon .cut { font-size: 2.1rem; min-height: 3.2rem; }
-.off { background: none; box-shadow: inset 0 0 0 1px var(--line); padding: 12px 14px; }
-.off .cut { display: none; }
-.off .what { margin-top: 0; }
+.off { background: none; box-shadow: inset 0 0 0 1px var(--line); }
+.off .cut, .off .photo { display: none; }
+.off .what { padding: 12px 14px; }
 .off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
 .off .star { top: 0; }
 .top { background: var(--top); }
-.top .art { display: block; position: absolute; stroke-width: 1.1; opacity: .4; }
-.top h2 { font-size: 1.55rem; }
-.top p { font-size: 1.08rem; }
-.top .cut { font-size: 4.6rem; min-height: 0; justify-content: flex-start; }
-.top .cut small { font-size: 1.05rem; }
+.new-visit { box-shadow: inset 0 0 0 2px var(--accent); }
+.more { grid-column: 1 / -1; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; font-weight: 600; }
 @media (max-width: 699px) {
-  .top { grid-column: 1 / -1; flex-direction: row; gap: 18px; padding: 18px 16px; }
-  .top .what { margin-top: 0; }
-  .top h2 { padding-right: 30px; }
-  .top .art { width: 60px; height: 60px; left: 34px; top: 108px; }
-  .top { min-height: 184px; }
+  .top { grid-column: 1 / -1; }
+  .top .photo { height: 190px; }
+  .top .cut { top: 136px; height: 55px; font-size: 3rem; }
+  .top .photo:has(svg) { height: 110px; }
+  .top .photo:has(svg) + .cut { top: 56px; }
+  .top h2 { font-size: 1.4rem; }
   .sale:not(.top) .meter + .type span { display: none; }
   .sale:not(.top) .meter + .type .icon { margin: 0; }
 }
 @media (min-width: 700px) {
   ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-  .shop { padding: 18px; }
-  .top { padding: 22px; }
-  .top .art { width: 92px; height: 92px; right: 20px; top: 58px; }
-  .top .cut { font-size: 5.6rem; }
+  .top .photo { height: 230px; }
+  .top .cut { top: 172px; height: 59px; font-size: 3.4rem; }
+  .top h2 { font-size: 1.45rem; }
 }
 @media (min-width: 1000px) {
   ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .top { grid-column: span 2; }
-  .shop:not(.top) { padding: 16px; }
 }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #moment { padding-top: 16px; max-width: 60ch; }
@@ -203,6 +203,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <details><summary>How sales are rated</summary>
 <p>This page works out the rating itself. It isn't the shop's claim or a review of the shop.</p>
 <p>It starts from the typical discount on reduced items, adds any extra percentage off, then marks the sale down when less than half of the range is reduced. A shop's "up to 50%" counts as about 30% off when its real prices can't be read.</p>
+<p>The example on a tile is one reduced item from the pages this site reads. It may not be the best one, and sizes may have sold out.</p>
 <p>It relies on the "was" prices that shops give, so a shop that inflates them will rate too high.</p>
 <p>A sale with no start date was already on when tracking began on {{first}}.</p>
 </details>
@@ -241,13 +242,27 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     coming: row => coming(row) >= 0,
     all: () => true,
   };
-  const TOP = 3;
+  // What each sale looked like when this browser last visited, a visit ending after three quiet hours.
+  const seen = Object.fromEntries(rows.filter(row => row.classList.contains("sale")).map(row => [row.dataset.name, row.dataset.seen]));
+  const visits = load("visits", {});
+  if (visits.last && Date.now() - visits.at > 3 * 36e5) visits.before = visits.last;
+  save("visits", { before: visits.before, last: seen, at: Date.now() });
+  for (const row of rows) {
+    if (!visits.before || !row.classList.contains("sale")) continue;
+    const before = visits.before[row.dataset.name];
+    const [depth, extra, codes] = row.dataset.seen.split("|");
+    const [oldDepth, oldExtra, oldCodes] = (before ?? "").split("|");
+    row.fresh = before === undefined ? "New sale" : +oldDepth && +depth >= +oldDepth + 10 || +extra >= +oldExtra + 5 ? "Now deeper"
+      : codes.split(",").some(code => code && !oldCodes.split(",").includes(code)) ? "New code" : "";
+  }
+  const TOP = 3, FOLD = 12;
+  const unfolded = new Set();
   const headings = titles => titles.map(title =>
     Object.assign(document.createElement("li"), { className: "head", textContent: title }));
-  const sections = headings(["Best right now", "More big sales", "Good sales", "Smaller sales", "Not enough detail to rate", "Starting soon", "No sale right now"]);
+  const sections = headings(["New since your last visit", "Best right now", "More big sales", "Good sales", "Smaller sales", "Not enough detail to rate", "Starting soon", "No sale right now"]);
   const comingSections = headings(["Starting soon", "Ending this week", "No sale yet"]);
-  const section = row => row.classList.contains("off") ? 6 : row.classList.contains("soon") ? 5
-    : [4, 3, 2, 1][row.dataset.bars];
+  const section = row => row.classList.contains("off") ? 7 : row.classList.contains("soon") ? 6
+    : row.fresh ? 0 : [5, 4, 3, 2][row.dataset.bars];
   const group = row => row.classList.contains("sale") ? 0 : row.classList.contains("soon") ? 1 : 2;
   const byName = (a, b) => a.dataset.name.localeCompare(b.dataset.name);
   const sorts = {
@@ -264,6 +279,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       && (!coded || "hasCode" in row.dataset) && (!type || row.dataset.type === type);
     const searching = view.show === "all" ? plain(wanted) : "";
     const fits = row => passes(row, view) && plain(row.dataset.name).includes(searching);
+    const filters = [view.mine && "My shops", view.coded && "Has a code", view.type].filter(Boolean);
     const inThisTab = rows.filter(inTab[view.show]);
     let shown = 0;
     for (const row of rows) {
@@ -275,14 +291,22 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const when = row => row.dataset.starts || row.dataset.ends || "";
     rows.sort(ahead ? (a, b) => when(a).localeCompare(when(b)) || byName(a, b) : sorts[view.sort]);
     const grouped = !ahead && view.sort === "best";
-    const best = grouped ? rows.filter(row => !row.hidden && section(row) === 1).slice(0, TOP) : [];
+    const best = grouped ? rows.filter(row => !row.hidden && section(row) === 2).slice(0, TOP) : [];
     for (const row of rows) row.classList.toggle("top", best.includes(row));
     const place = (heads, where) => heads.flatMap((head, n) => {
       const inside = rows.filter(row => !row.hidden && where(row) === n);
-      return inside.length ? [head, ...inside] : [];
+      if (!inside.length) return [];
+      // A long run of weaker sales is folded, so that the page stays quick to look through.
+      if (ahead || filters.length || searching || n < 2 || unfolded.has(head) || inside.length <= FOLD + 3) return [head, ...inside];
+      const more = Object.assign(document.createElement("button"), { className: "more", textContent: `Show ${inside.length - FOLD} more` });
+      more.addEventListener("click", () => { unfolded.add(head); draw(); });
+      const line = document.createElement("li");
+      line.className = "head";
+      line.append(more);
+      return [head, ...inside.slice(0, FOLD), line];
     });
     list.replaceChildren(...ahead ? place(comingSections, coming)
-      : grouped ? place(sections, row => best.includes(row) ? 0 : section(row))
+      : grouped ? place(sections, row => best.includes(row) ? 1 : section(row))
       : rows.filter(row => !row.hidden));
     $("sort").parentElement.hidden = ahead;
     $("moment").hidden = !ahead || !$("moment").textContent;
@@ -302,7 +326,6 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     for (const b of types) label(b, { type: b.dataset.type });
     label($("mine"), { mine: true });
     label($("coded"), { coded: true });
-    const filters = [view.mine && "My shops", view.coded && "Has a code", view.type].filter(Boolean);
     $("count").hidden = filters.length > 0;
     $("filtered").hidden = $("more").hidden = !filters.length;
     $("filters").textContent = `Showing ${shown} of ${inThisTab.length}: ${filters.join(" + ")}`;
@@ -338,7 +361,11 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   $("sort").addEventListener("change", e => change({ sort: e.target.value }));
   $("search").addEventListener("input", e => { wanted = e.target.value; draw(); });
   for (const row of rows) {
-    if (recent(row)) row.querySelector(".pills").insertAdjacentHTML("afterbegin", "<b>New</b>");
+    const fresh = row.fresh || (recent(row) ? "New" : "");
+    if (fresh) row.querySelector(".pills").insertAdjacentHTML("afterbegin", `<b>${fresh}</b>`);
+    const last = [...row.querySelectorAll(".pills b")].find(pill => pill.textContent.startsWith("Ends"));
+    const tomorrow = new Date(Date.now() + 864e5).toLocaleDateString("sv");
+    if (last && row.dataset.ends <= tomorrow) last.lastChild.textContent = row.dataset.ends < today ? "Due to have ended" : row.dataset.ends === today ? "Ends today" : "Ends tomorrow";
     row.querySelector(".star").addEventListener("click", () => {
       const name = row.dataset.name;
       mine.delete(name) || mine.add(name);
