@@ -41,7 +41,7 @@ def find_link(soup, home):
         parts = urlsplit(url)
         if parts.scheme not in ("http", "https") or not f".{parts.netloc}".endswith(f".{host}"):
             continue
-        if parts.path in ("", "/") or ONE_ITEM.search(parts.path) or link["href"] in outlets:
+        if parts.path.strip("/") in ("", urlsplit(home).path.strip("/")) or ONE_ITEM.search(parts.path) or link["href"] in outlets:
             continue
         words = words_of(link)
         path = re.sub(r"[-_/.]+", " ", parts.path)
@@ -109,7 +109,7 @@ def reductions(soup):
 
 def good_name(words):
     return (8 <= len(words) <= 90 and " " in words and words[0].isalnum() and not MONEY.search(words)
-            and not re.search(r"% ?off|add to|quick|wish|view|sale|colou?rs?\b|review|from ", words, re.I))
+            and not re.search(r"% ?off|add to|quick|wish|view|sale|colou?rs?\b|review|previous|next\b|from ", words, re.I))
 
 
 def item_around(box, base):
