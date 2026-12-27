@@ -10,7 +10,7 @@ from rating import rate
 
 RECENT_DAYS = 3
 OLD_DAYS = 7
-TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance": "bottle",
+TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance": "bottle", "Games": "gamepad", "Computers": "laptop",
               "Watches": "watch", "Department store": "store"}
 
 
@@ -113,6 +113,8 @@ def row(entry, record, today, pic=None):
         kind = "sale"
         small, big = figure(sale)
         (labels, lines), codes, day = notes(sale, today), sale["codes"], changed(sale)
+        if entry["type"] == "Games" and sale["name"]:
+            lines.insert(0, sale["name"])
         score, words, bars = rate(sale)
         if bars:
             meter = f'<span class="meter m{bars}"><i></i><i></i><i></i>{words}</span>'

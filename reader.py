@@ -32,16 +32,19 @@ UP_TO = re.compile(r"\b(?:up ?to [-–]?([1-9]\d?)\s?% (?:off|discount)|save up 
 EXTRA = re.compile(r"\b(?:extra|further|additional) (\d{1,2})\s?%", re.I)
 FLAT = re.compile(r"(?<!\d)(\d{1,2})\s?% off\b", re.I)
 FURTHER = re.compile(r"\bfurther (?:reductions|markdowns)\b", re.I)
-SALE_ON = re.compile(r"\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)", re.I)
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+MONTH = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"
+DAY = rf"\d{{1,2}}(?:st|nd|rd|th)? (?:of )?{MONTH}|{MONTH} \d{{1,2}}(?!\d)"
+SALE_ON = re.compile(rf"\bsale (?:is )?(?:now )?(?:on|live)\b(?! orders)|\bsale (?:will )?ends? (?:on )?(?:{DAY})", re.I)
 # "Christmas offers" and "seasonal offers" are often gift pages, so they don't count.
 NAMED_SALE = re.compile(
     r"\b(?!(?:christmas|seasonal|holiday) offers)(winter|summer|spring|autumn|mid[- ]season|end of season|seasonal|christmas|boxing day"
-    r"|new year|january|archive|holiday|black friday|cyber monday) (?:sale|offers)\b|\b(black friday)\b", re.I)
+    r"|new year|january|archive|holiday|anniversary|countdown|black friday|cyber monday) (?:sale|offers)\b|\b(black friday)\b", re.I)
 # Months in which a sale's name can be true; old links stay on pages for months.
 IN_SEASON = {
     "winter": {11, 12, 1, 2, 3}, "christmas": {11, 12, 1}, "boxing day": {12, 1},
     "new year": {12, 1}, "january": {12, 1, 2}, "summer": {5, 6, 7, 8, 9},
-    "holiday": {11, 12, 1}, "spring": {3, 4, 5, 6}, "autumn": {8, 9, 10, 11}, "black friday": {11}, "cyber monday": {11, 12},
+    "holiday": {11, 12, 1}, "countdown": {12, 1}, "spring": {3, 4, 5, 6}, "autumn": {8, 9, 10, 11}, "black friday": {11}, "cyber monday": {11, 12},
 }
 WHOLE_SHOP = re.compile(r"\bsale\b|\beverything\b|\bsite[- ]?wide\b|\bstore[- ]?wide\b|\bselected\b", re.I)
 ANY_OFFER = re.compile("|".join(p.pattern for p in (UP_TO, EXTRA, FLAT, FURTHER, SALE_ON, NAMED_SALE)), re.I)
@@ -56,14 +59,11 @@ SMALL_PRINT = re.compile(
 PRICE_BAND = re.compile(r"\b(?:at least|over) \d{1,2}\s?% off\b", re.I)
 PRICE = re.compile(r"[£$€]\s?\d")
 
-MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
-MONTH = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"
-DAY = rf"\d{{1,2}}(?:st|nd|rd|th)? (?:of )?{MONTH}|{MONTH} \d{{1,2}}(?!\d)"
 STARTS_LATER = re.compile(
     r"\bsale\b[^.|]{0,40}?\b(?:begins?|starts?|starting|launche?s?|launching|coming soon|opens)\b(?! now)[^.|]{0,40}",
     re.I)
 ENDS = re.compile(
-    rf"\b(?:ends|ending|until|must end)(?: on| at)? ((?:{DAY})|midnight|(?:mon|tues|wednes|thurs|fri|satur|sun)day"
+    rf"\b(?:ends?|ending|until|through)(?: on| at)? ((?:{DAY})|midnight|(?:mon|tues|wednes|thurs|fri|satur|sun)day"
     r"|boxing day|new year's (?:day|eve))", re.I)
 
 OTHER_DEADLINE = re.compile(r"\b(?:delivery|shipping|returns?|exchanges?|dispatch|orders?)\b", re.I)
@@ -286,6 +286,9 @@ def find_offers(soup, today):
             continue  # left over from another season
         if plain and len(text) > 200:
             continue
+        last = last_day(text, today)
+        if last and last[1] and last[1] < today:
+            continue  # last week's banner, still on the page
         offers.append(text)
     return offers
 
@@ -340,6 +343,13 @@ def parse_day(text, today):
     return min(days, key=lambda d: abs(d - today), default=None)
 
 
+def last_day(text, today):
+    """(words, date) for the last day an offer names, since a sale can end in stages. None if it names none."""
+    parts = [part for part in re.split(r"[|•/]|\. ", text) if not OTHER_DEADLINE.search(part)]
+    found = [(words, parse_day(words, today)) for part in parts for words in ENDS.findall(part)]
+    return max(found, key=lambda pair: pair[1] or date.min, default=None)
+
+
 def find_upcoming(soup, today):
     """A sale announced for later: its date, or "soon" when no date is given."""
     for node in soup.find_all(string=re.compile(r"\bsale\b", re.I)):
@@ -384,9 +394,7 @@ def judge(soup, today):
     if names and all(name == "Boxing day sale" for name in names) and date(today.year, 12, 1) <= today < boxing_day:
         upcoming = upcoming or boxing_day.isoformat()  # with no discount shown, the name is an announcement
     on = bool(up_to or extra or flat or (worded and not upcoming))
-    parts = [part for text in offers for part in re.split(r"[|•/]|\. ", text) if not OTHER_DEADLINE.search(part)]
-    ends = next((found[1] for part in parts if (found := ENDS.search(part))), None)
-    ends_on = parse_day(ends, today) if ends else None
+    ends, ends_on = next((last for text in offers if (last := last_day(text, today))), (None, None))
     return {
         "on": on,
         "up_to": max(up_to, default=None),
@@ -468,6 +476,10 @@ def read(entry, today, shop=None):
                              deal=pick_deal(feed["products"], home, currency))
             except Unreadable as error:
                 problems.append(f"feed: {error}")
+        if entry.get("named") and not found["name"]:
+            found["on"] = False  # game stores reduce something every week, so only a sale with a name counts
+        if entry.get("codes") is False:
+            found["codes"] = []
         section = None
         if link or entry["feed"] and link is not False:
             try:
@@ -481,7 +493,7 @@ def read(entry, today, shop=None):
             link = link or urljoin(home, "/collections/sale")
             found.update({key: section[key] for key in ("deal", "picture") if section[key]})
             found["typical"] = found["typical"] or section["typical"]
-        if not found["on"]:
+        if not found["on"] and not entry.get("named"):
             # Some sale pages fill in their products later. The shop still says that it has a sale.
             hidden = section is not None and not section["exact"] and not section["items"] and calls_it_sale
             if in_section or hidden:

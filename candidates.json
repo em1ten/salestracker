@@ -1,1 +1,284 @@
-[{"name": "Steam", "url": "https://store.steampowered.com/?cc=gb&l=english", "show": true}, {"name": "Steam api", "url": "https://store.steampowered.com/api/featuredcategories?cc=gb&l=english", "show": true}, {"name": "PS deals", "url": "https://store.playstation.com/en-gb/pages/deals", "show": true}, {"name": "PS latest", "url": "https://store.playstation.com/en-gb/pages/latest", "show": true}, {"name": "PS direct", "url": "https://www.playstation.com/en-gb/store/hardware/", "show": true}, {"name": "PS sub", "url": "https://www.playstation.com/en-gb/", "show": true}, {"name": "Nintendo", "url": "https://www.nintendo.com/en-gb/", "show": true}, {"name": "Nintendo deals", "url": "https://www.nintendo.com/en-gb/Search/Search-299117.html?f=147394-86", "show": true}, {"name": "Nintendo news", "url": "https://www.nintendo.com/en-gb/News/2026/December/Nintendo-eShop-Highlights-17-12-2026-3265846.html", "show": true}, {"name": "Nintendo sale", "url": "https://www.nintendo.com/en-gb/Nintendo-eShop/Nintendo-eShop-Sale/Nintendo-eShop-Sale-1460557.html", "show": true}, {"name": "Xbox", "url": "https://www.xbox.com/en-GB/promotions/sales/sales-and-specials", "show": true}, {"name": "Battle.net", "url": "https://eu.shop.battle.net/en-gb", "show": true}, {"name": "ShopTo", "url": "https://www.shopto.net/en/", "show": true}, {"name": "ShopTo sale", "url": "https://www.shopto.net/en/Sale/", "show": true}, {"name": "Dell", "url": "https://www.dell.com/en-gb", "show": true}, {"name": "HP", "url": "https://www.hp.com/gb-en/shop/", "show": true}, {"name": "Lenovo", "url": "https://www.lenovo.com/gb/en/", "show": true}, {"name": "Lenovo deals", "url": "https://www.lenovo.com/gb/en/d/deals/", "show": true}, {"name": "MSI", "url": "https://uk-store.msi.com/", "show": true}, {"name": "Samsung", "url": "https://www.samsung.com/uk/", "show": true}, {"name": "Samsung offers", "url": "https://www.samsung.com/uk/offer/", "show": true}, {"name": "Corsair", "url": "https://www.corsair.com/uk/en", "show": true}, {"name": "Corsair deals", "url": "https://www.corsair.com/uk/en/s/deals", "show": true}, {"name": "Logitech", "url": "https://www.logitech.com/en-gb", "show": true}, {"name": "Overclockers", "url": "https://www.overclockers.co.uk/", "show": true}, {"name": "Box", "url": "https://box.co.uk/", "show": true}, {"name": "Laptops Direct", "url": "https://www.laptopsdirect.co.uk/", "show": true}, {"name": "AWD-IT", "url": "https://www.awd-it.co.uk/", "show": true}, {"name": "Stormforce", "url": "https://www.stormforcegaming.co.uk/", "show": true}, {"name": "Fierce", "url": "https://www.fiercepc.co.uk/", "show": true}, {"name": "Cyberpower", "url": "https://www.cyberpowersystem.co.uk/", "show": true}, {"name": "NZXT", "url": "https://nzxt.com/en-GB", "show": true}, {"name": "Hoxton", "url": "https://www.hoxtonmacs.co.uk/", "show": true}, {"name": "Rockstar", "url": "https://store.rockstargames.com/", "show": true}, {"name": "EA", "url": "https://www.ea.com/sales/deals", "show": true}]
+[
+ {
+  "name": "Steam",
+  "type": "Games",
+  "url": "https://store.steampowered.com/specials?cc=gb&l=english",
+  "feed": false,
+  "sale": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
+  "named": true
+ },
+ {
+  "name": "Steam b",
+  "type": "Games",
+  "url": "https://store.steampowered.com/specials?cc=gb&l=english",
+  "feed": false,
+  "sale": "https://store.steampowered.com/specials?cc=gb&l=english",
+  "named": true
+ },
+ {
+  "name": "PlayStation",
+  "type": "Games",
+  "url": "https://www.playstation.com/en-gb/",
+  "feed": false,
+  "sale": "https://store.playstation.com/en-gb/pages/deals"
+ },
+ {
+  "name": "Xbox",
+  "type": "Games",
+  "url": "https://www.xbox.com/en-GB/promotions/sales/sales-and-specials",
+  "feed": false,
+  "sale": "https://www.xbox.com/en-GB/promotions/sales/sales-and-specials",
+  "named": true
+ },
+ {
+  "name": "Nintendo",
+  "type": "Games",
+  "url": "https://www.nintendo.com/en-gb/Games/Nintendo-eShop/Nintendo-eShop-Sale/Nintendo-eShop-Sale-1460557.html",
+  "feed": false,
+  "sale": "https://www.nintendo.com/en-gb/Games/Nintendo-eShop/Nintendo-eShop-Sale/Nintendo-eShop-Sale-1460557.html"
+ },
+ {
+  "name": "GOG",
+  "type": "Games",
+  "url": "https://www.gog.com/en/",
+  "feed": false,
+  "sale": "https://www.gog.com/en/games/discounted",
+  "named": true
+ },
+ {
+  "name": "Humble",
+  "type": "Games",
+  "url": "https://www.humblebundle.com/store",
+  "feed": false,
+  "named": true
+ },
+ {
+  "name": "Gamesplanet",
+  "type": "Games",
+  "url": "https://uk.gamesplanet.com/",
+  "feed": false,
+  "sale": "https://uk.gamesplanet.com/games/offers",
+  "named": true
+ },
+ {
+  "name": "GamersGate",
+  "type": "Games",
+  "url": "https://www.gamersgate.com/",
+  "feed": false,
+  "sale": "https://www.gamersgate.com/offers/",
+  "named": true
+ },
+ {
+  "name": "itch.io",
+  "type": "Games",
+  "url": "https://itch.io/",
+  "feed": false,
+  "sale": "https://itch.io/games/on-sale",
+  "named": true
+ },
+ {
+  "name": "Battle.net",
+  "type": "Games",
+  "url": "https://eu.shop.battle.net/en-gb",
+  "feed": false,
+  "named": true
+ },
+ {
+  "name": "EA",
+  "type": "Games",
+  "url": "https://www.ea.com/en-gb/sales/deals",
+  "feed": false,
+  "sale": "https://www.ea.com/en-gb/sales/deals",
+  "named": true
+ },
+ {
+  "name": "Ubisoft",
+  "type": "Games",
+  "url": "https://store.ubisoft.com/uk/home?lang=en_GB",
+  "feed": false,
+  "sale": "https://store.ubisoft.com/uk/deals",
+  "named": true
+ },
+ {
+  "name": "The Game Collection",
+  "type": "Games",
+  "url": "https://www.thegamecollection.net/",
+  "feed": false
+ },
+ {
+  "name": "ShopTo",
+  "type": "Games",
+  "url": "https://www.shopto.net/en/",
+  "feed": false
+ },
+ {
+  "name": "Hit",
+  "type": "Games",
+  "url": "https://www.hit.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Fangamer",
+  "type": "Games",
+  "url": "https://www.fangamer.eu/",
+  "feed": true
+ },
+ {
+  "name": "Insert Coin",
+  "type": "Games",
+  "url": "https://www.insertcoinclothing.com/",
+  "feed": false
+ },
+ {
+  "name": "Limited Run Games",
+  "type": "Games",
+  "url": "https://limitedrungames.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Super Rare Games",
+  "type": "Games",
+  "url": "https://superraregames.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "8BitDo",
+  "type": "Games",
+  "url": "https://shop.8bitdo.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Razer",
+  "type": "Computers",
+  "url": "https://www.razer.com/gb-en",
+  "feed": false
+ },
+ {
+  "name": "HP",
+  "type": "Computers",
+  "url": "https://www.hp.com/gb-en/shop/",
+  "feed": false,
+  "sale": "https://www.hp.com/gb-en/shop/deals"
+ },
+ {
+  "name": "Lenovo",
+  "type": "Computers",
+  "url": "https://www.lenovo.com/gb/en/laptops/",
+  "feed": false,
+  "sale": "https://www.lenovo.com/gb/en/d/sale/"
+ },
+ {
+  "name": "Dell",
+  "type": "Computers",
+  "url": "https://www.dell.com/en-gb",
+  "feed": false,
+  "sale": "https://www.dell.com/en-gb/shop/deals/dc"
+ },
+ {
+  "name": "MSI",
+  "type": "Computers",
+  "url": "https://uk-store.msi.com/",
+  "feed": true,
+  "sale": "https://uk-store.msi.com/collections/all-deals"
+ },
+ {
+  "name": "Overclockers",
+  "type": "Computers",
+  "url": "https://www.overclockers.co.uk/",
+  "feed": false,
+  "sale": "https://www.overclockers.co.uk/deals"
+ },
+ {
+  "name": "Box",
+  "type": "Computers",
+  "url": "https://box.co.uk/",
+  "feed": false,
+  "sale": "https://box.co.uk/all-deals"
+ },
+ {
+  "name": "Laptops Direct",
+  "type": "Computers",
+  "url": "https://www.laptopsdirect.co.uk/",
+  "feed": false,
+  "sale": "https://www.laptopsdirect.co.uk/d/sale-laptops"
+ },
+ {
+  "name": "AWD-IT",
+  "type": "Computers",
+  "url": "https://www.awd-it.co.uk/",
+  "feed": false,
+  "sale": "https://www.awd-it.co.uk/deals.html"
+ },
+ {
+  "name": "Stormforce",
+  "type": "Computers",
+  "url": "https://www.stormforcegaming.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Fierce PC",
+  "type": "Computers",
+  "url": "https://www.fiercepc.co.uk/",
+  "feed": false,
+  "sale": "https://www.fiercepc.co.uk/sale"
+ },
+ {
+  "name": "CyberPower",
+  "type": "Computers",
+  "url": "https://www.cyberpowersystem.co.uk/",
+  "feed": false,
+  "sale": "https://www.cyberpowersystem.co.uk/page/pc-deals/"
+ },
+ {
+  "name": "Logitech",
+  "type": "Computers",
+  "url": "https://www.logitech.com/en-gb",
+  "feed": false,
+  "sale": "https://www.logitech.com/en-gb/shop/deals"
+ },
+ {
+  "name": "Glorious",
+  "type": "Computers",
+  "url": "https://www.gloriousgaming.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Mechboards",
+  "type": "Computers",
+  "url": "https://mechboards.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Samsung",
+  "type": "Tech",
+  "url": "https://www.samsung.com/uk/",
+  "feed": false,
+  "sale": "https://www.samsung.com/uk/offer/computing/"
+ },
+ {
+  "name": "LG",
+  "type": "Tech",
+  "url": "https://www.lg.com/uk/",
+  "feed": false,
+  "sale": "https://www.lg.com/uk/promotions/"
+ },
+ {
+  "name": "Anker",
+  "type": "Tech",
+  "url": "https://www.anker.com/uk",
+  "feed": false
+ },
+ {
+  "name": "Ugreen",
+  "type": "Tech",
+  "url": "https://uk.ugreen.com/",
+  "feed": true,
+  "codes": false
+ },
+ {
+  "name": "Satechi",
+  "type": "Tech",
+  "url": "https://satechi.com/?country=GB",
+  "feed": true
+ }
+]
