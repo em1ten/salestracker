@@ -75,7 +75,7 @@ def notes(sale, today):
     """(labels, lines): short labels for what is special about a sale, then the plain facts."""
     labels, lines = [], []
     if sale["ends"]:
-        when = short(sale["ends_on"]) if sale.get("ends_on") and re.search(r"\d", sale["ends"]) else sale["ends"]
+        when = short(sale["ends_on"]) if sale.get("ends_on") and re.search(r"\d|to", sale["ends"]) else sale["ends"]
         labels.append(f"Ends {when}")
     if sale["extra"] and depth_shown(sale) and not any("Extra" in d["what"] for d in sale["deeper"]):
         labels.append(f"Extra {sale['extra']}% off")

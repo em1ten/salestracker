@@ -15,7 +15,7 @@ ONE_ITEM = re.compile(r"/(?:products?|blogs?|news|articles?|policies)/", re.I)
 
 STRUCK = ["s", "del", "strike"]
 WAS_CLASS = re.compile(
-    r"compare|(?:^|[-_])was(?:$|[-_])|was-?price|old[-_]*price|price[-_]*old|price[-_]*was|(?:^|[-_])rrp|strike|line-through", re.I)
+    r"compare|(?:^|[-_])was(?:$|[-_])|was-?price|old[-_]*price|original[-_]*price|price[-_]*old|price[-_]*was|(?:^|[-_])rrp|strike|line-through", re.I)
 MONEY = re.compile(r"(?:£|€|\$|GBP|EUR)\s?(\d[\d,.]*\d|\d)|(\d[\d,.]*\d|\d)\s?(?:£|€|GBP|EUR)|(?<![\d.,])(\d{1,4}\.\d\d)(?![\d%])")
 LABEL = re.compile(r"(?:-|–|save |sale )?(\d\d?)\s?%(?: ?off)?", re.I)
 # Fewer reduced items than this is a leftover corner, not a sale.

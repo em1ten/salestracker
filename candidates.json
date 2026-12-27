@@ -8,14 +8,6 @@
   "named": true
  },
  {
-  "name": "Steam b",
-  "type": "Games",
-  "url": "https://store.steampowered.com/specials?cc=gb&l=english",
-  "feed": false,
-  "sale": "https://store.steampowered.com/specials?cc=gb&l=english",
-  "named": true
- },
- {
   "name": "PlayStation",
   "type": "Games",
   "url": "https://www.playstation.com/en-gb/",
@@ -168,13 +160,6 @@
   "sale": "https://www.lenovo.com/gb/en/d/sale/"
  },
  {
-  "name": "Dell",
-  "type": "Computers",
-  "url": "https://www.dell.com/en-gb",
-  "feed": false,
-  "sale": "https://www.dell.com/en-gb/shop/deals/dc"
- },
- {
   "name": "MSI",
   "type": "Computers",
   "url": "https://uk-store.msi.com/",
@@ -193,7 +178,7 @@
   "type": "Computers",
   "url": "https://box.co.uk/",
   "feed": false,
-  "sale": "https://box.co.uk/all-deals"
+  "sale": "https://box.co.uk/"
  },
  {
   "name": "Laptops Direct",
@@ -247,20 +232,6 @@
   "type": "Computers",
   "url": "https://mechboards.co.uk/",
   "feed": true
- },
- {
-  "name": "Samsung",
-  "type": "Tech",
-  "url": "https://www.samsung.com/uk/",
-  "feed": false,
-  "sale": "https://www.samsung.com/uk/offer/computing/"
- },
- {
-  "name": "LG",
-  "type": "Tech",
-  "url": "https://www.lg.com/uk/",
-  "feed": false,
-  "sale": "https://www.lg.com/uk/promotions/"
  },
  {
   "name": "Anker",

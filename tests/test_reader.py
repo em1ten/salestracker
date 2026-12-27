@@ -196,3 +196,25 @@ def test_example_deal_is_in_stock_and_hides_prices_without_tax():
     assert (deal["title"], deal["off"], deal["now"], deal["url"]) == ("Wool coat", 40, 60, HOME + "/products/coat")
     assert reader.pick_deal([item(354.17, 208.33)], HOME, "GBP")["now"] is None
     assert reader.pick_deal([item(100, 60)], HOME, "EUR")["now"] is None
+
+
+@pytest.mark.parametrize("html, expected", [
+    ("<p>The selection changes on December 31st, and the full sale will end on January 10th</p>", {"on": True, "ends_on": "2027-01-10"}),
+    ("<div><h2>January Sale</h2><p>First wave until January 8. New deals run until January 20.</p></div>", {"on": True, "ends_on": "2027-01-20"}),
+    ("<p>CHRISTMAS SALE Ends 23 December</p>", {"on": False}),
+    ("<p>CHRISTMAS SALE Ends 23 December · JANUARY SALE Ends 31 January</p>", {"on": True, "ends_on": "2027-01-31"}),
+    ("<p>Our holiday sale ends today!</p>", {"on": True, "ends_on": "2026-12-27"}),
+    ("<h2>Winter Sale</h2><p>90% Off or More</p>", {"on": True, "flat": None}),
+])
+def test_named_sales_and_their_last_day(html, expected):
+    found = judge(html, date(2026, 12, 27))
+    assert {key: found[key] for key in expected} == expected
+
+
+def test_a_store_that_always_has_deals_needs_a_named_sale():
+    items = "".join(f"<li><h3>Good game {n}</h3><s>£20</s> <b>£10</b></li>" for n in range(9))
+    for words, on in (("Winter Sale", True), ("Specials", False)):
+        body = f'<p>{words}</p><a href="/sale">Sale</a>' + "All about our store. " * 40
+        found = reader.read({"url": "https://shop.example/", "feed": False, "named": True}, date(2026, 12, 27),
+                            shop({"https://shop.example/": reply(body=body), "https://shop.example/sale": reply(body=items)}))
+        assert found["ok"] and found["on"] is on

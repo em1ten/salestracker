@@ -56,14 +56,14 @@ PERSONAL_OFFER = re.compile(
 SMALL_PRINT = re.compile(
     r"\b(?:not eligible|not applicable|cannot be|can't be|excluded from|excludes|has (?:now )?ended|outlet|book sale)\b", re.I)
 # "At least 30% off" is a link to a price band, not a shop-wide offer.
-PRICE_BAND = re.compile(r"\b(?:at least|over) \d{1,2}\s?% off\b", re.I)
+PRICE_BAND = re.compile(r"\b(?:at least|over) \d{1,2}\s?% off\b|% off (?:or|and) (?:more|over)\b", re.I)
 PRICE = re.compile(r"[£$€]\s?\d")
 
 STARTS_LATER = re.compile(
     r"\bsale\b[^.|]{0,40}?\b(?:begins?|starts?|starting|launche?s?|launching|coming soon|opens)\b(?! now)[^.|]{0,40}",
     re.I)
 ENDS = re.compile(
-    rf"\b(?:ends?|ending|until|through)(?: on| at)? ((?:{DAY})|midnight|(?:mon|tues|wednes|thurs|fri|satur|sun)day"
+    rf"\b(?:ends?|ending|until|through)(?: on| at)? ((?:{DAY})|midnight|today|tonight|tomorrow|(?:mon|tues|wednes|thurs|fri|satur|sun)day"
     r"|boxing day|new year's (?:day|eve))", re.I)
 
 OTHER_DEADLINE = re.compile(r"\b(?:delivery|shipping|returns?|exchanges?|dispatch|orders?)\b", re.I)
@@ -345,7 +345,7 @@ def parse_day(text, today):
 
 def last_day(text, today):
     """(words, date) for the last day an offer names, since a sale can end in stages. None if it names none."""
-    parts = [part for part in re.split(r"[|•/]|\. ", text) if not OTHER_DEADLINE.search(part)]
+    parts = [part for part in re.split(r"[|•·→/]|\. ", text) if not OTHER_DEADLINE.search(part)]
     found = [(words, parse_day(words, today)) for part in parts for words in ENDS.findall(part)]
     return max(found, key=lambda pair: pair[1] or date.min, default=None)
 
@@ -395,6 +395,9 @@ def judge(soup, today):
         upcoming = upcoming or boxing_day.isoformat()  # with no discount shown, the name is an announcement
     on = bool(up_to or extra or flat or (worded and not upcoming))
     ends, ends_on = next((last for text in offers if (last := last_day(text, today))), (None, None))
+    if names and not ends:  # the day can stand next to the sale's name, as in "until January 8"
+        beside = [last_day(surroundings(node, 400), today) for node in soup.find_all(string=NAMED_SALE)]
+        ends, ends_on = next((last for last in beside if last and last[1] and last[1] >= today), (None, None))
     return {
         "on": on,
         "up_to": max(up_to, default=None),
