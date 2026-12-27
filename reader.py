@@ -506,6 +506,8 @@ def read(entry, today, shop=None):
                 return {**found, "ok": False, "reason": "; ".join(problems)}
             elif entry["feed"] is True:
                 found["source"] = "feed"
+        if (found["up_to"] or 99) < (found["typical"] or 0):
+            found["up_to"] = None  # "up to 10% off full price items" is not the sale's own depth
         found["sale_url"] = link or None
         found["items"] = section and section["items"]
         if found["deal"]:

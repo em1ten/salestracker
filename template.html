@@ -318,15 +318,17 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       && (!f.coded || "hasCode" in row.dataset) && (!f.types.length || f.types.includes(row.dataset.type))
       && +row.dataset.depth >= f.depth && +row.dataset.share >= f.share
       && (!f.when || (f.when === "new" ? row.fresh || recent(row) : ending(row) && ending(row) <= week));
-    const searching = view.show === "all" ? plain(wanted) : "";
+    // A search looks through every shop, whichever tab is open.
+    const searching = view.show === "coming" ? "" : plain(wanted);
+    const within = searching ? inTab.all : inTab[view.show];
     const fits = row => passes(row, view) && plain(row.dataset.name).includes(searching);
     const filters = [view.big && "Big sales", view.mine && "My shops", view.coded && "Has a code", view.types.join(" or "),
       view.depth && `${view.depth}% or more`, { 28: "A third or more reduced", 42: "Half or more reduced" }[view.share],
       { new: "New", ending: "Ends within a week" }[view.when]].filter(Boolean);
-    const inThisTab = rows.filter(inTab[view.show]);
+    const inThisTab = rows.filter(within);
     let shown = 0;
     for (const row of rows) {
-      row.hidden = !(inTab[view.show](row) && fits(row));
+      row.hidden = !(within(row) && fits(row));
       shown += !row.hidden;
       row.querySelector(".star").setAttribute("aria-pressed", mine.has(row.dataset.name));
     }
@@ -365,7 +367,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     $("mine").setAttribute("aria-pressed", view.mine);
     $("coded").setAttribute("aria-pressed", view.coded);
     $("sort").value = view.sort;
-    $("count").textContent = view.show === "sale" ? `${shown} on sale`
+    $("count").textContent = view.show === "sale" && !searching ? `${shown} on sale`
       : shown === 1 ? "1 shop" : `${shown} shops`;
     // Each filter says how many shops it would leave.
     const label = (button, choice) => {
@@ -381,12 +383,12 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     $("filtered").hidden = $("more").hidden = !filters.length;
     $("filters").textContent = `Showing ${shown} of ${inThisTab.length}: ${filters.join(", ")}`;
     const whole = rows.filter(row => passes(row, view)).length;
-    $("whole").hidden = view.show === "all" || whole <= shown;
+    $("whole").hidden = searching || view.show === "all" || whole <= shown;
     $("whole").textContent = `See all ${whole}, on sale or not`;
-    $("search").hidden = view.show !== "all";
+    $("search").hidden = ahead;
     $("none").hidden = shown > 0;
     $("none").textContent = view.mine && !mine.size ? "Tap the star beside a shop to add it to My shops."
-      : view.show === "recent" && !filters.length
+      : view.show === "recent" && !filters.length && !searching
         ? "No sale has started or got deeper in the last {{recent}} days."
         : searching ? `No shop called "${wanted.trim()}"${filters.length ? " in these filters" : ""}.` : "No shops match these filters.";
     const { sort, ...rest } = view;
@@ -401,7 +403,10 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const top = document.querySelector("header").offsetHeight;
     if (scrollY > top) scrollTo(0, top);
   }
-  for (const b of tabs) b.addEventListener("click", () => change({ show: b.dataset.show }));
+  for (const b of tabs) b.addEventListener("click", () => {
+    $("search").value = wanted = "";
+    change({ show: b.dataset.show });
+  });
   for (const b of types) b.addEventListener("click", () => change({ types: view.types.includes(b.dataset.type) ? view.types.filter(t => t !== b.dataset.type) : [...view.types, b.dataset.type] }));
   for (const key of ["big", "mine", "coded"]) $(key).addEventListener("click", () => change({ [key]: !view[key] }));
   for (const b of document.querySelectorAll(".clear")) b.addEventListener("click", () => change(none));
