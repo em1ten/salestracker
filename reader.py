@@ -473,7 +473,8 @@ def read(entry, today, shop=None):
             try:
                 section = read_sale_page(shop, link or urljoin(home, "/collections/sale"), today, home, currency)
             except Unreadable as error:
-                if link and "robots.txt disallows" not in str(error):
+                # A sale page that is gone, or closed to checks, says nothing against the other evidence.
+                if link and not re.search(r"robots.txt disallows|HTTP (?:404|410)", str(error)):
                     problems.append(f"sale page: {error}")
         in_section = section is not None and section["items"] >= salepage.FEWEST_ITEMS
         if in_section:

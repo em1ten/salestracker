@@ -245,7 +245,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const none = { big: false, mine: false, coded: false, types: [], depth: 0, share: 0, when: "" };
   const view = { show: "sale", ...none, sort: load("sort", "best"), ...load("view", {}, "sessionStorage") };
   let wanted = "";
-  const plain = text => text.normalize("NFD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
+  const plain = text => text.replaceAll("&", "and").normalize("NFD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
 
   const start = new Date();
   start.setDate(start.getDate() - {{recent}});

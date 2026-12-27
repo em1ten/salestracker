@@ -1,0 +1,279 @@
+[
+ {
+  "name": "Rivet & Hide",
+  "type": "Menswear",
+  "url": "https://rivetandhide.com",
+  "feed": false,
+  "sale": "https://rivetandhide.com/gbp/sayonara.html"
+ },
+ {
+  "name": "Resident",
+  "type": "Music",
+  "url": "https://www.resident-music.com/",
+  "feed": false,
+  "sale": "https://www.resident-music.com/collection/bargains"
+ },
+ {
+  "name": "Bowers & Wilkins",
+  "type": "Tech",
+  "url": "https://www.bowerswilkins.com/en-gb/",
+  "feed": false,
+  "sale": "https://www.bowerswilkins.com/en-gb/category/sale/"
+ },
+ {
+  "name": "Bang & Olufsen",
+  "type": "Tech",
+  "url": "https://www.bang-olufsen.com/en/gb",
+  "feed": false,
+  "sale": "https://www.bang-olufsen.com/en/gb/exclusive-offers"
+ },
+ {
+  "name": "Christopher Ward",
+  "type": "Watches",
+  "url": "https://www.christopherward.com/",
+  "feed": false,
+  "sale": "https://www.christopherward.com/int/sale"
+ },
+ {
+  "name": "Carhartt WIP",
+  "type": "Menswear",
+  "url": "https://www.carhartt-wip.com/en-gb",
+  "feed": false,
+  "sale": "https://www.carhartt-wip.com/en-gb/c/men-sale"
+ },
+ {
+  "name": "Mackintosh",
+  "type": "Menswear",
+  "url": "https://www.mackintosh.com/en-gb?country=GB",
+  "feed": true,
+  "sale": "https://www.mackintosh.com/gb/sets/man-sale"
+ },
+ {
+  "name": "C.P. Company",
+  "type": "Menswear",
+  "url": "https://www.cpcompany.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "C.P. Company b",
+  "type": "Menswear",
+  "url": "https://www.cpcompany.com/en-gb",
+  "feed": false
+ },
+ {
+  "name": "Stone Island",
+  "type": "Menswear",
+  "url": "https://www.stoneisland.com/en-gb",
+  "feed": false
+ },
+ {
+  "name": "NN07",
+  "type": "Menswear",
+  "url": "https://nn07.com/en/gb",
+  "feed": false
+ },
+ {
+  "name": "Portuguese Flannel",
+  "type": "Menswear",
+  "url": "https://portugueseflannel.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Tr\u00e8s Bien",
+  "type": "Menswear",
+  "url": "https://tres-bien.com/",
+  "feed": false
+ },
+ {
+  "name": "Nitty Gritty",
+  "type": "Menswear",
+  "url": "https://www.nittygrittystore.com/",
+  "feed": false
+ },
+ {
+  "name": "A.P.C.",
+  "type": "Menswear",
+  "url": "https://www.apc-uk.com/",
+  "feed": true
+ },
+ {
+  "name": "A.P.C. b",
+  "type": "Menswear",
+  "url": "https://www.apcstore.com/en-gb",
+  "feed": true
+ },
+ {
+  "name": "Sams\u00f8e Sams\u00f8e",
+  "type": "Menswear",
+  "url": "https://www.samsoe.com/en-gb",
+  "feed": false
+ },
+ {
+  "name": "Maharishi",
+  "type": "Menswear",
+  "url": "https://www.maharishistore.com/",
+  "feed": true
+ },
+ {
+  "name": "Holzweiler",
+  "type": "Menswear",
+  "url": "https://holzweileroslo.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "S\u00e9fr",
+  "type": "Menswear",
+  "url": "https://sefr-online.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "CMMN SWDN",
+  "type": "Menswear",
+  "url": "https://cmmnswdn.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Arc'teryx",
+  "type": "Menswear",
+  "url": "https://arcteryx.com/gb/en",
+  "feed": false
+ },
+ {
+  "name": "Dover Street Market",
+  "type": "Menswear",
+  "url": "https://shop.doverstreetmarket.com/",
+  "feed": true
+ },
+ {
+  "name": "Camper",
+  "type": "Menswear",
+  "url": "https://www.camper.com/en_GB",
+  "feed": false
+ },
+ {
+  "name": "Deus Ex Machina",
+  "type": "Menswear",
+  "url": "https://deuscustoms.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Aspesi",
+  "type": "Menswear",
+  "url": "https://www.aspesi.com/gb/",
+  "feed": false
+ },
+ {
+  "name": "Barena",
+  "type": "Menswear",
+  "url": "https://www.barenavenezia.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Our Legacy",
+  "type": "Menswear",
+  "url": "https://www.ourlegacy.com/",
+  "feed": false
+ },
+ {
+  "name": "Represent",
+  "type": "Menswear",
+  "url": "https://representclo.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Pretty Green",
+  "type": "Menswear",
+  "url": "https://www.prettygreen.com/",
+  "feed": true
+ },
+ {
+  "name": "Ben Sherman",
+  "type": "Menswear",
+  "url": "https://www.bensherman.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Farah",
+  "type": "Menswear",
+  "url": "https://www.farah.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Original Penguin",
+  "type": "Menswear",
+  "url": "https://www.originalpenguin.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Savile Row Company",
+  "type": "Menswear",
+  "url": "https://www.savilerowco.com/",
+  "feed": true
+ },
+ {
+  "name": "TM Lewin",
+  "type": "Menswear",
+  "url": "https://www.tmlewin.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Coggles",
+  "type": "Menswear",
+  "url": "https://www.coggles.com/",
+  "feed": false
+ },
+ {
+  "name": "Earl of East",
+  "type": "Fragrance",
+  "url": "https://earlofeast.com/",
+  "feed": true
+ },
+ {
+  "name": "COS",
+  "type": "Menswear",
+  "url": "https://www.cos.com/en-gb/men",
+  "feed": false
+ },
+ {
+  "name": "Uniqlo",
+  "type": "Menswear",
+  "url": "https://www.uniqlo.com/uk/en/men",
+  "feed": false
+ },
+ {
+  "name": "Caliroots",
+  "type": "Menswear",
+  "url": "https://caliroots.com/",
+  "feed": true
+ },
+ {
+  "name": "BSTN",
+  "type": "Menswear",
+  "url": "https://www.bstn.com/uk_en",
+  "feed": false
+ },
+ {
+  "name": "Picante",
+  "type": "Menswear",
+  "url": "https://picante.shop/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "District Vision",
+  "type": "Menswear",
+  "url": "https://districtvision.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Butter Goods",
+  "type": "Menswear",
+  "url": "https://buttergoods.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Blue Button Shop",
+  "type": "Menswear",
+  "url": "https://bluebuttonshop.com/",
+  "feed": true
+ }
+]

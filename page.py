@@ -129,7 +129,7 @@ def row(entry, record, today, pic=None):
         lines = [f"Last sale ended {short(last['ended'])}"] if last else []
     if record.get("unread_since") and "last_read" in record:
         lines.append(f"Couldn't be read since {short(record['unread_since'])}, so this may be out of date")
-    name = escape(entry["name"])
+    name, shown = escape(entry["name"]), escape(entry.get("label", entry["name"]))
     picture = entry.get("icon") or TYPE_ICONS.get(entry["type"], "tag")
     body = "".join(f"<p>{escape(line)}</p>" for line in lines)
     pills = "".join(f"<b>{icon('clock') if label.startswith('Ends') else ''}{escape(label)}</b>" for label in labels)
@@ -151,10 +151,10 @@ def row(entry, record, today, pic=None):
     return (f'<li class="{kind} b{bars}"{dates} data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
             f' data-bars="{bars}" data-depth="{biggest(sale) if sale else 0}" data-share="{sale and sale["share"] or 0}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}>'
             f'<div class="photo">{photo}</div><div class="cut"><small>{icon("calendar") if kind == "soon" else ""}{escape(small)}</small>{escape(big)}</div>'
-            f'<div class="what"><h2><a href="{escape(address)}" target="_blank" rel="noreferrer">{name}</a></h2>'
+            f'<div class="what"><h2><a href="{escape(address)}" target="_blank" rel="noreferrer">{shown}</a></h2>'
             f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}{deal}'
             f'<div class="pills">{pills}</div>{chips}</div>'
-            f'<button class="star" aria-pressed="false" aria-label="{name} in my shops">{icon("star", "")}</button></li>')
+            f'<button class="star" aria-pressed="false" aria-label="{shown} in my shops">{icon("star", "")}</button></li>')
 
 
 def order(pair):

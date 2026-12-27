@@ -16,7 +16,7 @@
   {"name": "Son of a Stag", "type": "Menswear", "url": "https://www.sonofastag.com", "feed": true},
   {"name": "Clutch Cafe", "type": "Menswear", "url": "https://clutch-cafe.com", "feed": true},
   {"name": "Label Menswear", "type": "Menswear", "url": "https://www.labelmenswear.com", "feed": true},
-  {"name": "AndSons", "type": "Menswear", "url": "https://www.andsons.co.uk", "feed": true},
+  {"name": "AndSons", "type": "Menswear", "url": "https://www.andsons.co.uk", "feed": true, "label": "&SONS"},
   {"name": "Blacksmith", "type": "Menswear", "url": "https://blacksmith.london", "feed": true},
   {"name": "Service Works", "type": "Menswear", "url": "https://serviceworks.xyz", "feed": true},
   {"name": "Peggs & Son", "type": "Menswear", "url": "https://www.peggsandson.com", "feed": true},

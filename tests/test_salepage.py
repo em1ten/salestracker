@@ -80,3 +80,8 @@ def test_old_and_new_ignores_savings_and_monthly_payments(prices, expected):
 
 def test_percent_labels_count_when_old_prices_are_not_marked():
     assert salepage.measure_page(soup("<li><b>-30%</b> Coat £70</li>" * 6), HOME)["items"] == 6
+
+
+def test_a_sale_page_that_is_gone_is_no_sale():
+    found = read('<a href="/sale">Sale</a>', reply(404))
+    assert found["ok"] and not found["on"]
