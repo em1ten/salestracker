@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T14:44+00:00",
+ "checked": "2026-12-27T18:09+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-27",
@@ -605,7 +605,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 55,
+    "share": 54,
     "typical": 30,
     "sale_url": "https://blacksmith.london/collections/sale",
     "deal": {
@@ -877,7 +877,9 @@
     "deal": null,
     "picture": "https://thecreamstore.com/wp-content/uploads/2024/10/Columbia-Landroamer-Sherpa-Lined-Regular-Fit-Jacket-Dark-Stone-3-450x450.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-27",
+   "unread_since": "2026-12-27",
+   "reason": "almost no text without JavaScript (51 characters)"
   },
   "Paul Smith": {
    "last_read": "2026-12-27",
@@ -1552,7 +1554,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 55,
+    "share": 56,
     "typical": 41,
     "ends_on": null,
     "sale_url": "https://www.toa.st/collections/sale",
@@ -2012,7 +2014,9 @@
     "sale_url": "https://www.clarks.com/en-gb/mens/mens-sale/m_sale_uk-c",
     "deal": null,
     "picture": "https://cdn.media.amplience.net/i/clarks/SaleFurthersIE?fmt=auto&img404=imageNotFound&w=2088&qlt=75"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "robots.txt refused (HTTP 403)"
   },
   "R.M.Williams": {
    "upcoming": null,
@@ -2690,7 +2694,7 @@
      "off": 73,
      "now": 35.0,
      "was": 130.0,
-     "url": "https://nothing.tech/products/nothing-overall?Colour=Black&Size=S"
+     "url": "https://nothing.tech/products/nothing-overall?Colour=Black&Size=XL"
     },
     "picture": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0086_Apparel-Nothing-Overall.png?v=1753436327&width=100&height=100&crop=center"
    },
@@ -3171,10 +3175,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 37,
+    "typical": 39,
     "sale_url": "https://www.mappinandwebb.com/c/SALE",
     "deal": null,
-    "picture": "https://content.thewosgroup.com/productimage/06050337/06050337_1.jpg?impolicy=lister&imwidth=298"
+    "picture": "https://content.thewosgroup.com/productimage/17641012/17641012_1.jpg?impolicy=lister&imwidth=298"
    },
    "last_read": "2026-12-27"
   },
@@ -3997,7 +4001,9 @@
     },
     "picture": "https://pandvrecords.co.uk/wp-content/uploads/2025/12/Alt-artwork-Dinked-cover-300x300.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-27",
+   "unread_since": "2026-12-27",
+   "reason": "almost no text without JavaScript (51 characters)"
   },
   "On": {
    "last_read": "2026-12-27",
@@ -4338,7 +4344,9 @@
      "url": "https://www.hifix.co.uk/product/polk-reserve-r600-floorstanding-speakers/"
     },
     "picture": "https://www.hifix.co.uk/wp-content/uploads/2023/12/products-49485-2_3.jpg"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "HTTP 202"
   },
   "Smart Home Sounds": {
    "last_read": "2026-12-27",
@@ -4460,7 +4468,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 35,
+    "share": 36,
     "typical": 30,
     "sale_url": "https://fenwick.co.uk/collections/sale-men",
     "deal": {
@@ -4529,7 +4537,9 @@
     "sale_url": "https://www.footasylum.com/sale/sale-mens/",
     "deal": null,
     "picture": "https://images.footasylum.com/images/products/productlistings/4104340.jpg"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "robots.txt refused (HTTP 403)"
   },
   "Office": {
    "last_read": "2026-12-27",
@@ -4589,7 +4599,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 30,
+    "typical": 31,
     "sale_url": "https://www.jdsports.co.uk/men/sale/",
     "deal": null,
     "picture": "https://i8.amplience.net/i/jpl/jd_809741_al?qlt=default&fmt=auto&sm=c&w=64&h=64"
@@ -4618,7 +4628,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 45,
+    "typical": 46,
     "sale_url": "https://www.footlocker.co.uk/en/category/sale/men.html",
     "deal": null,
     "picture": "https://images.footlocker.com/is/image/FLEU/314218771104?wid=250&hei=250"
@@ -4990,7 +5000,7 @@
     "ends_on": null,
     "codes": [],
     "share": 91,
-    "typical": 58,
+    "typical": 57,
     "sale_url": "https://representclo.com/collections/sale-mens-outerwear",
     "deal": {
      "title": "Represent X Belstaff Enduro Jacket - Shadow",
@@ -5131,7 +5141,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 39,
+    "share": 37,
     "typical": 60,
     "sale_url": "https://www.picante.shop/collections/sale",
     "deal": {
@@ -5981,7 +5991,9 @@
     "sale_url": "https://www.stormforcegaming.co.uk/tag/boxing-day-sale-gaming-pcs/",
     "deal": null,
     "picture": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/12/CustomGamingPCs-Banner-Free-KandM-v2.webp"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "HTTP 202"
   },
   "Fierce PC": {
    "last_read": "2026-12-27",
