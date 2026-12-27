@@ -1,255 +1,350 @@
 [
  {
-  "name": "Steam",
-  "type": "Games",
-  "url": "https://store.steampowered.com/?cc=gb&l=english",
+  "name": "Dell",
+  "type": "Computers",
+  "url": "https://www.dell.com/en-gb",
   "feed": false,
-  "sale": "https://store.steampowered.com/specials?cc=gb&l=english"
+  "sale": "https://www.dell.com/en-gb/shop/deals"
  },
  {
-  "name": "Steam feed",
-  "type": "Games",
-  "url": "https://store.steampowered.com/api/featuredcategories?cc=gb&l=english",
-  "feed": false
- },
- {
-  "name": "Steam search",
-  "type": "Games",
-  "url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
-  "feed": false
- },
- {
-  "name": "PlayStation Store",
-  "type": "Games",
-  "url": "https://store.playstation.com/en-gb/pages/latest",
+  "name": "Alienware",
+  "type": "Computers",
+  "url": "https://www.dell.com/en-gb/gaming/alienware",
   "feed": false,
-  "sale": "https://store.playstation.com/en-gb/pages/deals"
+  "sale": "https://www.dell.com/en-gb/shop/deals/gaming-deals"
  },
  {
-  "name": "PlayStation deals",
-  "type": "Games",
-  "url": "https://www.playstation.com/en-gb/deals/",
-  "feed": false
- },
- {
-  "name": "PlayStation Direct",
-  "type": "Games",
-  "url": "https://direct.playstation.com/en-gb",
+  "name": "HP",
+  "type": "Computers",
+  "url": "https://www.hp.com/gb-en/shop/",
   "feed": false,
-  "sale": "https://direct.playstation.com/en-gb/deals"
+  "sale": "https://www.hp.com/gb-en/shop/offers"
  },
  {
-  "name": "Xbox",
-  "type": "Games",
-  "url": "https://www.xbox.com/en-GB/games/sales-and-specials",
-  "feed": false
- },
- {
-  "name": "Xbox store",
-  "type": "Games",
-  "url": "https://www.xbox.com/en-GB/microsoft-store",
-  "feed": false
- },
- {
-  "name": "Xbox browse",
-  "type": "Games",
-  "url": "https://www.xbox.com/en-GB/games/browse/DynamicChannel.GameDeals",
-  "feed": false
- },
- {
-  "name": "Nintendo",
-  "type": "Games",
-  "url": "https://www.nintendo.com/en-gb/",
+  "name": "Lenovo",
+  "type": "Computers",
+  "url": "https://www.lenovo.com/gb/en/",
   "feed": false,
-  "sale": "https://www.nintendo.com/en-gb/Search/Search-299117.html?f=147394-86"
+  "sale": "https://www.lenovo.com/gb/en/d/deals/"
  },
  {
-  "name": "Nintendo store",
-  "type": "Games",
-  "url": "https://store.nintendo.co.uk/en",
+  "name": "Asus",
+  "type": "Computers",
+  "url": "https://uk.store.asus.com/",
   "feed": false,
-  "sale": "https://store.nintendo.co.uk/en/sale"
+  "sale": "https://uk.store.asus.com/offers"
  },
  {
-  "name": "Epic Games",
-  "type": "Games",
-  "url": "https://store.epicgames.com/en-US/",
-  "feed": false
- },
- {
-  "name": "GOG",
-  "type": "Games",
-  "url": "https://www.gog.com/en/",
+  "name": "Acer",
+  "type": "Computers",
+  "url": "https://uk-store.acer.com/",
   "feed": false,
-  "sale": "https://www.gog.com/en/games/discounted"
+  "sale": "https://uk-store.acer.com/deals"
  },
  {
-  "name": "Humble",
-  "type": "Games",
-  "url": "https://www.humblebundle.com/store",
+  "name": "MSI",
+  "type": "Computers",
+  "url": "https://uk-store.msi.com/",
   "feed": false
  },
  {
-  "name": "Fanatical",
-  "type": "Games",
-  "url": "https://www.fanatical.com/en/",
+  "name": "Microsoft",
+  "type": "Computers",
+  "url": "https://www.microsoft.com/en-gb/store/b/sale",
+  "feed": false
+ },
+ {
+  "name": "Apple refurbished",
+  "type": "Computers",
+  "url": "https://www.apple.com/uk/shop/refurbished",
+  "feed": false
+ },
+ {
+  "name": "Samsung",
+  "type": "Computers",
+  "url": "https://www.samsung.com/uk/",
   "feed": false,
-  "sale": "https://www.fanatical.com/en/on-sale"
+  "sale": "https://www.samsung.com/uk/offer/"
  },
  {
-  "name": "Green Man Gaming",
-  "type": "Games",
-  "url": "https://www.greenmangaming.com/",
-  "feed": false,
-  "sale": "https://www.greenmangaming.com/hot-deals/"
- },
- {
-  "name": "Gamesplanet",
-  "type": "Games",
-  "url": "https://uk.gamesplanet.com/",
-  "feed": false,
-  "sale": "https://uk.gamesplanet.com/games/offers"
- },
- {
-  "name": "GamersGate",
-  "type": "Games",
-  "url": "https://www.gamersgate.com/",
-  "feed": false,
-  "sale": "https://www.gamersgate.com/offers/"
- },
- {
-  "name": "Game",
-  "type": "Games",
-  "url": "https://www.game.co.uk/",
-  "feed": false
- },
- {
-  "name": "The Game Collection",
-  "type": "Games",
-  "url": "https://www.thegamecollection.net/",
-  "feed": false
- },
- {
-  "name": "ShopTo",
-  "type": "Games",
-  "url": "https://www.shopto.net/en/",
-  "feed": false
- },
- {
-  "name": "Hit",
-  "type": "Games",
-  "url": "https://www.hit.co.uk/",
-  "feed": false
- },
- {
-  "name": "Smyths",
-  "type": "Games",
-  "url": "https://www.smythstoys.com/uk/en-gb",
-  "feed": false
- },
- {
-  "name": "CeX",
-  "type": "Games",
-  "url": "https://uk.webuy.com/",
-  "feed": false
- },
- {
-  "name": "itch.io",
-  "type": "Games",
-  "url": "https://itch.io/",
-  "feed": false,
-  "sale": "https://itch.io/games/on-sale"
- },
- {
-  "name": "Battle.net",
-  "type": "Games",
-  "url": "https://eu.shop.battle.net/en-gb",
-  "feed": false
- },
- {
-  "name": "EA",
-  "type": "Games",
-  "url": "https://www.ea.com/en-gb/sales/deals",
-  "feed": false
- },
- {
-  "name": "Ubisoft",
-  "type": "Games",
-  "url": "https://store.ubisoft.com/uk/home?lang=en_GB",
-  "feed": false,
-  "sale": "https://store.ubisoft.com/uk/deals"
- },
- {
-  "name": "Rockstar",
-  "type": "Games",
-  "url": "https://store.rockstargames.com/",
-  "feed": false
- },
- {
-  "name": "Meta Quest",
-  "type": "Games",
-  "url": "https://www.meta.com/en-gb/experiences/",
-  "feed": false
- },
- {
-  "name": "iam8bit",
-  "type": "Games",
-  "url": "https://www.iam8bit.co.uk/",
-  "feed": true
- },
- {
-  "name": "Limited Run",
-  "type": "Games",
-  "url": "https://limitedrungames.com/?country=GB",
-  "feed": true
- },
- {
-  "name": "Fangamer",
-  "type": "Games",
-  "url": "https://www.fangamer.eu/",
-  "feed": true
- },
- {
-  "name": "Insert Coin",
-  "type": "Games",
-  "url": "https://www.insertcoinclothing.com/",
-  "feed": true
- },
- {
-  "name": "Super Rare Games",
-  "type": "Games",
-  "url": "https://superraregames.com/?country=GB",
-  "feed": true
- },
- {
-  "name": "8BitDo",
-  "type": "Games",
-  "url": "https://shop.8bitdo.com/?country=GB",
-  "feed": true
- },
- {
-  "name": "Secretlab",
-  "type": "Games",
-  "url": "https://secretlab.co.uk/",
-  "feed": true
- },
- {
-  "name": "SCUF",
-  "type": "Games",
-  "url": "https://scufgaming.com/uk/",
+  "name": "Framework",
+  "type": "Computers",
+  "url": "https://frame.work/gb/en",
   "feed": false
  },
  {
   "name": "Razer",
-  "type": "Games",
+  "type": "Computers",
   "url": "https://www.razer.com/gb-en",
-  "feed": false,
-  "sale": "https://www.razer.com/gb-en/store/deals"
+  "feed": false
  },
  {
-  "name": "Analogue",
-  "type": "Games",
-  "url": "https://www.analogue.co/",
+  "name": "Logitech",
+  "type": "Computers",
+  "url": "https://www.logitech.com/en-gb",
+  "feed": false,
+  "sale": "https://www.logitech.com/en-gb/promo/offers.html"
+ },
+ {
+  "name": "Logitech G",
+  "type": "Computers",
+  "url": "https://www.logitechg.com/en-gb",
+  "feed": false
+ },
+ {
+  "name": "Corsair",
+  "type": "Computers",
+  "url": "https://www.corsair.com/uk/en",
+  "feed": false,
+  "sale": "https://www.corsair.com/uk/en/s/deals"
+ },
+ {
+  "name": "SteelSeries",
+  "type": "Computers",
+  "url": "https://steelseries.com/en-gb",
+  "feed": false,
+  "sale": "https://steelseries.com/en-gb/deals"
+ },
+ {
+  "name": "Keychron",
+  "type": "Computers",
+  "url": "https://www.keychron.uk/",
+  "feed": true
+ },
+ {
+  "name": "Nothing",
+  "type": "Computers",
+  "url": "https://uk.nothing.tech/",
+  "feed": true
+ },
+ {
+  "name": "Scan",
+  "type": "Computers",
+  "url": "https://www.scan.co.uk/",
+  "feed": false,
+  "sale": "https://www.scan.co.uk/shop/offers"
+ },
+ {
+  "name": "Overclockers",
+  "type": "Computers",
+  "url": "https://www.overclockers.co.uk/",
+  "feed": false,
+  "sale": "https://www.overclockers.co.uk/sale"
+ },
+ {
+  "name": "Ebuyer",
+  "type": "Computers",
+  "url": "https://www.ebuyer.com/",
+  "feed": false,
+  "sale": "https://www.ebuyer.com/deals"
+ },
+ {
+  "name": "Box",
+  "type": "Computers",
+  "url": "https://www.box.co.uk/",
+  "feed": false,
+  "sale": "https://www.box.co.uk/sale"
+ },
+ {
+  "name": "Laptops Direct",
+  "type": "Computers",
+  "url": "https://www.laptopsdirect.co.uk/",
+  "feed": false,
+  "sale": "https://www.laptopsdirect.co.uk/ct/deals"
+ },
+ {
+  "name": "CCL",
+  "type": "Computers",
+  "url": "https://www.cclonline.com/",
+  "feed": false,
+  "sale": "https://www.cclonline.com/offers/"
+ },
+ {
+  "name": "AWD-IT",
+  "type": "Computers",
+  "url": "https://www.awd-it.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Novatech",
+  "type": "Computers",
+  "url": "https://www.novatech.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "PCSpecialist",
+  "type": "Computers",
+  "url": "https://www.pcspecialist.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Chillblast",
+  "type": "Computers",
+  "url": "https://www.chillblast.com/",
+  "feed": true
+ },
+ {
+  "name": "Currys",
+  "type": "Computers",
+  "url": "https://www.currys.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Very",
+  "type": "Computers",
+  "url": "https://www.very.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "AO",
+  "type": "Computers",
+  "url": "https://ao.com/",
+  "feed": false,
+  "sale": "https://ao.com/deals"
+ },
+ {
+  "name": "Argos",
+  "type": "Computers",
+  "url": "https://www.argos.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Crucial",
+  "type": "Computers",
+  "url": "https://uk.crucial.com/",
+  "feed": false
+ },
+ {
+  "name": "Anker",
+  "type": "Computers",
+  "url": "https://www.anker.com/uk",
+  "feed": true
+ },
+ {
+  "name": "Ugreen",
+  "type": "Computers",
+  "url": "https://uk.ugreen.com/",
+  "feed": true
+ },
+ {
+  "name": "NZXT",
+  "type": "Computers",
+  "url": "https://nzxt.com/en-GB",
+  "feed": false
+ },
+ {
+  "name": "Hyte",
+  "type": "Computers",
+  "url": "https://hyte.com/",
+  "feed": false
+ },
+ {
+  "name": "Glorious",
+  "type": "Computers",
+  "url": "https://www.gloriousgaming.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Lofree",
+  "type": "Computers",
+  "url": "https://www.lofree.co/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "NuPhy",
+  "type": "Computers",
+  "url": "https://nuphy.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Satechi",
+  "type": "Computers",
+  "url": "https://satechi.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Twelve South",
+  "type": "Computers",
+  "url": "https://www.twelvesouth.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "BenQ",
+  "type": "Computers",
+  "url": "https://www.benq.eu/en-uk/index.html",
+  "feed": false
+ },
+ {
+  "name": "LG",
+  "type": "Computers",
+  "url": "https://www.lg.com/uk/",
+  "feed": false,
+  "sale": "https://www.lg.com/uk/promotions/"
+ },
+ {
+  "name": "CalDigit",
+  "type": "Computers",
+  "url": "https://www.caldigit.com/",
+  "feed": false
+ },
+ {
+  "name": "Stormforce",
+  "type": "Computers",
+  "url": "https://www.stormforcegaming.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Fierce PC",
+  "type": "Computers",
+  "url": "https://www.fiercepc.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Cyberpower",
+  "type": "Computers",
+  "url": "https://www.cyberpowersystem.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Mechanical Keyboards UK",
+  "type": "Computers",
+  "url": "https://mechboards.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Huawei",
+  "type": "Computers",
+  "url": "https://consumer.huawei.com/uk/",
+  "feed": false
+ },
+ {
+  "name": "Synology",
+  "type": "Computers",
+  "url": "https://www.synology.com/en-uk",
+  "feed": false
+ },
+ {
+  "name": "Raspberry Pi",
+  "type": "Computers",
+  "url": "https://thepihut.com/",
+  "feed": true
+ },
+ {
+  "name": "Pimoroni",
+  "type": "Computers",
+  "url": "https://shop.pimoroni.com/",
+  "feed": true
+ },
+ {
+  "name": "Hoxton Macs",
+  "type": "Computers",
+  "url": "https://www.hoxtonmacs.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "KRCS",
+  "type": "Computers",
+  "url": "https://www.krcs.co.uk/",
   "feed": false
  }
 ]
