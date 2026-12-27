@@ -67,5 +67,12 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: site/
-      - if: ${{ !cancelled() && steps.pages.outputs.on == 'true' }}
+      - id: deploy
+        if: ${{ !cancelled() && steps.pages.outputs.on == 'true' }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub Pages now and then fails for a moment; without a second try the page stays old for hours.
+      - if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
+        run: sleep 30
+      - if: ${{ !cancelled() && steps.deploy.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
