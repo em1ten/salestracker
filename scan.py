@@ -44,6 +44,25 @@ def main():
     now = datetime.now(ZoneInfo("Europe/London"))
     check = sys.argv[1:2] == ["--check"]
     entries = json.loads(Path(sys.argv[2] if check else "shops.json").read_text())
+    if check and entries[0].get("show"):
+        import re
+        from reader import Shop
+        from bs4 import BeautifulSoup
+        def show(e):
+            try:
+                r = Shop().get(e["url"])
+                soup = BeautifulSoup(r.text, "html.parser")
+                raw = [m[0] for m in re.finditer(r".{90}(?:sale|% off|ends |deals).{90}", r.text, re.I)]
+                links = [(re.sub(r"\s+", " ", a.get_text(" ", strip=True))[:50], a["href"][:110]) for a in soup.find_all("a", href=True) if re.search(r"sale|deal|offer|promo|winter|holiday|clearance", a["href"] + a.get_text(), re.I)]
+                [t.decompose() for t in soup(["script", "style", "noscript"])]
+                text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+                return e["name"], r.url, len(r.text), text[:1200], list(dict.fromkeys(links))[:22], list(dict.fromkeys(raw))[:14]
+            except Exception as x:
+                return e["name"], repr(x)
+        with ThreadPoolExecutor(32) as pool:
+            for out in pool.map(show, entries):
+                print("SHOW " + json.dumps(out, ensure_ascii=False))
+        return
     readings = read_all(entries, now.date())
     for entry, reading in zip(entries, readings):
         print(json.dumps({"shop": entry["name"], **reading}, ensure_ascii=False))
