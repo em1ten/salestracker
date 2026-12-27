@@ -201,7 +201,8 @@ def pick_deal(products, home, currency):
         cut = discount(product)
         if not cut or not 10 <= cut <= 80 or not is_menswear(product) or salepage.POOR_EXAMPLE.search(product.get("title") or "") or 2 * len(in_stock) < len(variants):
             continue
-        variant = max(in_stock, key=lambda v: 1 - float(v.get("price") or 0) / (float(v.get("compare_at_price") or 0) or 1))
+        priced = [v for v in in_stock if float(v.get("compare_at_price") or 0) > float(v.get("price") or 0) > 0]
+        variant = max(priced, key=lambda v: 1 - float(v["price"]) / float(v["compare_at_price"]))
         known.append((cut, float(variant["compare_at_price"]), float(variant["price"]), product))
     if not known:
         return None

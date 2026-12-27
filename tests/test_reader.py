@@ -218,3 +218,9 @@ def test_a_store_that_always_has_deals_needs_a_named_sale():
         found = reader.read({"url": "https://shop.example/", "feed": False, "named": True}, date(2026, 12, 27),
                             shop({"https://shop.example/": reply(body=body), "https://shop.example/sale": reply(body=items)}))
         assert found["ok"] and found["on"] is on
+
+
+def test_a_free_size_is_never_the_example():
+    item = product("80", "100", handle="jacket", images=[])
+    item["variants"].append({"price": "0.00", "compare_at_price": None, "available": True})
+    assert reader.pick_deal([item], "https://shop.example/", "GBP")["now"] == 80
