@@ -1,0 +1,255 @@
+[
+ {
+  "name": "Steam",
+  "type": "Games",
+  "url": "https://store.steampowered.com/?cc=gb&l=english",
+  "feed": false,
+  "sale": "https://store.steampowered.com/specials?cc=gb&l=english"
+ },
+ {
+  "name": "Steam feed",
+  "type": "Games",
+  "url": "https://store.steampowered.com/api/featuredcategories?cc=gb&l=english",
+  "feed": false
+ },
+ {
+  "name": "Steam search",
+  "type": "Games",
+  "url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
+  "feed": false
+ },
+ {
+  "name": "PlayStation Store",
+  "type": "Games",
+  "url": "https://store.playstation.com/en-gb/pages/latest",
+  "feed": false,
+  "sale": "https://store.playstation.com/en-gb/pages/deals"
+ },
+ {
+  "name": "PlayStation deals",
+  "type": "Games",
+  "url": "https://www.playstation.com/en-gb/deals/",
+  "feed": false
+ },
+ {
+  "name": "PlayStation Direct",
+  "type": "Games",
+  "url": "https://direct.playstation.com/en-gb",
+  "feed": false,
+  "sale": "https://direct.playstation.com/en-gb/deals"
+ },
+ {
+  "name": "Xbox",
+  "type": "Games",
+  "url": "https://www.xbox.com/en-GB/games/sales-and-specials",
+  "feed": false
+ },
+ {
+  "name": "Xbox store",
+  "type": "Games",
+  "url": "https://www.xbox.com/en-GB/microsoft-store",
+  "feed": false
+ },
+ {
+  "name": "Xbox browse",
+  "type": "Games",
+  "url": "https://www.xbox.com/en-GB/games/browse/DynamicChannel.GameDeals",
+  "feed": false
+ },
+ {
+  "name": "Nintendo",
+  "type": "Games",
+  "url": "https://www.nintendo.com/en-gb/",
+  "feed": false,
+  "sale": "https://www.nintendo.com/en-gb/Search/Search-299117.html?f=147394-86"
+ },
+ {
+  "name": "Nintendo store",
+  "type": "Games",
+  "url": "https://store.nintendo.co.uk/en",
+  "feed": false,
+  "sale": "https://store.nintendo.co.uk/en/sale"
+ },
+ {
+  "name": "Epic Games",
+  "type": "Games",
+  "url": "https://store.epicgames.com/en-US/",
+  "feed": false
+ },
+ {
+  "name": "GOG",
+  "type": "Games",
+  "url": "https://www.gog.com/en/",
+  "feed": false,
+  "sale": "https://www.gog.com/en/games/discounted"
+ },
+ {
+  "name": "Humble",
+  "type": "Games",
+  "url": "https://www.humblebundle.com/store",
+  "feed": false
+ },
+ {
+  "name": "Fanatical",
+  "type": "Games",
+  "url": "https://www.fanatical.com/en/",
+  "feed": false,
+  "sale": "https://www.fanatical.com/en/on-sale"
+ },
+ {
+  "name": "Green Man Gaming",
+  "type": "Games",
+  "url": "https://www.greenmangaming.com/",
+  "feed": false,
+  "sale": "https://www.greenmangaming.com/hot-deals/"
+ },
+ {
+  "name": "Gamesplanet",
+  "type": "Games",
+  "url": "https://uk.gamesplanet.com/",
+  "feed": false,
+  "sale": "https://uk.gamesplanet.com/games/offers"
+ },
+ {
+  "name": "GamersGate",
+  "type": "Games",
+  "url": "https://www.gamersgate.com/",
+  "feed": false,
+  "sale": "https://www.gamersgate.com/offers/"
+ },
+ {
+  "name": "Game",
+  "type": "Games",
+  "url": "https://www.game.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "The Game Collection",
+  "type": "Games",
+  "url": "https://www.thegamecollection.net/",
+  "feed": false
+ },
+ {
+  "name": "ShopTo",
+  "type": "Games",
+  "url": "https://www.shopto.net/en/",
+  "feed": false
+ },
+ {
+  "name": "Hit",
+  "type": "Games",
+  "url": "https://www.hit.co.uk/",
+  "feed": false
+ },
+ {
+  "name": "Smyths",
+  "type": "Games",
+  "url": "https://www.smythstoys.com/uk/en-gb",
+  "feed": false
+ },
+ {
+  "name": "CeX",
+  "type": "Games",
+  "url": "https://uk.webuy.com/",
+  "feed": false
+ },
+ {
+  "name": "itch.io",
+  "type": "Games",
+  "url": "https://itch.io/",
+  "feed": false,
+  "sale": "https://itch.io/games/on-sale"
+ },
+ {
+  "name": "Battle.net",
+  "type": "Games",
+  "url": "https://eu.shop.battle.net/en-gb",
+  "feed": false
+ },
+ {
+  "name": "EA",
+  "type": "Games",
+  "url": "https://www.ea.com/en-gb/sales/deals",
+  "feed": false
+ },
+ {
+  "name": "Ubisoft",
+  "type": "Games",
+  "url": "https://store.ubisoft.com/uk/home?lang=en_GB",
+  "feed": false,
+  "sale": "https://store.ubisoft.com/uk/deals"
+ },
+ {
+  "name": "Rockstar",
+  "type": "Games",
+  "url": "https://store.rockstargames.com/",
+  "feed": false
+ },
+ {
+  "name": "Meta Quest",
+  "type": "Games",
+  "url": "https://www.meta.com/en-gb/experiences/",
+  "feed": false
+ },
+ {
+  "name": "iam8bit",
+  "type": "Games",
+  "url": "https://www.iam8bit.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "Limited Run",
+  "type": "Games",
+  "url": "https://limitedrungames.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Fangamer",
+  "type": "Games",
+  "url": "https://www.fangamer.eu/",
+  "feed": true
+ },
+ {
+  "name": "Insert Coin",
+  "type": "Games",
+  "url": "https://www.insertcoinclothing.com/",
+  "feed": true
+ },
+ {
+  "name": "Super Rare Games",
+  "type": "Games",
+  "url": "https://superraregames.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "8BitDo",
+  "type": "Games",
+  "url": "https://shop.8bitdo.com/?country=GB",
+  "feed": true
+ },
+ {
+  "name": "Secretlab",
+  "type": "Games",
+  "url": "https://secretlab.co.uk/",
+  "feed": true
+ },
+ {
+  "name": "SCUF",
+  "type": "Games",
+  "url": "https://scufgaming.com/uk/",
+  "feed": false
+ },
+ {
+  "name": "Razer",
+  "type": "Games",
+  "url": "https://www.razer.com/gb-en",
+  "feed": false,
+  "sale": "https://www.razer.com/gb-en/store/deals"
+ },
+ {
+  "name": "Analogue",
+  "type": "Games",
+  "url": "https://www.analogue.co/",
+  "feed": false
+ }
+]
