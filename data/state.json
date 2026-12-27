@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T10:00+00:00",
+ "checked": "2026-12-27T14:44+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-27",
@@ -284,7 +284,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 39,
+    "share": 40,
     "typical": 30,
     "ends_on": null,
     "sale_url": "https://belstaff.com/collections/mens-sale",
@@ -354,8 +354,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 36,
-    "typical": 38,
+    "share": 35,
+    "typical": 39,
     "ends_on": null,
     "sale_url": "https://universalworks.com/pages/sale",
     "deal": {
@@ -424,7 +424,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 25,
+    "share": 26,
     "typical": 30,
     "sale_url": "https://www.stuartslondon.com/collections/sale",
     "deal": {
@@ -605,7 +605,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 54,
+    "share": 55,
     "typical": 30,
     "sale_url": "https://blacksmith.london/collections/sale",
     "deal": {
@@ -877,9 +877,7 @@
     "deal": null,
     "picture": "https://thecreamstore.com/wp-content/uploads/2024/10/Columbia-Landroamer-Sherpa-Lined-Regular-Fit-Jacket-Dark-Stone-3-450x450.jpg"
    },
-   "last_read": "2026-12-27",
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (51 characters)"
+   "last_read": "2026-12-27"
   },
   "Paul Smith": {
    "last_read": "2026-12-27",
@@ -1008,7 +1006,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 55,
+    "share": 54,
     "typical": 40,
     "ends_on": null,
     "sale_url": null,
@@ -1044,7 +1042,7 @@
     "ends": null,
     "codes": [],
     "share": 56,
-    "typical": 37,
+    "typical": 35,
     "ends_on": null,
     "sale_url": "https://www.folkclothing.com/collections/sale",
     "deal": {
@@ -1128,7 +1126,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 81,
+    "share": 80,
     "typical": 30,
     "sale_url": "https://norseprojects.com/collections/aw26-end-of-season-sale",
     "deal": {
@@ -1149,13 +1147,13 @@
     "since": "2026-12-27",
     "deeper": [],
     "best": {
-     "depth": 0,
+     "depth": 30,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": null,
+    "up_to": 30,
     "flat": null,
     "extra": null,
     "further": false,
@@ -1163,11 +1161,17 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 0,
-    "typical": null,
+    "share": 18,
+    "typical": 24,
     "sale_url": "https://www.crockettandjones.com/collections/sale",
-    "deal": null,
-    "picture": "http://www.crockettandjones.com/cdn/shop/files/social-share.jpg?v=1796406575"
+    "deal": {
+     "title": "Swansea Ivywood Burnished Calf",
+     "off": 22,
+     "now": 510.0,
+     "was": 650.0,
+     "url": "https://www.crockettandjones.com/products/swansea-ivywood-burnished-calf"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0744/2966/1339/files/SwanseaIvywoodBurnishedCalf1.jpg?v=1797347713"
    },
    "last_read": "2026-12-27"
   },
@@ -1548,7 +1552,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 56,
+    "share": 55,
     "typical": 41,
     "ends_on": null,
     "sale_url": "https://www.toa.st/collections/sale",
@@ -1827,13 +1831,13 @@
     "typical": 60,
     "sale_url": "https://stepneyworkersclub.com/collections/sale",
     "deal": {
-     "title": "OM1c - Dellow Omni - Calf Leather - White",
+     "title": "OM1b - Dellow Omni - Silk Suede - Black",
      "off": 60,
      "now": 100.0,
      "was": 250.0,
-     "url": "https://stepneyworkersclub.com/products/omni-dellow-calf-leather-white"
+     "url": "https://stepneyworkersclub.com/products/omni-dellow-silk-suede-black"
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0739/0003/2316/files/OM01500OMNIDELLOWCALFLEATHERWHITEMain.jpg?v=1756220075"
+    "picture": "https://cdn.shopify.com/s/files/1/0739/0003/2316/files/OM01015OMNIDELLOWSILKSUEDEBLACKMain.jpg?v=1756219587"
    }
   },
   "Crown Northampton": {
@@ -2008,9 +2012,7 @@
     "sale_url": "https://www.clarks.com/en-gb/mens/mens-sale/m_sale_uk-c",
     "deal": null,
     "picture": "https://cdn.media.amplience.net/i/clarks/SaleFurthersIE?fmt=auto&img404=imageNotFound&w=2088&qlt=75"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "R.M.Williams": {
    "upcoming": null,
@@ -2295,7 +2297,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 36,
+    "typical": 37,
     "sale_url": "https://www.strangerthanparadiserecords.com/sale/",
     "deal": {
      "title": "Bob Seger & The Silver Bullet Band - Night Moves [RSD Black Friday 2026]",
@@ -2378,13 +2380,13 @@
     "typical": 38,
     "sale_url": "https://assai.co.uk/collections/merch-sale",
     "deal": {
-     "title": "Metallica 72 Seasons Squared Cover Black Small T-Shirt",
+     "title": "P!nk Paint Pen Black Medium Unisex T-Shirt",
      "off": 50,
      "now": 9.99,
      "was": 19.99,
-     "url": "https://assai.co.uk/products/metallica-72-seasons-black-small-unisex-t-shirt"
+     "url": "https://assai.co.uk/products/p-nk-paint-pen-black-medium-unisex-t-shirt"
     },
-    "picture": "https://cdn.shopify.com/s/files/1/1565/5653/files/ea206a40-f3dd-410c-af6d-7186a6c886c5_f9424e07-6a08-4fb3-9eb7-e939b584d1cb.jpg?v=1769794893"
+    "picture": "https://cdn.shopify.com/s/files/1/1565/5653/files/d33b5e21-2b60-4503-9ae7-3e5ba38dbb0b.jpg?v=1795095921"
    },
    "last_read": "2026-12-27"
   },
@@ -3111,10 +3113,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 20,
+    "typical": 30,
     "sale_url": "https://www.watches-of-switzerland.co.uk/c/SALE",
     "deal": null,
-    "picture": "https://content.thewosgroup.com/productimage/17250286/17250286_1.jpg?impolicy=lister&imwidth=298"
+    "picture": "https://content.thewosgroup.com/productimage/17172024/17172024_1.jpg?impolicy=lister&imwidth=298"
    },
    "last_read": "2026-12-27"
   },
@@ -3291,9 +3293,7 @@
     "sale_url": "https://www.firstclasswatches.co.uk/boxing-day-winter-sale-watches/",
     "deal": null,
     "picture": "https://images.firstclasswatches.co.uk/IhRZNTk5DBRwpKr_TGhNuu4TtpeQFkWTveZ3ifOgUJE/rs:fit:400:400/bg:f9f7f5/trim:0/bG9jYWw6Ly8vaW1hZ2VzL3Byb2R1Y3RzL3Byb2R1Y3Q4MTcxNC04MzI5X2Nyb3BwZWQuanBn.jpg"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "no connection (ReadTimeout)"
+   }
   },
   "Just My Look": {
    "last_read": "2026-12-27",
@@ -3871,7 +3871,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 24,
+    "share": 25,
     "typical": 33,
     "sale_url": "https://beartreerecords.com/collections/eoy26-sale",
     "deal": {
@@ -3997,9 +3997,7 @@
     },
     "picture": "https://pandvrecords.co.uk/wp-content/uploads/2025/12/Alt-artwork-Dinked-cover-300x300.jpg"
    },
-   "last_read": "2026-12-27",
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (51 characters)"
+   "last_read": "2026-12-27"
   },
   "On": {
    "last_read": "2026-12-27",
@@ -4091,7 +4089,7 @@
     "typical": 30,
     "sale_url": "https://www.nudiejeans.com/en-GB/selection/sale-men",
     "deal": null,
-    "picture": "https://nudie.centracdn.net/client/dynamic/images/7989_5bec30c031-114493-04-gritty-jackson-dry-old-hover-flatshot-2400.jpg"
+    "picture": "https://nudie.centracdn.net/client/dynamic/images/8860_898fc8949e-rad-rufus-blue-soil-2-lifestyle-2400.jpg"
    }
   },
   "Edwin": {
@@ -4531,9 +4529,7 @@
     "sale_url": "https://www.footasylum.com/sale/sale-mens/",
     "deal": null,
     "picture": "https://images.footasylum.com/images/products/productlistings/4104340.jpg"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "Office": {
    "last_read": "2026-12-27",
@@ -4622,10 +4618,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 44,
+    "typical": 45,
     "sale_url": "https://www.footlocker.co.uk/en/category/sale/men.html",
     "deal": null,
-    "picture": "https://images.footlocker.com/is/image/FLEU/314217910604?wid=250&hei=250"
+    "picture": "https://images.footlocker.com/is/image/FLEU/314218771104?wid=250&hei=250"
    }
   },
   "Kick Game": {
@@ -4651,7 +4647,7 @@
     "ends_on": null,
     "codes": [],
     "share": 43,
-    "typical": 43,
+    "typical": 42,
     "sale_url": "https://www.kickgame.co.uk/collections/clearance-sale",
     "deal": {
      "title": "Cernucci Mens Boxy Rhinestone Hoodie - Black",
@@ -4933,13 +4929,13 @@
     "typical": 40,
     "sale_url": "https://shop.doverstreetmarket.com/collections/aw26-sale?sort_by=manual&filter.v.m.filter.gender=MENS",
     "deal": {
-     "title": "eye Junya Watanabe MAN - Men's Mammut Down Jacket - (Black)",
+     "title": "Rick Owens - Men’s JMF Blazer - (Dust)",
      "off": 50,
-     "now": 1427.5,
-     "was": 2855.0,
-     "url": "https://shop.doverstreetmarket.com/products/jw-man-mens-mens-jacket-x-mammut-1-aw26-wr-j927-051"
+     "now": 1182.5,
+     "was": 2365.0,
+     "url": "https://shop.doverstreetmarket.com/products/rick-owens-mens-woven-jacket-jmf-34dust-ss25-ru01e5732"
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0487/8188/5596/files/JW_MAN_3607937150951_5617.jpg?v=1790334076"
+    "picture": "https://cdn.shopify.com/s/files/1/0487/8188/5596/files/RICK_OWENS_11000000380878_9735.jpg?v=1743004103"
    }
   },
   "Camper": {
@@ -5170,7 +5166,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 16,
+    "share": 14,
     "typical": 41,
     "sale_url": "https://buttergoods.com/collections/sale",
     "deal": {
@@ -5246,7 +5242,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 40,
+    "typical": 38,
     "sale_url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
     "deal": null,
     "picture": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
@@ -5368,7 +5364,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 72,
+    "typical": 75,
     "sale_url": "https://www.gog.com/en/games/discounted",
     "deal": null,
     "picture": "https://images.gog.com/bd9bb4ef1308424ff0d449c0b064c70eb8af606880a2fd93f2c7bf777300765e.jpg"
@@ -5400,7 +5396,7 @@
     "typical": 35,
     "sale_url": "https://www.humblebundle.com/humble-holiday-sale-2026",
     "deal": null,
-    "picture": "https://www.humblebundle.com/_next/image?url=https%3A%2F%2Fhb-prd.imgix.net%2Fproduct-media%2F16652f77f246951609a7a089eb20bc52847721c2.jpg&w=3840&q=75"
+    "picture": "https://www.humblebundle.com/_next/image?url=https%3A%2F%2Fhb-prd.imgix.net%2Fproduct-media%2F1cd94597a6ec7aa82858ac09f558bc056826c0ea.jpg&w=3840&q=75"
    }
   },
   "Gamesplanet": {
@@ -5490,7 +5486,7 @@
     "ends_on": "2026-12-29",
     "codes": [],
     "share": null,
-    "typical": 48,
+    "typical": 45,
     "sale_url": "https://itch.io/games/on-sale",
     "deal": null,
     "picture": null
@@ -5917,14 +5913,14 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 18,
+    "typical": 14,
     "sale_url": "https://www.laptopsdirect.co.uk/d/sale-laptops",
     "deal": {
-     "title": "HP 15 Intel Core i5 8GB RAM 256GB SSD 15.6 Inch Windows 11 Laptop",
-     "off": 18,
-     "now": 491.97,
-     "was": 599.0,
-     "url": "https://www.laptopsdirect.co.uk/hp-15-fd0064na-intel-core-i5-8gb-ram-256gb-ssd-15.6-inch-windows-11-laptop-bm2v8ea/version.asp"
+     "title": "Apple MacBook Pro 16 Inch M5 Pro 24GB RAM 1TB SSD 2026 - Space Black",
+     "off": 13,
+     "now": 2599.0,
+     "was": 2999.0,
+     "url": "https://www.laptopsdirect.co.uk/macbook-pro-16-inch-apple-m5-pro-chip-18c-cpu-20c-gpu-24gb-um-1tb-ssd-mgea4b-a/version.asp"
     },
     "picture": "https://www.laptopsdirect.co.uk/images/ld-big-sale-2026-120x120-roundel-sash-sticker.png"
    }
