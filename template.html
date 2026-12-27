@@ -134,6 +134,16 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
 .off .star { top: 0; }
 .top { background: var(--top); }
+.names { grid-column: 1 / -1; }
+.names h3 { font-size: 1rem; font-weight: 600; color: var(--quiet); padding: 10px 0 2px; }
+.names div { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); column-gap: 20px; }
+.names a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; padding: 5px 0; border-bottom: 1px solid var(--line); font-weight: 600; line-height: 1.15; }
+.names a span { flex: none; font-size: .9rem; font-weight: 500; color: var(--quiet); }
+.names a .name { flex: 1 1 0; min-width: min-content; font-size: inherit; font-weight: 600; color: inherit; }
+.names a b { color: var(--ink); font-weight: 700; }
+@media (hover: hover) { .names a:hover { color: var(--accent); } }
+.minor { grid-column: 1 / -1; font-size: 1rem; font-weight: 600; color: var(--quiet); padding: 10px 0 0; }
+.names .more { margin-top: 12px; }
 .more { width: 100%; font-size: 1.05rem; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; font-weight: 600; }
 @media (max-width: 699px) {
   /* The types come first, so that they can scroll away while the tabs stay (see the script). */
@@ -227,7 +237,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <p id="moment" hidden>{{moment}}</p>
 <input id="search" type="search" placeholder="Find a shop" aria-label="Find a shop" autocomplete="off" hidden>
 <div class="sort"><span id="count" aria-live="polite"></span>
-<label>Sort <select id="sort"><option value="best">Best sales</option><option value="depth">Biggest discount</option><option value="share">Most of the shop</option><option value="new">Newest</option><option value="ending">Ending soonest</option><option value="name">A to Z</option></select></label>
+<label>Sort <select id="sort"><option value="type">By category</option><option value="best">Best sales</option><option value="depth">Biggest discount</option><option value="share">Most of the shop</option><option value="new">Newest</option><option value="ending">Ending soonest</option><option value="name">A to Z</option></select></label>
 </div>
 <ul>
 {{rows}}
@@ -237,6 +247,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <details><summary>How sales are rated</summary>
 <p>This page works out the rating itself. It isn't the shop's claim or a review of the shop.</p>
 <p>It starts from the typical discount on reduced items, adds any extra percentage off, then marks the sale down when less than half of the range is reduced. A shop's "up to 50%" counts as about 30% off when its real prices can't be read.</p>
+<p>The rating is only about the size of the sale. Which shops come first in each category is a separate choice: this page puts specialist and better quality shops ahead of high street chains and discount shops.</p>
 <p>The example on a tile is one reduced item from the pages this site reads. It may not be the best one, and sizes may have sold out.</p>
 <p>It relies on the "was" prices that shops give, so a shop that inflates them will rate too high.</p>
 <p>A sale with no start date was already on when tracking began on {{first}}.</p>
@@ -258,7 +269,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const save = (key, value, where = "localStorage") => { try { window[where].setItem(key, JSON.stringify(value)); } catch {} };
   const mine = new Set(load("mine", []));
   const none = { big: false, mine: false, coded: false, types: [], depth: 0, share: 0, when: "" };
-  const view = { show: "sale", ...none, sort: load("sort", "best"), ...load("view", {}, "sessionStorage") };
+  const view = { show: "sale", ...none, sort: load("order", "type"), ...load("view", {}, "sessionStorage") };
   let wanted = "";
   const plain = text => text.replaceAll("&", "and").normalize("NFD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
 
@@ -292,17 +303,45 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       : codes.split(",").some(code => code && !oldCodes.split(",").includes(code)) ? "New code" : "";
   }
   const TOP = 3, FOLD = 12;
+  const everyday = row => "everyday" in row.dataset;
   const unfolded = new Set();
   const headings = titles => titles.map(title =>
     Object.assign(document.createElement("li"), { className: "head", textContent: title }));
   const sections = headings(["New since your last visit", "Best right now", "More big sales", "Good sales", "Smaller sales", "Not enough detail to rate", "Starting soon", "No sale right now"]);
   const comingSections = headings(["Starting soon", "Ending this week", "No sale yet"]);
+  // One section for each category, between what is new or best and the shops with no sale.
+  const kinds = types.map(b => b.dataset.type);
+  const typeSections = headings(["New since your last visit", "Best right now", ...kinds]);
   const section = row => row.classList.contains("off") ? 7 : row.classList.contains("soon") ? 6
     : row.fresh ? 0 : [5, 4, 3, 2][row.dataset.bars];
   const group = row => row.classList.contains("sale") ? 0 : row.classList.contains("soon") ? 1 : 2;
   const byName = (a, b) => a.dataset.name.localeCompare(b.dataset.name);
   const ending = ({ dataset: d }) => d.ends >= today ? d.ends : "";
+  const text = (name, words, more = {}) => Object.assign(document.createElement(name), { textContent: words, ...more });
+  // Sales without room for a tile are still named, so that a good shop with a modest sale is never hidden.
+  function names(rest, unfoldAll) {
+    const line = text("li", "", { className: "names" });
+    for (const [title, some] of [["More good shops", rest.filter(row => !everyday(row))], ["High street and discount shops", rest.filter(everyday)]]) {
+      if (!some.length) continue;
+      const box = document.createElement("div");
+      for (const row of some.sort(byName)) {
+        const link = row.querySelector("h2 a");
+        const [small, big] = [row.querySelector(".cut small").textContent, row.querySelector(".cut").lastChild.textContent];
+        const amount = text("span", ["up to", "extra"].includes(small) ? `${small} ` : "");
+        amount.append(text("b", big));
+        const entry = text("a", "", { href: link.href, target: "_blank", rel: "noreferrer" });
+        entry.append(text("span", link.textContent, { className: "name" }), amount);
+        box.append(entry);
+      }
+      line.append(text("h3", title), box);
+    }
+    const more = text("button", `Show these ${rest.length} as tiles`, { className: "more" });
+    more.addEventListener("click", unfoldAll);
+    line.append(more);
+    return line;
+  }
   const sorts = {
+    type: (a, b) => group(a) - group(b) || everyday(a) - everyday(b) || b.dataset.score - a.dataset.score || byName(a, b),
     best: (a, b) => group(a) - group(b) || b.dataset.score - a.dataset.score || byName(a, b),
     new: (a, b) => group(a) - group(b) || b.dataset.changed.localeCompare(a.dataset.changed) || b.dataset.score - a.dataset.score || byName(a, b),
     depth: (a, b) => group(a) - group(b) || b.dataset.depth - a.dataset.depth || b.dataset.score - a.dataset.score || byName(a, b),
@@ -311,7 +350,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     name: byName,
   };
   if (!inTab[view.show]) view.show = "sale";
-  if (!sorts[view.sort]) view.sort = "best";
+  if (!sorts[view.sort]) view.sort = "type";
 
   function draw() {
     const passes = (row, f) => (!f.mine || mine.has(row.dataset.name)) && (!f.big || row.dataset.bars === "3")
@@ -335,8 +374,11 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const ahead = view.show === "coming";
     const when = row => row.dataset.starts || row.dataset.ends || "";
     rows.sort(ahead ? (a, b) => when(a).localeCompare(when(b)) || byName(a, b) : sorts[view.sort]);
-    const grouped = !ahead && view.sort === "best";
-    const best = grouped ? rows.filter(row => !row.hidden && section(row) === 2).slice(0, TOP) : [];
+    const byType = view.sort === "type" && ["sale", "recent"].includes(view.show) && !searching;
+    const grouped = !ahead && ["type", "best"].includes(view.sort);
+    // By category, the first three are the biggest sales at the good shops, unless one category was asked for.
+    const best = !grouped || byType && view.types.length ? []
+      : rows.filter(row => !row.hidden && section(row) === 2 && !(byType && everyday(row))).sort(sorts.best).slice(0, TOP);
     for (const row of rows) row.classList.toggle("top", best.includes(row));
     const place = (heads, where) => heads.flatMap((head, n) => {
       const inside = rows.filter(row => !row.hidden && where(row) === n);
@@ -344,15 +386,16 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       head.dataset.title ??= head.textContent;
       head.replaceChildren(head.dataset.title, Object.assign(document.createElement("small"), { textContent: inside.length }));
       // A long run of weaker sales is folded, so that the page stays quick to look through.
-      if (ahead || filters.length || searching || n < 2 || unfolded.has(head) || inside.length <= FOLD + 3) return [head, ...inside];
-      const more = Object.assign(document.createElement("button"), { className: "more", textContent: `Show ${inside.length - FOLD} more` });
-      more.addEventListener("click", () => { unfolded.add(head); draw(); });
-      const line = document.createElement("li");
-      line.className = "head";
-      line.append(more);
-      return [head, ...inside.slice(0, FOLD), line];
+      const fold = byType && inside.length <= 40 ? FOLD / 2 : FOLD;
+      const unfoldAll = () => { unfolded.add(head); draw(); };
+      if (!ahead && !filters.length && !searching && (n || !byType) && inside[0].matches(".sale") && !unfolded.has(head) && inside.length > fold + 3)
+        return [head, ...inside.slice(0, fold), names(inside.slice(fold), unfoldAll)];
+      const first = byType && n > 1 ? inside.findIndex(everyday) : -1;
+      if (first < 1) return [head, ...inside];
+      return [head, ...inside.slice(0, first), text("li", "High street and discount shops", { className: "minor" }), ...inside.slice(first)];
     });
     list.replaceChildren(...ahead ? place(comingSections, coming)
+      : byType ? place(typeSections, row => row.fresh && !view.types.length ? 0 : best.includes(row) ? 1 : 2 + kinds.indexOf(row.dataset.type))
       : grouped ? place(sections, row => best.includes(row) ? 1 : section(row))
       : rows.filter(row => !row.hidden));
     $("sort").parentElement.hidden = ahead;
@@ -392,7 +435,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
         ? "No sale has started or got deeper in the last {{recent}} days."
         : searching ? `No shop called "${wanted.trim()}"${filters.length ? " in these filters" : ""}.` : "No shops match these filters.";
     const { sort, ...rest } = view;
-    save("sort", sort);
+    save("order", sort);
     save("view", rest, "sessionStorage");
   }
 

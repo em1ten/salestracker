@@ -152,7 +152,7 @@ def row(entry, record, today, pic=None):
     elif kind == "off" and "last_read" in record and not record.get("last_sale"):
         dates = " data-waiting"
     return (f'<li class="{kind} b{bars}"{dates} data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
-            f' data-bars="{bars}" data-depth="{biggest(sale) if sale else 0}" data-share="{sale and sale["share"] or 0}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}>'
+            f' data-bars="{bars}" data-depth="{biggest(sale) if sale else 0}" data-share="{sale and sale["share"] or 0}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}{" data-everyday" if entry.get("everyday") else ""}>'
             f'<div class="photo">{photo}</div><div class="cut"><small>{icon("calendar") if kind == "soon" else ""}{escape(small)}</small>{escape(big)}</div>'
             f'<div class="what"><h2><a href="{escape(address)}" target="_blank" rel="noreferrer">{shown}</a></h2>'
             f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}{deal}'

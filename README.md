@@ -8,7 +8,7 @@ code open to everyone. It doesn't list products.
     python scan.py --check more.json      # only tests whether shops can be read
     pip install pytest && python -m pytest
 
-- `shops.json`: the shops. To add one, add a line. `icon` and `label` (the name shown) are optional. `"named": true` is for game stores that always have some deals: only a sale with a name, such as "Winter Sale", counts. `"codes": false` hides codes that are only for single products. Set `feed` to true if the
+- `shops.json`: the shops. To add one, add a line. `icon` and `label` (the name shown) are optional. `"everyday": true` marks high street and discount shops, which come after the others on the page; it doesn't touch the rating. `"named": true` is for game stores that always have some deals: only a sale with a name, such as "Winter Sale", counts. `"codes": false` hides codes that are only for single products. Set `feed` to true if the
   shop has a Shopify `/products.json`.
 - `reader.py`: reads one shop. The homepage wording comes first. Only when it
   mentions no sale does a small sample of the feed decide. Use `"rating"` for a shop that is
