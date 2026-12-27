@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T09:39+00:00",
+ "checked": "2026-12-27T10:00+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-27",
@@ -877,7 +877,9 @@
     "deal": null,
     "picture": "https://thecreamstore.com/wp-content/uploads/2024/10/Columbia-Landroamer-Sherpa-Lined-Regular-Fit-Jacket-Dark-Stone-3-450x450.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-27",
+   "unread_since": "2026-12-27",
+   "reason": "almost no text without JavaScript (51 characters)"
   },
   "Paul Smith": {
    "last_read": "2026-12-27",
@@ -1087,8 +1089,8 @@
     "deal": {
      "title": "CASEY CASEY",
      "off": 35,
-     "now": 845.0,
-     "was": 1300.0,
+     "now": 704.17,
+     "was": 1083.33,
      "url": null
     },
     "picture": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/listing/fb3c26c5f921f918af45dfeaebbcc920.jpg"
@@ -1163,7 +1165,7 @@
     "codes": [],
     "share": 0,
     "typical": null,
-    "sale_url": null,
+    "sale_url": "https://www.crockettandjones.com/collections/sale",
     "deal": null,
     "picture": "http://www.crockettandjones.com/cdn/shop/files/social-share.jpg?v=1796406575"
    },
@@ -2006,7 +2008,9 @@
     "sale_url": "https://www.clarks.com/en-gb/mens/mens-sale/m_sale_uk-c",
     "deal": null,
     "picture": "https://cdn.media.amplience.net/i/clarks/SaleFurthersIE?fmt=auto&img404=imageNotFound&w=2088&qlt=75"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "robots.txt refused (HTTP 403)"
   },
   "R.M.Williams": {
    "upcoming": null,
@@ -3287,7 +3291,9 @@
     "sale_url": "https://www.firstclasswatches.co.uk/boxing-day-winter-sale-watches/",
     "deal": null,
     "picture": "https://images.firstclasswatches.co.uk/IhRZNTk5DBRwpKr_TGhNuu4TtpeQFkWTveZ3ifOgUJE/rs:fit:400:400/bg:f9f7f5/trim:0/bG9jYWw6Ly8vaW1hZ2VzL3Byb2R1Y3RzL3Byb2R1Y3Q4MTcxNC04MzI5X2Nyb3BwZWQuanBn.jpg"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "no connection (ReadTimeout)"
   },
   "Just My Look": {
    "last_read": "2026-12-27",
@@ -3449,7 +3455,7 @@
     "codes": [
      "WINTER20"
     ],
-    "share": 32,
+    "share": 31,
     "typical": 25,
     "sale_url": "https://escentual.com/collections/sale-event",
     "deal": {
@@ -3991,7 +3997,9 @@
     },
     "picture": "https://pandvrecords.co.uk/wp-content/uploads/2025/12/Alt-artwork-Dinked-cover-300x300.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-27",
+   "unread_since": "2026-12-27",
+   "reason": "almost no text without JavaScript (51 characters)"
   },
   "On": {
    "last_read": "2026-12-27",
@@ -4523,7 +4531,9 @@
     "sale_url": "https://www.footasylum.com/sale/sale-mens/",
     "deal": null,
     "picture": "https://images.footasylum.com/images/products/productlistings/4104340.jpg"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "robots.txt refused (HTTP 403)"
   },
   "Office": {
    "last_read": "2026-12-27",
@@ -4583,7 +4593,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 31,
+    "typical": 30,
     "sale_url": "https://www.jdsports.co.uk/men/sale/",
     "deal": null,
     "picture": "https://i8.amplience.net/i/jpl/jd_809741_al?qlt=default&fmt=auto&sm=c&w=64&h=64"
@@ -5212,6 +5222,1002 @@
    "last_read": "2026-12-27",
    "upcoming": null,
    "sale": null
+  },
+  "Steam": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 40,
+    "sale_url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
+    "deal": null,
+    "picture": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
+   }
+  },
+  "PlayStation": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "January sale",
+    "ends": "January 20",
+    "ends_on": "2027-01-20",
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://store.playstation.com/en-gb/pages/deals",
+    "deal": null,
+    "picture": "https://gmedia.playstation.com/is/image/SIEPDC/facebook-shared-social-thumbnail"
+   }
+  },
+  "Xbox": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Countdown sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 50,
+    "sale_url": "https://www.xbox.com/en-GB/promotions/sales/sales-and-specials",
+    "deal": {
+     "title": "EA SPORTS FC™ 27 Ultimate Edition XBOX One & XBOX Series X|S",
+     "off": 60,
+     "now": 39.99,
+     "was": 99.99,
+     "url": null
+    },
+    "picture": "https://store-images.s-microsoft.com/image/apps.17737.14448633702013384.32369c1a-e716-4041-a6df-8abed96e8fa2.0d4ae1cb-efa5-455e-b65c-12b58d351eed?q=90&w=553&h=818"
+   }
+  },
+  "Nintendo": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": "January 10",
+    "ends_on": "2027-01-10",
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.nintendo.com/en-gb/Games/Nintendo-eShop/Nintendo-eShop-Sale/Nintendo-eShop-Sale-1460557.html",
+    "deal": null,
+    "picture": "https://www.nintendo.com/eu/media/images/other_22/nintendo_eshop_14/sales/2026_7/holiday_new_years_sale/stage_1/start_1/holiday_deals_1a_social_1920x1080/HolidayDeals_Batch1A_SOCIAL_1920x1080_LOGO_en_EN_image1280w.jpg"
+   }
+  },
+  "GOG": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 72,
+    "sale_url": "https://www.gog.com/en/games/discounted",
+    "deal": null,
+    "picture": "https://images.gog.com/bd9bb4ef1308424ff0d449c0b064c70eb8af606880a2fd93f2c7bf777300765e.jpg"
+   }
+  },
+  "Humble": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Holiday sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 35,
+    "sale_url": "https://www.humblebundle.com/humble-holiday-sale-2026",
+    "deal": null,
+    "picture": "https://www.humblebundle.com/_next/image?url=https%3A%2F%2Fhb-prd.imgix.net%2Fproduct-media%2F16652f77f246951609a7a089eb20bc52847721c2.jpg&w=3840&q=75"
+   }
+  },
+  "Gamesplanet": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 66,
+    "sale_url": "https://uk.gamesplanet.com/games/offers",
+    "deal": {
+     "title": "Death Stranding: Director's Cut",
+     "off": 79,
+     "now": 7.43,
+     "was": 34.99,
+     "url": "https://uk.gamesplanet.com/game/death-stranding-director-s-cut-steam-key--4392-2"
+    },
+    "picture": "https://gpstatic.com/acache/43/92/2/uk/t620x300-62df16b26ed28297da3e9c9e097c78dc.jpg"
+   }
+  },
+  "GamersGate": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Christmas sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 85,
+    "sale_url": "https://www.gamersgate.com/offers/",
+    "deal": null,
+    "picture": "https://sttc.gamersgate.com/images/product/beat-cop/cover-616-1cdb75.jpg"
+   }
+  },
+  "itch.io": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": "Tuesday",
+    "ends_on": "2026-12-29",
+    "codes": [],
+    "share": null,
+    "typical": 48,
+    "sale_url": "https://itch.io/games/on-sale",
+    "deal": null,
+    "picture": null
+   }
+  },
+  "Battle.net": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Anniversary sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://eu.shop.battle.net/en-gb/sale/anniversary-sale-2026",
+    "deal": null,
+    "picture": "https://eu.shop.battle.net/static/opengraph.png"
+   }
+  },
+  "EA": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
+  },
+  "Ubisoft": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 80,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 80,
+    "flat": 25,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 75,
+    "sale_url": "https://store.ubisoft.com/uk/deals",
+    "deal": null,
+    "picture": "https://store.ubisoft.com/on/demandware.static/-/Library-Sites-shared-library-web/default/dwb02e4f85/images/homepage/slot1/NavCard_WinterSale26_300x317_x2.jpg"
+   }
+  },
+  "The Game Collection": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 29,
+    "sale_url": "https://www.thegamecollection.net/collections/sale",
+    "deal": {
+     "title": "Corel VideoStudio 2023 Ultimate - Video Editing Software",
+     "off": 72,
+     "now": 24.95,
+     "was": 89.95,
+     "url": "https://www.thegamecollection.net/products/corel-videostudio-2023-ultimate-video-editing-software"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0925/3791/3668/files/714002t0MvL._AC_SY879.jpg?v=1777282636"
+   }
+  },
+  "ShopTo": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.shopto.net/en/Sale/",
+    "deal": null,
+    "picture": null
+   }
+  },
+  "Hit": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 38,
+    "sale_url": "https://hit.co.uk/collections/sale",
+    "deal": {
+     "title": "Dead Island 2 - Day One Edition (Xbox Series X / One)",
+     "off": 79,
+     "now": 12.85,
+     "was": 59.99,
+     "url": "https://hit.co.uk/products/dead-island-2-day-one-edition-xbox-series-x-one"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0702/9050/5986/files/2759734.jpg?v=1722776712"
+   }
+  },
+  "Fangamer": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Holiday sale",
+    "ends": "today",
+    "ends_on": "2026-12-27",
+    "codes": [],
+    "share": 4,
+    "typical": 26,
+    "sale_url": "https://www.fangamer.eu/collections/sale",
+    "deal": {
+     "title": "Blast Corps Vinyl Soundtrack",
+     "off": 50,
+     "now": null,
+     "was": null,
+     "url": "https://www.fangamer.eu/products/blast-corps-vinyl-ost"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0570/8280/6468/files/product_blast-corps_vinyl_designview.png?v=1725563790"
+   }
+  },
+  "Insert Coin": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 50,
+    "sale_url": "https://www.insertcoinclothing.com/sale.html",
+    "deal": null,
+    "picture": "https://www.insertcoinclothing.com/media/images/products/scale500x822/1911_1.jpg?c=1782471513"
+   }
+  },
+  "Limited Run Games": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
+  },
+  "Super Rare Games": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
+  },
+  "8BitDo": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
+  },
+  "Razer": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 25,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 25,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": null,
+    "deal": null,
+    "picture": "https://assets.razerzone.com/eeimages/banners/razer-logo-facebook-og.png"
+   }
+  },
+  "HP": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 25,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 25,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.hp.com/gb-en/shop/deals",
+    "deal": null,
+    "picture": null
+   }
+  },
+  "Lenovo": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "January sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.lenovo.com/gb/en/d/sale/",
+    "deal": null,
+    "picture": null
+   }
+  },
+  "MSI": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 31,
+    "typical": 16,
+    "sale_url": "https://uk-store.msi.com/collections/all-deals",
+    "deal": {
+     "title": "MSI MPG A1000G PCIE5 Power Supply Unit",
+     "off": 29,
+     "now": 99.99,
+     "was": 139.99,
+     "url": "https://uk-store.msi.com/products/mpg-a1000g-pcie5"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0714/4164/5637/files/1024_249652dd-abdf-4cc6-a9a2-2f2cdb259330.png?v=1773764338"
+   }
+  },
+  "Overclockers": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 17,
+    "sale_url": "https://www.overclockers.co.uk/deals",
+    "deal": {
+     "title": "KLEVV FIT V EXPO 32GB (2x16GB) 6000MHz C28 DDR5 Dual Channel Kit - Black",
+     "off": 20,
+     "now": 399.95,
+     "was": 499.99,
+     "url": "https://www.overclockers.co.uk/klevv-fit-v-expo-32gb-2x16gb-6000mhz-c28-ddr5-dual-channel-kit-black/MEM-KLV-07037.html"
+    },
+    "picture": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw74cd9050/images/data/product/12/ae73b9/f62ca1ed4ca11ade8eee949759c2e2653982ed47.jpg?sw=200"
+   }
+  },
+  "Laptops Direct": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 18,
+    "sale_url": "https://www.laptopsdirect.co.uk/d/sale-laptops",
+    "deal": {
+     "title": "HP 15 Intel Core i5 8GB RAM 256GB SSD 15.6 Inch Windows 11 Laptop",
+     "off": 18,
+     "now": 491.97,
+     "was": 599.0,
+     "url": "https://www.laptopsdirect.co.uk/hp-15-fd0064na-intel-core-i5-8gb-ram-256gb-ssd-15.6-inch-windows-11-laptop-bm2v8ea/version.asp"
+    },
+    "picture": "https://www.laptopsdirect.co.uk/images/ld-big-sale-2026-120x120-roundel-sash-sticker.png"
+   }
+  },
+  "AWD-IT": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 14,
+    "sale_url": "https://www.awd-it.co.uk/deals.html",
+    "deal": null,
+    "picture": "https://www.awd-it.co.uk/media/catalog/product/r/e/refine_alcantara_dark_left-front_1818ac.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=426&width=426&canvas=426:426"
+   }
+  },
+  "Stormforce": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.stormforcegaming.co.uk/tag/boxing-day-sale-gaming-pcs/",
+    "deal": null,
+    "picture": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/12/CustomGamingPCs-Banner-Free-KandM-v2.webp"
+   }
+  },
+  "Fierce PC": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Christmas sale",
+    "ends": "31 January",
+    "ends_on": "2027-01-31",
+    "codes": [],
+    "share": null,
+    "typical": 7,
+    "sale_url": "https://www.fiercepc.co.uk/sale",
+    "deal": null,
+    "picture": "https://www.fiercepc.co.uk/media/catalog/product/cache/ac01c91bc3b665fbc513fe611a712c83/v/i/vida_typhoon_-_intel_-_igpu_-_standard_v2_1.png"
+   }
+  },
+  "CyberPower": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 12,
+    "sale_url": "https://www.cyberpowersystem.co.uk/page/pc-deals/",
+    "deal": null,
+    "picture": "https://www.cyberpowersystem.co.uk/images/cs/cpsylphblk/blk_sitewide_400x400.png"
+   }
+  },
+  "Logitech": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 18,
+    "sale_url": "https://www.logitech.com/en-gb/shop/deals",
+    "deal": {
+     "title": "MX Vertical",
+     "off": 38,
+     "now": 52.99,
+     "was": 84.99,
+     "url": "https://www.logitech.com/en-gb/shop/p/mx-vertical-ergonomic-mouse.910-005448"
+    },
+    "picture": "https://resource.logitech.com/w_416,h_312,ar_4:3,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-vertical/gallery/mx-vertical-gallery-04.png"
+   }
+  },
+  "Glorious": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 69,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 69,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 25,
+    "typical": 33,
+    "sale_url": null,
+    "deal": {
+     "title": "GMMK 3 PRO HE Barebones Keyboard",
+     "off": 73,
+     "now": null,
+     "was": null,
+     "url": "https://www.gloriousgaming.com/products/gmmk-3-pro-he-barebones-keyboard"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0549/2681/files/GLO-KB-GMMK3-PRO-75-BB-HE-W-BLK-US_Web_Gallery_Top.webp?v=1725554325"
+   }
+  },
+  "Mechboards": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
+  },
+  "Anker": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 55,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 55,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": null,
+    "deal": null,
+    "picture": null
+   }
+  },
+  "Ugreen": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 45,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 45,
+    "flat": 50,
+    "extra": null,
+    "further": false,
+    "name": "Christmas sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 21,
+    "typical": 29,
+    "sale_url": "https://uk.ugreen.com/pages/christmas-campaign",
+    "deal": {
+     "title": "Bluetooth Adapters",
+     "off": 45,
+     "now": 35.99,
+     "was": 65.99,
+     "url": "https://uk.ugreen.com/products/ugreen-bluetooth-5-0-receiver-usb-aux-adapter-with-3-5mm-jack"
+    },
+    "picture": "https://uk.ugreen.com/cdn/shop/files/71-mcG5t3KL.png?v=1773134658&width=1200"
+   }
+  },
+  "Satechi": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 60,
+    "typical": 20,
+    "sale_url": null,
+    "deal": {
+     "title": "Type-C Pro Hub Adapter",
+     "off": 76,
+     "now": null,
+     "was": null,
+     "url": "https://satechi.com/products/type-c-pro-hub-adapter"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1520/4366/products/type-c-pro-hub-adapter-hubs-satechi-space-gray-289028.jpg?v=1762439545"
+   }
   }
  }
 }
