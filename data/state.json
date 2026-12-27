@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T22:02+00:00",
+ "checked": "2026-12-27T22:30+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-27",
@@ -1042,7 +1042,7 @@
     "ends": null,
     "codes": [],
     "share": 56,
-    "typical": 35,
+    "typical": 33,
     "ends_on": null,
     "sale_url": "https://www.folkclothing.com/collections/sale",
     "deal": {
@@ -1698,7 +1698,9 @@
     },
     "picture": "https://cdn.media.amplience.net/i/office/4142719230_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-27",
+   "unread_since": "2026-12-27",
+   "reason": "almost no text without JavaScript (120 characters)"
   },
   "Flatspot": {
    "last_read": "2026-12-27",
@@ -4564,7 +4566,9 @@
      "url": "https://www.office.co.uk/view/product/office_catalog/6/4583658971"
     },
     "picture": "https://i8.amplience.net/i/office/icon-colours"
-   }
+   },
+   "unread_since": "2026-12-27",
+   "reason": "almost no text without JavaScript (120 characters)"
   },
   "JD Sports": {
    "last_read": "2026-12-27",
@@ -4990,7 +4994,7 @@
     "ends_on": null,
     "codes": [],
     "share": 91,
-    "typical": 58,
+    "typical": 57,
     "sale_url": "https://representclo.com/collections/sale-mens-outerwear",
     "deal": {
      "title": "Represent X Belstaff Enduro Jacket - Shadow",
@@ -5245,7 +5249,7 @@
     "typical": 40,
     "sale_url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
     "deal": null,
-    "picture": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
+    "picture": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
    }
   },
   "PlayStation": {
@@ -5726,9 +5730,7 @@
   "Super Rare Games": {
    "last_read": "2026-12-27",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2026-12-27",
-   "reason": "no connection (ConnectionError)"
+   "sale": null
   },
   "8BitDo": {
    "last_read": "2026-12-27",
