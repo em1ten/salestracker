@@ -60,11 +60,12 @@ nav { display: flex; gap: clamp(12px, 4.4vw, 26px); }
 nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--quiet); font-weight: 600; min-height: 48px; padding: 3px 0 0; white-space: nowrap; }
 nav button[aria-pressed=true] { color: var(--ink); border-color: var(--accent); }
 nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
-.chips { display: flex; gap: 8px; overflow-x: auto; padding: 8px 16px 10px; margin: 0 -16px; scrollbar-width: none; }
-.chips::-webkit-scrollbar { display: none; }
+.bar .in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; column-gap: 24px; }
+#panel, #filtered { width: 100%; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.types { width: 100%; padding: 8px 0 10px; }
 .chips button { flex: none; background: var(--fill); border: 0; border-radius: 20px; min-height: 40px; padding: 0 15px; font-size: .95rem; font-weight: 500; }
 .chips button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
-.chips { padding-right: 40px; -webkit-mask: linear-gradient(to left, transparent, #000 44px); mask: linear-gradient(to left, transparent, #000 44px); }
 .chips small { font-size: .85rem; margin-left: 6px; opacity: .75; }
 .head small { font-size: 1rem; font-weight: 500; color: var(--quiet); margin-left: 8px; }
 #panel { max-height: 58vh; overflow-y: auto; padding: 2px 0 12px; }
@@ -135,6 +136,15 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .top { background: var(--top); }
 .more { width: 100%; font-size: 1.05rem; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; font-weight: 600; }
 @media (max-width: 699px) {
+  /* The types come first, so that they can scroll away while the tabs stay (see the script). */
+  .types { order: -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding: 4px 0 6px; }
+  .types button { border-radius: 10px; min-height: 54px; padding: 5px 2px; font-size: .84rem; line-height: 1.2; white-space: nowrap; }
+  .types .icon { display: block; width: 21px; height: 21px; margin: 0 auto 3px; }
+  .types small { font-size: .76rem; margin-left: 3px; }
+  .tools { width: 100%; flex-wrap: nowrap; gap: 6px; padding: 8px 0 10px; }
+  .tools button { flex: 1 1 auto; padding: 0 4px; font-size: .86rem; white-space: nowrap; }
+  .tools .icon { display: none; }
+  .tools small { font-size: .78rem; margin-left: 4px; }
   .top { grid-column: 1 / -1; }
   .top .photo { height: 190px; }
   .top .cut { top: 136px; height: 55px; font-size: 3rem; }
@@ -154,6 +164,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
   ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .top { grid-column: span 2; }
 }
+@media (max-width: 384px) { .types small, .tools small { display: none; } .types button { font-size: .8rem; } }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #moment { padding-top: 16px; max-width: 60ch; }
 #none { color: var(--quiet); padding: 32px 0; }
@@ -195,11 +206,13 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <button data-show="coming">Coming up<small id="soon"></small></button>
 <button data-show="all">All</button>
 </nav>
-<div class="chips" role="group" aria-label="Narrow it down">
+<div class="chips tools" role="group" aria-label="Narrow it down">
 <button id="open" aria-expanded="false" aria-controls="panel"><svg class="icon" aria-hidden="true"><use href="#sliders"/></svg>Filters<small></small></button>
 <button id="big" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#bars"/></svg>Big sales<small></small></button>
 <button id="mine" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#star"/></svg>My shops<small></small></button>
 <button id="coded" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#tag"/></svg>Has a code<small></small></button>
+</div>
+<div class="chips types" role="group" aria-label="Kinds of shop">
 {{types}}
 </div>
 <div id="panel" hidden>
@@ -435,8 +448,11 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   $("soon").textContent = rows.filter(row => [0, 1].includes(coming(row))).length || "";
   $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
   draw();
-  const chosen = document.querySelector(".chips [data-type][aria-pressed=true]");
-  if (chosen) chosen.parentElement.scrollLeft = chosen.offsetLeft - 16;
+  // On a phone the types scroll away and the rest of the bar stays.
+  const settle = () => { document.querySelector(".bar").style.top = innerWidth < 700 ? `-${document.querySelector(".types").offsetHeight}px` : ""; };
+  addEventListener("resize", settle);
+  document.fonts.ready.then(settle);
+  settle();
 }
 </script>
 </body>

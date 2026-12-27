@@ -12,6 +12,7 @@ RECENT_DAYS = 3
 OLD_DAYS = 7
 TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance": "bottle", "Games": "gamepad", "Computers": "laptop",
               "Watches": "watch", "Department store": "store"}
+SHORTER = {"Department store": "Dept stores"}  # to fit the bar
 
 
 def icon(name, css="icon"):
@@ -180,7 +181,7 @@ def build(entries, shops, now, pics=None):
         "{{checked_at}}": now.isoformat(timespec="minutes"),
         "{{recent}}": str(RECENT_DAYS),
         "{{moment}}": escape(next_moment(now.date())),
-        "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{icon(TYPE_ICONS.get(t, "tag"))}{escape(t)}<small></small></button>'
+        "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{icon(TYPE_ICONS.get(t, "tag"))}{escape(SHORTER.get(t, t))}<small></small></button>'
                              for t in types),
         "{{rows}}": "\n".join(row(*pair, now.date(), (pics or {}).get(pair[0]["name"])) for pair in pairs),
     }
