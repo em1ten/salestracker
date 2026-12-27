@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T18:09+00:00",
+ "checked": "2026-12-27T22:02+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-27",
@@ -144,13 +144,13 @@
     "ends_on": null,
     "sale_url": "https://www.sunspel.com/collections/sale-mens",
     "deal": {
-     "title": "Men's Sea Island Cashmere Knitted Polo in Bark",
+     "title": "Men's Boiled Wool Coat in Mole",
      "off": 50,
-     "now": 182.0,
-     "was": 365.0,
-     "url": "https://www.sunspel.com/products/mens-sea-island-cashmere-polo-shirt-in-bark-mpol8328-brgc"
+     "now": 325.0,
+     "was": 650.0,
+     "url": "https://www.sunspel.com/products/mens-boiled-wool-coat-in-mole-mcoa7334-brgi"
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0636/5154/5319/files/mpol8204-brgc-1.jpg?v=1764761654"
+    "picture": "https://cdn.shopify.com/s/files/1/0636/5154/5319/files/mcoa7334-brgi-1.jpg?v=1751968981"
    }
   },
   "Percival": {
@@ -570,7 +570,7 @@
     "ends": null,
     "codes": [],
     "share": 37,
-    "typical": 29,
+    "typical": 28,
     "ends_on": null,
     "sale_url": "https://andsons.co.uk/collections/sale",
     "deal": {
@@ -877,9 +877,7 @@
     "deal": null,
     "picture": "https://thecreamstore.com/wp-content/uploads/2024/10/Columbia-Landroamer-Sherpa-Lined-Regular-Fit-Jacket-Dark-Stone-3-450x450.jpg"
    },
-   "last_read": "2026-12-27",
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (51 characters)"
+   "last_read": "2026-12-27"
   },
   "Paul Smith": {
    "last_read": "2026-12-27",
@@ -1132,13 +1130,13 @@
     "typical": 30,
     "sale_url": "https://norseprojects.com/collections/aw26-end-of-season-sale",
     "deal": {
-     "title": "Reilstad Donegal Wool Balmacaan Raglan Coat",
+     "title": "Vargo Nobel Wool Coat",
      "off": 30,
      "now": null,
      "was": null,
-     "url": "https://norseprojects.com/products/reilstad-donegal-wool-balmacaan-raglan-coat-charcoal-melange"
+     "url": "https://norseprojects.com/products/vargo-nobel-wool-coat-beech-green"
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0960/6738/7723/files/N55-0689-1034_0023.jpg?v=1784537299"
+    "picture": "https://cdn.shopify.com/s/files/1/0960/6738/7723/files/N55-0627-8109_01_packshot.jpg?v=1792416635"
    },
    "last_read": "2026-12-27"
   },
@@ -1260,7 +1258,7 @@
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 40,
+    "up_to": null,
     "flat": null,
     "extra": null,
     "further": false,
@@ -1547,14 +1545,14 @@
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 40,
+    "up_to": null,
     "flat": null,
     "extra": null,
     "further": false,
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 56,
+    "share": 55,
     "typical": 41,
     "ends_on": null,
     "sale_url": "https://www.toa.st/collections/sale",
@@ -1658,13 +1656,13 @@
     "typical": 30,
     "sale_url": "https://www.consortium.co.uk/sale.html",
     "deal": {
-     "title": "Carhartt WIP Boreal Parka",
-     "off": 30,
-     "now": 215.99,
-     "was": 308.99,
-     "url": "https://www.consortium.co.uk/catalog/product/view/id/240978/s/carhartt-wip-boreal-parka-hamilton-brown-stone-canvas-i037057-3tg-4o-03/"
+     "title": "Carhartt WIP Clan Scarf",
+     "off": 31,
+     "now": 37.5,
+     "was": 53.99,
+     "url": "https://www.consortium.co.uk/catalog/product/view/id/241087/s/carhartt-wip-clan-scarf-black-i013507-89-xx-06/"
     },
-    "picture": "https://www.consortium.co.uk/media/catalog/product/cache/1/small_image/600x600/9df78eab33525d08d6e5fb8d27136e95/c/a/carhartt-wip-boreal-parka-hamilton-brown-stone-canvas-i037057-3tg-4o-03_0000_cat.jpg"
+    "picture": "https://www.consortium.co.uk/media/catalog/product/cache/1/small_image/600x600/9df78eab33525d08d6e5fb8d27136e95/c/a/carhartt-wip-clan-scarf-black-i013507-89-xx-06_0000_cat.jpg"
    }
   },
   "Offspring": {
@@ -2014,9 +2012,7 @@
     "sale_url": "https://www.clarks.com/en-gb/mens/mens-sale/m_sale_uk-c",
     "deal": null,
     "picture": "https://cdn.media.amplience.net/i/clarks/SaleFurthersIE?fmt=auto&img404=imageNotFound&w=2088&qlt=75"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "R.M.Williams": {
    "upcoming": null,
@@ -2167,7 +2163,7 @@
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 25,
+    "up_to": null,
     "flat": 25,
     "extra": null,
     "further": false,
@@ -2381,7 +2377,7 @@
     "ends_on": null,
     "codes": [],
     "share": 4,
-    "typical": 38,
+    "typical": 40,
     "sale_url": "https://assai.co.uk/collections/merch-sale",
     "deal": {
      "title": "P!nk Paint Pen Black Medium Unisex T-Shirt",
@@ -2694,7 +2690,7 @@
      "off": 73,
      "now": 35.0,
      "was": 130.0,
-     "url": "https://nothing.tech/products/nothing-overall?Colour=Black&Size=XL"
+     "url": "https://nothing.tech/products/nothing-overall?Colour=Black&Size=S"
     },
     "picture": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0086_Apparel-Nothing-Overall.png?v=1753436327&width=100&height=100&crop=center"
    },
@@ -3117,10 +3113,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 30,
+    "typical": 20,
     "sale_url": "https://www.watches-of-switzerland.co.uk/c/SALE",
     "deal": null,
-    "picture": "https://content.thewosgroup.com/productimage/17172024/17172024_1.jpg?impolicy=lister&imwidth=298"
+    "picture": "https://content.thewosgroup.com/productimage/17250286/17250286_1.jpg?impolicy=lister&imwidth=298"
    },
    "last_read": "2026-12-27"
   },
@@ -3175,7 +3171,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 39,
+    "typical": 37,
     "sale_url": "https://www.mappinandwebb.com/c/SALE",
     "deal": null,
     "picture": "https://content.thewosgroup.com/productimage/17641012/17641012_1.jpg?impolicy=lister&imwidth=298"
@@ -3459,7 +3455,7 @@
     "codes": [
      "WINTER20"
     ],
-    "share": 31,
+    "share": 32,
     "typical": 25,
     "sale_url": "https://escentual.com/collections/sale-event",
     "deal": {
@@ -3875,8 +3871,8 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 25,
-    "typical": 33,
+    "share": 31,
+    "typical": 31,
     "sale_url": "https://beartreerecords.com/collections/eoy26-sale",
     "deal": {
      "title": "Dalhous 'The Composite Moods Collection Vol.2: Point Blank Range' 2xLP",
@@ -4001,9 +3997,7 @@
     },
     "picture": "https://pandvrecords.co.uk/wp-content/uploads/2025/12/Alt-artwork-Dinked-cover-300x300.jpg"
    },
-   "last_read": "2026-12-27",
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (51 characters)"
+   "last_read": "2026-12-27"
   },
   "On": {
    "last_read": "2026-12-27",
@@ -4344,9 +4338,7 @@
      "url": "https://www.hifix.co.uk/product/polk-reserve-r600-floorstanding-speakers/"
     },
     "picture": "https://www.hifix.co.uk/wp-content/uploads/2023/12/products-49485-2_3.jpg"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "HTTP 202"
+   }
   },
   "Smart Home Sounds": {
    "last_read": "2026-12-27",
@@ -4468,7 +4460,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 36,
+    "share": 35,
     "typical": 30,
     "sale_url": "https://fenwick.co.uk/collections/sale-men",
     "deal": {
@@ -4533,13 +4525,11 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 32,
+    "typical": 33,
     "sale_url": "https://www.footasylum.com/sale/sale-mens/",
     "deal": null,
     "picture": "https://images.footasylum.com/images/products/productlistings/4104340.jpg"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "Office": {
    "last_read": "2026-12-27",
@@ -4599,10 +4589,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 31,
+    "typical": 30,
     "sale_url": "https://www.jdsports.co.uk/men/sale/",
     "deal": null,
-    "picture": "https://i8.amplience.net/i/jpl/jd_809741_al?qlt=default&fmt=auto&sm=c&w=64&h=64"
+    "picture": "https://i8.amplience.net/i/jpl/jd_806201_al?qlt=default&fmt=auto&sm=c&w=64&h=64"
    }
   },
   "Foot Locker": {
@@ -4628,7 +4618,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 46,
+    "typical": 43,
     "sale_url": "https://www.footlocker.co.uk/en/category/sale/men.html",
     "deal": null,
     "picture": "https://images.footlocker.com/is/image/FLEU/314218771104?wid=250&hei=250"
@@ -5000,7 +4990,7 @@
     "ends_on": null,
     "codes": [],
     "share": 91,
-    "typical": 57,
+    "typical": 58,
     "sale_url": "https://representclo.com/collections/sale-mens-outerwear",
     "deal": {
      "title": "Represent X Belstaff Enduro Jacket - Shadow",
@@ -5252,7 +5242,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 38,
+    "typical": 40,
     "sale_url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
     "deal": null,
     "picture": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
@@ -5496,7 +5486,7 @@
     "ends_on": "2026-12-29",
     "codes": [],
     "share": null,
-    "typical": 45,
+    "typical": 40,
     "sale_url": "https://itch.io/games/on-sale",
     "deal": null,
     "picture": null
@@ -5736,7 +5726,9 @@
   "Super Rare Games": {
    "last_read": "2026-12-27",
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "unread_since": "2026-12-27",
+   "reason": "no connection (ConnectionError)"
   },
   "8BitDo": {
    "last_read": "2026-12-27",
@@ -5923,14 +5915,14 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 14,
+    "typical": 18,
     "sale_url": "https://www.laptopsdirect.co.uk/d/sale-laptops",
     "deal": {
-     "title": "Apple MacBook Pro 16 Inch M5 Pro 24GB RAM 1TB SSD 2026 - Space Black",
-     "off": 13,
-     "now": 2599.0,
-     "was": 2999.0,
-     "url": "https://www.laptopsdirect.co.uk/macbook-pro-16-inch-apple-m5-pro-chip-18c-cpu-20c-gpu-24gb-um-1tb-ssd-mgea4b-a/version.asp"
+     "title": "HP 15 Intel Core i5 8GB RAM 256GB SSD 15.6 Inch Windows 11 Laptop",
+     "off": 18,
+     "now": 491.97,
+     "was": 599.0,
+     "url": "https://www.laptopsdirect.co.uk/hp-15-fd0064na-intel-core-i5-8gb-ram-256gb-ssd-15.6-inch-windows-11-laptop-bm2v8ea/version.asp"
     },
     "picture": "https://www.laptopsdirect.co.uk/images/ld-big-sale-2026-120x120-roundel-sash-sticker.png"
    }
@@ -5991,9 +5983,7 @@
     "sale_url": "https://www.stormforcegaming.co.uk/tag/boxing-day-sale-gaming-pcs/",
     "deal": null,
     "picture": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/12/CustomGamingPCs-Banner-Free-KandM-v2.webp"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "HTTP 202"
+   }
   },
   "Fierce PC": {
    "last_read": "2026-12-27",
@@ -6179,17 +6169,17 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 21,
-    "typical": 29,
+    "share": 12,
+    "typical": 30,
     "sale_url": "https://uk.ugreen.com/pages/christmas-campaign",
     "deal": {
-     "title": "Bluetooth Adapters",
-     "off": 45,
-     "now": 35.99,
-     "was": 65.99,
-     "url": "https://uk.ugreen.com/products/ugreen-bluetooth-5-0-receiver-usb-aux-adapter-with-3-5mm-jack"
+     "title": "UGREEN MagFlow 3-in-1 Magnectic Wireless Desktop Charger 25W",
+     "off": 50,
+     "now": 62.99,
+     "was": 124.99,
+     "url": "https://uk.ugreen.com/products/magflow-3in1-magnetic-wireless-desktop-charger-25w-magsafe?variant=50355660718386"
     },
-    "picture": "https://uk.ugreen.com/cdn/shop/files/71-mcG5t3KL.png?v=1773134658&width=1200"
+    "picture": "https://uk.ugreen.com/cdn/shop/files/W711-1.webp?v=1756982744&width=800"
    }
   },
   "Satechi": {
@@ -6225,6 +6215,534 @@
      "url": "https://satechi.com/products/type-c-pro-hub-adapter"
     },
     "picture": "https://cdn.shopify.com/s/files/1/1520/4366/products/type-c-pro-hub-adapter-hubs-satechi-space-gray-289028.jpg?v=1762439545"
+   }
+  },
+  "Outdoor Clothing": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
+  },
+  "Cotswold Outdoor": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Mid season sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 25,
+    "sale_url": "https://www.cotswoldoutdoor.com/c/sale/mens.html",
+    "deal": {
+     "title": "The North Face Mens Quest Triclimate 3-In-1 Jacket Mens Quest Triclimate 3-In-1 Jacket",
+     "off": 40,
+     "now": 129.0,
+     "was": 215.0,
+     "url": "https://www.cotswoldoutdoor.com/p/the-north-face-mens-quest-triclimate-3-in-1-jacket-B12AA90129.html?colour=143"
+    },
+    "picture": "https://productimage001.cotswoldoutdoor.com/productimages/swatch/b12aa901296060.jpg"
+   }
+  },
+  "Go Outdoors": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 75,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 75,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.gooutdoors.co.uk/collections/sale",
+    "deal": null,
+    "picture": "http://www.gooutdoors.co.uk/cdn/shop/files/41-759586-759585-761259-761258-_0200-1200x800-5b2df79_34caffbc-bd0a-45ce-9eec-9786fd71f942.jpg?crop=center&height=630&v=1768896432&width=1200"
+   }
+  },
+  "Blacks": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 60,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 60,
+    "flat": 15,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.blacks.co.uk/collections/sale",
+    "deal": null,
+    "picture": "http://www.blacks.co.uk/cdn/shop/files/01-175220-772692-772694-_0083-1200x800-5b2df79.jpg?crop=center&height=630&v=1768460628&width=1200"
+   }
+  },
+  "Alpinetrek": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 60,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 60,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": null,
+    "deal": null,
+    "picture": "https://www.bfgcdn.com/out/pictures/img/socialmedia/fb_share2.jpg"
+   }
+  },
+  "Trekitt": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.trekitt.co.uk/instock/onsale?discount=20",
+    "deal": null,
+    "picture": "https://www.trekitt.co.uk/layout/generalLyout/logo.png"
+   }
+  },
+  "Ultralight Outdoor Gear": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://ultralightoutdoorgear.co.uk/sale/",
+    "deal": null,
+    "picture": null
+   }
+  },
+  "Outside": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 36,
+    "sale_url": "https://www.outside.co.uk/sale/clothing-sale.html",
+    "deal": {
+     "title": "Haglöfs L.I.M Airak GTX Jacket - Men's Waterproof",
+     "off": 40,
+     "now": 239.0,
+     "was": 400.0,
+     "url": "https://www.outside.co.uk/products/haglofs-l-i-m-airak-gtx-jacket-m.html"
+    },
+    "picture": "https://www.outside.co.uk/media/catalog/product/cache/6513f3c02783578eb2f18ca6ed1ed18e/h/a/haglofs-m-lim-airak-gtx-jacket-607609-5ye-chlorophyll-green-00-s26_5.jpg"
+   }
+  },
+  "Outdoor & Country": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.outdoorandcountry.co.uk/sale/mens-clothing-sale.cat",
+    "deal": null,
+    "picture": "https://www.outdoorandcountry.co.uk/content/logo_main.png"
+   }
+  },
+  "Absolute Snow": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 20,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": 20,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 71,
+    "sale_url": "https://www.absolute-snow.co.uk/sale",
+    "deal": {
+     "title": "Wispile Insulated Ski Snow Jacket",
+     "off": 71,
+     "now": 114.95,
+     "was": 395.0,
+     "url": "https://www.absolute-snow.co.uk/rossignol-wispile-jacket-jackets-men?v=504558"
+    },
+    "picture": "https://cdn.absolute-snow.co.uk/900x900/Rossignol_Wispile_Jacket_Insulated_Snow_Jacket_Sports_Red_504533-1.jpg"
+   }
+  },
+  "Berghaus": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 20,
+    "sale_url": "https://berghaus.com/collections/sale",
+    "deal": {
+     "title": "Men's Wayside Short - Natural",
+     "off": 50,
+     "now": 25.0,
+     "was": 50.0,
+     "url": "https://berghaus.com/products/mens-wayside-short-natural-4a001791lk5"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0693/9299/0297/files/4-A001791LK5-B1-1.jpg?v=1787643309"
+   }
+  },
+  "Montane": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
+  },
+  "Alpkit": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 37,
+    "typical": 23,
+    "sale_url": "https://alpkit.com/collections/sale",
+    "deal": {
+     "title": "Ultra 120 3 Season Ultralight Synthetic Sleeping Bag",
+     "off": 32,
+     "now": 124.99,
+     "was": 184.99,
+     "url": "https://alpkit.com/products/ultra-120-ultralight-synthetic-sleeping-bag"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0253/1626/1993/products/ultra120e.jpg?v=1796047764"
+   }
+  },
+  "Paramo": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": null,
+    "deal": null,
+    "picture": null
+   }
+  },
+  "Passenger": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 84,
+    "typical": 30,
+    "sale_url": null,
+    "deal": {
+     "title": "Grounded Down Jacket - Dark Olive",
+     "off": 55,
+     "now": 80.98,
+     "was": 179.95,
+     "url": "https://www.passenger-clothing.com/products/grounded-down-jacket-dark-olive"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0203/9296/files/LxW52Fqe5U9CsDF-zNEK3BzAOX4KjSeY_L1kSbsHvyg.jpg?v=1763653915"
+   }
+  },
+  "Barbour": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 20,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 20,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 20,
+    "sale_url": "https://www.barbour.com/gb/all-sale",
+    "deal": {
+     "title": "Turnbull Chelsea Boots",
+     "off": 20,
+     "now": 135.0,
+     "was": 169.0,
+     "url": "https://www.barbour.com/gb/turnbull-chelsea-boots-MFO0817BK11.html"
+    },
+    "picture": "https://www.barbour.com/dw/image/v2/blcl_prd/on/demandware.static/-/Sites-master-catalog/default/dw3d81ba21/images/MFO0817BK11/MFO0817BK11_09swatch.jpg?sw=50&q=70&strip=false"
+   }
+  },
+  "66 North": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 5,
+    "typical": 30,
+    "sale_url": "https://66north.com/collections/sale-men",
+    "deal": {
+     "title": "Men's Hengill Shorts",
+     "off": 60,
+     "now": null,
+     "was": null,
+     "url": "https://66north.com/products/hengill-shorts-k41823-860"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0626/4645/2301/files/K41823-860-Model-1-AW26.png?v=1777215463"
+   }
+  },
+  "Merrell": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 50,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 50,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 40,
+    "sale_url": "https://www.merrell.com/UK/en_GB/outlet/",
+    "deal": {
+     "title": "Men's Bryce Radius Mid GORE-TEX®",
+     "off": 50,
+     "now": 80.0,
+     "was": 160.0,
+     "url": "https://www.merrell.com/UK/en_GB/bryce-radius-mid-gore-tex/47591M.html?dwvar_47591M_color=J500103"
+    },
+    "picture": "https://thekit.wolverineworldwide.com/match/media_lookup/MRLM-J500103-062525-F20-000/?preset=dw-medium"
    }
   }
  }
