@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T09:35+00:00",
+ "checked": "2026-12-27T09:39+00:00",
  "shops": {
   "Wax London": {
    "last_read": "2026-12-27",
@@ -952,7 +952,38 @@
   },
   "Rivet & Hide": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 42,
+    "sale_url": "https://rivetandhide.com/gbp/sayonara.html",
+    "deal": {
+     "title": "Comme des Garçons Homme Hooded Parka - Beige",
+     "off": 64,
+     "now": 395.0,
+     "was": 1105.0,
+     "url": "https://rivetandhide.com/gbp/comme-des-garcons-homme-hooded-parka-navy"
+    },
+    "picture": "https://rivetandhide.com/media/catalog/product/cache/770aa0164460ef5bb34077569dc550ec/2/0/20250227-jdo04187-edit-2.jpg"
+   },
+   "last_read": "2026-12-27"
   },
   "Private White V.C.": {
    "last_read": "2026-12-27",
@@ -1056,8 +1087,8 @@
     "deal": {
      "title": "CASEY CASEY",
      "off": 35,
-     "now": 704.17,
-     "was": 1083.33,
+     "now": 845.0,
+     "was": 1300.0,
      "url": null
     },
     "picture": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/listing/fb3c26c5f921f918af45dfeaebbcc920.jpg"
@@ -1661,9 +1692,7 @@
     },
     "picture": "https://cdn.media.amplience.net/i/office/4142719230_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
    },
-   "last_read": "2026-12-26",
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (120 characters)"
+   "last_read": "2026-12-27"
   },
   "Flatspot": {
    "last_read": "2026-12-27",
@@ -1827,7 +1856,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 28,
+    "share": 27,
     "typical": 20,
     "sale_url": null,
     "deal": {
@@ -3780,7 +3809,7 @@
     "codes": [],
     "share": null,
     "typical": null,
-    "sale_url": "https://ninjatune.net/winter-sale",
+    "sale_url": "https://ninjatune.net/_ajax/releases.php/all/20/sale",
     "deal": null,
     "picture": "https://ninjatune.net/images/ui/ninja-tune-logo.jpg"
    }
@@ -3995,7 +4024,38 @@
   },
   "Carhartt WIP": {
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 50,
+    "sale_url": "https://www.carhartt-wip.com/en-gb/c/men-sale",
+    "deal": {
+     "title": "Bainter Cardigan",
+     "off": 50,
+     "now": 92.5,
+     "was": 185.0,
+     "url": null
+    },
+    "picture": "https://cdn.media.amplience.net/i/carhartt_wip/I035397_3BA_XX-ST-01?%24ST%24=&w=3840&fmt=auto&qlt=default"
+   },
+   "last_read": "2026-12-27"
   },
   "Nudie Jeans": {
    "last_read": "2026-12-27",
@@ -4466,7 +4526,7 @@
    }
   },
   "Office": {
-   "last_read": "2026-12-26",
+   "last_read": "2026-12-27",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4498,9 +4558,7 @@
      "url": "https://www.office.co.uk/view/product/office_catalog/6/4583658971"
     },
     "picture": "https://i8.amplience.net/i/office/icon-colours"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (120 characters)"
+   }
   },
   "JD Sports": {
    "last_read": "2026-12-27",
@@ -4739,6 +4797,421 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/1809/9621/files/AW26-Zip_Hoodie_Chrome_Trophy_Black_Back.jpg?v=1784302971"
    }
+  },
+  "C.P. Company": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 30,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": 30,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 30,
+    "sale_url": "https://www.cpcompany.com/en-gb/sale/",
+    "deal": {
+     "title": "Chrome-R Goggle Down Jacket",
+     "off": 30,
+     "now": 525.0,
+     "was": 750.0,
+     "url": "https://www.cpcompany.com/en-gb/blue-chrome-r-goggle-down-jacket/21CMOW011A005904G871.html"
+    },
+    "picture": "https://www.cpcompany.com/dw/image/v2/BDWM_PRD/on/demandware.static/-/Sites-cpc-master-catalog/default/dw52e0b608/images/hi-res-1/21CMOW011A005904G871.1.H1.jpg?sw=500&q=100&strip=false"
+   }
+  },
+  "Samsøe Samsøe": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "End of season sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 30,
+    "sale_url": "https://www.samsoe.com/en-GB/category/sale",
+    "deal": null,
+    "picture": "https://www.samsoe.com/_next/image?url=https%3A%2F%2Fsamsoe.centracdn.net%2Fclient%2Fdynamic%2Fattributes%2Fb2c78cd7dad79ac565858c828c5ff223.jpg&w=2400&q=75"
+   }
+  },
+  "Maharishi": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 41,
+    "typical": 40,
+    "sale_url": "https://www.maharishistore.com/collections/sale",
+    "deal": {
+     "title": "7572 Bonsai BDU Overshirt Indigo",
+     "off": 41,
+     "now": 235.0,
+     "was": 395.0,
+     "url": "https://www.maharishistore.com/products/7572-bonsai-indigo-bdu-overshirt-indigo"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/2384/8447/files/a26_s_7572_indigo_10_5fc7c7f6-5140-4aca-9df4-055b476809ba.jpg?v=1778077699"
+   }
+  },
+  "Dover Street Market": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 12,
+    "typical": 40,
+    "sale_url": "https://shop.doverstreetmarket.com/collections/aw26-sale?sort_by=manual&filter.v.m.filter.gender=MENS",
+    "deal": {
+     "title": "eye Junya Watanabe MAN - Men's Mammut Down Jacket - (Black)",
+     "off": 50,
+     "now": 1427.5,
+     "was": 2855.0,
+     "url": "https://shop.doverstreetmarket.com/products/jw-man-mens-mens-jacket-x-mammut-1-aw26-wr-j927-051"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0487/8188/5596/files/JW_MAN_3607937150951_5617.jpg?v=1790334076"
+   }
+  },
+  "Camper": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 40,
+     "extra": 10,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 40,
+    "flat": null,
+    "extra": 10,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": 40,
+    "sale_url": "https://www.camper.com/en_GB/men/all/sale_lab",
+    "deal": null,
+    "picture": "https://cloud.camper.com/is/image/JGVzaG9wMDNiYWdncmV5JA==/A500005-002_L.jpg"
+   }
+  },
+  "Represent": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 91,
+    "typical": 58,
+    "sale_url": "https://representclo.com/collections/sale-mens-outerwear",
+    "deal": {
+     "title": "Represent X Belstaff Enduro Jacket - Shadow",
+     "off": 70,
+     "now": null,
+     "was": null,
+     "url": "https://representclo.com/products/represent-x-belstaff-enduro-jacket-shadow"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/KLT1S0dpM_FpIQWCOUPHcDR69B1j46MFDlgTUxhYqK0.jpg?v=1730823755"
+   }
+  },
+  "Pretty Green": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 70,
+     "extra": 20,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 70,
+    "flat": null,
+    "extra": 20,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [
+     "EXTRA20"
+    ],
+    "share": 100,
+    "typical": 50,
+    "sale_url": "https://www.prettygreen.com/collections/all-sale",
+    "deal": {
+     "title": "Black Knebworth Graphic Hoody",
+     "off": 60,
+     "now": 38.0,
+     "was": 95.0,
+     "url": "https://www.prettygreen.com/products/black-knebworth-graphic-hoody"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0635/6638/1254/files/G26Q2MUSWT498-BLACK-01.jpg?v=1780498666"
+   }
+  },
+  "Farah": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 60,
+     "extra": 0,
+     "further": true
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 60,
+    "flat": null,
+    "extra": null,
+    "further": true,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 60,
+    "typical": 50,
+    "sale_url": "https://www.farah.co.uk/collections/sale?internal=mainnav",
+    "deal": {
+     "title": "Biggs Archive Blazer In Sky Blue",
+     "off": 60,
+     "now": 80.0,
+     "was": 200.0,
+     "url": "https://www.farah.co.uk/products/biggs-archive-blazer-blue-f4rsg050gp-468"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0021/1514/1731/files/f4rsg050_468.jpg?v=1773833198"
+   }
+  },
+  "Original Penguin": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 60,
+     "extra": 0,
+     "further": true
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 60,
+    "flat": null,
+    "extra": null,
+    "further": true,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 58,
+    "typical": 50,
+    "sale_url": "https://www.originalpenguin.co.uk/collections/sale?internal=mainnav",
+    "deal": {
+     "title": "Mixed Media Colour Blocked Insulated Full Zip Golf Jacket In Black Iris",
+     "off": 60,
+     "now": 48.0,
+     "was": 120.0,
+     "url": "https://www.originalpenguin.co.uk/products/mixed-media-color-blocked-insulated-full-zip-jacket-blue-ogrfe029gg-417"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0056/1263/4215/files/22704000.jpg?v=1729788201"
+   }
+  },
+  "Picante": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 60,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": 60,
+    "flat": 70,
+    "extra": null,
+    "further": false,
+    "name": "Winter sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 39,
+    "typical": 60,
+    "sale_url": "https://www.picante.shop/collections/sale",
+    "deal": {
+     "title": "Eclipse Tie Dye Knit Sweater",
+     "off": 70,
+     "now": 66.0,
+     "was": 220.0,
+     "url": "https://www.picante.shop/products/tie-dye-knit-gry"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0544/2227/4221/files/SS25-D1--1_1c00f1eb-d3ff-476c-b76d-7907c689446e.jpg?v=1749829130"
+   }
+  },
+  "Butter Goods": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "banner",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": "Boxing day sale",
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 16,
+    "typical": 41,
+    "sale_url": "https://buttergoods.com/collections/sale",
+    "deal": {
+     "title": "Alpine Denim Jeans, Distressed Faded Blue",
+     "off": 57,
+     "now": null,
+     "was": null,
+     "url": "https://buttergoods.com/products/alpine-denim-jeans-distressed-faded-blue"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/1428/9764/files/AlpineDenimJeansDistressedFadedBlue1_587c10d7-5eac-44b0-a26b-78b30f21cedc.jpg_v_1769662303.png?v=1776411814"
+   }
+  },
+  "District Vision": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": {
+    "started": null,
+    "since": "2026-12-27",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "feed",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": 23,
+    "typical": 30,
+    "sale_url": null,
+    "deal": {
+     "title": "2in Paneled Training Shorts, Black/Team Red",
+     "off": 75,
+     "now": null,
+     "was": null,
+     "url": "https://districtvision.com/products/2in-paneled-training-shorts-black-team-red"
+    },
+    "picture": "https://cdn.shopify.com/s/files/1/0464/6148/5224/files/DV0082-B_BLK_01_FW25.jpg?v=1752183100"
+   }
+  },
+  "Portuguese Flannel": {
+   "last_read": "2026-12-27",
+   "upcoming": null,
+   "sale": null
   }
  }
 }
