@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup, Comment
 from protego import Protego
 
 import salepage
+import sizes
 
 USER_AGENT = "sale-checker/0.1"
 TIMEOUT = 20
@@ -19,6 +20,7 @@ MAX_DELAY = 30  # a shop asking for a longer gap than this is skipped
 # A spread of pages finds the older, reduced stock without reading everything.
 FEED_PAGES = (1, 2, 4, 8, 16)
 FEED_PAGE_SIZE = 250
+MORE_DEALS = 5  # examples kept beside the first, for other sizes
 # The same choice a visitor makes in a Shopify country picker. GitHub's machines
 # are in the US, so without it most shops show their US site.
 UK_COOKIES = {"localization": "GB", "cart_currency": "GBP"}
@@ -207,15 +209,35 @@ def pick_deal(products, home, currency):
     if not known:
         return None
     usual = statistics.median(was for _, was, _, _ in known)
-    cut, was, now, product = max((k for k in known if k[1] >= usual), key=lambda k: (round(k[0]), k[1]))
-    images = product.get("images") or []
     # £354.17 is £425 without VAT: such a feed leaves the tax off, so its prices would mislead.
     without_tax = sum(was % 1 > 0.01 and abs(was * 1.2 - round(was * 1.2)) < 0.011 for _, was, _, _ in known)
     pounds = currency == "GBP" and 5 * without_tax < len(known)
-    return {"title": squash(product.get("title") or "")[:90], "off": round(cut),
-            "now": now if pounds else None, "was": was if pounds else None,
-            "url": urljoin(home, f"/products/{product['handle']}") if product.get("handle") else None,
-            "picture": images[0].get("src") if images else None}
+
+    def describe(cut, was, now, product):
+        return {"title": squash(product.get("title") or "")[:90], "off": round(cut),
+                "now": now if pounds else None, "was": was if pounds else None,
+                "url": urljoin(home, f"/products/{product['handle']}") if product.get("handle") else None,
+                "sizes": sizes.in_stock(product, currency == "GBP")}
+
+    ranked = sorted((k for k in known if k[1] >= usual), key=lambda k: (round(k[0]), k[1]), reverse=True)
+    best = describe(*ranked[0])
+    # A few more, so that the page can show one in the visitor's size. Each adds as many new sizes as it can.
+    others, covered = [], set(best["sizes"])
+    rest = [describe(*k) for k in ranked[1:80]]
+    while len(others) < MORE_DEALS:
+        more = max(rest, key=lambda d: len(set(d["sizes"]) - covered), default=None)
+        if not more or not set(more["sizes"]) - covered:
+            break
+        others.append(more)
+        covered |= set(more["sizes"])
+    images = ranked[0][3].get("images") or []
+    return {**best, "picture": images[0].get("src") if images else None, "others": others}
+
+
+def brands_of(products):
+    """(reduced, all) brands of the products that are in stock and not only for women."""
+    stocked = [p for p in products if p.get("vendor") and is_menswear(p) and discount(p) is not None]
+    return sorted({p["vendor"] for p in stocked if discount(p) >= 1}), sorted({p["vendor"] for p in stocked})
 
 
 def read_feed_page(shop, url):
@@ -440,6 +462,7 @@ def read_homepage(shop, url, today):
     preview = soup.find("meta", property="og:image")
     return {"currency": money[1] if money and float(money[2]) == 1 else None,
             "picture": urljoin(response.url, preview["content"]) if preview and preview.get("content") else None,
+            "links": sorted({said for a in soup.find_all("a", href=True) if 2 <= len(said := salepage.words_of(a)) <= 30}),
             "link": link, "calls_it_sale": bool(link and (salepage.SIMPLE.fullmatch(words) or sale_name(words + " " + address, today))),
             "final_url": response.url, "country": country and country[1], "title": title, **judge(soup, today)}
 
@@ -452,7 +475,8 @@ def read_sale_page(shop, url, today, home, currency):
             products = read_feed_page(shop, collection[1] + f"/products.json?limit={FEED_PAGE_SIZE}")
             found = measure(products)
             deal = pick_deal(products, home, currency)
-            return {"items": found["reduced"], "exact": True, "typical": found["typical_discount"], "deal": deal, "picture": None}
+            return {"items": found["reduced"], "exact": True, "typical": found["typical_discount"], "deal": deal, "picture": None,
+                    "brands": brands_of(products)}
         except Unreadable:
             pass
     response = shop.get(url)
@@ -478,6 +502,7 @@ def read(entry, today, shop=None):
                 feed = read_feed(shop, home)
                 found.update(share=feed["reduced_share"], typical=feed["typical_discount"],
                              deal=pick_deal(feed["products"], home, currency))
+                found["reduced_brands"], found["brands"] = brands_of(feed["products"])
             except Unreadable as error:
                 problems.append(f"feed: {error}")
         if entry.get("named") and not found["name"]:
@@ -492,6 +517,9 @@ def read(entry, today, shop=None):
                 # A sale page that is gone, or closed to checks, says nothing against the other evidence.
                 if link and not re.search(r"robots.txt disallows|HTTP (?:404|410)", str(error)):
                     problems.append(f"sale page: {error}")
+        if section and section.get("brands"):
+            for key, more in zip(("reduced_brands", "brands"), section["brands"]):
+                found[key] = sorted({*found.get(key, []), *more})
         in_section = section is not None and section["items"] >= salepage.FEWEST_ITEMS
         if in_section:
             link = link or urljoin(home, "/collections/sale")
