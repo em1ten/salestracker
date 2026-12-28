@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-27T22:30+00:00",
+ "checked": "2026-12-28T07:02+00:00",
  "shops": {
   "Wax London": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -37,7 +37,7 @@
    }
   },
   "Oliver Spencer": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -72,7 +72,7 @@
    }
   },
   "Albam": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -114,7 +114,7 @@
    }
   },
   "Sunspel": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -154,7 +154,7 @@
    }
   },
   "Percival": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -189,7 +189,7 @@
    }
   },
   "Kestin": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -256,15 +256,15 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Sunflower_Winter_Field_Jacket_-_Khaki_b65166c5-4848-44ab-a545-f8cec8821ec4.jpg?v=1787223038"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Drake's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Belstaff": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -284,7 +284,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 40,
+    "share": 36,
     "typical": 30,
     "ends_on": null,
     "sale_url": "https://belstaff.com/collections/mens-sale",
@@ -319,7 +319,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 23,
+    "share": 22,
     "typical": 50,
     "sale_url": null,
     "deal": {
@@ -331,10 +331,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0041/9548/3683/files/Trunk-Walbrook-Cotton-Suit-Jacket-Beige-1.jpg?v=1744121107"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Universal Works": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -369,7 +369,7 @@
    }
   },
   "Yards": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -436,10 +436,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0943/8307/9771/files/5_0bace7ad-0895-4520-a75e-145759113145.jpg?v=1791975269"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Jeanstore": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -476,7 +476,7 @@
   "Son of a Stag": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Clutch Cafe": {
    "upcoming": null,
@@ -511,10 +511,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/2549/6314/files/Haversack-Military-Vest-Khaki-Vest-Clutch-Cafe-London.jpg?v=1696601059"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Label Menswear": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -549,7 +549,7 @@
    }
   },
   "AndSons": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -569,7 +569,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 37,
+    "share": 36,
     "typical": 28,
     "ends_on": null,
     "sale_url": "https://andsons.co.uk/collections/sale",
@@ -584,7 +584,7 @@
    }
   },
   "Blacksmith": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -619,7 +619,7 @@
    }
   },
   "Service Works": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -654,7 +654,7 @@
    }
   },
   "Peggs & Son": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-24",
@@ -675,7 +675,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 65,
+    "share": 64,
     "typical": 20,
     "sale_url": "https://www.peggsandson.com/pages/sale",
     "deal": {
@@ -689,7 +689,7 @@
    }
   },
   "Urban Industry": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -724,7 +724,7 @@
    }
   },
   "END.": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -764,7 +764,7 @@
    }
   },
   "Selfridges": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -793,7 +793,7 @@
    }
   },
   "Reiss": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -822,7 +822,7 @@
    }
   },
   "AllSaints": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -877,10 +877,10 @@
     "deal": null,
     "picture": "https://thecreamstore.com/wp-content/uploads/2024/10/Columbia-Landroamer-Sherpa-Lined-Regular-Fit-Jacket-Dark-Stone-3-450x450.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Paul Smith": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -916,7 +916,7 @@
    }
   },
   "Liberty": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -941,11 +941,11 @@
     "ends_on": null,
     "sale_url": "https://www.libertylondon.com/uk/department/sale/",
     "deal": {
-     "title": "Summers in the Sun Voyage Sun Dress",
-     "off": 59,
-     "now": 100.0,
-     "was": 245.0,
-     "url": "https://www.libertylondon.com/uk/summers-in-the-sun-voyage-sun-dress-000872669.html"
+     "title": "Iphis Wardour Shoulder Bag",
+     "off": 52,
+     "now": 265.0,
+     "was": 550.0,
+     "url": "https://www.libertylondon.com/uk/iphis-wardour-shoulder-bag-000842344.html"
     },
     "picture": "https://cdn.media.amplience.net/i/liberty/261224-PDP-Banner-Sale-Cardholder-Desktop.png?fmt=auto"
    }
@@ -983,26 +983,31 @@
     },
     "picture": "https://rivetandhide.com/media/catalog/product/cache/770aa0164460ef5bb34077569dc550ec/2/0/20250227-jdo04187-edit-2.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Private White V.C.": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-28",
+      "what": "Now up to 50% off"
+     }
+    ],
     "best": {
-     "depth": 40,
+     "depth": 50,
      "extra": 0,
-     "further": false
+     "further": true
     },
     "misses": 0,
-    "source": "feed",
-    "up_to": null,
+    "source": "banner",
+    "up_to": 50,
     "flat": null,
     "extra": null,
-    "further": false,
+    "further": true,
     "name": null,
     "ends": null,
     "codes": [],
@@ -1021,7 +1026,7 @@
    }
   },
   "Folk": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1041,7 +1046,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 56,
+    "share": 55,
     "typical": 33,
     "ends_on": null,
     "sale_url": "https://www.folkclothing.com/collections/sale",
@@ -1058,7 +1063,7 @@
   "Margaret Howell": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "The Bureau Belfast": {
    "upcoming": null,
@@ -1093,17 +1098,17 @@
     },
     "picture": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/listing/fb3c26c5f921f918af45dfeaebbcc920.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Dick's Edinburgh": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "The Hambledon": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Norse Projects": {
    "upcoming": null,
@@ -1138,7 +1143,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0960/6738/7723/files/N55-0627-8109_01_packshot.jpg?v=1792416635"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Crockett & Jones": {
    "upcoming": null,
@@ -1173,10 +1178,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0744/2966/1339/files/SwanseaIvywoodBurnishedCalf1.jpg?v=1797347713"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Cheaney": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1211,7 +1216,7 @@
    }
   },
   "Grenson": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1245,7 +1250,7 @@
    }
   },
   "Herring Shoes": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1282,10 +1287,10 @@
   "Tricker's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "The Sporting Lodge": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1320,7 +1325,7 @@
    }
   },
   "New & Lingwood": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1355,7 +1360,7 @@
    }
   },
   "Studio Nicholson": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1390,7 +1395,7 @@
    }
   },
   "Gloverall": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1427,7 +1432,7 @@
    }
   },
   "Barker": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1482,7 +1487,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 13,
+    "share": 12,
     "typical": 40,
     "sale_url": "https://johnsimons.co.uk/collections/sale-ss26",
     "deal": {
@@ -1494,10 +1499,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0859/7028/8913/files/ASTORFLEX_SADELFLEX_ECRU_01.jpg?v=1724850118"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "The Local Merchants": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1532,7 +1537,7 @@
    }
   },
   "Toast": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1552,7 +1557,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 55,
+    "share": 54,
     "typical": 41,
     "ends_on": null,
     "sale_url": "https://www.toa.st/collections/sale",
@@ -1567,7 +1572,7 @@
    }
   },
   "Loake": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -1602,7 +1607,7 @@
    }
   },
   "Footpatrol": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1631,7 +1636,7 @@
    }
   },
   "Consortium": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1698,12 +1703,10 @@
     },
     "picture": "https://cdn.media.amplience.net/i/office/4142719230_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
    },
-   "last_read": "2026-12-27",
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (120 characters)"
+   "last_read": "2026-12-28"
   },
   "Flatspot": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1738,7 +1741,7 @@
    }
   },
   "Natterjacks": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1773,7 +1776,7 @@
    }
   },
   "Sneakersnstuff": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1808,7 +1811,7 @@
    }
   },
   "Stepney Workers Club": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1843,7 +1846,7 @@
    }
   },
   "Crown Northampton": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -1880,7 +1883,7 @@
   "Karhu": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Veja": {
    "upcoming": null,
@@ -1909,10 +1912,10 @@
     "deal": null,
     "picture": null
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Dr. Martens": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1980,15 +1983,15 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0849/2915/1197/files/S0-1022-GN-GGreenHi-ShineTasselLoaferwithLongFringe_1.jpg?v=1787528174"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Blundstone": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Clarks Originals": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2019,35 +2022,35 @@
   "R.M.Williams": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Sanders": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "William Lennon": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Padmore & Barnes": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Morjas": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Paraboot": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Oliver Sweeney": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2082,7 +2085,7 @@
    }
   },
   "Duke + Dexter": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2117,7 +2120,7 @@
    }
   },
   "G.H.Bass": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -2152,7 +2155,7 @@
    }
   },
   "Goral": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2173,7 +2176,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 21,
+    "share": 20,
     "typical": 30,
     "sale_url": "https://www.goral-shoes.co.uk/collections/workshop-archive",
     "deal": {
@@ -2187,7 +2190,7 @@
    }
   },
   "Shipton & Heneage": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -2226,10 +2229,10 @@
   "A Fine Pair of Shoes": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Rough Trade": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2260,22 +2263,24 @@
   "Resident": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Honest Jon's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Piccadilly Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-27",
+   "unread_since": "2026-12-28",
+   "reason": "no connection (ConnectionError)"
   },
   "Banquet Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Stranger Than Paradise": {
    "upcoming": null,
@@ -2310,12 +2315,12 @@
     },
     "picture": "https://cdn.webshopapp.com/shops/252051/files/506469188/524x552x1/ume-bob-seger-the-silver-bullet-band-night-moves-r.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Jumbo Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Monorail Music": {
    "upcoming": null,
@@ -2350,12 +2355,12 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/1000/6088/9430/files/e9206c2c6dd483ec9768150bedbf0f40.jpg?v=1776426778"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Drift Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Assai Records": {
    "upcoming": null,
@@ -2390,12 +2395,12 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/1565/5653/files/d33b5e21-2b60-4503-9ae7-3e5ba38dbb0b.jpg?v=1795095921"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Sister Ray": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Mr Bongo": {
    "upcoming": null,
@@ -2430,20 +2435,20 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0165/3366/products/Celia-Hollander-sqaure.jpg?v=1666276154"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Recordstore": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "World of Echo": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Richer Sounds": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2498,7 +2503,7 @@
     "deal": null,
     "picture": null
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Peter Tyson": {
    "upcoming": null,
@@ -2533,35 +2538,35 @@
     },
     "picture": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/z/x/zx-c1-black-front-view.webp"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Audio Affair": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "KEF": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Bowers & Wilkins": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Rega": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Audio-Technica": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Sonos": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2592,7 +2597,7 @@
   "Bang & Olufsen": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Marshall": {
    "upcoming": null,
@@ -2621,10 +2626,10 @@
     "deal": null,
     "picture": "https://www.marshall.com/mobify/bundle/3615/static/img/Marshall-logo.png"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Roberts": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2661,7 +2666,7 @@
   "Teenage Engineering": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Nothing": {
    "upcoming": null,
@@ -2674,7 +2679,7 @@
      "extra": 0,
      "further": false
     },
-    "misses": 0,
+    "misses": 1,
     "source": "section",
     "up_to": null,
     "flat": null,
@@ -2696,20 +2701,20 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0086_Apparel-Nothing-Overall.png?v=1753436327&width=100&height=100&crop=center"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Fairphone": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Keychron": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Native Union": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2746,15 +2751,15 @@
   "Peak Design": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Les Senteurs": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Miller Harris": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2791,10 +2796,10 @@
   "Ormonde Jayne": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Floris": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2831,27 +2836,27 @@
   "Experimental Perfume Club": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "4160 Tuesdays": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Perfumer H": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Escentric Molecules": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Shy Mimosa": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Roullier White": {
    "upcoming": null,
@@ -2886,20 +2891,20 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0799/7059/9239/files/cashmere-scarf-two-tone-waffle-various-colours-available-_3_-34007-p.jpg?v=1750858360"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Laboratory Perfumes": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Creed": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Molton Brown": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2936,27 +2941,29 @@
   "Czech & Speake": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Malin+Goetz": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Diptyque": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-27",
+   "unread_since": "2026-12-28",
+   "reason": "HTTP 500"
   },
   "Christopher Ward": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Farer": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Studio Underd0g": {
    "upcoming": null,
@@ -2991,35 +2998,35 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0564/6784/9378/files/18mm_Herb_Strap-Product-Card.png?v=1788265768"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Mr Jones Watches": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Fears": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Bremont": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Vertex": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "anOrdain": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Marloe": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -3056,7 +3063,7 @@
   "Bamford": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "WatchGecko": {
    "upcoming": null,
@@ -3091,7 +3098,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0609/1636/7523/products/watches-forzo-st19-drive-king-mechanical-green-dial-ss-b01-b-36716747980963.jpg?v=1784394473"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Watches of Switzerland": {
    "upcoming": null,
@@ -3115,15 +3122,15 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 20,
+    "typical": 25,
     "sale_url": "https://www.watches-of-switzerland.co.uk/c/SALE",
     "deal": null,
-    "picture": "https://content.thewosgroup.com/productimage/17250286/17250286_1.jpg?impolicy=lister&imwidth=298"
+    "picture": "https://content.thewosgroup.com/productimage/18970237/18970237_1.jpg?impolicy=lister&imwidth=298"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Goldsmiths": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3178,10 +3185,10 @@
     "deal": null,
     "picture": "https://content.thewosgroup.com/productimage/17641012/17641012_1.jpg?impolicy=lister&imwidth=298"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Jura Watches": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3218,7 +3225,7 @@
    }
   },
   "C W Sellors": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3261,7 +3268,7 @@
    }
   },
   "First Class Watches": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3298,7 +3305,7 @@
    }
   },
   "Just My Look": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3333,20 +3340,25 @@
    }
   },
   "Lookfantastic": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
     "since": "2026-12-26",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-28",
+      "what": "Now up to 50% off"
+     }
+    ],
     "best": {
-     "depth": 25,
+     "depth": 50,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": null,
+    "up_to": 50,
     "flat": 25,
     "extra": null,
     "further": false,
@@ -3396,10 +3408,10 @@
     "deal": null,
     "picture": "https://images.thefragranceshop.co.uk/products/3644----.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Allbeauty": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3420,7 +3432,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 89,
+    "share": 88,
     "typical": 30,
     "sale_url": "https://allbeauty.com/collections/sale",
     "deal": {
@@ -3434,7 +3446,7 @@
    }
   },
   "Escentual": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3471,7 +3483,7 @@
    }
   },
   "Space NK": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3506,7 +3518,7 @@
    }
   },
   "Cult Beauty": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3541,7 +3553,7 @@
    }
   },
   "Perfume Click": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3570,7 +3582,7 @@
    }
   },
   "Beauty Flash": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3637,10 +3649,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0955/5469/9612/files/1555347083-34223800.jpg?v=1763391072"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Mankind": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3674,20 +3686,20 @@
   "Electimuss": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Gallivant": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Clive Christian": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "The Sound of Vinyl": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3722,7 +3734,7 @@
    }
   },
   "Rarewaves": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3791,10 +3803,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0348/2704/2955/files/unnamed_10c24d74-7d48-4924-9b1f-17f62365e56b.jpg?v=1748532403"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Ninja Tune": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3823,7 +3835,7 @@
    }
   },
   "Flashback Records": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3852,7 +3864,7 @@
    }
   },
   "Bear Tree Records": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3874,7 +3886,7 @@
     "ends_on": null,
     "codes": [],
     "share": 31,
-    "typical": 31,
+    "typical": 30,
     "sale_url": "https://beartreerecords.com/collections/eoy26-sale",
     "deal": {
      "title": "Dalhous 'The Composite Moods Collection Vol.2: Point Blank Range' 2xLP",
@@ -3919,52 +3931,52 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0841/2738/3884/files/9c9c63424ed7e8dead7ace416b369441.jpg?v=1729734488"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Action Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "uDiscover Music": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Proper Music": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Sound Knowledge": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Vinyl Tap": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Clocktower Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Domino": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "RareVinyl": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Vinyl Exchange": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Pie & Vinyl": {
    "upcoming": null,
@@ -3999,10 +4011,10 @@
     },
     "picture": "https://pandvrecords.co.uk/wp-content/uploads/2025/12/Alt-artwork-Dinked-cover-300x300.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "On": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4063,10 +4075,10 @@
     },
     "picture": "https://cdn.media.amplience.net/i/carhartt_wip/I035397_3BA_XX-ST-01?%24ST%24=&w=3840&fmt=auto&qlt=default"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Nudie Jeans": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4119,9 +4131,9 @@
     "typical": 40,
     "sale_url": "https://edwin-europe.com/gb-en/sale",
     "deal": null,
-    "picture": "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034254_01_99-st-01.jpg"
+    "picture": "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034923_01_i9-st-01.jpg"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Triads": {
    "upcoming": null,
@@ -4156,10 +4168,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0661/2382/5375/files/1685459040_013051_COCUNUT.jpg?v=1685459255"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Working Class Heroes": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4190,10 +4202,10 @@
   "Canopy": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Finisterre": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4260,20 +4272,20 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0267/6254/3149/files/ZZKC4251_205000_2009_F.jpg?v=1697828142"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Church's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Mackintosh": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Couverture & The Garbstore": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4308,7 +4320,7 @@
    }
   },
   "Hifix": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4343,7 +4355,7 @@
    }
   },
   "Smart Home Sounds": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4374,10 +4386,10 @@
   "Audio T": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Bose": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -4438,10 +4450,10 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0110/7142/2560/files/202-024-N08_Straight_on.png?v=1765464810"
    },
-   "last_read": "2026-12-27"
+   "last_read": "2026-12-28"
   },
   "Fenwick": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4462,7 +4474,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 35,
+    "share": 36,
     "typical": 30,
     "sale_url": "https://fenwick.co.uk/collections/sale-men",
     "deal": {
@@ -4476,7 +4488,7 @@
    }
   },
   "size?": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4505,7 +4517,7 @@
    }
   },
   "Footasylum": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4534,7 +4546,7 @@
    }
   },
   "Office": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4566,12 +4578,10 @@
      "url": "https://www.office.co.uk/view/product/office_catalog/6/4583658971"
     },
     "picture": "https://i8.amplience.net/i/office/icon-colours"
-   },
-   "unread_since": "2026-12-27",
-   "reason": "almost no text without JavaScript (120 characters)"
+   }
   },
   "JD Sports": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4593,14 +4603,14 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 30,
+    "typical": 31,
     "sale_url": "https://www.jdsports.co.uk/men/sale/",
     "deal": null,
     "picture": "https://i8.amplience.net/i/jpl/jd_806201_al?qlt=default&fmt=auto&sm=c&w=64&h=64"
    }
   },
   "Foot Locker": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4622,14 +4632,14 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 43,
+    "typical": 44,
     "sale_url": "https://www.footlocker.co.uk/en/category/sale/men.html",
     "deal": null,
     "picture": "https://images.footlocker.com/is/image/FLEU/314218771104?wid=250&hei=250"
    }
   },
   "Kick Game": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4664,7 +4674,7 @@
    }
   },
   "Nike": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4699,7 +4709,7 @@
    }
   },
   "Puma": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4734,12 +4744,12 @@
    }
   },
   "Onitsuka Tiger": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Diadora": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4774,7 +4784,7 @@
    }
   },
   "Filling Pieces": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4809,7 +4819,7 @@
    }
   },
   "C.P. Company": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4844,7 +4854,7 @@
    }
   },
   "Samsøe Samsøe": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4873,7 +4883,7 @@
    }
   },
   "Maharishi": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4908,7 +4918,7 @@
    }
   },
   "Dover Street Market": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4929,7 +4939,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 12,
+    "share": 11,
     "typical": 40,
     "sale_url": "https://shop.doverstreetmarket.com/collections/aw26-sale?sort_by=manual&filter.v.m.filter.gender=MENS",
     "deal": {
@@ -4943,7 +4953,7 @@
    }
   },
   "Camper": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4972,7 +4982,7 @@
    }
   },
   "Represent": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4994,7 +5004,7 @@
     "ends_on": null,
     "codes": [],
     "share": 91,
-    "typical": 57,
+    "typical": 56,
     "sale_url": "https://representclo.com/collections/sale-mens-outerwear",
     "deal": {
      "title": "Represent X Belstaff Enduro Jacket - Shadow",
@@ -5007,7 +5017,7 @@
    }
   },
   "Pretty Green": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5044,7 +5054,7 @@
    }
   },
   "Farah": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5079,7 +5089,7 @@
    }
   },
   "Original Penguin": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5114,7 +5124,7 @@
    }
   },
   "Picante": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5149,7 +5159,7 @@
    }
   },
   "Butter Goods": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5184,7 +5194,7 @@
    }
   },
   "District Vision": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5219,12 +5229,12 @@
    }
   },
   "Portuguese Flannel": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Steam": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5249,11 +5259,11 @@
     "typical": 40,
     "sale_url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
     "deal": null,
-    "picture": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
+    "picture": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
    }
   },
   "PlayStation": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5282,7 +5292,7 @@
    }
   },
   "Xbox": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5317,7 +5327,7 @@
    }
   },
   "Nintendo": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5346,7 +5356,7 @@
    }
   },
   "GOG": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5375,7 +5385,7 @@
    }
   },
   "Humble": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5404,7 +5414,7 @@
    }
   },
   "Gamesplanet": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5439,7 +5449,7 @@
    }
   },
   "GamersGate": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5468,7 +5478,7 @@
    }
   },
   "itch.io": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5497,7 +5507,7 @@
    }
   },
   "Battle.net": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5526,12 +5536,12 @@
    }
   },
   "EA": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Ubisoft": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5560,7 +5570,7 @@
    }
   },
   "The Game Collection": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5582,7 +5592,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 29,
+    "typical": 28,
     "sale_url": "https://www.thegamecollection.net/collections/sale",
     "deal": {
      "title": "Corel VideoStudio 2023 Ultimate - Video Editing Software",
@@ -5595,7 +5605,7 @@
    }
   },
   "ShopTo": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5624,7 +5634,7 @@
    }
   },
   "Hit": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5659,7 +5669,7 @@
    }
   },
   "Fangamer": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5678,7 +5688,7 @@
     "further": false,
     "name": "Holiday sale",
     "ends": "today",
-    "ends_on": "2026-12-27",
+    "ends_on": "2026-12-28",
     "codes": [],
     "share": 4,
     "typical": 26,
@@ -5694,7 +5704,7 @@
    }
   },
   "Insert Coin": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5723,22 +5733,22 @@
    }
   },
   "Limited Run Games": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Super Rare Games": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "8BitDo": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Razer": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5767,7 +5777,7 @@
    }
   },
   "HP": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5796,7 +5806,7 @@
    }
   },
   "Lenovo": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5825,7 +5835,7 @@
    }
   },
   "MSI": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5860,7 +5870,7 @@
    }
   },
   "Overclockers": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5895,7 +5905,7 @@
    }
   },
   "Laptops Direct": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5917,20 +5927,20 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 18,
+    "typical": 15,
     "sale_url": "https://www.laptopsdirect.co.uk/d/sale-laptops",
     "deal": {
-     "title": "HP 15 Intel Core i5 8GB RAM 256GB SSD 15.6 Inch Windows 11 Laptop",
-     "off": 18,
-     "now": 491.97,
-     "was": 599.0,
-     "url": "https://www.laptopsdirect.co.uk/hp-15-fd0064na-intel-core-i5-8gb-ram-256gb-ssd-15.6-inch-windows-11-laptop-bm2v8ea/version.asp"
+     "title": "Apple MacBook Pro 16 Inch M5 Pro 24GB RAM 1TB SSD 2026 - Space Black",
+     "off": 13,
+     "now": 2599.0,
+     "was": 2999.0,
+     "url": "https://www.laptopsdirect.co.uk/macbook-pro-16-inch-apple-m5-pro-chip-18c-cpu-20c-gpu-24gb-um-1tb-ssd-mgea4b-a/version.asp"
     },
     "picture": "https://www.laptopsdirect.co.uk/images/ld-big-sale-2026-120x120-roundel-sash-sticker.png"
    }
   },
   "AWD-IT": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5959,7 +5969,7 @@
    }
   },
   "Stormforce": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5988,7 +5998,7 @@
    }
   },
   "Fierce PC": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6017,7 +6027,7 @@
    }
   },
   "CyberPower": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6046,42 +6056,41 @@
    }
   },
   "Logitech": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
     "since": "2026-12-27",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-28",
+      "what": "Extra 20% off"
+     }
+    ],
     "best": {
      "depth": 0,
-     "extra": 0,
+     "extra": 20,
      "further": false
     },
     "misses": 0,
-    "source": "section",
+    "source": "banner",
     "up_to": null,
     "flat": null,
-    "extra": null,
+    "extra": 20,
     "further": false,
     "name": null,
     "ends": null,
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 18,
+    "typical": null,
     "sale_url": "https://www.logitech.com/en-gb/shop/deals",
-    "deal": {
-     "title": "MX Vertical",
-     "off": 38,
-     "now": 52.99,
-     "was": 84.99,
-     "url": "https://www.logitech.com/en-gb/shop/p/mx-vertical-ergonomic-mouse.910-005448"
-    },
-    "picture": "https://resource.logitech.com/w_416,h_312,ar_4:3,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-vertical/gallery/mx-vertical-gallery-04.png"
+    "deal": null,
+    "picture": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/homepage/delorean-hp/logitech-global-og-image.png"
    }
   },
   "Glorious": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6116,12 +6125,12 @@
    }
   },
   "Mechboards": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Anker": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6150,7 +6159,7 @@
    }
   },
   "Ugreen": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6171,21 +6180,21 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 12,
-    "typical": 30,
+    "share": 49,
+    "typical": 28,
     "sale_url": "https://uk.ugreen.com/pages/christmas-campaign",
     "deal": {
-     "title": "UGREEN MagFlow 3-in-1 Magnectic Wireless Desktop Charger 25W",
-     "off": 50,
-     "now": 62.99,
-     "was": 124.99,
-     "url": "https://uk.ugreen.com/products/magflow-3in1-magnetic-wireless-desktop-charger-25w-magsafe?variant=50355660718386"
+     "title": "Bluetooth Adapters",
+     "off": 45,
+     "now": 35.99,
+     "was": 65.99,
+     "url": "https://uk.ugreen.com/products/ugreen-bluetooth-5-0-receiver-usb-aux-adapter-with-3-5mm-jack"
     },
-    "picture": "https://uk.ugreen.com/cdn/shop/files/W711-1.webp?v=1756982744&width=800"
+    "picture": "https://uk.ugreen.com/cdn/shop/files/71-mcG5t3KL.png?v=1773134658&width=1200"
    }
   },
   "Satechi": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6220,12 +6229,12 @@
    }
   },
   "Outdoor Clothing": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Cotswold Outdoor": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6247,7 +6256,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 25,
+    "typical": 21,
     "sale_url": "https://www.cotswoldoutdoor.com/c/sale/mens.html",
     "deal": {
      "title": "The North Face Mens Quest Triclimate 3-In-1 Jacket Mens Quest Triclimate 3-In-1 Jacket",
@@ -6260,7 +6269,7 @@
    }
   },
   "Go Outdoors": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6289,7 +6298,7 @@
    }
   },
   "Blacks": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6318,7 +6327,7 @@
    }
   },
   "Alpinetrek": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6347,7 +6356,7 @@
    }
   },
   "Trekitt": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6376,7 +6385,7 @@
    }
   },
   "Ultralight Outdoor Gear": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6405,7 +6414,7 @@
    }
   },
   "Outside": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6440,7 +6449,7 @@
    }
   },
   "Outdoor & Country": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6469,7 +6478,7 @@
    }
   },
   "Absolute Snow": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6504,7 +6513,7 @@
    }
   },
   "Berghaus": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6539,12 +6548,12 @@
    }
   },
   "Montane": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": null
   },
   "Alpkit": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6579,7 +6588,7 @@
    }
   },
   "Paramo": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6608,7 +6617,7 @@
    }
   },
   "Passenger": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6643,7 +6652,7 @@
    }
   },
   "Barbour": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6678,7 +6687,7 @@
    }
   },
   "66 North": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6713,7 +6722,7 @@
    }
   },
   "Merrell": {
-   "last_read": "2026-12-27",
+   "last_read": "2026-12-28",
    "upcoming": null,
    "sale": {
     "started": null,
