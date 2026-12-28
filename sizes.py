@@ -15,7 +15,7 @@ def one_size(text, kind, uk_shop):
         return LETTERS[label]
     if kind == "trousers":
         found = (re.match(r"(?:w ?(\d\d)|(\d\d) ?w)\b", label)
-                 or re.fullmatch(r"(\d\d)()(?: ?[/x] ?\d\d| (?:short|regular|long|r|s|l))?", label))
+                 or re.fullmatch(r"(\d\d)()(?: ?[/x] ?\d\d| ?(?:short|regular|long|r|s|l))?", label))
         waist = int(found[1] or found[2]) if found else 0
         return f"W{waist}" if 26 <= waist <= 44 else None
     if kind == "shoes":

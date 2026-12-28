@@ -73,6 +73,12 @@ nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 #panel legend { font-size: .92rem; font-weight: 600; padding: 4px 0 6px; }
 #panel button { background: var(--fill); border: 0; border-radius: 9px; min-height: 42px; padding: 0 13px; font-size: .95rem; font-weight: 500; }
 #panel button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+#panel fieldset[hidden] { display: none; }
+.sizes label { display: flex; align-items: center; gap: 6px; background: var(--fill); border-radius: 9px; padding: 0 0 0 13px; font-size: .95rem; }
+.sizes select { background: none; padding-right: 8px; }
+.sizes option { background: var(--paper); }
+#alerts p { font-size: .95rem; max-width: 52ch; width: 100%; }
+#alerts a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 9px; background: var(--fill); font-weight: 600; }
 #panel .done { width: 100%; font-weight: 600; background: var(--top); color: var(--light); }
 @media (min-width: 700px) { #panel { display: flex; flex-wrap: wrap; gap: 4px 34px; align-items: end; } #panel .done { width: auto; margin-bottom: 10px; } }
 .chips .empty:not([aria-pressed=true]) { opacity: .55; }
@@ -109,6 +115,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .what .deal { position: relative; z-index: 1; display: block; margin-top: auto; padding-top: 9px; font-size: .92rem; line-height: 1.3; }
 .deal span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .deal s { opacity: .75; margin-left: 4px; }
+.deal i { font-style: normal; font-weight: 600; white-space: nowrap; }
 .what p { font-size: .95rem; line-height: 1.3; margin-top: 4px; }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .pills b { background: var(--ink); color: var(--paper); font-size: .88rem; font-weight: 600; line-height: 1.25; border-radius: 5px; padding: 3px 8px; margin-top: 9px; }
@@ -116,6 +123,12 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .top .meter { font-size: 1.1rem; padding: 5px 12px 5px 9px; }
 .star { position: absolute; z-index: 1; top: 2px; right: 2px; width: 44px; height: 44px; background: none; border: 0; padding: 7px; }
 .star svg { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: var(--paper); color: var(--ink); display: block; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.hide { position: absolute; z-index: 1; top: 82px; right: 2px; width: 44px; height: 42px; background: none; border: 0; padding: 6px 7px; }
+.hide svg { width: 30px; height: 30px; padding: 6px; border-radius: 50%; background: var(--paper); color: var(--quiet); display: block; }
+.what .brand { font-weight: 700; }
+#gone { position: fixed; z-index: 3; left: 16px; right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); max-width: 26rem; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; background: var(--ink); color: var(--paper); border-radius: 10px; padding: 4px 4px 4px 16px; box-shadow: 0 3px 14px rgb(0 0 0 / .35); }
+#gone[hidden] { display: none; }
+#gone button { background: none; border: 0; font-weight: 700; min-height: 44px; padding: 0 16px; text-decoration: underline; text-underline-offset: 3px; }
 .star[aria-pressed=true] svg { fill: currentColor; opacity: 1; }
 .code { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 8px; width: 100%; background: var(--paper); color: var(--ink); border: 1.5px dashed var(--accent); border-radius: 6px; min-height: 48px; padding: 4px 10px; margin-top: 10px; }
 .code b { overflow-wrap: anywhere; }
@@ -133,6 +146,9 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .off .what { padding: 12px 14px; }
 .off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
 .off .star { top: 0; }
+.off .hide { top: auto; bottom: 0; }
+.off .hide svg { background: none; }
+.off .what { padding-right: 42px; }
 .top { background: var(--top); }
 .names { grid-column: 1 / -1; }
 .names h3 { font-size: 1rem; font-weight: 600; color: var(--quiet); padding: 10px 0 2px; }
@@ -157,6 +173,8 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
   .tools small { font-size: .78rem; margin-left: 4px; }
   .top { grid-column: 1 / -1; }
   .top .photo { height: 190px; }
+  .top .hide { top: 146px; }
+  .top .photo:has(svg) ~ .hide { top: 66px; }
   .top .cut { top: 136px; height: 55px; font-size: 3rem; }
   .top .photo:has(svg) { height: 110px; }
   .top .photo:has(svg) + .cut { top: 56px; }
@@ -167,6 +185,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 @media (min-width: 700px) {
   ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .top .photo { height: 230px; }
+  .top .hide { top: 186px; }
   .top .cut { top: 172px; height: 59px; font-size: 3.4rem; }
   .top h2 { font-size: 1.45rem; }
 }
@@ -200,6 +219,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <symbol id="tag" viewBox="0 0 24 24"><path d="M3.5 3.5h8l9 9-8 8-9-9zM7.8 7.8h.01"/></symbol>
 <symbol id="clock" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V12l3 2"/></symbol>
 <symbol id="calendar" viewBox="0 0 24 24"><path d="M4 5.5h16v15H4zM4 10h16M8 3v4.5M16 3v4.5"/></symbol>
+<symbol id="hide" viewBox="0 0 24 24"><path d="M3 12s3.300-6 9-6 9 6 9 6-3.300 6-9 6-9-6-9-6zM4 20 20 4"/></symbol>
 <symbol id="star" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></symbol>
 <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></symbol>
 <symbol id="sun" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
@@ -229,13 +249,19 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <fieldset data-key="depth"><legend>Discount</legend><button data-value="0">Any</button><button data-value="30">30%+</button><button data-value="40">40%+</button><button data-value="50">50%+</button><button data-value="60">60%+</button></fieldset>
 <fieldset data-key="share"><legend>How much is reduced</legend><button data-value="0">Any</button><button data-value="28">A third or more</button><button data-value="42">Half or more</button></fieldset>
 <fieldset data-key="when"><legend>Timing</legend><button data-value="">Any</button><button data-value="new">New</button><button data-value="ending">Ends within a week</button></fieldset>
+<fieldset class="sizes"><legend>My sizes, for the example on each tile</legend>
+<label>Clothes <select data-size="0"><option value="">Any</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></label>
+<label>Waist <select data-size="1"><option value="">Any</option></select></label>
+<label>Shoes <select data-size="2"><option value="">Any</option></select></label></fieldset>
+<fieldset id="alerts" hidden><legend>Phone alerts</legend><p></p><a target="_blank" rel="noreferrer">Send my starred shops</a></fieldset>
+<fieldset id="hidden" hidden><legend>Hidden shops, tap to bring back</legend></fieldset>
 <button class="done"></button>
 </div>
 <div id="filtered" hidden><span id="filters" role="status"></span><button class="clear">Clear</button></div>
 </div></div>
 <main class="in">
 <p id="moment" hidden>{{moment}}</p>
-<input id="search" type="search" placeholder="Find a shop" aria-label="Find a shop" autocomplete="off" hidden>
+<input id="search" type="search" placeholder="Find a shop or brand" aria-label="Find a shop or brand" autocomplete="off" hidden>
 <div class="sort"><span id="count" aria-live="polite"></span>
 <label>Sort <select id="sort"><option value="type">By category</option><option value="best">Best sales</option><option value="depth">Biggest discount</option><option value="share">Most of the shop</option><option value="new">Newest</option><option value="ending">Ending soonest</option><option value="name">A to Z</option></select></label>
 </div>
@@ -243,6 +269,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 {{rows}}
 </ul>
 <p id="none" hidden></p>
+<div id="gone" role="status" hidden><span></span><button>Undo</button></div>
 <div id="more" hidden><button id="whole"></button><button class="clear">Clear filters</button></div>
 <details><summary>How sales are rated</summary>
 <p>This page works out the rating itself. It isn't the shop's claim or a review of the shop.</p>
@@ -253,6 +280,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <p>A sale with no start date was already on when tracking began on {{first}}.</p>
 </details>
 </main>
+<script type="application/json" id="brands">{{brands}}</script>
 <script>
 {
   const $ = id => document.getElementById(id);
@@ -268,10 +296,29 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const load = (key, other, where = "localStorage") => { try { return JSON.parse(window[where].getItem(key)) ?? other; } catch { return other; } };
   const save = (key, value, where = "localStorage") => { try { window[where].setItem(key, JSON.stringify(value)); } catch {} };
   const mine = new Set(load("mine", []));
+  const gone = new Set(load("gone", []));
+  // A link can carry sizes, as in #sizes=M,32,8, so that they needn't be typed in.
+  const given = location.hash.match(/^#sizes=([^,]*),([^,]*),([^,]*)$/);
+  if (given) {
+    save("sizes", given.slice(1));
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+  const sizes = load("sizes", ["", "", ""]);
   const none = { big: false, mine: false, coded: false, types: [], depth: 0, share: 0, when: "" };
   const view = { show: "sale", ...none, sort: load("order", "type"), ...load("view", {}, "sessionStorage") };
-  let wanted = "";
+  let wanted = "", hiding;
   const plain = text => text.replaceAll("&", "and").normalize("NFD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
+
+  // Which of a shop's brands matches a search: one that is reduced there, or else one it stocks.
+  const stock = JSON.parse($("brands").textContent);
+  const brandKeys = stock.names.map(plain);
+  const brandIn = (row, key) => {
+    if (key.length < 3 || !row.classList.contains("sale")) return null;
+    const [reduced, other] = stock.shops[row.dataset.name] ?? [[], []];
+    const match = some => some.filter(n => brandKeys[n].includes(key)).sort((a, b) => brandKeys[a].length - brandKeys[b].length)[0];
+    const cut = match(reduced), kept = match(other);
+    return cut !== undefined ? { reduced: true, name: stock.names[cut] } : kept !== undefined ? { reduced: false, name: stock.names[kept] } : null;
+  };
 
   const start = new Date();
   start.setDate(start.getDate() - {{recent}});
@@ -299,7 +346,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const before = visits.before[row.dataset.name];
     const [depth, extra, codes] = row.dataset.seen.split("|");
     const [oldDepth, oldExtra, oldCodes] = (before ?? "").split("|");
-    row.fresh = before === undefined ? "New sale" : +oldDepth && +depth >= +oldDepth + 10 || +extra >= +oldExtra + 5 ? "Now deeper"
+    // A shop that was added with its sale already on is not a new sale.
+    row.fresh = before === undefined ? row.dataset.changed && "New sale" : +oldDepth && +depth >= +oldDepth + 10 || +extra >= +oldExtra + 5 ? "Now deeper"
       : codes.split(",").some(code => code && !oldCodes.split(",").includes(code)) ? "New code" : "";
   }
   const TOP = 3, FOLD = 12;
@@ -359,23 +407,34 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       && (!f.when || (f.when === "new" ? row.fresh || recent(row) : ending(row) && ending(row) <= week));
     // A search looks through every shop, whichever tab is open.
     const searching = view.show === "coming" ? "" : plain(wanted);
+    const found = new Map(searching ? rows.map(row => [row, brandIn(row, searching)]) : []);
+    const named = row => plain(row.dataset.name).includes(searching);
     const within = searching ? inTab.all : inTab[view.show];
-    const fits = row => passes(row, view) && plain(row.dataset.name).includes(searching);
+    const fits = row => passes(row, view) && (named(row) || found.get(row));
     const filters = [view.big && "Big sales", view.mine && "My shops", view.coded && "Has a code", view.types.join(" or "),
       view.depth && `${view.depth}% or more`, { 28: "A third or more reduced", 42: "Half or more reduced" }[view.share],
       { new: "New", ending: "Ends within a week" }[view.when]].filter(Boolean);
-    const inThisTab = rows.filter(within);
+    const inThisTab = rows.filter(row => within(row) && !gone.has(row.dataset.name));
     let shown = 0;
     for (const row of rows) {
-      row.hidden = !(within(row) && fits(row));
+      row.hidden = !(within(row) && fits(row)) || gone.has(row.dataset.name);
       shown += !row.hidden;
       row.querySelector(".star").setAttribute("aria-pressed", mine.has(row.dataset.name));
     }
     const ahead = view.show === "coming";
     const when = row => row.dataset.starts || row.dataset.ends || "";
     rows.sort(ahead ? (a, b) => when(a).localeCompare(when(b)) || byName(a, b) : sorts[view.sort]);
+    if (searching) {
+      const place = row => named(row) ? 0 : found.get(row)?.reduced ? 1 : 2;
+      rows.sort((a, b) => place(a) - place(b) || sorts.best(a, b));
+    }
+    for (const row of rows) {
+      const brand = !row.hidden && searching && !named(row) && found.get(row);
+      row.querySelector(".brand")?.remove();
+      if (brand) row.querySelector(".tags").after(text("p", brand.reduced ? `${brand.name} is in the sale` : `Stocks ${brand.name}`, { className: "brand" }));
+    }
     const byType = view.sort === "type" && ["sale", "recent"].includes(view.show) && !searching;
-    const grouped = !ahead && ["type", "best"].includes(view.sort);
+    const grouped = !ahead && !searching && ["type", "best"].includes(view.sort);
     // By category, the first three are the biggest sales at the good shops, unless one category was asked for.
     const best = !grouped || byType && view.types.length ? []
       : rows.filter(row => !row.hidden && section(row) === 2 && !(byType && everyday(row))).sort(sorts.best).slice(0, TOP);
@@ -425,7 +484,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     $("count").hidden = filters.length > 0;
     $("filtered").hidden = $("more").hidden = !filters.length;
     $("filters").textContent = `Showing ${shown} of ${inThisTab.length}: ${filters.join(", ")}`;
-    const whole = rows.filter(row => passes(row, view)).length;
+    const whole = rows.filter(row => passes(row, view) && !gone.has(row.dataset.name)).length;
     $("whole").hidden = searching || view.show === "all" || whole <= shown;
     $("whole").textContent = `See all ${whole}, on sale or not`;
     $("search").hidden = ahead;
@@ -433,10 +492,62 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     $("none").textContent = view.mine && !mine.size ? "Tap the star beside a shop to add it to My shops."
       : view.show === "recent" && !filters.length && !searching
         ? "No sale has started or got deeper in the last {{recent}} days."
-        : searching ? `No shop called "${wanted.trim()}"${filters.length ? " in these filters" : ""}.` : "No shops match these filters.";
+        : searching ? `No shop or brand called "${wanted.trim()}"${filters.length ? " in these filters" : ""}.` : "No shops match these filters.";
+    $("hidden").hidden = !gone.size;
+    $("hidden").replaceChildren($("hidden").firstElementChild, ...[...gone].sort().map(name => {
+      const back = text("button", name);
+      back.addEventListener("click", () => bringBack(name));
+      return back;
+    }));
+    const stars = [...mine].sort().join("\n");
+    $("alerts").hidden = !stars;
+    $("alerts").querySelector("p").textContent = load("sent", "") === stars
+      ? "Your starred shops have been sent. Send them again after you star or remove one."
+      : "This opens GitHub with your starred shops filled in. Tap Create there. Anyone can see the list, like the rest of this project.";
+    $("alerts").querySelector("a").href = "https://github.com/em1ten/salestracker/issues/new?title=Starred%20shops&body=" + encodeURIComponent(stars);
     const { sort, ...rest } = view;
     save("order", sort);
     save("view", rest, "sessionStorage");
+  }
+
+  function bringBack(name) {
+    gone.delete(name);
+    save("gone", [...gone]);
+    $("gone").hidden = true;
+    draw();
+  }
+  $("gone").querySelector("button").addEventListener("click", () => bringBack($("gone").dataset.name));
+  $("alerts").querySelector("a").addEventListener("click", () => {
+    save("sent", [...mine].sort().join("\n"));
+    setTimeout(draw, 500);
+  });
+
+  // The example on a tile: the first in one of the visitor's sizes, or else the usual one.
+  function fit() {
+    const own = [sizes[0], sizes[1] && `W${sizes[1]}`, sizes[2] && `UK${sizes[2]}`].filter(Boolean);
+    for (const row of rows) {
+      const link = row.querySelector(".deal[data-sized]");
+      if (!link) continue;
+      link.usual ??= [link.innerHTML, link.href];
+      const pick = JSON.parse(link.dataset.sized).find(deal => deal[4].some(size => own.includes(size)));
+      [link.innerHTML, link.href] = link.usual;
+      if (!pick) continue;
+      const [title, price, was, url, has] = pick;
+      link.href = url;
+      link.replaceChildren(text("span", `e.g. ${title}`), text("b", price), " ", ...was ? [text("s", was), " "] : [],
+        text("i", `in ${own.find(size => has.includes(size)).replace("UK", "UK ")}`));
+    }
+  }
+  [[26, 44, 1], [5, 14, .5]].forEach(([from, to, step], n) => {
+    for (let size = from; size <= to; size += step) panel.querySelector(`[data-size="${n + 1}"]`).append(text("option", size));
+  });
+  for (const pick of panel.querySelectorAll("[data-size]")) {
+    pick.value = sizes[pick.dataset.size];
+    pick.addEventListener("change", () => {
+      sizes[pick.dataset.size] = pick.value;
+      save("sizes", sizes);
+      fit();
+    });
   }
 
   // Change what is shown and start again from the first shop.
@@ -478,6 +589,17 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       save("mine", [...mine]);
       draw();
     });
+    row.querySelector(".hide").addEventListener("click", () => {
+      const name = row.dataset.name;
+      gone.add(name);
+      save("gone", [...gone]);
+      $("gone").dataset.name = name;
+      $("gone").querySelector("span").textContent = `${row.querySelector("h2").textContent} is hidden`;
+      $("gone").hidden = false;
+      clearTimeout(hiding);
+      hiding = setTimeout(() => { $("gone").hidden = true; }, 8000);
+      draw();
+    });
   }
   for (const c of list.querySelectorAll(".code")) c.addEventListener("click", async () => {
     const note = c.querySelector("span");
@@ -493,8 +615,9 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden && Date.now() - opened > 15 * 6e4) location.reload();
   });
-  $("soon").textContent = rows.filter(row => [0, 1].includes(coming(row))).length || "";
+  $("soon").textContent = rows.filter(row => !gone.has(row.dataset.name) && [0, 1].includes(coming(row))).length || "";
   $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
+  fit();
   draw();
   // On a phone the types scroll away and the rest of the bar stays.
   const settle = () => { document.querySelector(".bar").style.top = innerWidth < 700 ? `-${document.querySelector(".types").offsetHeight}px` : ""; };

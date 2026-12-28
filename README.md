@@ -21,12 +21,14 @@ code open to everyone. It doesn't list products.
   A shop's first read never alerts.
 - `rating.py`: rates a sale big, good or small.
 - `page.py`, `template.html`, `static/`: the page.
-- `notify.py`: sends alerts to the ntfy topic in `NTFY_TOPIC`.
+- `sizes.py`, `brands.py`: which sizes the examples come in, and which brands each shop stocks (`data/brands.json`).
+- `notify.py`: sends alerts about starred shops to the ntfy topic in `NTFY_TOPIC`. The starred shops come from
+  the owner's newest GitHub issue called "Starred shops", which the page fills in.
 
 It identifies itself as a bot, obeys robots.txt and never retries a refusal.
 Shops that refuse are left out.
 
-The "Scan shops" workflow runs four times a day, saves the result to
-`data/state.json`, sends alerts and publishes the page to
+The "Scan shops" workflow runs about every three hours, saves the results to
+`data/`, sends alerts and publishes the page to
 https://em1ten.github.io/salestracker/. To stop it, disable the workflow under
 Actions.

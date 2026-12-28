@@ -1,11 +1,13 @@
 """Build the phone page."""
 
+import json
 import re
 from collections import Counter
 from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 
+import brands
 from rating import rate
 
 RECENT_DAYS = 3
@@ -104,7 +106,12 @@ def example(deal):
     inside = f'<span>e.g. {escape(deal["title"])}</span> {price}'
     if not deal["url"]:
         return f'<p class="deal">{inside}</p>'
-    return f'<a class="deal" href="{escape(deal["url"])}" target="_blank" rel="noreferrer">{inside}</a>'
+    # Every example with its sizes, so that the page can show one in the visitor's size.
+    choice = [deal, *deal.get("others", [])]
+    sized = [[d["title"], f"{d['off']}% off" if not d["now"] else money(d["now"]), money(d["was"]) if d["now"] else "", d["url"], d["sizes"]]
+             for d in choice if d.get("sizes")]
+    data = f' data-sized="{escape(json.dumps(sized, ensure_ascii=False))}"' if sized else ""
+    return f'<a class="deal"{data} href="{escape(deal["url"])}" target="_blank" rel="noreferrer">{inside}</a>'
 
 
 def row(entry, record, today, pic=None):
@@ -157,7 +164,8 @@ def row(entry, record, today, pic=None):
             f'<div class="what"><h2><a href="{escape(address)}" target="_blank" rel="noreferrer">{shown}</a></h2>'
             f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}{deal}'
             f'<div class="pills">{pills}</div>{chips}</div>'
-            f'<button class="star" aria-pressed="false" aria-label="{shown} in my shops">{icon("star", "")}</button></li>')
+            f'<button class="star" aria-pressed="false" aria-label="{shown} in my shops">{icon("star", "")}</button>'
+            f'<button class="hide" aria-label="Hide {shown}">{icon("hide", "")}</button></li>')
 
 
 def order(pair):
@@ -168,7 +176,7 @@ def order(pair):
     return group, -rate(sale)[0] if sale else 0, entry["name"].casefold()
 
 
-def build(entries, shops, now, pics=None):
+def build(entries, shops, now, pics=None, stocked=None):
     pairs = sorted(((e, shops[e["name"]]) for e in entries), key=order)
     on = sum(bool(record.get("sale")) for _, record in pairs)
     types = [t for t, _ in Counter(e["type"] for e in entries).most_common()]
@@ -183,6 +191,7 @@ def build(entries, shops, now, pics=None):
         "{{moment}}": escape(next_moment(now.date())),
         "{{types}}": "".join(f'<button data-type="{escape(t)}" aria-pressed="false">{icon(TYPE_ICONS.get(t, "tag"))}{escape(SHORTER.get(t, t))}<small></small></button>'
                              for t in types),
+        "{{brands}}": json.dumps(brands.for_page(stocked or {}), ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"),
         "{{rows}}": "\n".join(row(*pair, now.date(), (pics or {}).get(pair[0]["name"])) for pair in pairs),
     }
     for key, value in values.items():

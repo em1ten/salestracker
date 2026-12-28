@@ -1,6 +1,7 @@
 import pytest
 
 import brands
+import notify
 import page
 import reader
 import sizes
@@ -43,3 +44,14 @@ def test_brands_come_from_the_feed_or_from_links_that_other_shops_confirm():
     assert found["Three"] == {"sale": [], "other": ["Carhartt WIP", "Edwin", "Folk"]}
     assert found["Down"] == {"sale": ["Edwin"], "other": []}
     assert brands.for_page(found)["shops"]["Down"] == [[brands.for_page(found)["names"].index("Edwin")], []]
+
+
+def test_alerts_use_the_owners_newest_list(monkeypatch):
+    class Github:
+        def get(self, url, **asked):
+            assert asked["params"]["creator"] == "me"
+            issues = [{"title": "Other", "body": "x"}, {"title": "Starred shops", "body": "Albam\r\nAndSons\n"}, {"title": "Starred shops", "body": "Old"}]
+            return type("Reply", (), {"raise_for_status": lambda _: None, "json": lambda _: issues})()
+    monkeypatch.setenv("GITHUB_REPOSITORY", "me/sales")
+    monkeypatch.setenv("GH_TOKEN", "t")
+    assert notify.starred(Github()) == {"Albam", "AndSons"}
