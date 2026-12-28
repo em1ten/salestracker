@@ -1,0 +1,656 @@
+[
+ {
+  "name": "Burrows & Hare",
+  "type": "Menswear",
+  "url": "https://www.burrowsandhare.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Superdenim",
+  "type": "Menswear",
+  "url": "https://www.superdenim.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "American Classics",
+  "type": "Menswear",
+  "url": "https://www.americanclassicslondon.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Lewis Leathers",
+  "type": "Menswear",
+  "url": "https://www.lewisleathers.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Pancho and Lefty",
+  "type": "Menswear",
+  "url": "https://www.panchoandlefty.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Redcast Heritage",
+  "type": "Menswear",
+  "url": "https://www.redcastheritage.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Hawksmill Denim",
+  "type": "Menswear",
+  "url": "https://hawksmill.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Blackhorse Lane",
+  "type": "Menswear",
+  "url": "https://blackhorselane.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Hiut Denim",
+  "type": "Menswear",
+  "url": "https://hiutdenim.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Aero Leather",
+  "type": "Menswear",
+  "url": "https://www.aeroleatherclothing.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Dickies",
+  "type": "Menswear",
+  "url": "https://www.dickieslife.com/uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Stan Ray",
+  "type": "Menswear",
+  "url": "https://www.stanray.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Stan Ray b",
+  "type": "Menswear",
+  "url": "https://stanray.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Lee",
+  "type": "Menswear",
+  "url": "https://eu.lee.com/uk-en/",
+  "feed": "rating"
+ },
+ {
+  "name": "Levi's",
+  "type": "Menswear",
+  "url": "https://www.levi.com/GB/en_GB/",
+  "feed": "rating"
+ },
+ {
+  "name": "Wrangler",
+  "type": "Menswear",
+  "url": "https://eu.wrangler.com/uk-en/",
+  "feed": "rating"
+ },
+ {
+  "name": "Red Wing London",
+  "type": "Menswear",
+  "url": "https://www.redwinglondon.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Red Wing",
+  "type": "Menswear",
+  "url": "https://www.redwingshoes.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Yarmouth Oilskins",
+  "type": "Menswear",
+  "url": "https://yarmouthoilskins.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Le Laboureur",
+  "type": "Menswear",
+  "url": "https://www.lelaboureur.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Paynter",
+  "type": "Menswear",
+  "url": "https://paynterjacket.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Uskees",
+  "type": "Menswear",
+  "url": "https://uskees.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Carrier Company",
+  "type": "Menswear",
+  "url": "https://www.carriercompany.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "M.C. Overalls",
+  "type": "Menswear",
+  "url": "https://mcoveralls.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Lavenham",
+  "type": "Menswear",
+  "url": "https://www.lavenhamjackets.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Nigel Cabourn",
+  "type": "Menswear",
+  "url": "https://www.cabourn.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "YMC",
+  "type": "Menswear",
+  "url": "https://www.youmustcreate.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Community Clothing",
+  "type": "Menswear",
+  "url": "https://communityclothing.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Outsiders Store",
+  "type": "Menswear",
+  "url": "https://www.outsidersstore.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Oi Polloi",
+  "type": "Menswear",
+  "url": "https://www.oipolloi.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Mamnick",
+  "type": "Menswear",
+  "url": "https://www.mamnick.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Hansen",
+  "type": "Menswear",
+  "url": "https://www.hansengarments.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Hervia",
+  "type": "Menswear",
+  "url": "https://www.hervia.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Number Six",
+  "type": "Menswear",
+  "url": "https://www.numbersixlondon.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Present London",
+  "type": "Menswear",
+  "url": "https://www.present-london.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Philip Browne",
+  "type": "Menswear",
+  "url": "https://www.philipbrownemenswear.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Infinities",
+  "type": "Menswear",
+  "url": "https://www.infinitiesmenswear.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Accent",
+  "type": "Menswear",
+  "url": "https://www.accentclothing.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Zoo Fashions",
+  "type": "Menswear",
+  "url": "https://www.zoofashions.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Xile",
+  "type": "Menswear",
+  "url": "https://www.xileclothing.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Cruise",
+  "type": "Menswear",
+  "url": "https://www.cruisefashion.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Michael Chell",
+  "type": "Menswear",
+  "url": "https://www.michaelchell.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Browns",
+  "type": "Menswear",
+  "url": "https://www.brownsfashion.com/uk",
+  "feed": "rating"
+ },
+ {
+  "name": "LN-CC",
+  "type": "Menswear",
+  "url": "https://www.ln-cc.com/en-gb/",
+  "feed": "rating"
+ },
+ {
+  "name": "Machine-A",
+  "type": "Menswear",
+  "url": "https://www.machine-a.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "18montrose",
+  "type": "Menswear",
+  "url": "https://www.18montrose.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Layers",
+  "type": "Menswear",
+  "url": "https://www.layerslondon.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Story Mfg",
+  "type": "Menswear",
+  "url": "https://storymfg.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Wallace Mercantile",
+  "type": "Menswear",
+  "url": "https://wallacemercantileshop.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "MKI Miyuki Zoku",
+  "type": "Menswear",
+  "url": "https://mkistore.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "MKI b",
+  "type": "Menswear",
+  "url": "https://www.mkimiyukizoku.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Pop Trading",
+  "type": "Menswear",
+  "url": "https://poptradingcompany.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "A Day's March",
+  "type": "Menswear",
+  "url": "https://www.adaysmarch.com/gb/",
+  "feed": "rating"
+ },
+ {
+  "name": "ASKET",
+  "type": "Menswear",
+  "url": "https://www.asket.com/en-gb",
+  "feed": "rating"
+ },
+ {
+  "name": "Officine Generale",
+  "type": "Menswear",
+  "url": "https://www.officinegenerale.com/en-gb",
+  "feed": "rating"
+ },
+ {
+  "name": "Ami Paris",
+  "type": "Menswear",
+  "url": "https://www.amiparis.com/en-gb",
+  "feed": "rating"
+ },
+ {
+  "name": "Acne Studios",
+  "type": "Menswear",
+  "url": "https://www.acnestudios.com/uk/en/home",
+  "feed": "rating"
+ },
+ {
+  "name": "Vivienne Westwood",
+  "type": "Menswear",
+  "url": "https://www.viviennewestwood.com/en-gb/",
+  "feed": "rating"
+ },
+ {
+  "name": "Burberry",
+  "type": "Menswear",
+  "url": "https://uk.burberry.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Ralph Lauren",
+  "type": "Menswear",
+  "url": "https://www.ralphlauren.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Boss",
+  "type": "Menswear",
+  "url": "https://www.hugoboss.com/uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Gant",
+  "type": "Menswear",
+  "url": "https://www.gant.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Baracuta",
+  "type": "Menswear",
+  "url": "https://www.baracuta.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Grenfell",
+  "type": "Menswear",
+  "url": "https://www.grenfell.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Orlebar Brown",
+  "type": "Menswear",
+  "url": "https://www.orlebarbrown.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Derek Rose",
+  "type": "Menswear",
+  "url": "https://www.derek-rose.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Luca Faloni",
+  "type": "Menswear",
+  "url": "https://lucafaloni.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Thom Sweeney",
+  "type": "Menswear",
+  "url": "https://thomsweeney.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Richard James",
+  "type": "Menswear",
+  "url": "https://www.richard-james.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Hamilton and Hare",
+  "type": "Menswear",
+  "url": "https://www.hamiltonandhare.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Casablanca",
+  "type": "Menswear",
+  "url": "https://casablancaparis.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Martine Rose",
+  "type": "Menswear",
+  "url": "https://martine-rose.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Wales Bonner",
+  "type": "Menswear",
+  "url": "https://walesbonner.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "JW Anderson",
+  "type": "Menswear",
+  "url": "https://www.jwanderson.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Eton",
+  "type": "Menswear",
+  "url": "https://www.etonshirts.com/uk/en",
+  "feed": "rating"
+ },
+ {
+  "name": "Lyle & Scott",
+  "type": "Menswear",
+  "url": "https://www.lyleandscott.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Garment Project",
+  "type": "Menswear",
+  "url": "https://www.garment-project.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Aime Leon Dore",
+  "type": "Menswear",
+  "url": "https://www.aimeleondore.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Beams Plus",
+  "type": "Menswear",
+  "url": "https://www.beamsplus.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Realm & Empire",
+  "type": "Menswear",
+  "url": "https://www.realmandempire.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Brutus",
+  "type": "Menswear",
+  "url": "https://www.brutus.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Pike Brothers",
+  "type": "Menswear",
+  "url": "https://www.pikebrothers.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Dawson Denim",
+  "type": "Menswear",
+  "url": "https://dawsondenim.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Eat Dust",
+  "type": "Menswear",
+  "url": "https://www.eatdust.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Denham",
+  "type": "Menswear",
+  "url": "https://www.denhamthejeanmaker.com/uk",
+  "feed": "rating"
+ },
+ {
+  "name": "Tenue de Nimes",
+  "type": "Menswear",
+  "url": "https://www.tenuedenimes.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Idioma",
+  "type": "Menswear",
+  "url": "https://www.idioma.world/",
+  "feed": "rating"
+ },
+ {
+  "name": "Hebtroco",
+  "type": "Menswear",
+  "url": "https://hebtro.co/",
+  "feed": "rating"
+ },
+ {
+  "name": "Joe & Co",
+  "type": "Menswear",
+  "url": "https://joeandcostore.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "The Merchant Fox",
+  "type": "Menswear",
+  "url": "https://www.themerchantfox.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "The Great Divide",
+  "type": "Menswear",
+  "url": "https://www.thegreatdivide.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Statement",
+  "type": "Menswear",
+  "url": "https://statementstore.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Commune",
+  "type": "Menswear",
+  "url": "https://communestore.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Woodhouse Clothing",
+  "type": "Menswear",
+  "url": "https://www.woodhouseclothing.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Repertoire",
+  "type": "Menswear",
+  "url": "https://www.repertoirefashion.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Giulio",
+  "type": "Menswear",
+  "url": "https://www.giuliofashion.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Jules B",
+  "type": "Menswear",
+  "url": "https://www.julesb.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Psyche",
+  "type": "Menswear",
+  "url": "https://www.psyche.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Mainline Menswear",
+  "type": "Menswear",
+  "url": "https://www.mainlinemenswear.co.uk/",
+  "feed": "rating"
+ },
+ {
+  "name": "Van Mildert",
+  "type": "Menswear",
+  "url": "https://www.vanmildert.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Country Attire",
+  "type": "Menswear",
+  "url": "https://www.countryattire.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Slam Jam",
+  "type": "Menswear",
+  "url": "https://slamjam.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "HBX",
+  "type": "Menswear",
+  "url": "https://hbx.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "SSENSE",
+  "type": "Menswear",
+  "url": "https://www.ssense.com/en-gb/men",
+  "feed": "rating"
+ },
+ {
+  "name": "Hanon b",
+  "type": "Menswear",
+  "url": "https://www.hanon-shop.com/",
+  "feed": "rating"
+ },
+ {
+  "name": "Mytheresa",
+  "type": "Menswear",
+  "url": "https://www.mytheresa.com/gb/en/men",
+  "feed": "rating"
+ },
+ {
+  "name": "Farfetch",
+  "type": "Menswear",
+  "url": "https://www.farfetch.com/uk/shopping/men/items.aspx",
+  "feed": "rating"
+ },
+ {
+  "name": "Yoox",
+  "type": "Menswear",
+  "url": "https://www.yoox.com/uk/men",
+  "feed": "rating"
+ },
+ {
+  "name": "The Outnet Mr",
+  "type": "Menswear",
+  "url": "https://www.luisaviaroma.com/en-gb/",
+  "feed": "rating"
+ }
+]
