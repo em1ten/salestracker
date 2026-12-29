@@ -8,12 +8,14 @@ from html import escape
 from pathlib import Path
 
 import brands
+import tracker
 from rating import rate
 
 RECENT_DAYS = 3
 OLD_DAYS = 7
-TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance": "bottle", "Games": "gamepad", "Computers": "laptop",
+TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance": "bottle", "Games": "gamepad", "Computers": "laptop", "Phones": "phone", "Baby": "baby",
               "Watches": "watch", "Department store": "store"}
+APART = ("Baby",)  # shown only when asked for, so that these never crowd out the rest
 SHORTER = {"Department store": "Dept stores"}  # to fit the bar
 
 
@@ -96,6 +98,18 @@ def notes(sale, today):
     return labels, lines
 
 
+def against_past(sale, record):
+    """How this sale compares with the shop's earlier ones, once there are any to compare with."""
+    depths = [past["depth"] for past in tracker.past_sales(record) if past["depth"]]
+    if not depths or not depth_shown(sale):
+        return []
+    if depth_shown(sale) > max(depths):
+        return [f"Their deepest since we began (was up to {max(depths)}%)"]
+    if depth_shown(sale) < max(depths):
+        return [f"Has gone up to {max(depths)}% before"]
+    return ["As deep as their best so far"]
+
+
 def money(amount):
     return f"£{amount:,.0f}" if amount == int(amount) else f"£{amount:,.2f}"
 
@@ -123,6 +137,7 @@ def row(entry, record, today, pic=None):
         (labels, lines), codes, day = notes(sale, today), sale["codes"], changed(sale)
         if entry["type"] == "Games" and sale["name"]:
             lines.insert(0, sale["name"])
+        lines += against_past(sale, record)
         score, words, bars = rate(sale)
         if bars:
             meter = f'<span class="meter m{bars}"><i></i><i></i><i></i>{words}</span>'
@@ -136,7 +151,7 @@ def row(entry, record, today, pic=None):
     else:
         kind = "off"
         last = record.get("last_sale")
-        lines = [f"Last sale ended {short(last['ended'])}"] if last else []
+        lines = [f"Last sale ended {short(last['ended'])}" + (f", up to {last['best']['depth']}% off" if last["best"]["depth"] else "")] if last else []
     if record.get("unread_since") and "last_read" in record:
         lines.append(f"Couldn't be read since {short(record['unread_since'])}, so this may be out of date")
     name, shown = escape(entry["name"]), escape(entry.get("label", entry["name"]))
@@ -159,7 +174,7 @@ def row(entry, record, today, pic=None):
     elif kind == "off" and "last_read" in record and not record.get("last_sale"):
         dates = " data-waiting"
     return (f'<li class="{kind} b{bars}"{dates} data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
-            f' data-bars="{bars}" data-depth="{biggest(sale) if sale else 0}" data-share="{sale and sale["share"] or 0}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}{" data-everyday" if entry.get("everyday") else ""}>'
+            f' data-bars="{bars}" data-depth="{biggest(sale) if sale else 0}" data-share="{sale and sale["share"] or 0}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}{" data-everyday" if entry.get("everyday") else ""}{" data-apart" if entry["type"] in APART else ""}>'
             f'<div class="photo">{photo}</div><div class="cut"><small>{icon("calendar") if kind == "soon" else ""}{escape(small)}</small>{escape(big)}</div>'
             f'<div class="what"><h2><a href="{escape(address)}" target="_blank" rel="noreferrer">{shown}</a></h2>'
             f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}{deal}'
@@ -178,13 +193,14 @@ def order(pair):
 
 def build(entries, shops, now, pics=None, stocked=None):
     pairs = sorted(((e, shops[e["name"]]) for e in entries), key=order)
-    on = sum(bool(record.get("sale")) for _, record in pairs)
-    types = [t for t, _ in Counter(e["type"] for e in entries).most_common()]
+    main = [record for entry, record in pairs if entry["type"] not in APART]
+    on = sum(bool(record.get("sale")) for record in main)
+    types = sorted((t for t, _ in Counter(e["type"] for e in entries).most_common()), key=APART.__contains__)
     template = Path(__file__).with_name("template.html").read_text()
     values = {
         "{{first}}": short(min((r["sale"]["since"] for _, r in pairs if r.get("sale") and not r["sale"]["started"]),
                                 default=now.date().isoformat())),
-        "{{on}}": str(on), "{{total}}": str(len(pairs)),
+        "{{on}}": str(on), "{{total}}": str(len(main)),
         "{{checked}}": f"{now:%A} {now.day} {now:%B}, {now:%H:%M}",
         "{{checked_at}}": now.isoformat(timespec="minutes"),
         "{{recent}}": str(RECENT_DAYS),

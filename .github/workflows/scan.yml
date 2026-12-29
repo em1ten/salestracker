@@ -2,8 +2,9 @@ name: Scan shops
 
 on:
   schedule:
-    # GitHub starts these late and skips some, so eight a day are asked for to get a few.
-    - cron: "23 */3 * * *"
+    # GitHub starts these late and skips many, so they are asked for often. A run that comes
+    # less than 50 minutes after the last check stops at once (see "due"), so shops are read hourly at most.
+    - cron: "4-59/10 * * * *"
   workflow_dispatch:
     inputs:
       check:
@@ -17,16 +18,33 @@ on:
 
 permissions:
   contents: write
-  issues: read
   pages: write
   id-token: write
 
-concurrency: scan-${{ inputs.check }}
-
 jobs:
-  scan:
+  due:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 3
+    outputs:
+      now: ${{ steps.age.outputs.now }}
+    steps:
+      - id: age
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            last=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=data/state.json&per_page=1" --jq '.[0].commit.committer.date')
+            minutes=$(( ($(date +%s) - $(date -d "$last" +%s)) / 60 ))
+            echo "Last check $minutes minutes ago"
+            [ "$minutes" -ge 50 ] || exit 0
+          fi
+          echo "now=yes" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+  scan:
+    needs: due
+    if: needs.due.outputs.now == 'yes'
+    concurrency: scan-${{ inputs.check }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
     steps:
@@ -44,6 +62,9 @@ jobs:
         run: python scan.py --page
       - if: ${{ !inputs.check && !inputs.page_only }}
         run: python scan.py
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MY_LIST: ${{ secrets.MY_LIST }}
       # Saved before alerting, so that a failed run can't send the same alert twice.
       - id: save
         if: ${{ !inputs.check && !inputs.page_only }}
@@ -58,7 +79,7 @@ jobs:
         run: python notify.py ${{ inputs.test_alert && '--test' || '' }}
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          GH_TOKEN: ${{ github.token }}
+          MY_LIST: ${{ secrets.MY_LIST }}
       # Publishing starts by itself once Pages is switched on in the repository settings.
       - id: pages
         if: ${{ !cancelled() && (steps.save.outcome == 'success' || inputs.page_only) }}

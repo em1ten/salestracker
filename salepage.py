@@ -28,13 +28,19 @@ POOR_EXAMPLE = re.compile(
     r"|\bwomen|\bladies|\bgirls?\b|\bboys\b|\bkids\b|toddler", re.I)
 
 
+# In a baby shop, sets, socks and clothes for boys or girls are the point.
+POOR_BABY_EXAMPLE = re.compile(
+    r"second\b|seconds\b|refurb|ex[- ]display|open box|sample|gift|swatch|spare|replacement|voucher|mystery|maternity|nursing|\bwomen|\bladies|advent", re.I)
+
+
 def words_of(link):
     return re.sub(r"\s+", " ", link.get_text(" ", strip=True)).strip()
 
 
-def find_link(soup, home):
+def find_link(soup, home, baby=False):
     """The homepage's link to its sale and that link's words, or (None, ""). A plain "Sale" comes first."""
     best, best_score, best_words = None, 0, ""
+    unwanted = re.compile(NOT_THE_SALE.pattern.replace("|kids|child", "|maternity"), re.I) if baby else NOT_THE_SALE
     host = urlsplit(home).netloc.removeprefix("www.")
     outlets = {link["href"] for link in soup.find_all("a", href=True) if re.search(r"\boutlet\b", words_of(link), re.I)}
     for link in soup.find_all("a", href=True):
@@ -47,11 +53,11 @@ def find_link(soup, home):
         words = words_of(link)
         path = re.sub(r"[-_/.]+", " ", parts.path)
         said, addressed = len(words) < 60 and SALE.search(words), SALE.search(path)
-        if not said and not addressed or NOT_THE_SALE.search(words) or not said and NOT_THE_SALE.search(path):
+        if not said and not addressed or unwanted.search(words) or not said and unwanted.search(path):
             continue
         score = 10 - min(len(parts.path.strip("/").split("/")), 5) - bool(parts.query)
         score += 6 * bool(SIMPLE.fullmatch(words)) + 4 * bool(re.search(r"/sale/?$", parts.path))
-        score += 2 * bool(re.search(r"\bmens?\b", f"{words} {path}", re.I)) - 5 * bool(re.search(r"\bwomens?\b", path, re.I))
+        score += 2 * bool(re.search(r"\bbaby\b" if baby else r"\bmens?\b", f"{words} {path}", re.I)) - 5 * bool(re.search(r"\bwomens?\b", path, re.I))
         if score > best_score:
             best, best_score, best_words = url, score, words
     return best, best_words
@@ -133,14 +139,14 @@ def item_around(box, base):
     return item
 
 
-def measure_page(soup, url):
+def measure_page(soup, url, baby=False):
     """What a sale page in plain HTML shows: how many reduced items, how deep, and one example."""
     found = reductions(soup)
     known = []
     for cut, box in found[:60]:
         pair = old_and_new(box)
         item = item_around(box, url)
-        if pair and pair[2] and 10 <= cut <= 80 and item["title"] and not POOR_EXAMPLE.search(item["title"]) and "£" in box.get_text():
+        if pair and pair[2] and 10 <= cut <= 80 and item["title"] and not (POOR_BABY_EXAMPLE if baby else POOR_EXAMPLE).search(item["title"]) and "£" in box.get_text():
             known.append({"title": item["title"], "off": round(cut), "now": pair[1], "was": pair[0],
                           "url": item["url"], "picture": item["picture"]})
     usual = statistics.median(d["was"] for d in known) if known else 0

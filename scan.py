@@ -6,10 +6,11 @@
 """
 
 import json
+import os
 import shutil
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, time, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -17,15 +18,21 @@ import brands
 import page
 import pictures
 import tracker
+import watch
+from notify import my_list
+from rating import rate
 from reader import read
 
 STATE = Path("data/state.json")
 BRANDS = Path("data/brands.json")
+WATCHED = Path("data/watched.json")
+# Each summary goes out with the first check in its window, because GitHub starts checks when it likes.
+SUMMARIES = (("Morning summary", time(7, 30), time(13)), ("Evening summary", time(18, 30), time(23, 30)))
 NOT_PRINTED = ("links", "brands", "reduced_brands")  # long, and kept in data/brands.json
 
 
 def read_all(entries, today):
-    with ThreadPoolExecutor(max_workers=32) as pool:
+    with ThreadPoolExecutor(max_workers=48) as pool:
         return list(pool.map(lambda entry: read(entry, today), entries))
 
 
@@ -40,6 +47,21 @@ def write_page(entries, shops, checked):
     pics = {name: f"pics/{file}" for name, file in names.items()
             if shops[name].get("sale") and (pictures.FOLDER / file).exists()}
     Path("site/index.html").write_text(page.build(entries, shops, checked, pics, read_brands()))
+
+
+def is_strong(entry, sale):
+    """A very good sale at a good shop, worth an alert even when the shop isn't starred."""
+    return rate(sale)[2] == 3 and not entry.get("everyday") and entry["type"] != "Baby"
+
+
+def due_summary(state, now):
+    """(name, news) of the summary that is due now, or None."""
+    for name, start, end in SUMMARIES:
+        if start <= now.time() < end and state["summaries"].get(name) != now.date().isoformat():
+            since = state.get("summed") or (now - timedelta(hours=24)).isoformat(timespec="minutes")
+            latest = {n["shop"]: n for n in state["news"] if n["at"] > since}
+            return {"slot": name, "news": list(latest.values())}
+    return None
 
 
 def main():
@@ -59,21 +81,42 @@ def main():
     if check:
         return
 
-    old = json.loads(STATE.read_text())["shops"] if STATE.exists() else {}
+    saved = json.loads(STATE.read_text()) if STATE.exists() else {}
+    old, at = saved.get("shops", {}), now.isoformat(timespec="minutes")
+    news = [n for n in saved.get("news", []) if n["at"] > (now - timedelta(days=2)).isoformat(timespec="minutes")]
     shops, alerts = {}, []
     for entry, reading in zip(entries, readings):
         name = entry["name"]
         shops[name], kind = tracker.update(old.get(name), reading, now.date())
         if kind:
             verb = "sale has started" if kind == "start" else "sale is deeper"
-            alerts.append({"shop": name, "title": f"{name}: {verb}", "url": entry["url"],
-                           "message": tracker.alert_text(kind, shops[name]["sale"])})
+            sale = shops[name]["sale"]
+            text = tracker.alert_text(kind, sale)
+            alerts.append({"kind": "sale", "shop": name, "title": f"{name}: {verb}", "url": sale["sale_url"] or entry["url"],
+                           "message": text, "strong": is_strong(entry, sale)})
+            news.append({"at": at, "shop": name, "text": text, "score": rate(sale)[0],
+                         "everyday": bool(entry.get("everyday")), "baby": entry["type"] == "Baby"})
     STATE.parent.mkdir(exist_ok=True)
-    STATE.write_text(json.dumps({"checked": now.isoformat(timespec="minutes"), "shops": shops},
-                                indent=1, ensure_ascii=False) + "\n")
-    BRANDS.write_text(json.dumps(brands.collect(entries, readings, read_brands()), indent=0, ensure_ascii=False) + "\n")
+    state = {"checked": at, "summaries": saved.get("summaries", {}), "summed": saved.get("summed"), "news": news, "shops": shops}
+    topic = os.environ.get("NTFY_TOPIC")
+    summary = due_summary(state, now) if topic else None
+    if summary:
+        state["summaries"][summary["slot"]], state["summed"] = now.date().isoformat(), at
+    STATE.write_text(json.dumps(state, indent=1, ensure_ascii=False) + "\n")
+
+    stocked = brands.collect(entries, readings, read_brands())
+    for shop, brand in brands.newly_reduced(read_brands(), stocked, now.date()):
+        if shops[shop].get("sale"):
+            alerts.append({"kind": "brand", "shop": shop, "brand": brand, "url": shops[shop]["sale"]["sale_url"] or
+                           next(e["url"] for e in entries if e["name"] == shop)})
+    BRANDS.write_text(json.dumps(stocked, indent=0, ensure_ascii=False) + "\n")
+    if topic:
+        notes, found = watch.check(my_list()["items"], json.loads(WATCHED.read_text()) if WATCHED.exists() else {}, topic)
+        WATCHED.write_text(json.dumps(notes, indent=1) + "\n")
+        alerts += found
     Path("out").mkdir(exist_ok=True)
     Path("out/alerts.json").write_text(json.dumps(alerts, ensure_ascii=False))
+    Path("out/summary.json").write_text(json.dumps(summary, ensure_ascii=False))
     write_page(entries, shops, now)
     print(f"{len(alerts)} alerts")
 

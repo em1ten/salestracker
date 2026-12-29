@@ -117,3 +117,13 @@ def test_page_marks_what_is_coming_up():
 def test_no_date_to_watch_in_spring():
     assert page.next_moment(date(2026, 4, 1)) == ""
     assert "Black Friday, Friday 27\u00a0Nov" in page.next_moment(date(2026, 11, 10))
+
+
+def test_earlier_sales_are_kept_to_compare_with():
+    pause = [OFF] * 9
+    record, _ = run(reading(up_to=50), *pause, reading(up_to=60), *pause, reading(up_to=55))
+    assert [past["depth"] for past in tracker.past_sales(record)] == [60, 50]
+    assert "last_sale" not in record
+    assert page.against_past(record["sale"], record) == ["Has gone up to 60% before"]
+    record, _ = run(OFF, *pause, reading(up_to=70), start=record)
+    assert page.against_past(record["sale"], record)[0].startswith("Their deepest")

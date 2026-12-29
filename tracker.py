@@ -5,6 +5,7 @@ from datetime import date
 CLEAN_READS_TO_END = 2
 DEEPER_BY = 10  # points on the headline discount
 EXTRA_DEEPER_BY = 5  # points on an "extra N% off"
+PAST_KEPT = 12  # earlier sales remembered for each shop
 RESUME_WITHIN = 5  # days; a sale back this soon is the same sale
 FEED_ON, FEED_STAYS_ON = 15, 10  # percent of the range reduced
 
@@ -36,6 +37,17 @@ def headline(sale):
 
 def depth(facts):
     return facts["up_to"] or facts["flat"] or 0
+
+
+def brief(sale):
+    """What is worth remembering of a sale that has ended."""
+    return {"from": sale["started"], "to": sale["ended"], "name": sale["name"], **sale["best"]}
+
+
+def past_sales(record):
+    """The shop's earlier sales, newest first."""
+    last = record.get("last_sale")
+    return ([brief(last)] if last else []) + record.get("past", [])
 
 
 def deeper(sale, reading):
@@ -82,6 +94,9 @@ def update(record, reading, today):
             sale = {k: v for k, v in last.items() if k != "ended"}
             record.pop("last_sale")
         else:
+            if last:
+                record["past"] = past_sales(record)[:PAST_KEPT]
+                record.pop("last_sale")
             sale = {"started": None if first else day, "since": day, "deeper": [],
                     "best": {"depth": depth(reading), "extra": reading["extra"] or 0,
                              "further": reading["further"]}}

@@ -82,6 +82,7 @@ JEWELLERY = re.compile(r"\b(?:jewellery|diamonds?|rings|necklaces|earrings)\b", 
 WATCHES = re.compile(r"\bwatch(?:es)?\b", re.I)
 WOMENS = re.compile(r"\b(?:women|womens|women's|womenswear|ladies)\b", re.I)
 MENS = re.compile(r"\b(?:men|mens|men's|menswear|unisex)\b", re.I)
+GROWN_UP = re.compile(r"\b(?:maternity|nursing bra|women|womens|women's|ladies|mens|men's)\b", re.I)
 NOT_CLOTHES = re.compile(r"gift ?card|voucher|shipping|insurance|homeware|candle|book", re.I)
 
 
@@ -159,13 +160,16 @@ class Shop:
         raise Unreadable("redirects too often")
 
 
-def is_menswear(product):
+def is_wanted(product, baby=False):
+    """In a shop for adults, anything not only for women; in a baby shop, anything not for grown-ups."""
     tags = product.get("tags") or []
     if isinstance(tags, str):
         tags = tags.split(",")
     text = " | ".join([product.get("title") or "", product.get("product_type") or "", *tags])
     if NOT_CLOTHES.search(product.get("product_type") or ""):
         return False
+    if baby:
+        return not GROWN_UP.search(text)
     return bool(MENS.search(text)) or not WOMENS.search(text)
 
 
@@ -182,8 +186,8 @@ def discount(product):
     return found
 
 
-def measure(products):
-    cuts = [discount(p) for p in products if is_menswear(p)]
+def measure(products, baby=False):
+    cuts = [discount(p) for p in products if is_wanted(p, baby)]
     cuts = [c for c in cuts if c is not None]
     reduced = [c for c in cuts if c >= 1]
     return {
@@ -194,14 +198,14 @@ def measure(products):
     }
 
 
-def pick_deal(products, home, currency):
+def pick_deal(products, home, currency, baby=False):
     """One good reduced product: a real discount on something of at least usual price, still well in stock."""
-    known = []
+    known, poor = [], salepage.POOR_BABY_EXAMPLE if baby else salepage.POOR_EXAMPLE
     for product in products:
         variants = product.get("variants") or []
         in_stock = [v for v in variants if v.get("available", True)]
         cut = discount(product)
-        if not cut or not 10 <= cut <= 80 or not is_menswear(product) or salepage.POOR_EXAMPLE.search(product.get("title") or "") or 2 * len(in_stock) < len(variants):
+        if not cut or not 10 <= cut <= 80 or not is_wanted(product, baby) or poor.search(product.get("title") or "") or 2 * len(in_stock) < len(variants):
             continue
         priced = [v for v in in_stock if float(v.get("compare_at_price") or 0) > float(v.get("price") or 0) > 0]
         variant = max(priced, key=lambda v: 1 - float(v["price"]) / float(v["compare_at_price"]))
@@ -217,7 +221,7 @@ def pick_deal(products, home, currency):
         return {"title": squash(product.get("title") or "")[:90], "off": round(cut),
                 "now": now if pounds else None, "was": was if pounds else None,
                 "url": urljoin(home, f"/products/{product['handle']}") if product.get("handle") else None,
-                "sizes": sizes.in_stock(product, currency == "GBP")}
+                "sizes": sizes.in_stock(product, currency == "GBP", baby)}
 
     ranked = sorted((k for k in known if k[1] >= usual), key=lambda k: (round(k[0]), k[1]), reverse=True)
     best = describe(*ranked[0])
@@ -234,9 +238,9 @@ def pick_deal(products, home, currency):
     return {**best, "picture": images[0].get("src") if images else None, "others": others}
 
 
-def brands_of(products):
+def brands_of(products, baby=False):
     """(reduced, all) brands of the products that are in stock and not only for women."""
-    stocked = [p for p in products if p.get("vendor") and is_menswear(p) and discount(p) is not None]
+    stocked = [p for p in products if p.get("vendor") and is_wanted(p, baby) and discount(p) is not None]
     return sorted({p["vendor"] for p in stocked if discount(p) >= 1}), sorted({p["vendor"] for p in stocked})
 
 
@@ -247,7 +251,7 @@ def read_feed_page(shop, url):
         raise Unreadable("not a Shopify feed") from error
 
 
-def read_feed(shop, home):
+def read_feed(shop, home, baby=False):
     parts = urlsplit(home)
     base = f"{parts.scheme}://{parts.netloc}/products.json?limit={FEED_PAGE_SIZE}&page="
     products = {}
@@ -263,7 +267,7 @@ def read_feed(shop, home):
             break
     if not products:
         raise Unreadable("feed is empty")
-    return {**measure(products.values()), "products": list(products.values())}
+    return {**measure(products.values(), baby), "products": list(products.values())}
 
 
 def squash(text):
@@ -436,7 +440,7 @@ def judge(soup, today):
     }
 
 
-def read_homepage(shop, url, today):
+def read_homepage(shop, url, today, baby=False):
     response = shop.get(url)
     html = response.text
     if CHALLENGE.search(html):
@@ -457,7 +461,7 @@ def read_homepage(shop, url, today):
     country = re.search(r'Shopify\.country\s*=\s*"(\w+)"', html)
     # Prices in a feed are in the shop's own currency, whatever country is chosen.
     money = re.search(r'Shopify\.currency\s*=\s*\{"active":"(\w+)","rate":"([\d.]+)"', html)
-    link, words = salepage.find_link(soup, response.url)
+    link, words = salepage.find_link(soup, response.url, baby)
     address = re.sub(r"[-_/]+", " ", urlsplit(link or "").path)
     preview = soup.find("meta", property="og:image")
     return {"currency": money[1] if money and float(money[2]) == 1 else None,
@@ -467,16 +471,16 @@ def read_homepage(shop, url, today):
             "final_url": response.url, "country": country and country[1], "title": title, **judge(soup, today)}
 
 
-def read_sale_page(shop, url, today, home, currency):
+def read_sale_page(shop, url, today, home, currency, baby=False):
     """Open the shop's sale page once and measure it. Shopify gives the same page as data."""
     collection = re.search(r"^(.*/collections/[^/?]+)", url)
     if collection:
         try:
             products = read_feed_page(shop, collection[1] + f"/products.json?limit={FEED_PAGE_SIZE}")
-            found = measure(products)
-            deal = pick_deal(products, home, currency)
+            found = measure(products, baby)
+            deal = pick_deal(products, home, currency, baby)
             return {"items": found["reduced"], "exact": True, "typical": found["typical_discount"], "deal": deal, "picture": None,
-                    "brands": brands_of(products)}
+                    "brands": brands_of(products, baby)}
         except Unreadable:
             pass
     response = shop.get(url)
@@ -485,24 +489,24 @@ def read_sale_page(shop, url, today, home, currency):
     soup = BeautifulSoup(response.text, "html.parser")
     for tag in soup(["script", "style", "noscript", "template"]):
         tag.decompose()
-    return {"exact": False, **salepage.measure_page(soup, response.url)}
+    return {"exact": False, **salepage.measure_page(soup, response.url, baby)}
 
 
 def read(entry, today, shop=None):
     """One reading. "ok" is false when nothing can be concluded, which never means "no sale"."""
-    shop = shop or Shop()
+    shop, baby = shop or Shop(), entry.get("type") == "Baby"
     try:
         found = {"ok": True, "source": "banner", "share": None, "typical": None, "deal": None,
-                 **read_homepage(shop, entry["url"], today)}
+                 **read_homepage(shop, entry["url"], today, baby)}
         home, currency, link = found["final_url"], found.pop("currency"), entry.get("sale", found.pop("link"))
         calls_it_sale = found.pop("calls_it_sale")
         problems = []
         if entry["feed"]:
             try:
-                feed = read_feed(shop, home)
+                feed = read_feed(shop, home, baby)
                 found.update(share=feed["reduced_share"], typical=feed["typical_discount"],
-                             deal=pick_deal(feed["products"], home, currency))
-                found["reduced_brands"], found["brands"] = brands_of(feed["products"])
+                             deal=pick_deal(feed["products"], home, currency, baby))
+                found["reduced_brands"], found["brands"] = brands_of(feed["products"], baby)
             except Unreadable as error:
                 problems.append(f"feed: {error}")
         if entry.get("named") and not found["name"]:
@@ -512,7 +516,7 @@ def read(entry, today, shop=None):
         section = None
         if link or entry["feed"] and link is not False:
             try:
-                section = read_sale_page(shop, link or urljoin(home, "/collections/sale"), today, home, currency)
+                section = read_sale_page(shop, link or urljoin(home, "/collections/sale"), today, home, currency, baby)
             except Unreadable as error:
                 # A sale page that is gone, or closed to checks, says nothing against the other evidence.
                 if link and not re.search(r"robots.txt disallows|HTTP (?:404|410)", str(error)):

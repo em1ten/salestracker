@@ -3,7 +3,9 @@
 import re
 import unicodedata
 from collections import Counter
+from datetime import date
 
+STILL_KNOWN = 14  # days; a brand reduced again this soon after is not news
 MOST = 400  # brands kept for one shop
 
 
@@ -52,9 +54,30 @@ def collect(entries, readings, old):
     return {shop: {part: [spelling[key] for key in keys] for part, keys in parts.items()} for shop, parts in result.items()}
 
 
+def newly_reduced(old, new, day):
+    """[(shop, brand)] now reduced where they weren't, noting in new which brands lately stopped being so."""
+    news = []
+    for shop, parts in new.items():
+        before = old.get(shop)
+        if not before:
+            continue
+        had, has = set(before["sale"]), set(parts["sale"])
+        gone = {b: d for b, d in before.get("gone", {}).items() if (day - date.fromisoformat(d)).days <= STILL_KNOWN}
+        news += [(shop, b) for b in parts["sale"] if b not in had and b not in gone]
+        gone = {b: d for b, d in {**gone, **{b: day.isoformat() for b in had - has}}.items() if b not in has}
+        if gone:
+            parts["gone"] = gone
+    return news
+
+
+def follows(brand, followed):
+    """"Carhartt" covers "Carhartt WIP" too. Followed names are written plainly, as by plain()."""
+    return any(plain(brand).startswith(name) for name in followed if len(name) > 2)
+
+
 def for_page(shops):
     """The same, with each brand written once: {"names": [...], "shops": {shop: [[reduced], [other]]}}."""
-    names = sorted({b for parts in shops.values() for part in parts.values() for b in part})
+    names = sorted({b for parts in shops.values() for part in ("sale", "other") for b in parts[part]})
     place = {name: n for n, name in enumerate(names)}
     return {"names": names, "shops": {shop: [[place[b] for b in parts["sale"]], [place[b] for b in parts["other"]]]
                                       for shop, parts in shops.items()}}

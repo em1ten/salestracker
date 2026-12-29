@@ -1,9 +1,14 @@
+import json
+from datetime import date, datetime
+
 import pytest
 
 import brands
 import notify
+import watch
 import page
 import reader
+import scan
 import sizes
 
 
@@ -46,12 +51,92 @@ def test_brands_come_from_the_feed_or_from_links_that_other_shops_confirm():
     assert brands.for_page(found)["shops"]["Down"] == [[brands.for_page(found)["names"].index("Edwin")], []]
 
 
-def test_alerts_use_the_owners_newest_list(monkeypatch):
-    class Github:
-        def get(self, url, **asked):
-            assert asked["params"]["creator"] == "me"
-            issues = [{"title": "Other", "body": "x"}, {"title": "Starred shops", "body": "Albam\r\nAndSons\n"}, {"title": "Starred shops", "body": "Old"}]
-            return type("Reply", (), {"raise_for_status": lambda _: None, "json": lambda _: issues})()
-    monkeypatch.setenv("GITHUB_REPOSITORY", "me/sales")
-    monkeypatch.setenv("GH_TOKEN", "t")
-    assert notify.starred(Github()) == {"Albam", "AndSons"}
+@pytest.mark.parametrize("label, expected", [
+    ("9-12 months", "B9"), ("9-12m", "B9"), ("9m-12m", "B9"), ("12 Months", "B9"), ("12 - 18 mths", "B12"), ("1-2 years", "B12"),
+    ("2-3 yrs", "B24"), ("2 years", "B24"), ("Newborn", "B0"), ("9-12 years", None), ("9-12", None), ("Large", None),
+])
+def test_baby_sizes(label, expected):
+    assert sizes.baby_size(label) == expected
+
+
+def test_a_baby_shop_shows_baby_things():
+    products = [item("Kids Romper", ["9-12 months"], price="40"), item("Maternity Dress", ["9-12 months"], price="30")]
+    assert reader.pick_deal(products[:1], "https://shop.example/", "GBP") is None
+    assert reader.pick_deal(products, "https://shop.example/", "GBP", True)["title"] == "Kids Romper"
+    assert reader.measure(products, True)["reduced"] == 1
+
+
+def test_a_brand_is_news_once():
+    day = date(2027, 1, 10)
+    old = {"One": {"sale": ["Edwin"], "other": ["Folk", "Carhartt WIP"], "gone": {"Folk": "2027-01-05"}}}
+    new = {"One": {"sale": ["Carhartt WIP", "Folk"], "other": ["Edwin"]}, "Added": {"sale": ["Edwin"], "other": []}}
+    assert brands.newly_reduced(old, new, day) == [("One", "Carhartt WIP")]
+    assert new["One"]["gone"] == {"Edwin": "2027-01-10"}
+    assert brands.follows("Carhartt WIP", ["carhartt"]) and not brands.follows("Carhartt WIP", ["wip"])
+
+
+def sale(shop, strong=False):
+    return {"kind": "sale", "shop": shop, "title": shop, "message": "up to 50% off", "url": "u", "strong": strong}
+
+
+def test_which_alerts_are_sent():
+    alerts = [sale("Starred"), sale("Dull"), sale("Great", True), {"kind": "brand", "shop": "Any", "brand": "Folk", "url": "u"},
+              {"kind": "brand", "shop": "Any", "brand": "Other", "url": "u"}, {"kind": "item", "title": "Price drop", "message": "m", "url": "u"}]
+    sent = notify.choose(alerts, {"shops": ["Starred"], "brands": ["Folk"], "items": []})
+    assert [m["title"] for m in sent] == ["Price drop", "Starred", "Folk reduced at Any", "Great"]
+    assert len(notify.choose([sale(str(n), True) for n in range(9)], {"shops": [], "brands": [], "items": []})) == 1
+
+
+def test_summary_puts_starred_shops_first_and_babies_apart():
+    news = [{"shop": s, "text": "sale on", "score": n, "everyday": False, "baby": s == "Tots"} for n, s in enumerate(["Mine", "Tots", "Big"])]
+    found = notify.summary({"slot": "Morning summary", "news": news}, {"shops": ["Mine"]})
+    assert found["message"] == "★ Mine: sale on\nBig: sale on\nBaby: Tots"
+
+
+def test_summary_is_due_once_and_late_is_fine():
+    news = [{"at": "2027-01-10T06:00+00:00", "shop": "A"}, {"at": "2027-01-10T08:00+00:00", "shop": "A"}]
+    state = {"summaries": {}, "summed": "2027-01-10T05:00+00:00", "news": news}
+    assert scan.due_summary(state, datetime(2027, 1, 10, 7, 0)) is None
+    assert scan.due_summary(state, datetime(2027, 1, 10, 11, 0)) == {"slot": "Morning summary", "news": news[1:]}
+    state["summaries"]["Morning summary"] = "2027-01-10"
+    assert scan.due_summary(state, datetime(2027, 1, 10, 11, 0)) is None
+
+
+class Reply:
+    def __init__(self, text):
+        self.text = text
+
+    def json(self):
+        return json.loads(self.text)
+
+
+class FakeShop:
+    def __init__(self, pages):
+        self.pages = pages
+
+    def get(self, url):
+        if url not in self.pages:
+            raise reader.Unreadable("HTTP 404")
+        return Reply(self.pages[url])
+
+
+def test_a_watched_item_drops_or_comes_back():
+    url = "https://shop.example/products/coat"
+    data = lambda price, left: json.dumps({"title": "Coat", "variants": [{"option1": "Large", "price": price, "available": left}, {"option1": "S", "price": 1, "available": True}]})
+    items, page = [{"url": url, "size": "L"}], lambda *a: FakeShop({url + ".js": data(*a)})
+    notes, alerts = watch.check(items, {}, "secret", page(10000, False))
+    assert not alerts and url not in json.dumps(notes)
+    notes, alerts = watch.check(items, notes, "secret", page(10000, True))
+    assert alerts[0]["title"] == "Back in stock in L"
+    notes, alerts = watch.check(items, notes, "secret", page(8000, True))
+    assert alerts[0]["message"] == "Coat in L: now £80.00, was £100.00"
+    assert watch.check(items, notes, "secret", page(8000, True))[1] == []
+
+
+def test_a_watched_item_outside_shopify_is_read_from_its_page():
+    page = '<script type="application/ld+json">{"@graph": [{"@type": "Product", "name": "Phone", "offers": {"price": "499.00", "availability": "InStock"}}]}</script>'
+    assert watch.look({"url": "https://a.example/p"}, FakeShop({"https://a.example/p": page})) == {"title": "Phone", "price": 499.0, "stock": True}
+    notes = {}
+    for _ in range(3):
+        notes, alerts = watch.check([{"url": "https://b.example/p"}], notes, "s", FakeShop({}))
+    assert "HTTP 404" in alerts[0]["message"]

@@ -86,6 +86,12 @@ nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 #filtered button { flex: none; background: var(--light); color: #2b2d30; border: 0; border-radius: 7px; min-height: 44px; padding: 0 16px; font-weight: 600; }
 #search { width: 100%; font: inherit; color: inherit; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 14px; margin-top: 14px; }
 #search::placeholder { color: var(--quiet); opacity: 1; }
+#follow { background: var(--fill); border: 0; border-radius: 10px; min-height: 44px; padding: 0 16px; margin-top: 8px; font-weight: 600; }
+#items input { font: inherit; font-size: 16px; color: inherit; background: var(--fill); border: 0; border-radius: 9px; min-height: 42px; padding: 0 12px; min-width: 0; }
+#link { flex: 1 1 100%; } #itemsize { flex: 1 1 8rem; }
+#items div { width: 100%; display: flex; flex-wrap: wrap; gap: 6px; }
+#items div button { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#items p, #brandlist p { font-size: .95rem; color: var(--quiet); }
 #more { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 22px; }
 #more button { background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 18px; font-weight: 600; }
 .sort label { margin-left: auto; }
@@ -163,10 +169,10 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .more { width: 100%; font-size: 1.05rem; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; font-weight: 600; }
 @media (max-width: 699px) {
   /* The types come first, so that they can scroll away while the tabs stay (see the script). */
-  .types { order: -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; padding: 4px 0 6px; }
-  .types button { border-radius: 10px; min-height: 54px; padding: 5px 2px; font-size: .84rem; line-height: 1.2; white-space: nowrap; }
+  .types { order: -1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; padding: 4px 0 6px; }
+  .types button { border-radius: 10px; min-height: 54px; padding: 5px 0; font-size: .76rem; line-height: 1.2; white-space: nowrap; }
   .types .icon { display: block; width: 21px; height: 21px; margin: 0 auto 3px; }
-  .types small { font-size: .76rem; margin-left: 3px; }
+  .types small { display: block; font-size: .74rem; margin: 0; }
   .tools { width: 100%; flex-wrap: nowrap; gap: 6px; padding: 8px 0 10px; }
   .tools button { flex: 1 1 auto; padding: 0 4px; font-size: .86rem; white-space: nowrap; }
   .tools .icon { display: none; }
@@ -193,7 +199,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
   ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .top { grid-column: span 2; }
 }
-@media (max-width: 384px) { .types small, .tools small { display: none; } .types button { font-size: .8rem; } }
+@media (max-width: 384px) { .tools small { display: none; } .types button { font-size: .72rem; } }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 #moment { padding-top: 16px; max-width: 60ch; }
 #none { color: var(--quiet); padding: 32px 0; }
@@ -211,6 +217,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <symbol id="headphones" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 14h3v6H5.5A1.5 1.5 0 0 1 4 18.5zM20 14h-3v6h1.5a1.5 1.5 0 0 0 1.500-1.5z"/></symbol>
 <symbol id="gamepad" viewBox="0 0 24 24"><path d="M7.500 7h9a5 5 0 0 1 4.900 4l.9 4.500a2.300 2.300 0 0 1-4 1.900L16 15H8l-2.300 2.400a2.300 2.300 0 0 1-4-1.900L2.600 11a5 5 0 0 1 4.900-4zM8 9.500v3M6.500 11h3M15 12h.01M17 10h.01"/></symbol>
 <symbol id="laptop" viewBox="0 0 24 24"><path d="M5 5h14v10.500H5zM2.500 19h19l-2.500-3.500H5z"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M8.500 2.800h7a1.700 1.700 0 0 1 1.700 1.700v15a1.700 1.700 0 0 1-1.700 1.700h-7a1.700 1.700 0 0 1-1.700-1.700v-15a1.700 1.700 0 0 1 1.700-1.700zM11 18.300h2"/></symbol>
+<symbol id="baby" viewBox="0 0 24 24"><path d="M3.500 6H6l1.500 7.500h9a4 4 0 0 0 4-4V9h-13M13.500 9l3-5.500a7 7 0 0 1 4 5.500M9 16.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM16 16.500a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7.500 13.500 9 16.500"/></symbol>
 <symbol id="bottle" viewBox="0 0 24 24"><path d="M6 10h12v10.5H6zM9.5 10V7h5v3M10.5 7V3.5h3V7M9 14.5h6"/></symbol>
 <symbol id="watch" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM9 7.5 9.5 3h5l.5 4.5M9 16.5l.5 4.5h5l.5-4.500M12 9.8V12l1.5 1"/></symbol>
 <symbol id="store" viewBox="0 0 24 24"><path d="M4.5 12v8.5h15V12M5 3.5h14L21 9a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM10 20.5V15h4v5.5"/></symbol>
@@ -252,8 +260,12 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <fieldset class="sizes"><legend>My sizes, for the example on each tile</legend>
 <label>Clothes <select data-size="0"><option value="">Any</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></label>
 <label>Waist <select data-size="1"><option value="">Any</option></select></label>
-<label>Shoes <select data-size="2"><option value="">Any</option></select></label></fieldset>
-<fieldset id="alerts" hidden><legend>Phone alerts</legend><p></p><a target="_blank" rel="noreferrer">Send my starred shops</a></fieldset>
+<label>Shoes <select data-size="2"><option value="">Any</option></select></label>
+<label>Baby <select data-size="3"><option value="">Any</option><option value="0">Newborn up</option><option value="3">3 months up</option><option value="6">6 months up</option><option value="9">9 months up</option><option value="12">12 months up</option><option value="18">18 months up</option><option value="24">2 years up</option></select></label></fieldset>
+<fieldset id="brandlist"><legend>Brands I follow</legend></fieldset>
+<fieldset id="items"><legend>Items to watch for a price drop or my size</legend>
+<input id="link" type="url" placeholder="Link to the item" aria-label="Link to the item"><input id="itemsize" placeholder="Size, if any" aria-label="Size, if any" autocomplete="off"><button id="add">Add</button><div></div></fieldset>
+<fieldset id="alerts"><legend>Phone alerts</legend><p></p><button id="copy">Copy my list</button><a href="https://github.com/em1ten/salestracker/settings/secrets/actions" target="_blank" rel="noreferrer">Open GitHub secrets</a></fieldset>
 <fieldset id="hidden" hidden><legend>Hidden shops, tap to bring back</legend></fieldset>
 <button class="done"></button>
 </div>
@@ -262,6 +274,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <main class="in">
 <p id="moment" hidden>{{moment}}</p>
 <input id="search" type="search" placeholder="Find a shop or brand" aria-label="Find a shop or brand" autocomplete="off" hidden>
+<button id="follow" hidden></button>
 <div class="sort"><span id="count" aria-live="polite"></span>
 <label>Sort <select id="sort"><option value="type">By category</option><option value="best">Best sales</option><option value="depth">Biggest discount</option><option value="share">Most of the shop</option><option value="new">Newest</option><option value="ending">Ending soonest</option><option value="name">A to Z</option></select></label>
 </div>
@@ -297,13 +310,14 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const save = (key, value, where = "localStorage") => { try { window[where].setItem(key, JSON.stringify(value)); } catch {} };
   const mine = new Set(load("mine", []));
   const gone = new Set(load("gone", []));
-  // A link can carry sizes, as in #sizes=M,32,8, so that they needn't be typed in.
-  const given = location.hash.match(/^#sizes=([^,]*),([^,]*),([^,]*)$/);
+  const following = load("brands", []), items = load("items", []);
+  // A link can carry sizes, as in #sizes=M,32,8 or #sizes=M,32,8,3 with a baby's age in months, so that they needn't be typed in.
+  const given = location.hash.match(/^#sizes=([^,]*),([^,]*),([^,]*)(?:,([^,]*))?$/);
   if (given) {
-    save("sizes", given.slice(1));
+    save("sizes", given.slice(1).map(size => size ?? ""));
     history.replaceState(null, "", location.pathname + location.search);
   }
-  const sizes = load("sizes", ["", "", ""]);
+  const sizes = [...load("sizes", []), "", "", "", ""].slice(0, 4);
   const none = { big: false, mine: false, coded: false, types: [], depth: 0, share: 0, when: "" };
   const view = { show: "sale", ...none, sort: load("order", "type"), ...load("view", {}, "sessionStorage") };
   let wanted = "", hiding;
@@ -318,6 +332,13 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const match = some => some.filter(n => brandKeys[n].includes(key)).sort((a, b) => brandKeys[a].length - brandKeys[b].length)[0];
     const cut = match(reduced), kept = match(other);
     return cut !== undefined ? { reduced: true, name: stock.names[cut] } : kept !== undefined ? { reduced: false, name: stock.names[kept] } : null;
+  };
+
+  // Where a followed brand is reduced now. "Carhartt" covers "Carhartt WIP" too.
+  const reducedAt = brand => {
+    const key = plain(brand);
+    return rows.filter(row => row.classList.contains("sale") && !gone.has(row.dataset.name)
+      && stock.shops[row.dataset.name]?.[0].some(n => brandKeys[n].startsWith(key)));
   };
 
   const start = new Date();
@@ -351,6 +372,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       : codes.split(",").some(code => code && !oldCodes.split(",").includes(code)) ? "New code" : "";
   }
   const TOP = 3, FOLD = 12;
+  const apart = row => "apart" in row.dataset;
   const everyday = row => "everyday" in row.dataset;
   const unfolded = new Set();
   const headings = titles => titles.map(title =>
@@ -367,21 +389,32 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   const ending = ({ dataset: d }) => d.ends >= today ? d.ends : "";
   const text = (name, words, more = {}) => Object.assign(document.createElement(name), { textContent: words, ...more });
   // Sales without room for a tile are still named, so that a good shop with a modest sale is never hidden.
+  function sorted(some) {
+    const box = document.createElement("div");
+    for (const row of some.sort(byName)) {
+      const link = row.querySelector("h2 a");
+      const [small, big] = [row.querySelector(".cut small").textContent, row.querySelector(".cut").lastChild.textContent];
+      const amount = text("span", ["up to", "extra"].includes(small) ? `${small} ` : "");
+      amount.append(text("b", big));
+      const entry = text("a", "", { href: link.href, target: "_blank", rel: "noreferrer" });
+      entry.append(text("span", link.textContent, { className: "name" }), amount);
+      box.append(entry);
+    }
+    return box;
+  }
+  function brandList() {
+    const line = text("li", "", { className: "names" });
+    for (const brand of following) {
+      const shops = reducedAt(brand);
+      line.append(text("h3", shops.length ? `${brand}, reduced at` : `${brand}, not reduced anywhere we can see`), sorted(shops));
+    }
+    return [text("li", "Brands you follow", { className: "head" }), line];
+  }
   function names(rest, unfoldAll) {
     const line = text("li", "", { className: "names" });
     for (const [title, some] of [["More good shops", rest.filter(row => !everyday(row))], ["High street and discount shops", rest.filter(everyday)]]) {
       if (!some.length) continue;
-      const box = document.createElement("div");
-      for (const row of some.sort(byName)) {
-        const link = row.querySelector("h2 a");
-        const [small, big] = [row.querySelector(".cut small").textContent, row.querySelector(".cut").lastChild.textContent];
-        const amount = text("span", ["up to", "extra"].includes(small) ? `${small} ` : "");
-        amount.append(text("b", big));
-        const entry = text("a", "", { href: link.href, target: "_blank", rel: "noreferrer" });
-        entry.append(text("span", link.textContent, { className: "name" }), amount);
-        box.append(entry);
-      }
-      line.append(text("h3", title), box);
+      line.append(text("h3", title), sorted(some));
     }
     const more = text("button", `Show these ${rest.length} as tiles`, { className: "more" });
     more.addEventListener("click", unfoldAll);
@@ -401,7 +434,9 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   if (!sorts[view.sort]) view.sort = "type";
 
   function draw() {
-    const passes = (row, f) => (!f.mine || mine.has(row.dataset.name)) && (!f.big || row.dataset.bars === "3")
+    // Baby shops are kept apart: they show only when asked for, by category, star or search.
+    const allowed = (row, f) => !apart(row) || f.mine || f.types.includes(row.dataset.type) || plain(wanted);
+    const passes = (row, f) => allowed(row, f) && (!f.mine || mine.has(row.dataset.name)) && (!f.big || row.dataset.bars === "3")
       && (!f.coded || "hasCode" in row.dataset) && (!f.types.length || f.types.includes(row.dataset.type))
       && +row.dataset.depth >= f.depth && +row.dataset.share >= f.share
       && (!f.when || (f.when === "new" ? row.fresh || recent(row) : ending(row) && ending(row) <= week));
@@ -415,6 +450,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       view.depth && `${view.depth}% or more`, { 28: "A third or more reduced", 42: "Half or more reduced" }[view.share],
       { new: "New", ending: "Ends within a week" }[view.when]].filter(Boolean);
     const inThisTab = rows.filter(row => within(row) && !gone.has(row.dataset.name));
+    const total = inThisTab.filter(row => allowed(row, view)).length;
     let shown = 0;
     for (const row of rows) {
       row.hidden = !(within(row) && fits(row)) || gone.has(row.dataset.name);
@@ -457,6 +493,21 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       : byType ? place(typeSections, row => row.fresh && !view.types.length ? 0 : best.includes(row) ? 1 : 2 + kinds.indexOf(row.dataset.type))
       : grouped ? place(sections, row => best.includes(row) ? 1 : section(row))
       : rows.filter(row => !row.hidden));
+    if (following.length && grouped && view.show === "sale" && !filters.length) list.prepend(...brandList());
+    const babies = rows.filter(row => apart(row) && row.classList.contains("sale") && !gone.has(row.dataset.name)).length;
+    if (babies && view.show === "sale" && !filters.length && !searching) {
+      const line = text("li", "", { className: "names" }), more = text("button", `Baby shops: ${babies} on sale`, { className: "more" });
+      more.addEventListener("click", () => change({ types: ["Baby"] }));
+      line.append(more);
+      list.append(line);
+    }
+    // A search for a brand offers to follow it.
+    const brand = searching.length > 2 ? stock.names.filter((_, n) => brandKeys[n].startsWith(searching)).sort((a, b) => a.length - b.length)[0] : null;
+    $("follow").hidden = !brand;
+    if (brand) {
+      $("follow").textContent = following.includes(brand) ? `Stop following ${brand}` : `Follow ${brand}`;
+      $("follow").onclick = () => follow(brand);
+    }
     $("sort").parentElement.hidden = ahead;
     $("moment").hidden = !ahead || !$("moment").textContent;
     for (const b of tabs) b.setAttribute("aria-pressed", b.dataset.show === view.show);
@@ -483,7 +534,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     label($("coded"), { coded: true });
     $("count").hidden = filters.length > 0;
     $("filtered").hidden = $("more").hidden = !filters.length;
-    $("filters").textContent = `Showing ${shown} of ${inThisTab.length}: ${filters.join(", ")}`;
+    $("filters").textContent = `Showing ${shown} of ${total}: ${filters.join(", ")}`;
     const whole = rows.filter(row => passes(row, view) && !gone.has(row.dataset.name)).length;
     $("whole").hidden = searching || view.show === "all" || whole <= shown;
     $("whole").textContent = `See all ${whole}, on sale or not`;
@@ -499,17 +550,55 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       back.addEventListener("click", () => bringBack(name));
       return back;
     }));
-    const stars = [...mine].sort().join("\n");
-    $("alerts").hidden = !stars;
-    $("alerts").querySelector("p").textContent = load("sent", "") === stars
-      ? "Your starred shops have been sent. Send them again after you star or remove one."
-      : "This opens GitHub with your starred shops filled in. Tap Create there. Anyone can see the list, like the rest of this project.";
-    $("alerts").querySelector("a").href = "https://github.com/em1ten/salestracker/issues/new?title=Starred%20shops&body=" + encodeURIComponent(stars);
+    const listed = myList();
+    $("alerts").querySelector("p").textContent = load("sent", "") === listed
+      ? "Your list was copied since you last changed it. It works once it is saved on GitHub as a secret called MY_LIST."
+      : `Copy your list (${mine.size} starred shops, ${following.length} brands, ${items.length} items) and save it on GitHub as a secret called MY_LIST. Only you can see it. Do it again after you change something.`;
+    $("brandlist").replaceChildren($("brandlist").firstElementChild, ...following.length ? following.map(name => {
+      const stop = text("button", `${name} ✕`, { ariaLabel: `Stop following ${name}` });
+      stop.addEventListener("click", () => follow(name));
+      return stop;
+    }) : [text("p", "Search for a brand, then tap Follow.")]);
+    $("items").lastElementChild.replaceChildren(...items.map((item, n) => {
+      const last = decodeURIComponent(new URL(item.url).pathname.split("/").filter(Boolean).pop() ?? item.url).replace(/[-_]+/g, " ");
+      const drop = text("button", `${last}${item.size ? `, ${item.size}` : ""} ✕`, { ariaLabel: `Stop watching ${last}` });
+      drop.addEventListener("click", () => { items.splice(n, 1); save("items", items); draw(); });
+      return drop;
+    }));
     const { sort, ...rest } = view;
     save("order", sort);
     save("view", rest, "sessionStorage");
   }
 
+  const myList = () => JSON.stringify({ shops: [...mine].sort(), brands: following, items });
+  function follow(name) {
+    const at = following.indexOf(name);
+    at < 0 ? following.push(name) : following.splice(at, 1);
+    save("brands", following);
+    draw();
+  }
+  $("add").addEventListener("click", () => {
+    let url = null;
+    try { url = new URL($("link").value.trim()); } catch {}
+    $("link").setCustomValidity(url?.protocol === "https:" ? "" : "Paste the item's full link, starting with https://");
+    if (!$("link").reportValidity()) return;
+    items.push({ url: url.href, size: $("itemsize").value.trim() });
+    save("items", items);
+    $("link").value = $("itemsize").value = "";
+    draw();
+  });
+  $("link").addEventListener("input", () => $("link").setCustomValidity(""));
+  $("copy").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(myList());
+      save("sent", myList());
+      $("copy").textContent = "Copied";
+    } catch {
+      $("copy").textContent = "Couldn't copy";
+    }
+    setTimeout(() => { $("copy").textContent = "Copy my list"; }, 4000);
+    draw();
+  });
   function bringBack(name) {
     gone.delete(name);
     save("gone", [...gone]);
@@ -517,25 +606,26 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     draw();
   }
   $("gone").querySelector("button").addEventListener("click", () => bringBack($("gone").dataset.name));
-  $("alerts").querySelector("a").addEventListener("click", () => {
-    save("sent", [...mine].sort().join("\n"));
-    setTimeout(draw, 500);
-  });
 
   // The example on a tile: the first in one of the visitor's sizes, or else the usual one.
   function fit() {
-    const own = [sizes[0], sizes[1] && `W${sizes[1]}`, sizes[2] && `UK${sizes[2]}`].filter(Boolean);
+    // A baby's size is where to start: the next two sizes up will do as well, in that order.
+    const ages = { 0: "0-3 months", 3: "3-6 months", 6: "6-9 months", 9: "9-12 months", 12: "12-18 months", 18: "18-24 months", 24: "2-3 years", 36: "3-4 years" };
+    const growing = sizes[3] === "" ? [] : Object.keys(ages).filter(age => +age >= +sizes[3]).slice(0, 3).map(age => `B${age}`);
+    const own = [sizes[0], sizes[1] && `W${sizes[1]}`, sizes[2] && `UK${sizes[2]}`, ...growing].filter(Boolean);
     for (const row of rows) {
       const link = row.querySelector(".deal[data-sized]");
       if (!link) continue;
       link.usual ??= [link.innerHTML, link.href];
-      const pick = JSON.parse(link.dataset.sized).find(deal => deal[4].some(size => own.includes(size)));
+      const deals = JSON.parse(link.dataset.sized);
+      const size = own.find(size => deals.some(deal => deal[4].includes(size)));
+      const pick = deals.find(deal => deal[4].includes(size));
       [link.innerHTML, link.href] = link.usual;
       if (!pick) continue;
-      const [title, price, was, url, has] = pick;
+      const [title, price, was, url] = pick;
       link.href = url;
       link.replaceChildren(text("span", `e.g. ${title}`), text("b", price), " ", ...was ? [text("s", was), " "] : [],
-        text("i", `in ${own.find(size => has.includes(size)).replace("UK", "UK ")}`));
+        text("i", `in ${ages[size.match(/^B(\d+)$/)?.[1]] ?? size.replace("UK", "UK ")}`));
     }
   }
   [[26, 44, 1], [5, 14, .5]].forEach(([from, to, step], n) => {
@@ -615,7 +705,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden && Date.now() - opened > 15 * 6e4) location.reload();
   });
-  $("soon").textContent = rows.filter(row => !gone.has(row.dataset.name) && [0, 1].includes(coming(row))).length || "";
+  $("soon").textContent = rows.filter(row => !apart(row) && !gone.has(row.dataset.name) && [0, 1].includes(coming(row))).length || "";
   $("old").hidden = Date.now() - new Date("{{checked_at}}") < 26 * 36e5;
   fit();
   draw();
