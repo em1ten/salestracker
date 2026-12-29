@@ -450,7 +450,8 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       view.depth && `${view.depth}% or more`, { 28: "A third or more reduced", 42: "Half or more reduced" }[view.share],
       { new: "New", ending: "Ends within a week" }[view.when]].filter(Boolean);
     const inThisTab = rows.filter(row => within(row) && !gone.has(row.dataset.name));
-    const total = inThisTab.filter(row => allowed(row, view)).length;
+    const onlyApart = view.types.length && rows.every(row => !view.types.includes(row.dataset.type) || apart(row));
+    const total = inThisTab.filter(row => onlyApart ? apart(row) : allowed(row, view)).length;
     let shown = 0;
     for (const row of rows) {
       row.hidden = !(within(row) && fits(row)) || gone.has(row.dataset.name);
@@ -553,7 +554,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const listed = myList();
     $("alerts").querySelector("p").textContent = load("sent", "") === listed
       ? "Your list was copied since you last changed it. It works once it is saved on GitHub as a secret called MY_LIST."
-      : `Copy your list (${mine.size} starred shops, ${following.length} brands, ${items.length} items) and save it on GitHub as a secret called MY_LIST. Only you can see it. Do it again after you change something.`;
+      : `Copy your list (starred shops: ${mine.size}, brands: ${following.length}, items: ${items.length}) and save it on GitHub as a secret called MY_LIST. Only you can see it. Do it again after you change something.`;
     $("brandlist").replaceChildren($("brandlist").firstElementChild, ...following.length ? following.map(name => {
       const stop = text("button", `${name} ✕`, { ariaLabel: `Stop following ${name}` });
       stop.addEventListener("click", () => follow(name));

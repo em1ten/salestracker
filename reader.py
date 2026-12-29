@@ -82,7 +82,7 @@ JEWELLERY = re.compile(r"\b(?:jewellery|diamonds?|rings|necklaces|earrings)\b", 
 WATCHES = re.compile(r"\bwatch(?:es)?\b", re.I)
 WOMENS = re.compile(r"\b(?:women|womens|women's|womenswear|ladies)\b", re.I)
 MENS = re.compile(r"\b(?:men|mens|men's|menswear|unisex)\b", re.I)
-GROWN_UP = re.compile(r"\b(?:maternity|nursing bra|women|womens|women's|ladies|mens|men's)\b", re.I)
+GROWN_UP = re.compile(r"\b(?:maternity|nursing bra|women|womens|women's|ladies|mens|men's|adults?|grown[- ]ups?)\b", re.I)
 NOT_CLOTHES = re.compile(r"gift ?card|voucher|shipping|insurance|homeware|candle|book", re.I)
 
 
@@ -457,7 +457,7 @@ def read_homepage(shop, url, today, baby=False):
             image.insert_after(banner)
     text = soup.get_text(" ", strip=True)
     if len(text) < 500:
-        raise Unreadable(f"almost no text without JavaScript ({len(text)} characters)")
+        raise Unreadable(f"almost no text without JavaScript ({len(text)} characters: {text[:60]})")
     country = re.search(r'Shopify\.country\s*=\s*"(\w+)"', html)
     # Prices in a feed are in the shop's own currency, whatever country is chosen.
     money = re.search(r'Shopify\.currency\s*=\s*\{"active":"(\w+)","rate":"([\d.]+)"', html)
@@ -492,8 +492,11 @@ def read_sale_page(shop, url, today, home, currency, baby=False):
     return {"exact": False, **salepage.measure_page(soup, response.url, baby)}
 
 
-def read(entry, today, shop=None):
-    """One reading. "ok" is false when nothing can be concluded, which never means "no sale"."""
+def read(entry, today, shop=None, known=None):
+    """One reading. "ok" is false when nothing can be concluded, which never means "no sale".
+
+    The feed is several large pages, so between the full checks it isn't read again: known holds what it said.
+    """
     shop, baby = shop or Shop(), entry.get("type") == "Baby"
     try:
         found = {"ok": True, "source": "banner", "share": None, "typical": None, "deal": None,
@@ -501,7 +504,9 @@ def read(entry, today, shop=None):
         home, currency, link = found["final_url"], found.pop("currency"), entry.get("sale", found.pop("link"))
         calls_it_sale = found.pop("calls_it_sale")
         problems = []
-        if entry["feed"]:
+        if entry["feed"] and known:
+            found.update(known, feed_kept=True)
+        elif entry["feed"]:
             try:
                 feed = read_feed(shop, home, baby)
                 found.update(share=feed["reduced_share"], typical=feed["typical_discount"],

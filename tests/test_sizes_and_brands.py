@@ -140,3 +140,13 @@ def test_a_watched_item_outside_shopify_is_read_from_its_page():
     for _ in range(3):
         notes, alerts = watch.check([{"url": "https://b.example/p"}], notes, "s", FakeShop({}))
     assert "HTTP 404" in alerts[0]["message"]
+
+
+def test_the_feed_is_not_read_again_within_hours():
+    now = datetime.fromisoformat("2027-01-10T12:00+00:00")
+    record = {"feed": {"at": "2027-01-10T09:00+00:00", "share": 40, "typical": 30}}
+    assert scan.known_feed(record, now) == {"share": 40, "typical": 30, "deal": None}
+    assert scan.known_feed({"feed": {**record["feed"], "at": "2027-01-10T05:00+00:00"}}, now) is None
+    old = {"One": {"sale": ["Edwin"], "other": ["Folk", "Nudie"]}}
+    kept = brands.collect([{"name": "One"}], [{"ok": True, "feed_kept": True, "reduced_brands": ["Folk"]}], old)
+    assert kept == {"One": {"sale": ["Edwin", "Folk"], "other": ["Nudie"]}}

@@ -34,6 +34,10 @@ def collect(entries, readings, old):
     result, known = {}, Counter()
     spelling = {}
     for entry, reading in zip(entries, readings):
+        if reading.get("feed_kept") and entry["name"] in old:  # only the sale page was read again
+            before = old[entry["name"]]
+            sale = [*before["sale"], *(reading.get("reduced_brands") or [])]
+            reading = {**reading, "reduced_brands": sale, "brands": [*before["other"], *sale]}
         sale, every = tidy(reading.get("reduced_brands") or [], entry["name"]), tidy(reading.get("brands") or [], entry["name"])
         if len(sale | every) < 3:
             continue

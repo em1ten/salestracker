@@ -31,9 +31,21 @@ SUMMARIES = (("Morning summary", time(7, 30), time(13)), ("Evening summary", tim
 NOT_PRINTED = ("links", "brands", "reduced_brands")  # long, and kept in data/brands.json
 
 
-def read_all(entries, today):
-    with ThreadPoolExecutor(max_workers=48) as pool:
-        return list(pool.map(lambda entry: read(entry, today), entries))
+FEED_LASTS = timedelta(hours=5)
+
+
+def known_feed(record, now):
+    """What a shop's feed said, if it was read in the last few hours."""
+    feed = (record or {}).get("feed")
+    if not feed or now - datetime.fromisoformat(feed["at"]) > FEED_LASTS:
+        return None
+    sale = record.get("sale") or {}
+    return {"share": feed["share"], "typical": feed["typical"], "deal": sale.get("deal") and {**sale["deal"], "picture": sale.get("picture")}}
+
+
+def read_all(entries, now, old):
+    with ThreadPoolExecutor(max_workers=32) as pool:
+        return list(pool.map(lambda entry: read(entry, now.date(), known=known_feed(old.get(entry["name"]), now)), entries))
 
 
 def read_brands():
@@ -73,7 +85,8 @@ def main():
     now = datetime.now(ZoneInfo("Europe/London"))
     check = sys.argv[1:2] == ["--check"]
     entries = json.loads(Path(sys.argv[2] if check else "shops.json").read_text())
-    readings = read_all(entries, now.date())
+    saved = json.loads(STATE.read_text()) if STATE.exists() else {}
+    readings = read_all(entries, now, {} if check else saved["shops"] if saved else {})
     for entry, reading in zip(entries, readings):
         print(json.dumps({"shop": entry["name"], **{k: v for k, v in reading.items() if k not in NOT_PRINTED}}, ensure_ascii=False))
     print(f"{sum(r['ok'] for r in readings)} of {len(entries)} shops read "
@@ -81,13 +94,14 @@ def main():
     if check:
         return
 
-    saved = json.loads(STATE.read_text()) if STATE.exists() else {}
     old, at = saved.get("shops", {}), now.isoformat(timespec="minutes")
     news = [n for n in saved.get("news", []) if n["at"] > (now - timedelta(days=2)).isoformat(timespec="minutes")]
     shops, alerts = {}, []
     for entry, reading in zip(entries, readings):
         name = entry["name"]
         shops[name], kind = tracker.update(old.get(name), reading, now.date())
+        if entry["feed"] and reading["ok"] and not reading.get("feed_kept"):
+            shops[name]["feed"] = {"at": at, "share": reading["share"], "typical": reading["typical"]}
         if kind:
             verb = "sale has started" if kind == "start" else "sale is deeper"
             sale = shops[name]["sale"]
