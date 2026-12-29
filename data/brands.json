@@ -881,13 +881,12 @@
 "Nike",
 "Oakley",
 "ON",
+"Puma",
 "Rick Owens",
 "Salomon",
 "Satisfy",
 "SKIMS",
 "Snow Peak",
-"The North Face",
-"Universal Works",
 "Vans"
 ],
 "other": [
@@ -908,7 +907,11 @@
 "Service Works",
 "UGG",
 "YMC"
-]
+],
+"gone": {
+"The North Face": "2026-12-29",
+"Universal Works": "2026-12-29"
+}
 },
 "Folk": {
 "sale": [
@@ -972,11 +975,9 @@
 "Malibu Sandals",
 "Museum of Peace and Quiet",
 "Novesta",
-"orSlow",
 "Paraboot",
 "Pittari",
 "Portuguese Flannel",
-"RoToTo",
 "Service Works",
 "Sunray",
 "Universal Works",
@@ -991,7 +992,6 @@
 "Annika Inez",
 "Anni Lu",
 "Astrid & Miyu",
-"Audrey's Home & GIft",
 "Bachca",
 "Beatriz Palacios",
 "Bienaime",
@@ -1000,7 +1000,6 @@
 "Canonbury Press",
 "Cape Cod Polish",
 "C.Atherley",
-"Chandler 4 Corners",
 "Comptoir de Famille",
 "Costa Nova",
 "Cristina Junquero",
@@ -1010,6 +1009,7 @@
 "Farrahs",
 "Gisela Graham",
 "Hadley Paper Goods",
+"Happy Organics",
 "Heath",
 "Heim Sohne",
 "Hermina Athens",
@@ -1019,7 +1019,6 @@
 "Kids At Work",
 "Kilner",
 "Knox",
-"Kolsvart",
 "Louise Hendricks",
 "Maison Louis Marie",
 "Mason Cash",
@@ -1030,14 +1029,16 @@
 "My Mind's Eye",
 "Nailberry",
 "Nanga",
+"Nata Concept Store",
 "New Grain",
 "Nicholas Mosse",
 "Nordic Ware",
 "Nosegay",
 "Olive & Piper",
+"orSlow",
 "Piave",
-"Pressed and Folded",
 "Price & Kensington",
+"Pulito",
 "Ragbag",
 "Red Cap Cards",
 "Redecker",
@@ -1056,7 +1057,11 @@
 "The Regional Assembly of Text",
 "The Vintage List",
 "United Athle"
-]
+],
+"gone": {
+"RoToTo": "2026-12-29",
+"orSlow": "2026-12-29"
+}
 },
 "Herring Shoes": {
 "sale": [
@@ -1147,7 +1152,6 @@
 "sale": [
 "Alan Paine",
 "Astorflex",
-"Baracuta",
 "L'impermeabile",
 "Stetson",
 "Tela Genova",
@@ -1176,7 +1180,10 @@
 "One Off Pieces",
 "Paraboot",
 "Sebago"
-]
+],
+"gone": {
+"Baracuta": "2026-12-29"
+}
 },
 "The Local Merchants": {
 "sale": [
@@ -1265,6 +1272,7 @@
 "Adidas",
 "And Wander",
 "A.P.C.",
+"Brain Dead",
 "Butter Goods",
 "Carhartt",
 "CAYL",
@@ -1337,7 +1345,6 @@
 "Baglady",
 "Birth of The Teenager",
 "Blundstone",
-"Brain Dead",
 "Flip",
 "Good Advice",
 "Heroin",
@@ -1408,7 +1415,6 @@
 "G Tool",
 "Heroin Skateboards",
 "Hockey",
-"HUF x Land Cruiser",
 "Ice Cream",
 "Karhu",
 "Medicom",
@@ -1830,11 +1836,9 @@
 "Amour Foo",
 "__AND__OTHERS",
 "Anthology Recordings",
-"ARCANE DYNAMICS",
 "A RECORDINGS",
 "Artsy Records",
 "ASTOR PLACE",
-"Atlantic",
 "Autotune The World",
 "AWESOME TAPES FROM AFRICA",
 "BACKWOODZ STUDIOZ / RHYMESAYERS",
@@ -1865,6 +1869,7 @@
 "CHERRY RED",
 "CHERRY RED RECORDS",
 "Chess Records",
+"Chiswick",
 "CHRYSALIS RECORDS",
 "City Slang",
 "CITY SLANG(ROM)",
@@ -1921,7 +1926,6 @@
 "EARTH RECORDINGS",
 "Eastern Glow",
 "EAST/WEST DOMESTIC",
-"EDSEL",
 "ELEFANT",
 "ELEKTRA",
 "EMI",
@@ -1941,6 +1945,7 @@
 "FIRE RECORDS",
 "FISH PEOPLE",
 "FLATSPOT RECORDS",
+"FLORID",
 "FOREVER LIVING ORIGINALS",
 "Futures Music Group",
 "Ganter",
@@ -2000,8 +2005,8 @@
 "LOOSE MUSIC",
 "LTM PUBLISHING LIMIT",
 "Majikick",
+"MANAGARM MUSIKVERLAG",
 "Mass Appeal",
-"MATADOR RECORDS",
 "MATINEE RECORDINGS",
 "MELODIC LTD",
 "MEMETUNE",
@@ -2165,8 +2170,6 @@
 "UMC - Polydor",
 "UMC - UMC",
 "UMC - Uni/Island",
-"UMC - Virgin International",
-"UMR/EMI",
 "UMR/MERCURY",
 "UNI",
 "UPSET THE RHYTHM",
@@ -3657,7 +3660,6 @@
 "Olaplex",
 "OMNI",
 "OPI",
-"Osmo",
 "Paco Rabanne",
 "Parfums de Marly",
 "Parlux",
@@ -3690,7 +3692,6 @@
 "Tanning Juice",
 "The Fox Tan",
 "Tiffany & Co.",
-"Tom Ford",
 "Torriden",
 "TRESemme",
 "TYMO",
@@ -3723,7 +3724,11 @@
 "Made By Mitchell",
 "Maison Crivelli",
 "Melite Parfums"
-]
+],
+"gone": {
+"Osmo": "2026-12-29",
+"Tom Ford": "2026-12-29"
+}
 },
 "Allbeauty": {
 "sale": [
@@ -3773,7 +3778,6 @@
 "Nivea",
 "Paul Mitchell",
 "Perricone MD",
-"philosophy",
 "Prada",
 "Rabanne",
 "RMS Beauty",
@@ -3800,7 +3804,10 @@
 "Le Labo",
 "Roberto Cavalli",
 "Sample"
-]
+],
+"gone": {
+"philosophy": "2026-12-29"
+}
 },
 "Escentual": {
 "sale": [
@@ -3917,7 +3924,7 @@
 "Mustela",
 "Ormonde Jayne",
 "PAYOT",
-"philosophy",
+"Philosophy",
 "Phyto",
 "Shea Moisture",
 "Topicrem",
@@ -4549,7 +4556,6 @@
 "Michael Giacchino",
 "Mickey 17",
 "Minutemen",
-"Mitski",
 "Mom Jeans",
 "Mortal Kombat",
 "M. Son Of The Century",
@@ -4735,7 +4741,6 @@
 "Dickies (The)",
 "Dinosaur Jr",
 "Dire Straits",
-"Distillers (The)",
 "Divide and Dissolve",
 "Doctor Who",
 "Dog Unit",
@@ -4976,8 +4981,12 @@
 "Ormella",
 "Outlander",
 "Ozzy Osbourne & Black Sabbath",
-"Pain of Salvation"
-]
+"Pain of Salvation",
+"Palaye Royale"
+],
+"gone": {
+"Mitski": "2026-12-29"
+}
 },
 "Bear Tree Records": {
 "sale": [
@@ -6630,7 +6639,6 @@
 "Bismillah Khan",
 "Björk",
 "Black Sabbath",
-"Blondie",
 "Blue Smiley",
 "Boards Of Canada",
 "Bob Andy",
@@ -6844,7 +6852,6 @@
 "Joan Baez",
 "Joaquin Rodrigo",
 "Joe Brown",
-"Joe Walsh",
 "Johannes Brahms",
 "Johann Sebastian Bach",
 "John Coltrane",
@@ -6856,7 +6863,6 @@
 "KÁRYYN",
 "Kasabian",
 "Kassidy",
-"Kate Bush",
 "KC Flightt",
 "Keane (00s)",
 "Kenickie",
@@ -6900,7 +6906,6 @@
 "Marc Almond",
 "Marianne Faithfull",
 "Mark Kaplan, David Kaplan",
-"Marshall Chapman",
 "Martha",
 "Marvin Gaye",
 "mary in the junkyard",
@@ -6964,7 +6969,11 @@
 "Orchestral Manoeuvres In The Dark",
 "Original Cast Recording",
 "Original Soundtrack",
-"Orleans"
+"Orleans",
+"Our Tribe",
+"Paganini",
+"Pandit Ashesh Bandopadhyaya",
+"Pandit Ram Narayan"
 ]
 },
 "Vinyl Exchange": {
@@ -7028,6 +7037,7 @@
 "Bob Dylan",
 "Bob Marley and The Wailers",
 "Bob Mould",
+"BOB VYLAN",
 "BOOGIE DOWN PRODUCTIONS",
 "BOOTSY'S RUBBER BAND",
 "BOSTON",
@@ -7094,8 +7104,8 @@
 "DEVO",
 "DEWOLFF",
 "Dinosaur Jr",
+"DISRUPTERS",
 "DJ DAY",
-"DJ GOCE",
 "DJ PAUL ELSTAK",
 "DJ RECTANGLE",
 "DJ Tails and Noizer",
@@ -7209,7 +7219,6 @@
 "Julian Cope",
 "JUPITER",
 "JøTNARR",
-"Kate Bush",
 "K-DEF & DACAPO",
 "KEITH BARROW",
 "KELLE PATTERSON",
@@ -7279,14 +7288,12 @@
 "MILT JACKSON",
 "Mitski",
 "MOBB DEEP",
-"Moby",
 "MONOCORE",
 "MONOLAKE",
 "MORDRED",
 "Morrissey",
 "Motorhead",
 "Mott The Hoople",
-"MUDHONEY",
 "MUGSTAR",
 "MURS",
 "MY BLOODY VALENTINE",
@@ -7339,6 +7346,7 @@
 "PUMP PANEL",
 "Queen",
 "Radiohead",
+"RAGE",
 "RAMONES",
 "RANCID",
 "RANDY MEISNER",
@@ -7347,7 +7355,6 @@
 "RAY CHARLES",
 "RECONDITE",
 "RED RUM CLUB",
-"REKAB",
 "RE-PRODUCTIVE",
 "REVEREND BIZARRE",
 "REVOLUTIONARIES",
@@ -7369,7 +7376,9 @@
 "RON CARTER",
 "RONNIE SPECTOR",
 "Rosalia",
-"Roxy Music"
+"Roxy Music",
+"Royal Blood",
+"RUDI"
 ]
 },
 "Triads": {
@@ -7517,110 +7526,120 @@
 },
 "Fenwick": {
 "sale": [
-"Antler",
 "Baby Breeza",
 "Barbour",
+"Barbour International",
+"Barbour Lifestyle",
+"Barker and Stonehouse",
 "Belstaff",
 "Billionaire Boys Club",
+"Bobbi Brown",
 "Boss",
-"BOSS Home",
-"By Parra",
-"Calvin Klein",
+"Boss Home",
+"Bugaboo",
 "Carhartt WIP",
-"Columbia",
-"Dartington",
+"Clinique",
+"Clos de I'Eglise",
+"Cybex",
+"dEUS",
 "Diesel",
 "Dior",
-"Dom Perignon",
+"Ergobaby",
 "Farah",
+"FINNSON",
 "Fred Perry",
 "Gant",
-"Green Pan",
-"Ice Cream",
-"Joseph Joseph",
+"Happy Socks",
+"Hype",
+"Jack & Jones",
+"Jack & Jones Junior",
+"Karl Lagerfeld",
 "Kuhn Rikon",
 "Lacoste",
-"Le Creuset",
+"La Mer",
 "Levi's®",
-"Libra Interiors",
-"Lorentz",
-"Mikasa",
-"Moet & Chandon",
-"Moose Knuckles",
+"Lifetime Brands",
+"Lyle & Scott",
+"Mayoral",
 "Name It",
-"Name it Mini",
-"Nkuku",
+"Name it Kid",
+"New Balance",
+"Ninja",
+"None",
 "Nudie Jeans",
-"ONLY",
-"Only & Sons",
+"OMG Accessories",
+"Our Place",
+"Paige",
+"Parlez",
 "Polo Ralph Lauren",
 "PS Paul Smith",
-"Purebaby",
-"Schleich",
-"Secrid",
-"SMEG",
-"Thule",
-"Tommy Hilfiger",
-"True Religion",
-"Virginia",
-"Yeti Uk"
-],
-"other": [
-"Ablo Blommeart",
-"Addison Ross",
-"Ad Gefrin",
-"Amaretti Del Chiostro",
-"Bedeck of Belfast",
-"Bloomingville",
-"Brugal",
-"Byredo",
-"CHANEL",
-"Chilly's Bottles",
-"Clinique",
-"Emma Bridgewater",
-"Estée Lauder",
-"Fenwick Hampers",
-"Frederic Malle",
-"Gabby’s Dollhouse",
-"Glendronach",
-"Great Pretenders",
-"Hot Wheels",
-"HUGO BOSS",
-"Jellycat",
-"Joie",
-"Kings Gin",
-"Lancome",
-"La Prairie",
-"Leapfrog",
-"LEGO",
-"Le Labo",
-"Light And Living",
-"Lines Behind",
-"Maison Francis Kurkdjian",
-"Midori",
-"Nardi SPA",
-"New Balance",
-"Our Place",
-"Paw Patrol",
-"Pokemon",
-"Present Time",
-"Rainbow Designs",
-"Russell Hobbs",
-"SAGE",
+"Pyrex",
 "Samsonite",
 "Samsung",
-"Shiseido",
-"Sonos",
-"Sony",
+"Skip Hop",
+"The North Face",
+"TIRTIR",
+"Tommy Hilfiger",
+"True Religion",
+"UGG",
+"Umbro",
+"Vital Baby",
+"Wax London"
+],
+"other": [
+"Acqua Di Parma",
+"Adidas",
+"Anna + Nina",
+"Archies",
+"Augustinus Bader",
+"Aurora",
+"Aveda",
+"Barbour Beacon",
+"Beauty Of Joseon",
+"Birkenstock",
+"black-lines",
+"Boutinot",
+"By Parra",
+"Byredo",
+"Charlotte Tilbury",
+"Chilly's Bottles",
+"Clarins",
+"Cole Haan",
+"Dents",
+"Diptyque",
+"Dolce & Gabbana",
+"Elizabeth Scarlett",
+"Estée Lauder",
+"Giorgio Armani Colour",
+"Glasgow Distillery",
+"Golden Union",
+"Hearach",
+"Jellycat",
+"Kaemingk",
+"Lancome",
+"La Prairie",
+"LEGO",
+"Little Dutch",
+"Liz Earle",
+"Lochlea",
+"Matiere Premiere",
+"Michael Kors",
+"NARS",
+"Neal's Yard Remedies",
+"ON",
+"Only & Sons",
+"Owala",
+"Philip Kingsley",
+"Rabanne",
+"Simon Carter",
+"Sole Ldn",
 "Stanley",
-"STARSKIN",
-"Sylvanian Families",
-"The Silk Collection",
 "Timberland",
-"Tokyo",
-"Urban Nature Culture",
-"Vtech",
-"Woodford Reserve"
+"Tocca",
+"Tom Ford",
+"Tweezerman",
+"Veja",
+"WILD NUTRITION"
 ],
 "gone": {
 "Lina Stores": "2026-12-29",
@@ -7628,15 +7647,9 @@
 "Mugler": "2026-12-29",
 "Christy": "2026-12-29",
 "Molton Brown": "2026-12-29",
-"The North Face": "2026-12-29",
 "Dr Martens": "2026-12-29",
 "Fenwick at Home": "2026-12-29",
 "American Tourister": "2026-12-29",
-"Ninja": "2026-12-29",
-"None": "2026-12-29",
-"Lifetime Brands": "2026-12-29",
-"New Balance": "2026-12-29",
-"Wax London": "2026-12-29",
 "Tonies": "2026-12-29",
 "Hermes": "2026-12-29",
 "Lancome": "2026-12-29",
@@ -7647,18 +7660,14 @@
 "Known Nutrition": "2026-12-29",
 "Zwilling": "2026-12-29",
 "Lustre": "2026-12-29",
-"TIRTIR": "2026-12-29",
 "Benefit": "2026-12-29",
 "Cath Kidston": "2026-12-29",
 "Rockahula": "2026-12-29",
 "Giorgio Armani": "2026-12-29",
 "Kappy Design": "2026-12-29",
 "The Fine Bedding Company": "2026-12-29",
-"Name it Kid": "2026-12-29",
 "LIL ATELIER": "2026-12-29",
-"UGG": "2026-12-29",
 "Westman Atelier": "2026-12-29",
-"Pyrex": "2026-12-29",
 "New Era": "2026-12-29",
 "Schott": "2026-12-29",
 "Veja": "2026-12-29",
@@ -7668,7 +7677,6 @@
 "Charbonnel et Walker": "2026-12-29",
 "Simon Carter": "2026-12-29",
 "Steepletone": "2026-12-29",
-"Samsonite": "2026-12-29",
 "Selected": "2026-12-29",
 "TCL": "2026-12-29",
 "Revolution": "2026-12-29",
@@ -7688,16 +7696,38 @@
 "Dolce & Gabbana": "2026-12-29",
 "Ormonde Jayne": "2026-12-29",
 "Ferghettina": "2026-12-29",
-"Barbour International": "2026-12-29",
-"Parlez": "2026-12-29",
 "Ed Hardy": "2026-12-29",
-"Samsung": "2026-12-29",
-"Barbour Lifestyle": "2026-12-29",
 "Nyetimber": "2026-12-29",
 "LG": "2026-12-29",
 "Krug": "2026-12-29",
 "GUERLAIN": "2026-12-29",
-"Jack & Jones": "2026-12-29"
+"Antler": "2026-12-29",
+"Dartington": "2026-12-29",
+"Nkuku": "2026-12-29",
+"Virginia": "2026-12-29",
+"Mikasa": "2026-12-29",
+"Moet & Chandon": "2026-12-29",
+"ONLY": "2026-12-29",
+"Yeti Uk": "2026-12-29",
+"Secrid": "2026-12-29",
+"Green Pan": "2026-12-29",
+"Only & Sons": "2026-12-29",
+"Lorentz": "2026-12-29",
+"Purebaby": "2026-12-29",
+"Joseph Joseph": "2026-12-29",
+"Schleich": "2026-12-29",
+"By Parra": "2026-12-29",
+"Name it Mini": "2026-12-29",
+"BOSS Home": "2026-12-29",
+"Calvin Klein": "2026-12-29",
+"Moose Knuckles": "2026-12-29",
+"Dom Perignon": "2026-12-29",
+"SMEG": "2026-12-29",
+"Thule": "2026-12-29",
+"Libra Interiors": "2026-12-29",
+"Columbia": "2026-12-29",
+"Ice Cream": "2026-12-29",
+"Le Creuset": "2026-12-29"
 }
 },
 "Kick Game": {
@@ -7778,7 +7808,6 @@
 "Cav Empt",
 "CDG Shirt",
 "Craig Green",
-"Denim Tears",
 "Hoka",
 "Homme",
 "Junya Watanabe",
@@ -7811,6 +7840,7 @@
 "Choosing Keeping",
 "Christopher Nemeth",
 "Cosma Era",
+"Denim Tears",
 "Factory900",
 "Freitag",
 "Fugazi",
@@ -7837,7 +7867,10 @@
 "Stussy",
 "Timberland",
 "Veilance"
-]
+],
+"gone": {
+"Denim Tears": "2026-12-29"
+}
 },
 "Represent": {
 "sale": [
@@ -8142,7 +8175,6 @@
 "GSI",
 "GSI Outdoors",
 "Haglofs",
-"Harvey Maps",
 "Helinox",
 "Highlander",
 "Hydro Flask",
@@ -8207,7 +8239,8 @@
 "Scarpa"
 ],
 "gone": {
-"Sorbothane": "2026-12-29"
+"Sorbothane": "2026-12-29",
+"Harvey Maps": "2026-12-29"
 }
 },
 "Montane": {
@@ -8674,17 +8707,19 @@
 "Casablanca",
 "CHÉ",
 "Comme des GarÃ§ons Homme Plus",
+"Comme des Garçons Homme Plus",
 "Comme Des Garçons Shirt",
-"Dolce & Gabbana",
 "DRIES VAN NOTEN",
 "Jil Sander",
 "J.W. Anderson",
 "Kiko Kostadinov",
+"Lemaire",
 "Marni",
 "NN07",
 "Norda",
 "ON",
 "Our Legacy",
+"Purple Brand",
 "Rier",
 "SAGE NATION",
 "Tom Ford",
@@ -8695,10 +8730,10 @@
 ],
 "other": [
 "Alexander McQueen",
-"ALOHAS",
 "Autry",
 "Carhartt WIP",
-"Drôle de Monsieur",
+"Courrèges",
+"Diemme",
 "Fendi",
 "Fusalp",
 "G.H. Bass",
@@ -8706,17 +8741,18 @@
 "Hogan",
 "ISABEL MARANT",
 "Jacquemus",
-"Lemaire",
+"Junya Watanabe MAN",
+"Maison MIHARA YASUHIRO",
 "MKI Miyuki Zoku",
 "Moncler",
-"Moncler Grenoble",
 "Moon Boot",
 "New Balance",
 "PACE",
 "Perfect Moment",
 "Polo Ralph Lauren",
 "Prada",
-"Purple Brand",
+"Ray-Ban",
+"RC Outdoor Supply",
 "Represent",
 "RHUDE",
 "Rick Owens",
@@ -8731,7 +8767,10 @@
 "Vivienne Westwood",
 "Willy Chavarria",
 "Y-3"
-]
+],
+"gone": {
+"Dolce & Gabbana": "2026-12-29"
+}
 },
 "Machine-A": {
 "sale": [],
@@ -10972,7 +11011,8 @@
 "Puckator",
 "Rose Gauntlet Entertainment",
 "Topps",
-"Weird Giraffe Games"
+"Weird Giraffe Games",
+"Zatu"
 ]
 },
 "JSAUX": {
@@ -10992,7 +11032,8 @@
 "Xquisite"
 ],
 "other": [
-"ASUS"
+"ASUS",
+"Nintendo"
 ]
 },
 "Handtec": {
@@ -11105,7 +11146,7 @@
 "Norstone",
 "QED",
 "Sensis",
-"SMEG",
+"Smeg",
 "Vivanco"
 ]
 },
@@ -11520,12 +11561,13 @@
 "Aries",
 "Asics",
 "Berner Kuhl",
+"Brain Dead",
 "Bryan Jimenèz",
 "Carhartt WIP",
 "Cav Empt",
 "Champion",
 "Comme Des Garçons BLACK",
-"Comme Des Garçons Homme Plus",
+"Comme des Garçons Homme Plus",
 "Converse",
 "C.P. Company",
 "Crocs",
@@ -11572,7 +11614,6 @@
 "other": [
 "Alpha Industries",
 "BD Barcelona",
-"Brain Dead",
 "Byce",
 "Comme Des Garçons Wallet",
 "G Shock",
@@ -11596,7 +11637,10 @@
 "WACKO MARIA",
 "Y-3",
 "YETI"
-]
+],
+"gone": {
+"Comme Des Garçons Homme Plus": "2026-12-29"
+}
 },
 "Pockets": {
 "sale": [],
@@ -12379,7 +12423,7 @@
 "Barbour",
 "Barbour International",
 "BEDECK",
-"Bedeck of Belfast",
+"BEDECK OF BELFAST",
 "BENEFIT",
 "BISCUITEERS",
 "BOSCH",
@@ -12392,7 +12436,7 @@
 "Coach",
 "Colorful Standard",
 "COTTAGE DELIGHT",
-"Dartington",
+"DARTINGTON",
 "DEXAM",
 "DEYONGS",
 "Dyson",
@@ -12404,19 +12448,19 @@
 "Gant",
 "Gatineau",
 "Gisela Graham",
-"Green Pan",
+"GREENPAN",
 "HIGHBURY",
 "INDUSTRIE",
 "Jean Paul Gaultier",
 "Jellycat",
-"Joseph Joseph",
+"JOSEPH JOSEPH",
 "JUDGE",
 "KATIE LOXTON",
 "KEEL",
 "KENWOOD",
 "KITCHENAID",
 "Lauren Ralph Lauren",
-"Le Creuset",
+"LE CREUSET",
 "Levi's®",
 "MARELLA",
 "MARVINS MAGIC",
@@ -12432,7 +12476,7 @@
 "NUTRIBULLET",
 "ONLY",
 "OXO",
-"PAIGE",
+"Paige",
 "PAOLETTI",
 "PART TWO",
 "Paul Smith",
@@ -12452,7 +12496,7 @@
 "Samsonite",
 "SANDERSON",
 "SANDERSON X NT",
-"SMEG",
+"Smeg",
 "SOPHIE CONRAN",
 "STELLAR",
 "Swarovski",
@@ -12482,16 +12526,16 @@
 "BEYBLADE",
 "BIANCA FINE LINENS",
 "Bluey",
-"BOBBI BROWN",
+"Bobbi Brown",
 "CAPRICE",
 "CELLARDINE",
 "CHARBONNEL ET WALKER",
-"CHARLOTTE TILBURY",
+"Charlotte Tilbury",
 "Chilly's",
 "CREME DOR",
 "Dermalogica",
 "ELIE BEAUMONT",
-"Emma Bridgewater",
+"EMMA BRIDGEWATER",
 "EVERY STATE",
 "Falke",
 "FEVERTREE",
@@ -12506,7 +12550,7 @@
 "KKNEKKI",
 "La Mer",
 "LAVAZZA",
-"Leapfrog",
+"LEAPFROG",
 "LEGO",
 "L'Occitane",
 "LONDON CASHMERE COMPANY",
@@ -12518,7 +12562,7 @@
 "OBJECT",
 "ONE HUNDRED STARS",
 "PADDYWAX",
-"Present Time",
+"PRESENT TIME",
 "PRINTWORKS",
 "RO&ZO",
 "ROCOCO CHOCOLATES",
@@ -12530,20 +12574,24 @@
 "STACKERS",
 "Swole Panda",
 "THE EARTHY",
-"The Silk Collection",
+"THE SILK COLLECTION",
 "TOP MODEL",
 "TOTES",
 "UGG",
 "University Games",
 "Venchi",
-"Vtech",
+"VTECH",
 "WELB ORGANICS"
 ],
 "gone": {
-"Smeg": "2026-12-29",
-"JOSEPH JOSEPH": "2026-12-29",
 "KitchenAid": "2026-12-29",
-"LE CREUSET": "2026-12-29"
+"Bedeck of Belfast": "2026-12-29",
+"SMEG": "2026-12-29",
+"Joseph Joseph": "2026-12-29",
+"Dartington": "2026-12-29",
+"PAIGE": "2026-12-29",
+"Green Pan": "2026-12-29",
+"Le Creuset": "2026-12-29"
 }
 },
 "Daniel of Windsor": {
@@ -12630,7 +12678,7 @@
 "ON Running",
 "ORCHARD",
 "Pai",
-"Paw Patrol",
+"PAW Patrol",
 "Pinch of colour",
 "Playmobil",
 "Pop! Vinyl",
@@ -12670,7 +12718,7 @@
 "Alternative Tentacles",
 "American Leather Records",
 "Anxious & Angry",
-"ARCANE DYNAMICS",
+"Arcane Dynamics",
 "Asian Man",
 "Atlantic Records",
 "Bathetic",
@@ -12830,7 +12878,10 @@
 "Ugly Pop",
 "Used",
 "Willowtip"
-]
+],
+"gone": {
+"ARCANE DYNAMICS": "2026-12-29"
+}
 },
 "DJ Kit": {
 "sale": [
@@ -13231,7 +13282,6 @@
 "Ernest's Way",
 "Eros",
 "Esencia",
-"ESHU Records",
 "E Soul Cultura",
 "Especial",
 "ETC Records",
@@ -13301,7 +13351,6 @@
 "Hot Biscuit Recordings",
 "Hot Casa Records",
 "Hotmix Records",
-"Hot Mule",
 "Hottwerk Records",
 "Houndstooth",
 "House City Records",
@@ -13382,13 +13431,13 @@
 "M.A.D RECORDS",
 "Maestropolis",
 "Magic Feet",
-"Magic Wand",
 "Maison Mere",
 "Major Keys",
 "Makesense Records",
 "Mannequin",
 "M.A.P.",
 "MasterSounds",
+"Matasuna Records",
 "Mate",
 "MAW Records",
 "Maybee Hill Music",
@@ -13425,7 +13474,9 @@
 "Movement and soul",
 "MOXY MUZIK",
 "M Plant",
-"MR BONGO"
+"MR BONGO",
+"Mukatsuku",
+"Multi Culti"
 ]
 },
 "Defected": {
@@ -13504,6 +13555,7 @@
 "Alghabra Parfums",
 "Al Haramain",
 "Amouage",
+"Anfas",
 "Argos",
 "Armaf",
 "ARMANI",
@@ -13527,7 +13579,7 @@
 "Carner Barcelona",
 "Carolina Herrera",
 "Cartier",
-"CHANEL",
+"Chanel",
 "Chloé",
 "Christian Dior",
 "Clive Christian",
@@ -13592,7 +13644,6 @@
 "Malbrum",
 "Mancera",
 "Marc-Antoine",
-"Masque Milano",
 "Matiere Premiere",
 "Memo Paris",
 "Meo Fusciuni",
@@ -13642,6 +13693,7 @@
 "Sora Dora",
 "Sospiro Perfumes",
 "Spirit of Kings",
+"Stephane Humber Lucas 777",
 "Stephane Humbert Lucas 777",
 "Strangelove NYC",
 "Testament London",
@@ -13680,14 +13732,17 @@
 "Byron Parfums",
 "Chloe Atelier des Fleurs",
 "Coach",
+"DKNY",
 "Eight & Bob",
 "Filippo Sorcinelli",
 "Giardino Benessere",
 "HUGO BOSS",
 "Issey Miyake",
+"Jacques Bogart",
 "Jennifer Lopez",
 "Jessica Simpson",
 "Kenneth Cole",
+"Kenzo",
 "Lattafa Perfumes",
 "Laurent Mazzone",
 "Le Labo",
@@ -13696,6 +13751,7 @@
 "Moschino",
 "Moth and Rabbit",
 "Onskad",
+"Oscar De La Renta",
 "Perry Ellis",
 "Ralph Lauren",
 "Rasasi",
@@ -13705,7 +13761,11 @@
 "The Elemental Fragrances",
 "The Harmonist",
 "V Canto"
-]
+],
+"gone": {
+"CHANEL": "2026-12-29",
+"Masque Milano": "2026-12-29"
+}
 },
 "Content Beauty": {
 "sale": [
@@ -13730,7 +13790,7 @@
 "Taylor + Thomas",
 "The Vegan Food Wrap Company",
 "The White Briefs",
-"Wild Nutrition",
+"WILD NUTRITION",
 "Woron"
 ],
 "other": [
@@ -13782,7 +13842,10 @@
 "Weleda",
 "Wilder Botanics",
 "Wonderblush"
-]
+],
+"gone": {
+"Wild Nutrition": "2026-12-29"
+}
 },
 "Oh My Cream": {
 "sale": [
@@ -13831,7 +13894,6 @@
 "Skin1004",
 "Skin Office Paris",
 "Slip",
-"Sunday Riley",
 "Susanne Kaufmann",
 "Talm",
 "Tata Harper",
@@ -13862,9 +13924,13 @@
 "Racyne",
 "Seoni",
 "Skin Diligent",
+"Sunday Riley",
 "Versatile Paris",
 "Wellnote"
-]
+],
+"gone": {
+"Sunday Riley": "2026-12-29"
+}
 },
 "Bravur": {
 "sale": [],
@@ -14063,8 +14129,9 @@
 "Scandiborn": {
 "sale": [
 "Bigjigs Toys",
+"Cloud B",
 "CuddleCo",
-"Finnson",
+"FINNSON",
 "Globber",
 "Heless",
 "Inspire My Play",
@@ -14112,7 +14179,10 @@
 "Trixie",
 "Yoto",
 "Zuri House"
-]
+],
+"gone": {
+"Finnson": "2026-12-29"
+}
 },
 "Natural Baby Shower": {
 "sale": [
@@ -14131,14 +14201,14 @@
 "Bugaboo",
 "Charlie Crane",
 "Childs Farm",
-"CYBEX",
+"Cybex",
 "Done By Deer",
 "Doomoo",
 "Elodie Details",
 "Elvie",
 "Ergobaby",
 "Etta Loves",
-"Finnson",
+"FINNSON",
 "Gaia Baby",
 "Globber",
 "iCandy",
@@ -14197,7 +14267,7 @@
 "Hoppstar",
 "KAOS",
 "Lansinoh",
-"Leapfrog",
+"LEAPFROG",
 "Mama Shack",
 "Merino Kids",
 "Naturally Sheepskins",
@@ -14210,11 +14280,13 @@
 "Splash About",
 "The Little Bumble Co.",
 "The Zoofamily",
-"Vtech",
+"VTECH",
 "Wildride"
 ],
 "gone": {
-"Icandy": "2026-12-29"
+"Icandy": "2026-12-29",
+"Finnson": "2026-12-29",
+"CYBEX": "2026-12-29"
 }
 },
 "Mamas & Papas": {
@@ -14226,7 +14298,7 @@
 "BIBS World",
 "Brezza",
 "Bugaboo",
-"CYBEX",
+"Cybex",
 "Doona",
 "Egg",
 "Globber",
@@ -14235,7 +14307,7 @@
 "Joie",
 "Joolz",
 "Kit & Kin",
-"Leapfrog",
+"LEAPFROG",
 "Love to Dream",
 "Mam",
 "Maxi-Cosi",
@@ -14248,7 +14320,7 @@
 "Snuz",
 "Tommee Tippee",
 "Venicci",
-"Vtech"
+"VTECH"
 ],
 "other": [
 "Baby Einstein",
@@ -14269,7 +14341,10 @@
 "Zello"
 ],
 "gone": {
-"Icandy": "2026-12-29"
+"Icandy": "2026-12-29",
+"Vtech": "2026-12-29",
+"CYBEX": "2026-12-29",
+"Leapfrog": "2026-12-29"
 }
 },
 "Trotters": {
@@ -14782,11 +14857,12 @@
 "Byredo",
 "Canada Goose",
 "Cartier",
-"CHANEL",
+"Charlotte Tilbury",
 "Chloé",
 "Chocolate",
 "Coach",
 "Dior",
+"Diptyque",
 "Emporio Armani",
 "Funko",
 "Gift with Purchase",
@@ -14796,12 +14872,14 @@
 "HAY",
 "Jellycat",
 "Jimmy Choo",
+"La Mer",
 "LEGO",
 "Loewe",
 "Maison Margiela",
 "Moncler",
 "Montblanc",
 "ON",
+"Paige",
 "Polo Ralph Lauren",
 "Prada",
 "Samsung",
@@ -14866,12 +14944,13 @@
 "Acne Studios",
 "Adidas",
 "Aesop",
+"Augustinus Bader",
 "Barbour",
 "Byredo",
 "Carhartt WIP",
 "Creed",
+"Diptyque",
 "DRIES VAN NOTEN",
-"Emma Bridgewater",
 "Gold",
 "Jellycat",
 "Kapital",
@@ -15200,7 +15279,6 @@
 "Bremont",
 "Bvlgari",
 "Cartier",
-"CHANEL",
 "Doxa",
 "Garmin",
 "Grand Seiko",
@@ -15226,7 +15304,6 @@
 "Calvin Klein",
 "Cartier",
 "Casio",
-"CHANEL",
 "CITIZEN",
 "Coach",
 "Doxa",
@@ -15262,7 +15339,6 @@
 "Bremont",
 "Bvlgari",
 "Cartier",
-"CHANEL",
 "Doxa",
 "Garmin",
 "Georg Jensen",
@@ -15335,9 +15411,12 @@
 "Ariana Grande",
 "ARMANI",
 "Atkinsons",
+"Augustinus Bader",
+"Aveda",
 "Axis-Y",
 "Beauty Of Joseon",
 "Biodance",
+"Bobbi Brown",
 "Burberry",
 "Bvlgari",
 "Calvin Klein",
@@ -15369,6 +15448,7 @@
 "Kiss",
 "Laboratory Perfumes",
 "Lacoste",
+"La Mer",
 "La Roche-Posay",
 "L'Occitane",
 "Maison Margiela",
@@ -15385,6 +15465,7 @@
 "Mugler",
 "Nailberry",
 "Narciso Rodriguez",
+"Philip Kingsley",
 "Prada",
 "Rabanne",
 "Ralph Lauren",
@@ -15409,17 +15490,23 @@
 "Accessories",
 "Acqua Di Parma",
 "Aesop",
+"Augustinus Bader",
+"Aveda",
 "Beauty Of Joseon",
 "Biodance",
+"Bobbi Brown",
 "Byredo",
+"Charlotte Tilbury",
 "Chloé",
 "Creed",
 "Dermalogica",
+"Diptyque",
 "Dyson",
 "Elemis",
 "Frederic Malle",
 "Hermes",
 "Juliette Has A Gun",
+"La Mer",
 "La Prairie",
 "Le Labo",
 "L'Occitane",
@@ -15432,6 +15519,7 @@
 "Olverum",
 "Parfums de Marly",
 "Penhaligon's",
+"Philip Kingsley",
 "RMS Beauty",
 "Shiseido",
 "Skin1004",
@@ -15445,12 +15533,15 @@
 "other": [
 "Acqua Di Parma",
 "Aesop",
+"Augustinus Bader",
+"Aveda",
 "Balenciaga",
 "Bdk Parfums",
 "Beauty Of Joseon",
 "Biodance",
 "BORNTOSTANDOUT",
 "Byredo",
+"Charlotte Tilbury",
 "CosRx",
 "Creed",
 "Dermalogica",
@@ -15460,6 +15551,7 @@
 "Innersense",
 "Juliette Has A Gun",
 "Laboratory Perfumes",
+"La Mer",
 "La Prairie",
 "La Roche-Posay",
 "Le Labo",
@@ -15472,6 +15564,7 @@
 "Mirror Water",
 "Molton Brown",
 "Odacite",
+"Philip Kingsley",
 "RMS Beauty",
 "SACHAJUAN",
 "Shark",
@@ -15490,6 +15583,8 @@
 "Abercrombie & Fitch",
 "Aramis",
 "Armaf",
+"Aveda",
+"Bobbi Brown",
 "Britney Spears",
 "Burberry",
 "Bvlgari",
@@ -15559,6 +15654,7 @@
 "Green People",
 "Kerastase",
 "Molton Brown",
+"Philip Kingsley",
 "Skin1004",
 "Solgar",
 "Ultrasun",
@@ -15569,6 +15665,7 @@
 "sale": [],
 "other": [
 "Aesop",
+"Aveda",
 "Braun",
 "Calvin Klein",
 "CosRx",
@@ -15581,6 +15678,7 @@
 "Michael Kors",
 "Moschino",
 "Nailberry",
+"Philip Kingsley",
 "SACHAJUAN",
 "Shiseido",
 "Ultrasun",
@@ -15596,8 +15694,8 @@
 "Funko",
 "Harry Potter",
 "Jazz",
+"Nintendo",
 "Peter Gabriel",
-"Pokemon",
 "The Beatles",
 "U2",
 "Xbox"
@@ -16103,34 +16201,6 @@
 "Y-3"
 ]
 },
-"Michael Chell": {
-"sale": [],
-"other": [
-"Accessories",
-"Axel Arigato",
-"Boss",
-"Canada Goose",
-"Colorful Standard",
-"Drôle de Monsieur",
-"Fred Perry",
-"Howlin",
-"KEEN",
-"Les Deux",
-"Maharishi",
-"Moncler",
-"Norse Projects",
-"Nudie Jeans",
-"Parlez",
-"RoToTo",
-"Schott NYC",
-"Service Works",
-"Snow Peak",
-"Stone Island",
-"Sunspel",
-"Universal Works",
-"Wax London"
-]
-},
 "LN-CC": {
 "sale": [],
 "other": [
@@ -16152,6 +16222,7 @@
 "Champion",
 "Chloé",
 "Coach",
+"Comme des Garçons Homme Plus",
 "Converse",
 "C.P. Company",
 "Crocs",
@@ -16290,6 +16361,7 @@
 "Casablanca",
 "CAYL",
 "Clarks Originals",
+"Comme des Garçons Homme Plus",
 "Common Projects",
 "Converse",
 "C.P. Company",
@@ -16476,8 +16548,11 @@
 "other": [
 "Accessories",
 "Aesop",
+"Augustinus Bader",
 "Byredo",
+"Charlotte Tilbury",
 "Creed",
+"Diptyque",
 "Maison Crivelli",
 "Off-White",
 "Parfums de Marly",
@@ -16518,7 +16593,6 @@
 "Death",
 "Harry Potter",
 "LEGO",
-"Pokemon",
 "Teenage Mutant Ninja Turtles"
 ]
 },
@@ -16557,20 +16631,19 @@
 "All Saints",
 "Barbour",
 "Bigjigs Toys",
+"Bobbi Brown",
+"Charlotte Tilbury",
 "Chocolate",
 "Clarins",
 "Clinique",
 "Coach",
-"Emma Bridgewater",
 "Gant",
 "Jellycat",
-"Joseph Joseph",
-"Le Creuset",
+"La Mer",
 "LEGO",
 "Molton Brown",
 "Montblanc",
 "Penhaligon's",
-"SAGE",
 "Tom Ford",
 "Tommy Hilfiger"
 ]
@@ -16579,12 +16652,9 @@
 "sale": [],
 "other": [
 "Barbour",
-"CHANEL",
 "Coach",
-"Dartington",
 "Dyson",
 "Jimmy Choo",
-"Joseph Joseph",
 "Molton Brown",
 "Montblanc"
 ]
@@ -16599,6 +16669,7 @@
 "HP",
 "Huawei",
 "Microsoft",
+"Nintendo",
 "Samsung",
 "Sony",
 "Xbox"
@@ -16732,6 +16803,7 @@
 "Kavu",
 "KEEN",
 "Lacoste",
+"Lyle & Scott",
 "Merrell",
 "Napapijri",
 "New Balance",
@@ -16853,7 +16925,6 @@
 "Carhartt",
 "Clarins",
 "Crocs",
-"Emma Bridgewater",
 "French Connection",
 "Lancome",
 "Molton Brown",
@@ -16955,12 +17026,19 @@
 "other": [
 "Bell & Ross",
 "Cartier",
-"CHANEL",
 "Longines",
 "Montblanc",
 "NOMOS Glashütte",
 "Oris",
 "TAG Heuer"
+]
+},
+"Satisfye": {
+"sale": [],
+"other": [
+"Accessories",
+"Nintendo",
+"Xbox"
 ]
 },
 "Firestorm Games": {
@@ -16971,9 +17049,6 @@
 "DISNEY",
 "Halloween",
 "LEGO",
-"Paw Patrol",
-"Pokemon",
-"Sylvanian Families",
 "Tonies"
 ]
 },
@@ -17009,23 +17084,13 @@
 "Harry Potter"
 ]
 },
-"Tonies": {
-"sale": [],
-"other": [
-"Bluey",
-"DISNEY",
-"Paw Patrol",
-"Pokemon"
-]
-},
 "Yoto": {
 "sale": [],
 "other": [
 "Accessories",
 "DISNEY",
 "Halloween",
-"Harry Potter",
-"Paw Patrol"
+"Harry Potter"
 ]
 },
 "PramWorld": {
@@ -17035,7 +17100,7 @@
 "BabyBjörn",
 "Bugaboo",
 "CuddleCo",
-"CYBEX",
+"Cybex",
 "Ergobaby",
 "iCandy",
 "Joie",
@@ -17050,7 +17115,7 @@
 "sale": [],
 "other": [
 "Bugaboo",
-"CYBEX",
+"Cybex",
 "iCandy",
 "Maxi-Cosi",
 "Nuna"
@@ -17062,7 +17127,6 @@
 "DISNEY",
 "Grass & Air",
 "Harry Potter",
-"Hot Wheels",
 "Oasis"
 ]
 },
