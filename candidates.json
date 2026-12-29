@@ -3,3768 +3,768 @@
   "name": "Google Store",
   "type": "Tech",
   "url": "https://store.google.com/gb/",
-  "feed": "rating"
- },
- {
-  "name": "OnePlus",
-  "type": "Tech",
-  "url": "https://www.oneplus.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Xiaomi",
-  "type": "Tech",
-  "url": "https://www.mi.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Motorola",
-  "type": "Tech",
-  "url": "https://www.motorola.com/gb/en/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Oppo",
   "type": "Tech",
   "url": "https://www.oppo.com/uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Realme",
   "type": "Tech",
   "url": "https://www.realme.com/uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Samsung",
   "type": "Tech",
   "url": "https://www.samsung.com/uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "giffgaff",
   "type": "Tech",
   "url": "https://www.giffgaff.com/mobile-phones",
-  "feed": "rating"
- },
- {
-  "name": "Mozillion",
-  "type": "Tech",
-  "url": "https://mozillion.com/",
-  "feed": "rating"
- },
- {
-  "name": "Music Magpie",
-  "type": "Tech",
-  "url": "https://www.musicmagpie.co.uk/store/",
-  "feed": "rating"
- },
- {
-  "name": "Reboxed",
-  "type": "Tech",
-  "url": "https://reboxed.co/",
-  "feed": "rating"
- },
- {
-  "name": "Envirofone",
-  "type": "Tech",
-  "url": "https://www.envirofone.com/",
-  "feed": "rating"
- },
- {
-  "name": "Clove",
-  "type": "Tech",
-  "url": "https://clove.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "The Big Phone Store",
-  "type": "Tech",
-  "url": "https://thebigphonestore.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Smartphones Direct",
   "type": "Tech",
   "url": "https://www.4gadgets.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Refurbed UK",
   "type": "Tech",
   "url": "https://www.refurbed.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Affordable Mobiles",
-  "type": "Tech",
-  "url": "https://www.affordablemobiles.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Mobiles.co.uk",
-  "type": "Tech",
-  "url": "https://www.mobiles.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Carphone Warehouse",
-  "type": "Tech",
-  "url": "https://www.carphonewarehouse.com/",
-  "feed": "rating"
- },
- {
-  "name": "Fonehouse",
-  "type": "Tech",
-  "url": "https://www.fonehouse.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Mobile Phones Direct",
   "type": "Tech",
   "url": "https://www.mobilephonesdirect.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Buymobiles",
-  "type": "Tech",
-  "url": "https://www.buymobiles.net/",
-  "feed": "rating"
- },
- {
-  "name": "iD Mobile",
-  "type": "Tech",
-  "url": "https://www.idmobile.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Smarty",
   "type": "Tech",
   "url": "https://smarty.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "O2",
-  "type": "Tech",
-  "url": "https://www.o2.co.uk/shop",
-  "feed": "rating"
- },
- {
-  "name": "EE",
-  "type": "Tech",
-  "url": "https://ee.co.uk/mobile",
-  "feed": "rating"
- },
- {
-  "name": "Vodafone",
-  "type": "Tech",
-  "url": "https://www.vodafone.co.uk/mobile",
-  "feed": "rating"
- },
- {
-  "name": "Three",
-  "type": "Tech",
-  "url": "https://www.three.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Sky Mobile",
   "type": "Tech",
   "url": "https://www.sky.com/shop/mobile/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Tesco Mobile",
   "type": "Tech",
   "url": "https://www.tescomobile.com/",
-  "feed": "rating"
- },
- {
-  "name": "Lebara",
-  "type": "Tech",
-  "url": "https://www.lebara.co.uk/en/phones.html",
-  "feed": "rating"
- },
- {
-  "name": "Doro",
-  "type": "Tech",
-  "url": "https://www.doro.com/en-gb/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Murena",
   "type": "Tech",
   "url": "https://murena.com/",
-  "feed": "rating"
- },
- {
-  "name": "Punkt",
-  "type": "Tech",
-  "url": "https://www.punkt.ch/",
-  "feed": "rating"
- },
- {
-  "name": "Spigen",
-  "type": "Tech",
-  "url": "https://www.spigen.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Casetify",
-  "type": "Tech",
-  "url": "https://www.casetify.com/en_GB",
-  "feed": "rating"
- },
- {
-  "name": "Pela",
-  "type": "Tech",
-  "url": "https://pelacase.com/",
-  "feed": "rating"
- },
- {
-  "name": "Ringke",
-  "type": "Tech",
-  "url": "https://ringkestore.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "dbrand",
   "type": "Tech",
   "url": "https://dbrand.com/",
-  "feed": "rating"
- },
- {
-  "name": "Otterbox",
-  "type": "Tech",
-  "url": "https://www.otterbox.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Zagg",
-  "type": "Tech",
-  "url": "https://www.zagg.com/en_uk",
-  "feed": "rating"
- },
- {
-  "name": "Quad Lock",
-  "type": "Tech",
-  "url": "https://www.quadlockcase.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "John Lewis",
-  "type": "Tech",
-  "url": "https://www.johnlewis.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Costco",
   "type": "Tech",
   "url": "https://www.costco.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Appliances Direct",
-  "type": "Tech",
-  "url": "https://www.appliancesdirect.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Hughes",
   "type": "Tech",
   "url": "https://www.hughes.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Euronics",
-  "type": "Tech",
-  "url": "https://www.euronics.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Marks Electrical",
   "type": "Tech",
   "url": "https://markselectrical.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Reliant",
   "type": "Tech",
   "url": "https://www.reliantdirect.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Crampton & Moore",
   "type": "Tech",
   "url": "https://www.cramptonandmoore.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Electric Shop",
-  "type": "Tech",
-  "url": "https://www.electricshop.com/",
-  "feed": "rating"
- },
- {
-  "name": "Amazfit",
-  "type": "Tech",
-  "url": "https://uk.amazfit.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Fitbit",
   "type": "Tech",
   "url": "https://www.fitbit.com/global/uk/home",
-  "feed": "rating"
- },
- {
-  "name": "Withings",
-  "type": "Tech",
-  "url": "https://www.withings.com/uk/en/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Oura",
   "type": "Tech",
   "url": "https://ouraring.com/",
-  "feed": "rating"
- },
- {
-  "name": "Whoop",
-  "type": "Tech",
-  "url": "https://www.whoop.com/gb/en/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Polar",
   "type": "Tech",
   "url": "https://www.polar.com/uk-en",
-  "feed": "rating"
- },
- {
-  "name": "Suunto",
-  "type": "Tech",
-  "url": "https://www.suunto.com/en-gb/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Coros",
   "type": "Tech",
   "url": "https://uk.coros.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Huawei",
   "type": "Tech",
   "url": "https://consumer.huawei.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Kobo",
-  "type": "Tech",
-  "url": "https://uk.kobobooks.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "reMarkable",
   "type": "Tech",
   "url": "https://remarkable.com/",
-  "feed": "rating"
- },
- {
-  "name": "Boox",
-  "type": "Tech",
-  "url": "https://shop.boox.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Supernote",
   "type": "Tech",
   "url": "https://supernote.eu/",
-  "feed": "rating"
- },
- {
-  "name": "Ring",
-  "type": "Tech",
-  "url": "https://en-uk.ring.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Eufy",
   "type": "Tech",
   "url": "https://uk.eufy.com/",
-  "feed": "rating"
- },
- {
-  "name": "Soundcore",
-  "type": "Tech",
-  "url": "https://uk.soundcore.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Nebula",
   "type": "Tech",
   "url": "https://uk.seenebula.com/",
-  "feed": "rating"
- },
- {
-  "name": "Ecoflow",
-  "type": "Tech",
-  "url": "https://uk.ecoflow.com/",
-  "feed": "rating"
- },
- {
-  "name": "Jackery",
-  "type": "Tech",
-  "url": "https://uk.jackery.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bluetti",
-  "type": "Tech",
-  "url": "https://www.bluettipower.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Roborock",
-  "type": "Tech",
-  "url": "https://uk.roborock.com/",
-  "feed": "rating"
- },
- {
-  "name": "Dreame",
-  "type": "Tech",
-  "url": "https://uk.dreametech.com/",
-  "feed": "rating"
- },
- {
-  "name": "Shark",
-  "type": "Tech",
-  "url": "https://sharkclean.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Dyson",
-  "type": "Tech",
-  "url": "https://www.dyson.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Insta360",
   "type": "Tech",
   "url": "https://store.insta360.com/",
-  "feed": "rating"
- },
- {
-  "name": "Canon",
-  "type": "Tech",
-  "url": "https://store.canon.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Nikon",
   "type": "Tech",
   "url": "https://www.nikon.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Fujifilm",
-  "type": "Tech",
-  "url": "https://shop.fujifilm-x.com/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Wex Photo",
-  "type": "Tech",
-  "url": "https://www.wexphotovideo.com/",
-  "feed": "rating"
- },
- {
-  "name": "Park Cameras",
-  "type": "Tech",
-  "url": "https://www.parkcameras.com/",
-  "feed": "rating"
- },
- {
-  "name": "Clifton Cameras",
-  "type": "Tech",
-  "url": "https://www.cliftoncameras.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Camera Centre UK",
   "type": "Tech",
   "url": "https://www.cameracentreuk.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Castle Cameras",
   "type": "Tech",
   "url": "https://www.castlecameras.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Carmarthen Cameras",
-  "type": "Tech",
-  "url": "https://www.carmarthencameras.com/",
-  "feed": "rating"
- },
- {
-  "name": "Analogue Wonderland",
-  "type": "Tech",
-  "url": "https://analoguewonderland.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Polaroid",
   "type": "Tech",
   "url": "https://www.polaroid.com/en_gb",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Lomography",
   "type": "Tech",
   "url": "https://shop.lomography.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Sennheiser",
-  "type": "Tech",
-  "url": "https://www.sennheiser-hearing.com/en-GB/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Shure",
   "type": "Tech",
   "url": "https://www.shure.com/en-GB",
-  "feed": "rating"
- },
- {
-  "name": "Grado",
-  "type": "Tech",
-  "url": "https://gradolabs.com/",
-  "feed": "rating"
- },
- {
-  "name": "Meze",
-  "type": "Tech",
-  "url": "https://mezeaudio.eu/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "FiiO",
   "type": "Tech",
   "url": "https://www.fiio.com/",
-  "feed": "rating"
- },
- {
-  "name": "Shokz",
-  "type": "Tech",
-  "url": "https://uk.shokz.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Jabra",
   "type": "Tech",
   "url": "https://www.jabra.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Edifier",
   "type": "Tech",
   "url": "https://www.edifier.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Cambridge Audio",
-  "type": "Tech",
-  "url": "https://www.cambridgeaudio.com/gbr/en",
-  "feed": "rating"
- },
- {
-  "name": "Wharfedale",
-  "type": "Tech",
-  "url": "https://www.wharfedale.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Pro-Ject",
   "type": "Tech",
   "url": "https://www.henleyaudio.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "House of Marley",
-  "type": "Tech",
-  "url": "https://www.thehouseofmarley.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Urbanears",
   "type": "Tech",
   "url": "https://www.urbanears.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tribit",
-  "type": "Tech",
-  "url": "https://uk.tribit.com/",
-  "feed": "rating"
- },
- {
-  "name": "Pure",
-  "type": "Tech",
-  "url": "https://www.pure-audio.com/",
-  "feed": "rating"
- },
- {
-  "name": "Baseus",
-  "type": "Tech",
-  "url": "https://uk.baseus.com/",
-  "feed": "rating"
- },
- {
-  "name": "Twelve South",
-  "type": "Tech",
-  "url": "https://www.twelvesouth.com/",
-  "feed": "rating"
- },
- {
-  "name": "Zens",
-  "type": "Tech",
-  "url": "https://zens.tech/",
-  "feed": "rating"
- },
- {
-  "name": "Courant",
-  "type": "Tech",
-  "url": "https://staycourant.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Tile",
   "type": "Tech",
   "url": "https://uk.tile.com/",
-  "feed": "rating"
- },
- {
-  "name": "Govee",
-  "type": "Tech",
-  "url": "https://uk.govee.com/",
-  "feed": "rating"
- },
- {
-  "name": "Nanoleaf",
-  "type": "Tech",
-  "url": "https://nanoleaf.me/en-GB/",
-  "feed": "rating"
- },
- {
-  "name": "Tado",
-  "type": "Tech",
-  "url": "https://www.tado.com/gb-en",
-  "feed": "rating"
- },
- {
-  "name": "Aqara",
-  "type": "Tech",
-  "url": "https://uk.aqara.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Tapo",
   "type": "Tech",
   "url": "https://www.tapo.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Bambu Lab",
-  "type": "Tech",
-  "url": "https://uk.store.bambulab.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Creality",
   "type": "Tech",
   "url": "https://store.creality.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Pimoroni",
-  "type": "Tech",
-  "url": "https://shop.pimoroni.com/",
-  "feed": "rating"
- },
- {
-  "name": "The Pi Hut",
-  "type": "Tech",
-  "url": "https://thepihut.com/",
-  "feed": "rating"
- },
- {
-  "name": "Kindle Mous",
-  "type": "Tech",
-  "url": "https://www.moftuk.com/",
-  "feed": "rating"
- },
- {
-  "name": "MyMemory",
-  "type": "Tech",
-  "url": "https://www.mymemory.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Base.com",
   "type": "Tech",
   "url": "https://www.base.com/",
-  "feed": "rating"
- },
- {
-  "name": "Crucial",
-  "type": "Computers",
-  "url": "https://uk.crucial.com/",
-  "feed": "rating"
- },
- {
-  "name": "Hoxton Macs",
-  "type": "Computers",
-  "url": "https://www.hoxtonmacs.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Mac4sale",
-  "type": "Computers",
-  "url": "https://mac4sale.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Microsoft Store",
-  "type": "Computers",
-  "url": "https://www.microsoft.com/en-gb/store/b/sale",
-  "feed": "rating"
- },
- {
-  "name": "Secretlab",
-  "type": "Computers",
-  "url": "https://secretlab.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Ducky",
-  "type": "Computers",
-  "url": "https://www.duckychannel.com.tw/en",
-  "feed": "rating"
- },
- {
-  "name": "Lofree",
-  "type": "Computers",
-  "url": "https://www.lofree.co/",
-  "feed": "rating"
- },
- {
-  "name": "HyperX",
-  "type": "Computers",
-  "url": "https://uk.hyperx.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Corsair",
   "type": "Computers",
   "url": "https://www.corsair.com/uk/en",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Mountain",
   "type": "Computers",
   "url": "https://mountain.gg/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Synology",
   "type": "Computers",
   "url": "https://www.synology.com/en-uk",
-  "feed": "rating"
- },
- {
-  "name": "Satisfye",
-  "type": "Computers",
-  "url": "https://satisfye.com/",
-  "feed": "rating"
- },
- {
-  "name": "Europc",
-  "type": "Computers",
-  "url": "https://www.europc.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Refreshed",
-  "type": "Computers",
-  "url": "https://www.refreshed.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Laptop Outlet",
   "type": "Computers",
   "url": "https://www.laptopoutlet.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Buy It Direct",
   "type": "Computers",
   "url": "https://www.buyitdirect.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Wired2Fire",
   "type": "Computers",
   "url": "https://www.wired2fire.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Box",
   "type": "Computers",
   "url": "https://www.box.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Viglen",
   "type": "Computers",
   "url": "https://www.tabletmonkeys.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Ayaneo",
   "type": "Computers",
   "url": "https://www.ayaneo.com/",
-  "feed": "rating"
- },
- {
-  "name": "GPD",
-  "type": "Computers",
-  "url": "https://gpdstore.net/",
-  "feed": "rating"
- },
- {
-  "name": "Onexplayer",
-  "type": "Computers",
-  "url": "https://onexplayerstore.com/",
-  "feed": "rating"
- },
- {
-  "name": "XP-Pen",
-  "type": "Computers",
-  "url": "https://www.xp-pen.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Wacom",
-  "type": "Computers",
-  "url": "https://estore.wacom.com/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Kingsley Heath",
-  "type": "Menswear",
-  "url": "https://kingsleyheath.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Liquor Store",
-  "type": "Menswear",
-  "url": "https://liquorstoreclothing.com/",
-  "feed": "rating"
- },
- {
-  "name": "Doherty Evans Stott",
-  "type": "Menswear",
-  "url": "https://www.des-online.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Union 22",
-  "type": "Menswear",
-  "url": "https://www.union22.com/",
-  "feed": "rating"
- },
- {
-  "name": "All Blues Co",
-  "type": "Menswear",
-  "url": "https://www.allbluesco.com/",
-  "feed": "rating"
- },
- {
-  "name": "The Chimp Store",
-  "type": "Menswear",
-  "url": "https://www.thechimpstore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Aphrodite",
-  "type": "Menswear",
-  "url": "https://www.aphrodite1994.com/",
-  "feed": "rating"
- },
- {
-  "name": "Terraces",
-  "type": "Menswear",
-  "url": "https://www.terracesmenswear.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Mainline Menswear",
-  "type": "Menswear",
-  "url": "https://www.mainlinemenswear.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Tessuti",
-  "type": "Menswear",
-  "url": "https://www.tessuti.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Flannels",
-  "type": "Menswear",
-  "url": "https://www.flannels.com/",
-  "feed": "rating"
- },
- {
-  "name": "Garmentory",
-  "type": "Menswear",
-  "url": "https://www.garmentory.com/",
-  "feed": "rating"
- },
- {
-  "name": "Slam Jam",
-  "type": "Menswear",
-  "url": "https://slamjam.com/en-gb",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Hip Store",
   "type": "Menswear",
   "url": "https://www.thehipstore.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Garbstore",
-  "type": "Menswear",
-  "url": "https://www.garbstore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Kafka",
-  "type": "Menswear",
-  "url": "https://www.kafka.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Superdenim",
-  "type": "Menswear",
-  "url": "https://www.superdenim.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Lost & Found",
-  "type": "Menswear",
-  "url": "https://www.lostandfoundstore.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Hervia",
-  "type": "Menswear",
-  "url": "https://hervia.com/",
-  "feed": "rating"
- },
- {
-  "name": "Garment Quarter",
-  "type": "Menswear",
-  "url": "https://garmentquarter.com/",
-  "feed": "rating"
- },
- {
-  "name": "Xile",
-  "type": "Menswear",
-  "url": "https://www.xileclothing.com/",
-  "feed": "rating"
- },
- {
-  "name": "Choice",
-  "type": "Menswear",
-  "url": "https://www.choicestore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Psyche",
-  "type": "Menswear",
-  "url": "https://www.psyche.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Philip Browne",
-  "type": "Menswear",
-  "url": "https://www.philipbrownemenswear.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Robert Fuller",
   "type": "Menswear",
   "url": "https://robertfuller.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Woodhouse",
-  "type": "Menswear",
-  "url": "https://www.woodhouseclothing.com/",
-  "feed": "rating"
- },
- {
-  "name": "Pockets",
-  "type": "Menswear",
-  "url": "https://www.pockets.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "John Anthony",
-  "type": "Menswear",
-  "url": "https://www.john-anthony.com/",
-  "feed": "rating"
- },
- {
-  "name": "Accent",
-  "type": "Menswear",
-  "url": "https://www.accentclothing.com/",
-  "feed": "rating"
- },
- {
-  "name": "Garms",
-  "type": "Menswear",
-  "url": "https://www.wellgosh.com/",
-  "feed": "rating"
- },
- {
-  "name": "Hanon",
-  "type": "Menswear",
-  "url": "https://www.hanon-shop.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "5Pointz",
   "type": "Menswear",
   "url": "https://www.5pointz.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Attic",
-  "type": "Menswear",
-  "url": "https://www.slamcity.com/",
-  "feed": "rating"
- },
- {
-  "name": "Parlour",
-  "type": "Menswear",
-  "url": "https://www.parlourskate.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Palace",
   "type": "Menswear",
   "url": "https://shop.palaceskateboards.com/",
-  "feed": "rating"
- },
- {
-  "name": "Route One",
-  "type": "Menswear",
-  "url": "https://www.routeone.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Note Shop",
-  "type": "Menswear",
-  "url": "https://noteshop.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Lovenskate",
-  "type": "Menswear",
-  "url": "https://lovenskate.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Lost Art",
   "type": "Menswear",
   "url": "https://www.lostartshop.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Skateboard Cafe",
-  "type": "Menswear",
-  "url": "https://skateboardcafe.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Heresy",
   "type": "Menswear",
   "url": "https://heresy.london/",
-  "feed": "rating"
- },
- {
-  "name": "Garden Smiles",
-  "type": "Menswear",
-  "url": "https://aliesnyc.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Kardo",
   "type": "Menswear",
   "url": "https://kardo.co/",
-  "feed": "rating"
- },
- {
-  "name": "L.E.J",
-  "type": "Menswear",
-  "url": "https://lej.london/",
-  "feed": "rating"
- },
- {
-  "name": "Hawkwood Mercantile",
-  "type": "Menswear",
-  "url": "https://hawkwoodmercantile.com/",
-  "feed": "rating"
- },
- {
-  "name": "Informale",
-  "type": "Menswear",
-  "url": "https://informale.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Scarti-Lab",
-  "type": "Menswear",
-  "url": "https://www.scarti-lab.com/",
-  "feed": "rating"
- },
- {
-  "name": "Arpenteur",
-  "type": "Menswear",
-  "url": "https://arpenteur.fr/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Bleu de Chauffe",
   "type": "Menswear",
   "url": "https://bleudechauffe.com/",
-  "feed": "rating"
- },
- {
-  "name": "Le Laboureur",
-  "type": "Menswear",
-  "url": "https://www.lelaboureur.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Le Mont Saint Michel",
   "type": "Menswear",
   "url": "https://www.lemontsaintmichel.fr/",
-  "feed": "rating"
- },
- {
-  "name": "Armor Lux",
-  "type": "Menswear",
-  "url": "https://www.armorlux.com/en/",
-  "feed": "rating"
- },
- {
-  "name": "Saint James",
-  "type": "Menswear",
-  "url": "https://www.saintjamesboutique.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Vetra",
   "type": "Menswear",
   "url": "https://www.vetra.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Labour and Wait",
-  "type": "Menswear",
-  "url": "https://labourandwait.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Old Town",
-  "type": "Menswear",
-  "url": "https://www.old-town.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Tender",
   "type": "Menswear",
   "url": "https://www.tenderstores.com/",
-  "feed": "rating"
- },
- {
-  "name": "S.E.H Kelly",
-  "type": "Menswear",
-  "url": "https://sehkelly.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Eastlogue",
   "type": "Menswear",
   "url": "https://www.eastlogue.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Engineered Garments",
   "type": "Menswear",
   "url": "https://engineeredgarments.com/",
-  "feed": "rating"
- },
- {
-  "name": "Beams Plus",
-  "type": "Menswear",
-  "url": "https://www.beamsplus.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Iron Heart",
-  "type": "Menswear",
-  "url": "https://www.ironheart.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Momotaro",
-  "type": "Menswear",
-  "url": "https://www.momotarojeans.com/",
-  "feed": "rating"
- },
- {
-  "name": "Benzak",
-  "type": "Menswear",
-  "url": "https://benzakdenim.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tellason",
-  "type": "Menswear",
-  "url": "https://tellason.com/",
-  "feed": "rating"
- },
- {
-  "name": "Kings of Indigo",
-  "type": "Menswear",
-  "url": "https://www.kingsofindigo.com/",
-  "feed": "rating"
- },
- {
-  "name": "G-Star",
-  "type": "Menswear",
-  "url": "https://www.g-star.com/en_gb",
-  "feed": "rating"
- },
- {
-  "name": "Tenue de Nimes",
-  "type": "Menswear",
-  "url": "https://tenuedenimes.com/",
-  "feed": "rating"
- },
- {
-  "name": "Burgus Plus",
-  "type": "Menswear",
-  "url": "https://www.statementstore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Thursday Boots",
-  "type": "Menswear",
-  "url": "https://thursdayboots.com/",
-  "feed": "rating"
- },
- {
-  "name": "Meermin",
-  "type": "Menswear",
-  "url": "https://meermin.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Carmina",
   "type": "Menswear",
   "url": "https://www.carminashoemaker.com/",
-  "feed": "rating"
- },
- {
-  "name": "Joseph Cheaney Outlet",
-  "type": "Menswear",
-  "url": "https://www.justmensshoes.com/",
-  "feed": "rating"
- },
- {
-  "name": "Pediwear",
-  "type": "Menswear",
-  "url": "https://www.pediwear.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Robinson's Shoes",
-  "type": "Menswear",
-  "url": "https://www.robinsonsshoes.com/",
-  "feed": "rating"
- },
- {
-  "name": "A Good Company",
-  "type": "Menswear",
-  "url": "https://www.velasca.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Novesta",
-  "type": "Menswear",
-  "url": "https://www.gonovesta.com/",
-  "feed": "rating"
- },
- {
-  "name": "Good News",
-  "type": "Menswear",
-  "url": "https://www.goodnews.london/",
-  "feed": "rating"
- },
- {
-  "name": "Grenson Outlet",
-  "type": "Menswear",
-  "url": "https://hudsonshoes.com/",
-  "feed": "rating"
- },
- {
-  "name": "Walsh",
-  "type": "Menswear",
-  "url": "https://normanwalshuk.com/",
-  "feed": "rating"
- },
- {
-  "name": "Saucony",
-  "type": "Menswear",
-  "url": "https://www.saucony.com/UK/en_GB/home",
-  "feed": "rating"
- },
- {
-  "name": "New Balance",
-  "type": "Menswear",
-  "url": "https://www.newbalance.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Asics",
-  "type": "Menswear",
-  "url": "https://www.asics.com/gb/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Adidas",
-  "type": "Menswear",
-  "url": "https://www.adidas.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Reebok",
-  "type": "Menswear",
-  "url": "https://www.reebok.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Converse",
-  "type": "Menswear",
-  "url": "https://www.converse.com/uk/en",
-  "feed": "rating"
- },
- {
-  "name": "Vans",
-  "type": "Menswear",
-  "url": "https://www.vans.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Hoka",
-  "type": "Menswear",
-  "url": "https://www.hoka.com/en/gb/",
-  "feed": "rating"
- },
- {
-  "name": "Mizuno",
-  "type": "Menswear",
-  "url": "https://uk.mizuno.com/",
-  "feed": "rating"
- },
- {
-  "name": "Common Projects",
-  "type": "Menswear",
-  "url": "https://www.commonprojects.com/",
-  "feed": "rating"
- },
- {
-  "name": "Axel Arigato",
-  "type": "Menswear",
-  "url": "https://axelarigato.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Autry",
-  "type": "Menswear",
-  "url": "https://www.autry-usa.com/en-gb",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Hender Scheme",
   "type": "Menswear",
   "url": "https://www.superstitch.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Novelship",
-  "type": "Menswear",
-  "url": "https://www.sportsshoes.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Percival2",
   "type": "Menswear",
   "url": "https://www.asket.com/gb",
-  "feed": "rating"
- },
- {
-  "name": "A Day's March",
-  "type": "Menswear",
-  "url": "https://www.adaysmarch.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Colorful Standard",
-  "type": "Menswear",
-  "url": "https://colorfulstandard.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Armedangels",
-  "type": "Menswear",
-  "url": "https://www.armedangels.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Les Deux",
-  "type": "Menswear",
-  "url": "https://lesdeux.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Wood Wood",
-  "type": "Menswear",
-  "url": "https://www.woodwood.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Soulland",
-  "type": "Menswear",
-  "url": "https://soulland.com/",
-  "feed": "rating"
- },
- {
-  "name": "Han Kjobenhavn",
-  "type": "Menswear",
-  "url": "https://www.hankjobenhavn.com/",
-  "feed": "rating"
- },
- {
-  "name": "Sunflower",
-  "type": "Menswear",
-  "url": "https://sunflower.dk/",
-  "feed": "rating"
- },
- {
-  "name": "Another Aspect",
-  "type": "Menswear",
-  "url": "https://anotheraspect.org/",
-  "feed": "rating"
- },
- {
-  "name": "Mfpen",
-  "type": "Menswear",
-  "url": "https://mfpen.com/",
-  "feed": "rating"
- },
- {
-  "name": "Berner Kuhl",
-  "type": "Menswear",
-  "url": "https://bernerkuhl.com/",
-  "feed": "rating"
- },
- {
-  "name": "Rains",
-  "type": "Menswear",
-  "url": "https://www.uk.rains.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tretorn",
-  "type": "Menswear",
-  "url": "https://www.tretorn.com/",
-  "feed": "rating"
- },
- {
-  "name": "Stutterheim",
-  "type": "Menswear",
-  "url": "https://stutterheim.com/en-gb",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Didriksons",
   "type": "Menswear",
   "url": "https://www.didriksons.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Ecoalf",
-  "type": "Menswear",
-  "url": "https://ecoalf.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Napapijri",
-  "type": "Menswear",
-  "url": "https://www.napapijri.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Champion",
-  "type": "Menswear",
-  "url": "https://www.championstore.com/en_gb/",
-  "feed": "rating"
- },
- {
-  "name": "Fred Perry",
-  "type": "Menswear",
-  "url": "https://www.fredperry.com/",
-  "feed": "rating"
- },
- {
-  "name": "Baracuta",
-  "type": "Menswear",
-  "url": "https://www.baracuta.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Merc",
-  "type": "Menswear",
-  "url": "https://merc.com/",
-  "feed": "rating"
- },
- {
-  "name": "Sergio Tacchini",
-  "type": "Menswear",
-  "url": "https://www.sergiotacchini.com/",
-  "feed": "rating"
- },
- {
-  "name": "Ellesse",
-  "type": "Menswear",
-  "url": "https://www.ellesse.com/",
-  "feed": "rating"
- },
- {
-  "name": "Fila",
-  "type": "Menswear",
-  "url": "https://www.fila.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Hackett",
-  "type": "Menswear",
-  "url": "https://www.hackett.com/gb",
-  "feed": "rating"
- },
- {
-  "name": "Crew Clothing",
-  "type": "Menswear",
-  "url": "https://www.crewclothing.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Joules",
-  "type": "Menswear",
-  "url": "https://www.joules.com/",
-  "feed": "rating"
- },
- {
-  "name": "Superdry",
-  "type": "Menswear",
-  "url": "https://www.superdry.com/",
-  "feed": "rating"
- },
- {
-  "name": "Hawes & Curtis",
-  "type": "Menswear",
-  "url": "https://www.hawesandcurtis.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Peter Christian",
-  "type": "Menswear",
-  "url": "https://www.peterchristian.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Oliver Brown",
-  "type": "Menswear",
-  "url": "https://oliverbrown.org.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Cad & The Dandy",
-  "type": "Menswear",
-  "url": "https://www.cadandthedandy.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Emma Willis",
-  "type": "Menswear",
-  "url": "https://www.emmawillis.com/",
-  "feed": "rating"
- },
- {
-  "name": "Budd",
-  "type": "Menswear",
-  "url": "https://www.buddshirts.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Harvie & Hudson",
   "type": "Menswear",
   "url": "https://www.harvieandhudson.com/",
-  "feed": "rating"
- },
- {
-  "name": "Kent & Curwen",
-  "type": "Menswear",
-  "url": "https://kentandcurwen.com/",
-  "feed": "rating"
- },
- {
-  "name": "E. Tautz",
-  "type": "Menswear",
-  "url": "https://etautz.com/",
-  "feed": "rating"
- },
- {
-  "name": "John Smedley",
-  "type": "Menswear",
-  "url": "https://www.johnsmedley.com/uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Harley of Scotland",
   "type": "Menswear",
   "url": "https://www.harleyofscotland.com/",
-  "feed": "rating"
- },
- {
-  "name": "Jamieson's",
-  "type": "Menswear",
-  "url": "https://www.jamiesonsofshetland.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Johnstons of Elgin",
-  "type": "Menswear",
-  "url": "https://johnstonsofelgin.com/",
-  "feed": "rating"
- },
- {
-  "name": "N.Peal",
-  "type": "Menswear",
-  "url": "https://www.npeal.com/",
-  "feed": "rating"
- },
- {
-  "name": "Pringle",
-  "type": "Menswear",
-  "url": "https://pringlescotland.com/",
-  "feed": "rating"
- },
- {
-  "name": "Begg",
-  "type": "Menswear",
-  "url": "https://beggxco.com/",
-  "feed": "rating"
- },
- {
-  "name": "Country Attire",
-  "type": "Menswear",
-  "url": "https://www.countryattire.com/",
-  "feed": "rating"
- },
- {
-  "name": "Huckberry",
-  "type": "Menswear",
-  "url": "https://www.fatface.com/",
-  "feed": "rating"
- },
- {
-  "name": "Seasalt",
-  "type": "Menswear",
-  "url": "https://www.seasaltcornwall.com/",
-  "feed": "rating"
- },
- {
-  "name": "Snow Peak",
-  "type": "Menswear",
-  "url": "https://www.snowpeak.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Gramicci",
-  "type": "Menswear",
-  "url": "https://uk.gramicci.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "And Wander",
   "type": "Menswear",
   "url": "https://andwander.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Klattermusen",
   "type": "Menswear",
   "url": "https://www.klattermusen.com/en/",
-  "feed": "rating"
- },
- {
-  "name": "Houdini",
-  "type": "Menswear",
-  "url": "https://houdinisportswear.com/en-gb",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Norrona",
   "type": "Menswear",
   "url": "https://www.norrona.com/en-GB/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Mammut",
   "type": "Menswear",
   "url": "https://www.mammut.com/uk/en",
-  "feed": "rating"
- },
- {
-  "name": "Norse",
-  "type": "Menswear",
-  "url": "https://www.norsestore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Kathmandu",
-  "type": "Menswear",
-  "url": "https://www.dryrobe.com/",
-  "feed": "rating"
- },
- {
-  "name": "Oakley",
-  "type": "Menswear",
-  "url": "https://www.oakley.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Cubitts",
-  "type": "Menswear",
-  "url": "https://cubitts.com/",
-  "feed": "rating"
- },
- {
-  "name": "Finlay",
-  "type": "Menswear",
-  "url": "https://finlayandco.com/",
-  "feed": "rating"
- },
- {
-  "name": "Ace & Tate",
-  "type": "Menswear",
-  "url": "https://www.aceandtate.com/gb",
-  "feed": "rating"
- },
- {
-  "name": "Taylor Morris",
-  "type": "Menswear",
-  "url": "https://taylormorriseyewear.com/",
-  "feed": "rating"
- },
- {
-  "name": "Gymshark",
-  "type": "Menswear",
-  "url": "https://uk.gymshark.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tracksmith",
-  "type": "Menswear",
-  "url": "https://www.tracksmith.com/gb",
-  "feed": "rating"
- },
- {
-  "name": "Soar",
-  "type": "Menswear",
-  "url": "https://www.soarrunning.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Rapha",
   "type": "Menswear",
   "url": "https://www.rapha.cc/gb/en",
-  "feed": "rating"
- },
- {
-  "name": "Satisfy",
-  "type": "Menswear",
-  "url": "https://satisfyrunning.com/",
-  "feed": "rating"
- },
- {
-  "name": "Castore",
-  "type": "Menswear",
-  "url": "https://castore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Reigning Champ",
-  "type": "Menswear",
-  "url": "https://reigningchamp.com/",
-  "feed": "rating"
- },
- {
-  "name": "CDLP",
-  "type": "Menswear",
-  "url": "https://cdlp.com/",
-  "feed": "rating"
- },
- {
-  "name": "Hamilton and Hare",
-  "type": "Menswear",
-  "url": "https://hamiltonandhare.com/",
-  "feed": "rating"
- },
- {
-  "name": "Harvey Nichols",
-  "type": "Department store",
-  "url": "https://www.harveynichols.com/",
-  "feed": "rating"
- },
- {
-  "name": "Flannels Dept",
-  "type": "Department store",
-  "url": "https://www.brownthomas.com/",
-  "feed": "rating"
- },
- {
-  "name": "Rackhams",
-  "type": "Department store",
-  "url": "https://www.voisins.com/",
-  "feed": "rating"
- },
- {
-  "name": "Beales",
-  "type": "Department store",
-  "url": "https://www.beales.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Fortnum & Mason",
-  "type": "Department store",
-  "url": "https://www.fortnumandmason.com/",
-  "feed": "rating"
- },
- {
-  "name": "Elys",
-  "type": "Department store",
-  "url": "https://www.elyswimbledon.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Barkers",
-  "type": "Department store",
-  "url": "https://www.barkers.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Morleys",
-  "type": "Department store",
-  "url": "https://www.morleysbrixton.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Daniel",
-  "type": "Department store",
-  "url": "https://www.danielstores.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Camp Hopson",
-  "type": "Department store",
-  "url": "https://www.camphopson.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "De Gruchy",
   "type": "Department store",
   "url": "https://www.degruchys.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Kingbee Records",
   "type": "Music",
   "url": "https://www.kingbeerecords.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Spillers Records",
   "type": "Music",
   "url": "https://spillersrecords.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Ben's Collectors",
   "type": "Music",
   "url": "https://benscollectors.com/",
-  "feed": "rating"
- },
- {
-  "name": "HMV",
-  "type": "Music",
-  "url": "https://hmv.com/",
-  "feed": "rating"
- },
- {
-  "name": "Norman Records",
-  "type": "Music",
-  "url": "https://www.normanrecords.com/",
-  "feed": "rating"
- },
- {
-  "name": "Boomkat",
-  "type": "Music",
-  "url": "https://boomkat.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bleep",
-  "type": "Music",
-  "url": "https://bleep.com/",
-  "feed": "rating"
- },
- {
-  "name": "Phonica",
-  "type": "Music",
-  "url": "https://www.phonicarecords.com/",
-  "feed": "rating"
- },
- {
-  "name": "Sounds of the Universe",
-  "type": "Music",
-  "url": "https://soundsoftheuniverse.com/",
-  "feed": "rating"
- },
- {
-  "name": "Soul Jazz",
-  "type": "Music",
-  "url": "https://souljazzrecords.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Truck Store",
-  "type": "Music",
-  "url": "https://truckmusicstore.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Rise",
-  "type": "Music",
-  "url": "https://rise-music.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "David's Music",
-  "type": "Music",
-  "url": "https://www.davidsmusic.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Spin It",
-  "type": "Music",
-  "url": "https://www.spinitrecords.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Normans",
-  "type": "Music",
-  "url": "https://eilrecords.com/",
-  "feed": "rating"
- },
- {
-  "name": "Burning Shed",
-  "type": "Music",
-  "url": "https://burningshed.com/",
-  "feed": "rating"
- },
- {
-  "name": "Cherry Red",
-  "type": "Music",
-  "url": "https://www.cherryred.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Ace Records",
   "type": "Music",
   "url": "https://acerecords.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Rhino UK",
-  "type": "Music",
-  "url": "https://store.rhino.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Dig!",
-  "type": "Music",
-  "url": "https://store.warnermusic.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Beggars",
-  "type": "Music",
-  "url": "https://store.4ad.com/",
-  "feed": "rating"
- },
- {
-  "name": "Matador",
-  "type": "Music",
-  "url": "https://store.matadorrecords.com/",
-  "feed": "rating"
- },
- {
-  "name": "Rough Trade Label",
-  "type": "Music",
-  "url": "https://store.roughtraderecords.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bella Union",
-  "type": "Music",
-  "url": "https://bellaunion.ochre.store/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Demon Music",
   "type": "Music",
   "url": "https://www.demonmusicgroup.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Sub Pop",
-  "type": "Music",
-  "url": "https://megamart.subpop.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Vinyl Me Please",
   "type": "Music",
   "url": "https://www.vinylmeplease.com/",
-  "feed": "rating"
- },
- {
-  "name": "Secretly",
-  "type": "Music",
-  "url": "https://www.secretlystore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Everything Records",
-  "type": "Music",
-  "url": "https://www.everythingvinyl.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Black Barn",
-  "type": "Music",
-  "url": "https://www.blackslabrecords.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Specialist Subject",
-  "type": "Music",
-  "url": "https://www.specialistsubjectrecords.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Vinyl Underground",
-  "type": "Music",
-  "url": "https://vinylunderground.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Redeye",
-  "type": "Music",
-  "url": "https://www.redeyerecords.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Deejay",
-  "type": "Music",
-  "url": "https://www.lovemusicglasgow.com/",
-  "feed": "rating"
- },
- {
-  "name": "Underground Solushn",
-  "type": "Music",
-  "url": "https://www.undergroundsolushn.com/",
-  "feed": "rating"
- },
- {
-  "name": "Defected",
-  "type": "Music",
-  "url": "https://store.defected.com/",
-  "feed": "rating"
- },
- {
-  "name": "Toolroom",
-  "type": "Music",
-  "url": "https://www.gonzo-music.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "PMT",
   "type": "Music",
   "url": "https://www.pmtonline.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Juno Dj",
-  "type": "Music",
-  "url": "https://www.djkit.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bop DJ",
-  "type": "Music",
-  "url": "https://www.bopdj.com/",
-  "feed": "rating"
- },
- {
-  "name": "The Disc DJ Store",
-  "type": "Music",
-  "url": "https://www.thediscdjstore.com/",
-  "feed": "rating"
- },
- {
-  "name": "Guitar Guitar",
-  "type": "Music",
-  "url": "https://www.guitarguitar.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Kenny's Music",
   "type": "Music",
   "url": "https://www.kennysmusic.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Bax Music",
-  "type": "Music",
-  "url": "https://www.bax-shop.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Thomann",
   "type": "Music",
   "url": "https://www.thomann.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Fender",
-  "type": "Music",
-  "url": "https://uk.fender.com/",
-  "feed": "rating"
- },
- {
-  "name": "Plugin Boutique",
-  "type": "Music",
-  "url": "https://www.pluginboutique.com/",
-  "feed": "rating"
- },
- {
-  "name": "Focusrite",
-  "type": "Music",
-  "url": "https://us.focusrite.com/",
-  "feed": "rating"
- },
- {
-  "name": "Crosley",
-  "type": "Music",
-  "url": "https://crosleyradio.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Atkinsons",
-  "type": "Fragrance",
-  "url": "https://www.atkinsons1799.com/",
-  "feed": "rating"
- },
- {
-  "name": "Boadicea",
-  "type": "Fragrance",
-  "url": "https://boadiceaperfume.com/",
-  "feed": "rating"
- },
- {
-  "name": "Floral Street",
-  "type": "Fragrance",
-  "url": "https://floralstreet.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Grossmith",
   "type": "Fragrance",
   "url": "https://www.grossmithlondon.com/",
-  "feed": "rating"
- },
- {
-  "name": "Jo Loves",
-  "type": "Fragrance",
-  "url": "https://www.joloves.com/",
-  "feed": "rating"
- },
- {
-  "name": "Jo Malone",
-  "type": "Fragrance",
-  "url": "https://www.jomalone.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Penhaligon's",
-  "type": "Fragrance",
-  "url": "https://www.penhaligons.com/uk/en/",
-  "feed": "rating"
- },
- {
-  "name": "Roja",
-  "type": "Fragrance",
-  "url": "https://rojalondon.com/",
-  "feed": "rating"
- },
- {
-  "name": "Pulse of Perfumery",
-  "type": "Fragrance",
-  "url": "https://pulseofperfumery.com/",
-  "feed": "rating"
- },
- {
-  "name": "Harrington Fragrance",
-  "type": "Fragrance",
-  "url": "https://www.harringtonfragrance.com/",
-  "feed": "rating"
- },
- {
-  "name": "Notino",
-  "type": "Fragrance",
-  "url": "https://www.notino.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "The Perfume Shop",
-  "type": "Fragrance",
-  "url": "https://www.theperfumeshop.com/",
-  "feed": "rating"
- },
- {
-  "name": "Fragrance Direct",
-  "type": "Fragrance",
-  "url": "https://www.fragrancedirect.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "AllSaints Scent",
-  "type": "Fragrance",
-  "url": "https://www.scentsangel.com/",
-  "feed": "rating"
- },
- {
-  "name": "Jovoy",
-  "type": "Fragrance",
-  "url": "https://www.jovoyparis.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Sniph",
   "type": "Fragrance",
   "url": "https://www.scentbird.com/",
-  "feed": "rating"
- },
- {
-  "name": "Byredo",
-  "type": "Fragrance",
-  "url": "https://www.byredo.com/uk_en/",
-  "feed": "rating"
- },
- {
-  "name": "Le Labo",
-  "type": "Fragrance",
-  "url": "https://www.lelabofragrances.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Aesop",
-  "type": "Fragrance",
-  "url": "https://www.aesop.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Maison Margiela Fragrances",
-  "type": "Fragrance",
-  "url": "https://www.maisonmargiela-fragrances.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Memo Paris",
-  "type": "Fragrance",
-  "url": "https://www.memoparis.com/",
-  "feed": "rating"
- },
- {
-  "name": "Parfums de Marly",
-  "type": "Fragrance",
-  "url": "https://uk.parfums-de-marly.com/",
-  "feed": "rating"
- },
- {
-  "name": "Initio",
-  "type": "Fragrance",
-  "url": "https://www.initioparfums.com/",
-  "feed": "rating"
- },
- {
-  "name": "Xerjoff",
-  "type": "Fragrance",
-  "url": "https://www.xerjoff.com/",
-  "feed": "rating"
- },
- {
-  "name": "Amouage",
-  "type": "Fragrance",
-  "url": "https://amouage.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Montale",
   "type": "Fragrance",
   "url": "https://www.montaleparfums.com/",
-  "feed": "rating"
- },
- {
-  "name": "BDK",
-  "type": "Fragrance",
-  "url": "https://www.bdkparfums.com/",
-  "feed": "rating"
- },
- {
-  "name": "Etat Libre d'Orange",
-  "type": "Fragrance",
-  "url": "https://www.etatlibredorange.com/",
-  "feed": "rating"
- },
- {
-  "name": "Moth and Rabbit",
-  "type": "Fragrance",
-  "url": "https://moth-rabbit.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Ffern",
   "type": "Fragrance",
   "url": "https://ffern.co/",
-  "feed": "rating"
- },
- {
-  "name": "St Giles",
-  "type": "Fragrance",
-  "url": "https://stgilesfragrance.com/",
-  "feed": "rating"
- },
- {
-  "name": "Union",
-  "type": "Fragrance",
-  "url": "https://www.unionfragrance.com/",
-  "feed": "rating"
- },
- {
-  "name": "Thameen",
-  "type": "Fragrance",
-  "url": "https://thameenlondon.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bamford Fragrance",
-  "type": "Fragrance",
-  "url": "https://www.contentbeautywellbeing.com/",
-  "feed": "rating"
- },
- {
-  "name": "Commodity",
-  "type": "Fragrance",
-  "url": "https://commodityfragrances.com/",
-  "feed": "rating"
- },
- {
-  "name": "Snif",
-  "type": "Fragrance",
-  "url": "https://snif.co/",
-  "feed": "rating"
- },
- {
-  "name": "Noble Panacea",
-  "type": "Fragrance",
-  "url": "https://www.phlur.com/",
-  "feed": "rating"
- },
- {
-  "name": "Boy Smells",
-  "type": "Fragrance",
-  "url": "https://boysmells.com/",
-  "feed": "rating"
- },
- {
-  "name": "19-69",
-  "type": "Fragrance",
-  "url": "https://www.19-69.com/",
-  "feed": "rating"
- },
- {
-  "name": "Abel",
-  "type": "Fragrance",
-  "url": "https://abelfragrance.com/",
-  "feed": "rating"
- },
- {
-  "name": "Eight & Bob",
-  "type": "Fragrance",
-  "url": "https://eightandbob.com/",
-  "feed": "rating"
- },
- {
-  "name": "Goldfield & Banks",
-  "type": "Fragrance",
-  "url": "https://goldfieldandbanks.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Fragrance Samples",
   "type": "Fragrance",
   "url": "https://www.fragrancesamplesuk.com/",
-  "feed": "rating"
- },
- {
-  "name": "Aedes",
-  "type": "Fragrance",
-  "url": "https://www.beautybay.com/",
-  "feed": "rating"
- },
- {
-  "name": "Feelunique",
-  "type": "Fragrance",
-  "url": "https://www.naturisimo.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Arken",
   "type": "Watches",
   "url": "https://arken.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Baltic",
   "type": "Watches",
   "url": "https://baltic-watches.com/en",
-  "feed": "rating"
- },
- {
-  "name": "Beaubleu",
-  "type": "Watches",
-  "url": "https://beaubleu-paris.com/",
-  "feed": "rating"
- },
- {
-  "name": "Beaucroft",
-  "type": "Watches",
-  "url": "https://beaucroftwatches.com/",
-  "feed": "rating"
- },
- {
-  "name": "Dan Henry",
-  "type": "Watches",
-  "url": "https://danhenrywatches.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Formex",
   "type": "Watches",
   "url": "https://formexwatch.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Furlan Marri",
   "type": "Watches",
   "url": "https://www.furlanmarri.com/",
-  "feed": "rating"
- },
- {
-  "name": "Isotope",
-  "type": "Watches",
-  "url": "https://isotopewatches.com/",
-  "feed": "rating"
- },
- {
-  "name": "Maen",
-  "type": "Watches",
-  "url": "https://www.maenwatches.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Nezumi",
   "type": "Watches",
   "url": "https://www.nezumistudios.com/",
-  "feed": "rating"
- },
- {
-  "name": "Nivada Grenchen",
-  "type": "Watches",
-  "url": "https://nivadagrenchenofficial.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Pinion",
   "type": "Watches",
   "url": "https://www.pinionwatches.com/",
-  "feed": "rating"
- },
- {
-  "name": "RZE",
-  "type": "Watches",
-  "url": "https://www.rzewatches.com/",
-  "feed": "rating"
- },
- {
-  "name": "Serica",
-  "type": "Watches",
-  "url": "https://serica-watches.com/en",
-  "feed": "rating"
- },
- {
-  "name": "Straum",
-  "type": "Watches",
-  "url": "https://straum.co/",
-  "feed": "rating"
- },
- {
-  "name": "Venezianico",
-  "type": "Watches",
-  "url": "https://www.venezianico.com/",
-  "feed": "rating"
- },
- {
-  "name": "Vulcain",
-  "type": "Watches",
-  "url": "https://vulcain.ch/",
-  "feed": "rating"
- },
- {
-  "name": "Zelos",
-  "type": "Watches",
-  "url": "https://zeloswatches.com/",
-  "feed": "rating"
- },
- {
-  "name": "Vario",
-  "type": "Watches",
-  "url": "https://vario.sg/",
-  "feed": "rating"
- },
- {
-  "name": "Atelier Wen",
-  "type": "Watches",
-  "url": "https://int.atelierwen.com/",
-  "feed": "rating"
- },
- {
-  "name": "Brew",
-  "type": "Watches",
-  "url": "https://www.brew-watches.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Kuoe",
   "type": "Watches",
   "url": "https://www.kuoe-en.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Second Hour",
   "type": "Watches",
   "url": "https://secondhour.com.au/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Schofield",
   "type": "Watches",
   "url": "https://www.schofieldwatchcompany.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bravur",
-  "type": "Watches",
-  "url": "https://bravurwatches.com/",
-  "feed": "rating"
- },
- {
-  "name": "Certina",
-  "type": "Watches",
-  "url": "https://www.certina.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Hamilton",
-  "type": "Watches",
-  "url": "https://www.hamiltonwatch.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Citizen",
-  "type": "Watches",
-  "url": "https://www.citizenwatch.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Swatch",
-  "type": "Watches",
-  "url": "https://www.swatch.com/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Tag Heuer",
-  "type": "Watches",
-  "url": "https://www.tagheuer.com/gb/en/",
-  "feed": "rating"
- },
- {
-  "name": "Mondaine",
-  "type": "Watches",
-  "url": "https://www.mondaine.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Rotary",
-  "type": "Watches",
-  "url": "https://www.rotarywatches.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Accurist",
   "type": "Watches",
   "url": "https://www.accurist.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Sekonda",
   "type": "Watches",
   "url": "https://www.sekonda.com/",
-  "feed": "rating"
- },
- {
-  "name": "Skagen",
-  "type": "Watches",
-  "url": "https://www.skagen.com/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Fossil",
-  "type": "Watches",
-  "url": "https://www.fossil.com/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Nixon",
-  "type": "Watches",
-  "url": "https://uk.nixon.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tic Watches",
-  "type": "Watches",
-  "url": "https://www.ticwatches.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "The Watch Hut",
-  "type": "Watches",
-  "url": "https://www.thewatchhut.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Hillier Jewellers",
-  "type": "Watches",
-  "url": "https://www.hillierjewellers.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "H Samuel",
-  "type": "Watches",
-  "url": "https://www.hsamuel.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Page & Cooper",
-  "type": "Watches",
-  "url": "https://www.pageandcooper.com/",
-  "feed": "rating"
- },
- {
-  "name": "Chisholm Hunter",
-  "type": "Watches",
-  "url": "https://www.chisholmhunter.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Francis & Gaye",
-  "type": "Watches",
-  "url": "https://www.francisandgaye.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Banks Lyon",
-  "type": "Watches",
-  "url": "https://www.bankslyon.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Watchfinder",
-  "type": "Watches",
-  "url": "https://www.watchfinder.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Bob's",
   "type": "Watches",
   "url": "https://www.bobswatches.com/",
-  "feed": "rating"
- },
- {
-  "name": "Zeon",
-  "type": "Watches",
-  "url": "https://thewatchsource.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Hodinkee",
-  "type": "Watches",
-  "url": "https://shop.hodinkee.com/",
-  "feed": "rating"
- },
- {
-  "name": "Windup",
-  "type": "Watches",
-  "url": "https://windupwatchshop.com/",
-  "feed": "rating"
- },
- {
-  "name": "ZRC",
-  "type": "Watches",
-  "url": "https://www.squalewatches.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Loaded",
-  "type": "Games",
-  "url": "https://www.loaded.com/",
-  "feed": "rating"
- },
- {
-  "name": "Gameseal",
-  "type": "Games",
-  "url": "https://gameseal.com/",
-  "feed": "rating"
- },
- {
-  "name": "Voidu",
-  "type": "Games",
-  "url": "https://www.voidu.com/",
-  "feed": "rating"
- },
- {
-  "name": "WinGameStore",
-  "type": "Games",
-  "url": "https://www.wingamestore.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "IndieGala",
   "type": "Games",
   "url": "https://www.indiegala.com/",
-  "feed": "rating"
- },
- {
-  "name": "2Game",
-  "type": "Games",
-  "url": "https://2game.com/",
-  "feed": "rating"
- },
- {
-  "name": "DLGamer",
-  "type": "Games",
-  "url": "https://www.dlgamer.com/gb/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Rockstar",
   "type": "Games",
   "url": "https://store.rockstargames.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bethesda",
-  "type": "Games",
-  "url": "https://gear.bethesda.net/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Capcom",
   "type": "Games",
   "url": "https://www.capcom-europe.com/",
-  "feed": "rating"
- },
- {
-  "name": "Sega",
-  "type": "Games",
-  "url": "https://segashop.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "iam8bit",
-  "type": "Games",
-  "url": "https://eu.iam8bit.com/",
-  "feed": "rating"
- },
- {
-  "name": "Thumbs Up",
-  "type": "Games",
-  "url": "https://signatureeditiongames.com/",
-  "feed": "rating"
- },
- {
-  "name": "Funstock",
-  "type": "Games",
-  "url": "https://funstock.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Strictly Limited",
-  "type": "Games",
-  "url": "https://store.strictlylimitedgames.com/",
-  "feed": "rating"
- },
- {
-  "name": "Red Art Games",
-  "type": "Games",
-  "url": "https://redartgames.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Pix'n Love",
   "type": "Games",
   "url": "https://www.pixnlove.com/",
-  "feed": "rating"
- },
- {
-  "name": "Hori",
-  "type": "Games",
-  "url": "https://horistore.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Scuf",
   "type": "Games",
   "url": "https://scufgaming.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Thrustmaster",
-  "type": "Games",
-  "url": "https://eshop.thrustmaster.com/en_gb/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Next Level Racing",
   "type": "Games",
   "url": "https://nextlevelracing.com/",
-  "feed": "rating"
- },
- {
-  "name": "Playseat",
-  "type": "Games",
-  "url": "https://playseatstore.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Nacon",
   "type": "Games",
   "url": "https://www.nacongaming.com/",
-  "feed": "rating"
- },
- {
-  "name": "Wayland Games",
-  "type": "Games",
-  "url": "https://www.waylandgames.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Element Games",
-  "type": "Games",
-  "url": "https://elementgames.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Chaos Cards",
-  "type": "Games",
-  "url": "https://www.chaoscards.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Goblin Gaming",
-  "type": "Games",
-  "url": "https://www.goblingaming.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Board Game Guru",
-  "type": "Games",
-  "url": "https://www.boardgameguru.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Firestorm Games",
   "type": "Games",
   "url": "https://www.firestormgames.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Lego",
   "type": "Games",
   "url": "https://www.lego.com/en-gb/categories/sales-and-deals",
-  "feed": "rating"
- },
- {
-  "name": "365games",
-  "type": "Games",
-  "url": "https://www.365games.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Retro Games",
-  "type": "Games",
-  "url": "https://retrogames.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "World of Games",
-  "type": "Games",
-  "url": "https://www.wowhd.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Analogue",
   "type": "Games",
   "url": "https://www.analogue.co/",
-  "feed": "rating"
- },
- {
-  "name": "GameSir",
-  "type": "Games",
-  "url": "https://gamesir.com/",
-  "feed": "rating"
- },
- {
-  "name": "Dbrand Deck",
-  "type": "Games",
-  "url": "https://www.deckmate.me/",
-  "feed": "rating"
- },
- {
-  "name": "Handtec",
-  "type": "Tech",
-  "url": "https://handtec.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Zextons",
   "type": "Tech",
   "url": "https://zextons.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "UsedMobiles4U",
-  "type": "Tech",
-  "url": "https://usedmobiles4u.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "JoJo Maman Bebe",
-  "type": "Baby",
-  "url": "https://www.jojomamanbebe.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "The Little White Company",
-  "type": "Baby",
-  "url": "https://www.thewhitecompany.com/uk/Little-White-Company/",
-  "feed": "rating"
- },
- {
-  "name": "Petit Bateau",
-  "type": "Baby",
-  "url": "https://www.petit-bateau.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Mori",
-  "type": "Baby",
-  "url": "https://babymori.com/",
-  "feed": "rating"
- },
- {
-  "name": "Kidly",
-  "type": "Baby",
-  "url": "https://www.kidly.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Scandiborn",
-  "type": "Baby",
-  "url": "https://www.scandiborn.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Smallable",
-  "type": "Baby",
-  "url": "https://www.smallable.com/en",
-  "feed": "rating"
- },
- {
-  "name": "Natural Baby Shower",
-  "type": "Baby",
-  "url": "https://www.naturalbabyshower.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Mamas & Papas",
-  "type": "Baby",
-  "url": "https://www.mamasandpapas.com/",
-  "feed": "rating"
- },
- {
-  "name": "John Lewis Baby",
-  "type": "Baby",
-  "url": "https://www.johnlewisbaby.com/",
-  "feed": "rating"
- },
- {
-  "name": "Frugi",
-  "type": "Baby",
-  "url": "https://www.welovefrugi.com/",
-  "feed": "rating"
- },
- {
-  "name": "Little Green Radicals",
-  "type": "Baby",
-  "url": "https://www.littlegreenradicals.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Polarn O. Pyret",
-  "type": "Baby",
-  "url": "https://www.polarnopyret.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Mini Rodini",
-  "type": "Baby",
-  "url": "https://www.minirodini.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Bobo Choses",
-  "type": "Baby",
-  "url": "https://bobochoses.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Liewood",
-  "type": "Baby",
-  "url": "https://www.liewood.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Konges Slojd",
-  "type": "Baby",
-  "url": "https://kongessloejd.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tartine et Chocolat",
-  "type": "Baby",
-  "url": "https://www.tartine-et-chocolat.com/",
-  "feed": "rating"
- },
- {
-  "name": "Trotters",
-  "type": "Baby",
-  "url": "https://www.trotters.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "La Coqueta",
-  "type": "Baby",
-  "url": "https://www.lacoquetakids.com/",
-  "feed": "rating"
- },
- {
-  "name": "Pepa London",
-  "type": "Baby",
-  "url": "https://pepalondon.com/",
-  "feed": "rating"
- },
- {
-  "name": "Rachel Riley",
-  "type": "Baby",
-  "url": "https://www.rachelriley.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "The Bonnie Mob",
-  "type": "Baby",
-  "url": "https://thebonniemob.com/",
-  "feed": "rating"
- },
- {
-  "name": "Organic Zoo",
-  "type": "Baby",
-  "url": "https://organic-zoo.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Claude & Co",
   "type": "Baby",
   "url": "https://claudeandco.co/",
-  "feed": "rating"
- },
- {
-  "name": "Kite Clothing",
-  "type": "Baby",
-  "url": "https://www.kiteclothing.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Toby Tiger",
-  "type": "Baby",
-  "url": "https://tobytiger.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Muddy Puddles",
-  "type": "Baby",
-  "url": "https://www.muddypuddles.com/",
-  "feed": "rating"
- },
- {
-  "name": "Boden",
-  "type": "Baby",
-  "url": "https://www.boden.com/",
-  "feed": "rating"
- },
- {
-  "name": "Childrensalon",
-  "type": "Baby",
-  "url": "https://www.childrensalon.com/",
-  "feed": "rating"
- },
- {
-  "name": "Childsplay",
-  "type": "Baby",
-  "url": "https://www.childsplayclothing.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Base Fashion",
-  "type": "Baby",
-  "url": "https://www.basefashion.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Start-Rite",
-  "type": "Baby",
-  "url": "https://www.startriteshoes.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bobux",
-  "type": "Baby",
-  "url": "https://www.bobux.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Little Loves",
-  "type": "Baby",
-  "url": "https://www.happylittlesoles.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Tip Toey Joey",
-  "type": "Baby",
-  "url": "https://www.tiptoeyjoey.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Bugaboo",
-  "type": "Baby",
-  "url": "https://www.bugaboo.com/gb-en/",
-  "feed": "rating"
- },
- {
-  "name": "Stokke",
-  "type": "Baby",
-  "url": "https://www.stokke.com/GBR/en-gb/home",
-  "feed": "rating"
- },
- {
-  "name": "Silver Cross",
-  "type": "Baby",
-  "url": "https://www.silvercrossbaby.com/",
-  "feed": "rating"
- },
- {
-  "name": "iCandy",
-  "type": "Baby",
-  "url": "https://www.icandyworld.com/",
-  "feed": "rating"
- },
- {
-  "name": "Babyzen",
-  "type": "Baby",
-  "url": "https://www.nunababy.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Ergobaby",
-  "type": "Baby",
-  "url": "https://ergobaby.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "BabyBjorn",
-  "type": "Baby",
-  "url": "https://www.babybjorn.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Artipoppe",
-  "type": "Baby",
-  "url": "https://www.artipoppe.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Izmi",
-  "type": "Baby",
-  "url": "https://izmibaby.com/",
-  "feed": "rating"
- },
- {
-  "name": "Uppababy",
-  "type": "Baby",
-  "url": "https://uppababy.com/gb/",
-  "feed": "rating"
- },
- {
-  "name": "Joie",
-  "type": "Baby",
-  "url": "https://www.joiebaby.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Cybex",
-  "type": "Baby",
-  "url": "https://www.cybex-online.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Maxi-Cosi",
-  "type": "Baby",
-  "url": "https://www.maxi-cosi.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Thule",
   "type": "Baby",
   "url": "https://www.thule.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "Tutti Bambini",
-  "type": "Baby",
-  "url": "https://www.tuttibambini.com/",
-  "feed": "rating"
- },
- {
-  "name": "Snuz",
-  "type": "Baby",
-  "url": "https://www.snuz.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "SnuzPod",
   "type": "Baby",
   "url": "https://www.chicco.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Shnuggle",
-  "type": "Baby",
-  "url": "https://www.shnuggle.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tommee Tippee",
-  "type": "Baby",
-  "url": "https://www.tommeetippee.com/en-gb",
-  "feed": "rating"
- },
- {
-  "name": "MAM",
-  "type": "Baby",
-  "url": "https://www.mambaby.com/",
-  "feed": "rating"
- },
- {
-  "name": "Elvie",
-  "type": "Baby",
-  "url": "https://www.elvie.com/",
-  "feed": "rating"
- },
- {
-  "name": "Beaba",
-  "type": "Baby",
-  "url": "https://uk.beaba.com/",
-  "feed": "rating"
- },
- {
-  "name": "Bibs",
-  "type": "Baby",
-  "url": "https://bibsworld.com/",
-  "feed": "rating"
- },
- {
-  "name": "Love to Dream",
-  "type": "Baby",
-  "url": "https://lovetodream.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "ErgoPouch",
-  "type": "Baby",
-  "url": "https://ergopouch.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "The Gro Company",
-  "type": "Baby",
-  "url": "https://purflo.com/",
-  "feed": "rating"
- },
- {
-  "name": "Aden + Anais",
-  "type": "Baby",
-  "url": "https://www.adenandanais.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Lovevery",
   "type": "Baby",
   "url": "https://lovevery.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Jellycat",
   "type": "Baby",
   "url": "https://www.jellycat.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tonies",
-  "type": "Baby",
-  "url": "https://tonies.com/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Yoto",
-  "type": "Baby",
-  "url": "https://uk.yotoplay.com/",
-  "feed": "rating"
- },
- {
-  "name": "Micro Scooters",
-  "type": "Baby",
-  "url": "https://www.micro-scooters.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Woom",
   "type": "Baby",
   "url": "https://woom.com/en_GB/",
-  "feed": "rating"
- },
- {
-  "name": "Frog Bikes",
-  "type": "Baby",
-  "url": "https://www.frogbikes.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Islabikes",
   "type": "Baby",
   "url": "https://www.islabikes.com/",
-  "feed": "rating"
- },
- {
-  "name": "Babipur",
-  "type": "Baby",
-  "url": "https://www.babipur.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Conscious Craft",
-  "type": "Baby",
-  "url": "https://www.consciouscraft.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Myriad",
   "type": "Baby",
   "url": "https://www.myriadonline.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Kidadl",
-  "type": "Baby",
-  "url": "https://www.kidstart.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Great Little Trading Co",
-  "type": "Baby",
-  "url": "https://www.gltc.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Early Learning Centre",
-  "type": "Baby",
-  "url": "https://www.elc.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "The Entertainer",
-  "type": "Baby",
-  "url": "https://www.thetoyshop.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Wicked Uncle",
   "type": "Baby",
   "url": "https://www.wickeduncle.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Hamleys",
-  "type": "Baby",
-  "url": "https://www.hamleys.com/",
-  "feed": "rating"
- },
- {
-  "name": "Jaques of London",
-  "type": "Baby",
-  "url": "https://www.jaqueslondon.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Bigjigs",
-  "type": "Baby",
-  "url": "https://www.bigjigstoys.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Le Toy Van",
-  "type": "Baby",
-  "url": "https://letoyvan.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tender Leaf",
-  "type": "Baby",
-  "url": "https://www.tenderleaftoys.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Djeco",
   "type": "Baby",
   "url": "https://www.djeco.com/en",
-  "feed": "rating"
- },
- {
-  "name": "PlanToys",
-  "type": "Baby",
-  "url": "https://uk.plantoys.com/",
-  "feed": "rating"
- },
- {
-  "name": "Maileg",
-  "type": "Baby",
-  "url": "https://www.mailegonline.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Crocodile Creek",
-  "type": "Baby",
-  "url": "https://www.alexandalexa.com/",
-  "feed": "rating"
- },
- {
-  "name": "Olli Ella",
-  "type": "Baby",
-  "url": "https://uk.olliella.com/",
-  "feed": "rating"
- },
- {
-  "name": "Little Dutch",
-  "type": "Baby",
-  "url": "https://www.little-dutch.com/en",
-  "feed": "rating"
- },
- {
-  "name": "Baby Bunting",
-  "type": "Baby",
-  "url": "https://www.babybunting.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Boots Baby",
-  "type": "Baby",
-  "url": "https://www.bambinodirect.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Winstanleys",
-  "type": "Baby",
-  "url": "https://www.winstanleysprams.com/",
-  "feed": "rating"
- },
- {
-  "name": "PramWorld",
-  "type": "Baby",
-  "url": "https://www.pramworld.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Kiddies Kingdom",
-  "type": "Baby",
-  "url": "https://www.kiddies-kingdom.com/",
-  "feed": "rating"
- },
- {
-  "name": "Online4Baby",
-  "type": "Baby",
-  "url": "https://www.online4baby.com/",
-  "feed": "rating"
- },
- {
-  "name": "Uber Kids",
-  "type": "Baby",
-  "url": "https://www.uberkids.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Baby Planet",
   "type": "Baby",
   "url": "https://www.babyplanetonline.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Kiddicare",
-  "type": "Baby",
-  "url": "https://www.babycentre.uk.com/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Mothercare",
   "type": "Baby",
   "url": "https://www.mothercare.com/",
-  "feed": "rating"
- },
- {
-  "name": "Vertbaudet",
-  "type": "Baby",
-  "url": "https://www.vertbaudet.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Zara Home Kids",
   "type": "Baby",
   "url": "https://www.nextdirect.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tu",
-  "type": "Baby",
-  "url": "https://tuclothing.sainsburys.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Little Yellow Bird",
-  "type": "Baby",
-  "url": "https://www.nordicbaby.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Piccalilly",
-  "type": "Baby",
-  "url": "https://www.piccalilly.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "DUNS",
-  "type": "Baby",
-  "url": "https://www.modernrascals.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Turtledove London",
-  "type": "Baby",
-  "url": "https://turtledovelondon.com/",
-  "feed": "rating"
- },
- {
-  "name": "Another Fox",
-  "type": "Baby",
-  "url": "https://anotherfox.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tobias & The Bear",
-  "type": "Baby",
-  "url": "https://tobiasandthebear.com/",
-  "feed": "rating"
- },
- {
-  "name": "Cissy Wears",
-  "type": "Baby",
-  "url": "https://www.cissywears.com/",
-  "feed": "rating"
- },
- {
-  "name": "Molo",
-  "type": "Baby",
-  "url": "https://www.molo.com/en-gb/",
-  "feed": "rating"
- },
- {
-  "name": "Hatley",
-  "type": "Baby",
-  "url": "https://www.hatley.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Grass & Air",
-  "type": "Baby",
-  "url": "https://www.grassandair.com/",
-  "feed": "rating"
- },
- {
-  "name": "Vivobarefoot",
-  "type": "Baby",
-  "url": "https://www.vivobarefoot.com/uk",
-  "feed": "rating"
- },
- {
-  "name": "Dotty Fish",
-  "type": "Baby",
-  "url": "https://www.dottyfish.com/",
-  "feed": "rating"
- },
- {
-  "name": "Inch Blue",
-  "type": "Baby",
-  "url": "https://inch-blue.com/",
-  "feed": "rating"
- },
- {
-  "name": "Igor",
-  "type": "Baby",
-  "url": "https://www.igorshoes.co.uk/",
-  "feed": "rating"
+  "feed": false
  },
  {
   "name": "Nuna Mountain",
   "type": "Baby",
   "url": "https://www.mountainbuggy.com/uk/",
-  "feed": "rating"
- },
- {
-  "name": "Hippychick",
-  "type": "Baby",
-  "url": "https://www.hippychick.com/",
-  "feed": "rating"
- },
- {
-  "name": "Close Parent",
-  "type": "Baby",
-  "url": "https://closeparent.com/",
-  "feed": "rating"
- },
- {
-  "name": "Tula",
-  "type": "Baby",
-  "url": "https://babytula.co.uk/",
-  "feed": "rating"
- },
- {
-  "name": "Nibble & Rest",
-  "type": "Baby",
-  "url": "https://nibbleandrest.com/",
-  "feed": "rating"
- },
- {
-  "name": "Mushie",
-  "type": "Baby",
-  "url": "https://mushie.com/",
-  "feed": "rating"
- },
- {
-  "name": "Ooni Baby",
-  "type": "Baby",
-  "url": "https://www.etta-loves.com/",
-  "feed": "rating"
+  "feed": false
  }
 ]
