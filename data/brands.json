@@ -1,4 +1,15 @@
 {
+"Wax London": {
+"sale": [],
+"other": [
+"Accessories",
+"Blundstone",
+"Flower Mountain",
+"Fracap",
+"G.H. Bass",
+"Kleman"
+]
+},
 "Oliver Spencer": {
 "sale": [
 "Solovair"
@@ -6,6 +17,16 @@
 "other": [
 "Porter-Yoshida & Co",
 "Thames & Hudson"
+]
+},
+"Percival": {
+"sale": [
+"Percival Menswear"
+],
+"other": [
+"Accessories",
+"Clarks Originals",
+"G.H. Bass"
 ]
 },
 "Goodhood": {
@@ -26,10 +47,12 @@
 "C.E Cav Empt",
 "Clarks Originals",
 "Colin Meredith",
+"côte&ciel",
 "DAIWA PIER39",
 "Diemme",
 "Dr Martens",
 "Dunst",
+"Earth People",
 "Gant",
 "G.H. Bass",
 "Goldwin",
@@ -135,6 +158,19 @@
 "Verden",
 "YETI",
 "Yod and Co"
+]
+},
+"Drake's": {
+"sale": [],
+"other": [
+"Accessories",
+"Alden",
+"Chamula",
+"New Balance",
+"Paraboot",
+"Rocky Mountain Featherbed",
+"Suede",
+"Yuketen"
 ]
 },
 "Belstaff": {
@@ -885,7 +921,6 @@
 "Rick Owens",
 "Salomon",
 "Satisfy",
-"SKIMS",
 "Snow Peak",
 "Vans"
 ],
@@ -905,12 +940,14 @@
 "Ronning",
 "Saucony",
 "Service Works",
+"SKIMS",
 "UGG",
 "YMC"
 ],
 "gone": {
 "The North Face": "2026-12-29",
-"Universal Works": "2026-12-29"
+"Universal Works": "2026-12-29",
+"SKIMS": "2026-12-30"
 }
 },
 "Folk": {
@@ -3361,6 +3398,14 @@
 "Tom Daxon"
 ]
 },
+"Perfumer H": {
+"sale": [],
+"other": [
+"Accessories",
+"GIFT",
+"Gold"
+]
+},
 "Roullier White": {
 "sale": [
 "And Fragrance",
@@ -3962,6 +4007,7 @@
 "Brut",
 "Bujairami",
 "Burberry",
+"BWFH by Drake",
 "Cacharel",
 "Calvin Klein",
 "Carolina Herrera",
@@ -4511,6 +4557,21 @@
 "Olly Murs",
 "Orchestral Manoeuvres In The Dark",
 "Orgone"
+]
+},
+"Rarewaves": {
+"sale": [],
+"other": [
+"Folk",
+"Fontaines D.C.",
+"Funko",
+"Harry Potter",
+"Jazz",
+"Nintendo",
+"Peter Gabriel",
+"The Beatles",
+"U2",
+"Xbox"
 ]
 },
 "Crash Records": {
@@ -8845,6 +8906,30 @@
 "Boris Bidjan Saberi"
 ]
 },
+"Pop Trading": {
+"sale": [
+"Pop Trading Company"
+],
+"other": [
+"Accessories",
+"Adidas",
+"Blundstone",
+"Burberry",
+"Camper",
+"Carhartt WIP",
+"Converse",
+"Dancer",
+"Dickies",
+"FULLCOUNT",
+"G.H. Bass",
+"Karhu",
+"New Balance",
+"Parra",
+"Paul Smith",
+"Timex",
+"Vans"
+]
+},
 "Casablanca": {
 "sale": [],
 "other": [
@@ -9659,6 +9744,19 @@
 "Patta x Carhartt WIP",
 "Patta x Crocs",
 "Patta x Eastpak"
+]
+},
+"New Era": {
+"sale": [
+"New Era Cap"
+],
+"other": [
+"Accessories",
+"Alpha Industries",
+"Blue",
+"CARGO",
+"Ralph Lauren",
+"Suede"
 ]
 },
 "Tangled Parrot": {
@@ -11036,6 +11134,31 @@
 "Nintendo"
 ]
 },
+"Envirofone": {
+"sale": [],
+"other": [
+"Apple",
+"Atari",
+"Fujifilm",
+"Google",
+"HP",
+"Huawei",
+"Microsoft",
+"Nintendo",
+"Samsung",
+"Sony",
+"Xbox"
+]
+},
+"The Big Phone Store": {
+"sale": [],
+"other": [
+"Accessories",
+"Apple",
+"Google",
+"Samsung"
+]
+},
 "Handtec": {
 "sale": [
 "Google"
@@ -11046,6 +11169,25 @@
 "Microsoft",
 "Motorola",
 "Oppo",
+"Samsung",
+"Sony"
+]
+},
+"Fonehouse": {
+"sale": [],
+"other": [
+"Accessories",
+"Apple",
+"Google",
+"Samsung"
+]
+},
+"Vodafone": {
+"sale": [],
+"other": [
+"Accessories",
+"Apple",
+"Google",
 "Samsung",
 "Sony"
 ]
@@ -11078,6 +11220,17 @@
 "Triumph Racing",
 "vivo",
 "Xiaomi"
+]
+},
+"Ringke": {
+"sale": [],
+"other": [
+"Accessories",
+"Apple",
+"Garmin",
+"Google",
+"Samsung",
+"Sony"
 ]
 },
 "Electric Shop": {
@@ -11148,6 +11301,15 @@
 "Sensis",
 "Smeg",
 "Vivanco"
+]
+},
+"Euronics": {
+"sale": [],
+"other": [
+"Accessories",
+"Loewe",
+"Samsung",
+"Sony"
 ]
 },
 "Soundcore": {
@@ -11463,6 +11625,16 @@
 "WIZnet"
 ]
 },
+"MyMemory": {
+"sale": [],
+"other": [
+"Accessories",
+"Apple",
+"Google",
+"Kingston",
+"Samsung"
+]
+},
 "BOOX": {
 "sale": [
 "BOOX Shop",
@@ -11553,6 +11725,49 @@
 "Fine Wines"
 ]
 },
+"Terraces": {
+"sale": [],
+"other": [
+"Accessories",
+"Armor Lux",
+"Barbour",
+"Belstaff",
+"Boss",
+"Clarks Originals",
+"Columbia",
+"Cotopaxi",
+"C.P. Company",
+"Diadora",
+"Edwin",
+"Filson",
+"Fjallraven",
+"Flower Mountain",
+"Foret",
+"Fred Perry",
+"Gant",
+"Kavu",
+"KEEN",
+"Lacoste",
+"Lyle & Scott",
+"Merrell",
+"Napapijri",
+"New Balance",
+"Norda",
+"Norse Projects",
+"Parlez",
+"Paul & Shark",
+"Paul Smith",
+"Red Wing",
+"Saucony",
+"Sergio Tacchini",
+"Service Works",
+"Snow Peak",
+"Ten C",
+"The North Face",
+"Timberland",
+"Tommy Hilfiger"
+]
+},
 "Slam Jam": {
 "sale": [
 "A Bathing Ape",
@@ -11641,6 +11856,46 @@
 "gone": {
 "Comme Des Garçons Homme Plus": "2026-12-29"
 }
+},
+"Kafka": {
+"sale": [],
+"other": [
+"And Wander",
+"Arpenteur",
+"Astorflex",
+"Barbour",
+"Barena Venezia",
+"cableami®",
+"Chamula",
+"Chup",
+"Crescent Down Works",
+"Denime",
+"East Harbour Surplus",
+"Engineered Garments",
+"FOB Factory",
+"Howlin",
+"Inis Meáin",
+"Jackman",
+"Kapital",
+"L:A Bruket",
+"Monitaly",
+"Moonstar",
+"Nanamica",
+"Needles",
+"orSlow",
+"Paraboot",
+"Porter-Yoshida & Co",
+"Post Overalls",
+"Red Wing",
+"Reproduction of Found",
+"RoToTo",
+"Spellbound",
+"Stone Island",
+"Ten C",
+"Velva Sheen",
+"Warehouse & Co",
+"Yuketen"
+]
 },
 "Pockets": {
 "sale": [],
@@ -12202,6 +12457,41 @@
 "Solovair"
 ]
 },
+"SportsShoes": {
+"sale": [],
+"other": [
+"Accessories",
+"Acid Running",
+"Adidas",
+"Adidas Terrex",
+"Altra",
+"Asics",
+"Cotopaxi",
+"Fjallraven",
+"Garmin",
+"Haglofs",
+"Hockey",
+"Hoka",
+"KEEN",
+"Merrell",
+"Mizuno",
+"New Balance",
+"Nike",
+"Nike ACG",
+"Nnormal",
+"Norda",
+"ON",
+"Osprey",
+"Patagonia",
+"Puma",
+"Ron Hill",
+"Salomon",
+"Saucony",
+"Scarpa",
+"The North Face",
+"YETI"
+]
+},
 "Emma Willis": {
 "sale": [],
 "other": [
@@ -12594,6 +12884,22 @@
 "Le Creuset": "2026-12-29"
 }
 },
+"Barkers": {
+"sale": [],
+"other": [
+"Accessories",
+"Boss",
+"Carhartt",
+"Clarins",
+"Crocs",
+"French Connection",
+"Lancome",
+"Molton Brown",
+"Paul Smith",
+"Polo Ralph Lauren",
+"Tom Ford"
+]
+},
 "Daniel of Windsor": {
 "sale": [
 "Barbour International",
@@ -12957,6 +13263,47 @@
 "Wolfmix",
 "YODN",
 "Zenith"
+]
+},
+"Bop DJ": {
+"sale": [],
+"other": [
+"Accessories",
+"Adastra",
+"AIAIAI",
+"Allen & Heath",
+"AlphaTheta",
+"Audio Technica",
+"AV Link",
+"Beyerdynamic",
+"Boss",
+"Chord",
+"Citronic",
+"Denon DJ",
+"Electro-Voice",
+"Equinox",
+"Fender",
+"Hercules",
+"JBL",
+"Kanto",
+"Korg",
+"Laserworld",
+"Mackie",
+"Magma",
+"Native Instruments",
+"Numark",
+"Ortofon",
+"Pioneer DJ",
+"QTX",
+"RANE",
+"Reloop",
+"Rode",
+"Sennheiser",
+"Technics",
+"Teenage Engineering",
+"UDG",
+"Wolfmix",
+"YAMAHA"
 ]
 },
 "The Disc DJ Store": {
@@ -13940,6 +14287,23 @@
 "QUARTZ"
 ]
 },
+"Hillier Jewellers": {
+"sale": [],
+"other": [
+"Casio",
+"CITIZEN",
+"Gold",
+"G Shock",
+"HUGO BOSS",
+"Mondaine",
+"Oakley",
+"Ray-Ban",
+"Seiko",
+"Seiko Presage",
+"Tissot",
+"Tommy Hilfiger"
+]
+},
 "Francis & Gaye": {
 "sale": [
 "Boss",
@@ -14003,6 +14367,31 @@
 "Sinn",
 "Unique & Co",
 "WOLF"
+]
+},
+"Banks Lyon": {
+"sale": [],
+"other": [
+"Accessories",
+"Cartier",
+"Garmin",
+"Georg Jensen",
+"Hamilton",
+"Longines",
+"TAG Heuer",
+"Tissot"
+]
+},
+"The Watch Source": {
+"sale": [],
+"other": [
+"Bell & Ross",
+"Cartier",
+"Longines",
+"Montblanc",
+"NOMOS Glashütte",
+"Oris",
+"TAG Heuer"
 ]
 },
 "Bethesda": {
@@ -14088,6 +14477,23 @@
 "Super Micro",
 "Super Pocket",
 "VS-R"
+]
+},
+"Satisfye": {
+"sale": [],
+"other": [
+"Accessories",
+"Nintendo",
+"Xbox"
+]
+},
+"Petit Bateau": {
+"sale": [],
+"other": [
+"Accessories",
+"GIFT",
+"Girl",
+"Jordan"
 ]
 },
 "MORI": {
@@ -14183,6 +14589,20 @@
 "gone": {
 "Finnson": "2026-12-29"
 }
+},
+"Smallable": {
+"sale": [],
+"other": [
+"Accessories",
+"BabyBjörn",
+"Bugaboo",
+"Jellycat",
+"Liewood",
+"Maileg",
+"Meri Meri",
+"Moulin Roty",
+"Veja"
+]
 },
 "Natural Baby Shower": {
 "sale": [
@@ -14584,6 +15004,24 @@
 "Groundies": "2026-12-29"
 }
 },
+"Aden + Anais": {
+"sale": [],
+"other": [
+"Accessories",
+"DISNEY",
+"Girl",
+"Harry Potter"
+]
+},
+"Yoto": {
+"sale": [],
+"other": [
+"Accessories",
+"DISNEY",
+"Halloween",
+"Harry Potter"
+]
+},
 "Micro Scooters": {
 "sale": [
 "Micro",
@@ -14812,36 +15250,58 @@
 "Trowel"
 ]
 },
-"Wax London": {
+"PramWorld": {
 "sale": [],
 "other": [
 "Accessories",
-"Blundstone",
-"Flower Mountain",
-"Fracap",
-"G.H. Bass",
-"Kleman"
+"BabyBjörn",
+"Bugaboo",
+"CuddleCo",
+"Cybex",
+"Ergobaby",
+"iCandy",
+"Joie",
+"Joolz",
+"Maxi-Cosi",
+"Snuz",
+"Stokke",
+"UPPAbaby"
 ]
 },
-"Percival": {
+"Kiddies Kingdom": {
 "sale": [],
 "other": [
-"Accessories",
-"Clarks Originals",
-"G.H. Bass"
+"Bugaboo",
+"Cybex",
+"iCandy",
+"Maxi-Cosi",
+"Nuna"
 ]
 },
-"Drake's": {
+"Tu": {
+"sale": [],
+"other": [
+"DISNEY",
+"Grass & Air",
+"Harry Potter",
+"Oasis"
+]
+},
+"UR": {
 "sale": [],
 "other": [
 "Accessories",
-"Alden",
-"Chamula",
-"New Balance",
-"Paraboot",
-"Rocky Mountain Featherbed",
-"Suede",
-"Yuketen"
+"Google",
+"Samsung"
+]
+},
+"Mobile Fun": {
+"sale": [],
+"other": [
+"Apple",
+"Google",
+"Samsung",
+"Sony"
 ]
 },
 "Selfridges": {
@@ -15193,21 +15653,7 @@
 "Nils Frahm",
 "Nine Perfect Lives",
 "Oasis",
-"Olivia Dean",
-"RAYE",
-"Sleeper",
-"Steven Jesse Bernstein",
-"Talking Heads",
-"The Distillers",
-"The Knife",
-"The Lemonheads",
-"The Strokes",
-"Tindersticks",
-"Tom A. Smith",
-"Tom Vek",
-"Underworld",
-"Various",
-"Wu-Tang Clan"
+"Olivia Dean"
 ]
 },
 "Jumbo Records": {
@@ -15216,9 +15662,7 @@
 "BEATLES",
 "Florence + The Machine",
 "Holly Humberstone",
-"King Crimson",
-"Soft Cell",
-"The Last Dinner Party"
+"King Crimson"
 ]
 },
 "Richer Sounds": {
@@ -15252,14 +15696,6 @@
 "Chord",
 "Pro-Ject",
 "Sennheiser"
-]
-},
-"Perfumer H": {
-"sale": [],
-"other": [
-"Accessories",
-"GIFT",
-"Gold"
 ]
 },
 "Shy Mimosa": {
@@ -15684,21 +16120,6 @@
 "Ultrasun",
 "Versace",
 "Weleda"
-]
-},
-"Rarewaves": {
-"sale": [],
-"other": [
-"Folk",
-"Fontaines D.C.",
-"Funko",
-"Harry Potter",
-"Jazz",
-"Nintendo",
-"Peter Gabriel",
-"The Beatles",
-"U2",
-"Xbox"
 ]
 },
 "Working Class Heroes": {
@@ -16295,28 +16716,6 @@
 "Y-3"
 ]
 },
-"Pop Trading": {
-"sale": [],
-"other": [
-"Accessories",
-"Adidas",
-"Blundstone",
-"Burberry",
-"Camper",
-"Carhartt WIP",
-"Converse",
-"Dancer",
-"Dickies",
-"FULLCOUNT",
-"G.H. Bass",
-"Karhu",
-"New Balance",
-"Parra",
-"Paul Smith",
-"Timex",
-"Vans"
-]
-},
 "Repertoire": {
 "sale": [],
 "other": [
@@ -16453,17 +16852,6 @@
 "YMC"
 ]
 },
-"New Era": {
-"sale": [],
-"other": [
-"Accessories",
-"Alpha Industries",
-"Blue",
-"CARGO",
-"Ralph Lauren",
-"Suede"
-]
-},
 "Birkenstock": {
 "sale": [],
 "other": [
@@ -16518,7 +16906,6 @@
 "Numark",
 "Pioneer DJ",
 "RANE",
-"RIDE",
 "Technics",
 "YAMAHA"
 ]
@@ -16620,7 +17007,6 @@
 "HUGO BOSS",
 "Levi's®",
 "Medicube",
-"Sparks",
 "Tommy Hilfiger"
 ]
 },
@@ -16659,31 +17045,6 @@
 "Montblanc"
 ]
 },
-"Envirofone": {
-"sale": [],
-"other": [
-"Apple",
-"Atari",
-"Fujifilm",
-"Google",
-"HP",
-"Huawei",
-"Microsoft",
-"Nintendo",
-"Samsung",
-"Sony",
-"Xbox"
-]
-},
-"The Big Phone Store": {
-"sale": [],
-"other": [
-"Accessories",
-"Apple",
-"Google",
-"Samsung"
-]
-},
 "4gadgets": {
 "sale": [],
 "other": [
@@ -16691,25 +17052,6 @@
 "Google",
 "Huawei",
 "Samsung"
-]
-},
-"Fonehouse": {
-"sale": [],
-"other": [
-"Accessories",
-"Apple",
-"Google",
-"Samsung"
-]
-},
-"Vodafone": {
-"sale": [],
-"other": [
-"Accessories",
-"Apple",
-"Google",
-"Samsung",
-"Sony"
 ]
 },
 "Sky Mobile": {
@@ -16721,26 +17063,6 @@
 "Samsung"
 ]
 },
-"Ringke": {
-"sale": [],
-"other": [
-"Accessories",
-"Apple",
-"Garmin",
-"Google",
-"Samsung",
-"Sony"
-]
-},
-"Euronics": {
-"sale": [],
-"other": [
-"Accessories",
-"Loewe",
-"Samsung",
-"Sony"
-]
-},
 "Castle Cameras": {
 "sale": [],
 "other": [
@@ -16750,16 +17072,6 @@
 "Lexar",
 "Sony",
 "Used"
-]
-},
-"MyMemory": {
-"sale": [],
-"other": [
-"Accessories",
-"Apple",
-"Google",
-"Kingston",
-"Samsung"
 ]
 },
 "Laptop Outlet": {
@@ -16778,124 +17090,6 @@
 "ASUS",
 "HP",
 "Microsoft"
-]
-},
-"Terraces": {
-"sale": [],
-"other": [
-"Accessories",
-"Armor Lux",
-"Barbour",
-"Belstaff",
-"Boss",
-"Clarks Originals",
-"Columbia",
-"Cotopaxi",
-"C.P. Company",
-"Diadora",
-"Edwin",
-"Filson",
-"Fjallraven",
-"Flower Mountain",
-"Foret",
-"Fred Perry",
-"Gant",
-"Kavu",
-"KEEN",
-"Lacoste",
-"Lyle & Scott",
-"Merrell",
-"Napapijri",
-"New Balance",
-"Norda",
-"Norse Projects",
-"Parlez",
-"Paul & Shark",
-"Paul Smith",
-"Red Wing",
-"Saucony",
-"Sergio Tacchini",
-"Service Works",
-"Snow Peak",
-"Ten C",
-"The North Face",
-"Timberland",
-"Tommy Hilfiger"
-]
-},
-"Kafka": {
-"sale": [],
-"other": [
-"And Wander",
-"Arpenteur",
-"Astorflex",
-"Barbour",
-"Barena Venezia",
-"cableami®",
-"Chamula",
-"Chup",
-"Crescent Down Works",
-"Denime",
-"East Harbour Surplus",
-"Engineered Garments",
-"FOB Factory",
-"Howlin",
-"Inis Meáin",
-"Jackman",
-"Kapital",
-"L:A Bruket",
-"Monitaly",
-"Moonstar",
-"Nanamica",
-"Needles",
-"orSlow",
-"Paraboot",
-"Porter-Yoshida & Co",
-"Post Overalls",
-"Red Wing",
-"Reproduction of Found",
-"RoToTo",
-"Spellbound",
-"Stone Island",
-"Ten C",
-"Velva Sheen",
-"Warehouse & Co",
-"Yuketen"
-]
-},
-"SportsShoes": {
-"sale": [],
-"other": [
-"Accessories",
-"Acid Running",
-"Adidas",
-"Adidas Terrex",
-"Altra",
-"Asics",
-"Cotopaxi",
-"Fjallraven",
-"Garmin",
-"Haglofs",
-"Hockey",
-"Hoka",
-"KEEN",
-"Merrell",
-"Mizuno",
-"New Balance",
-"Nike",
-"Nike ACG",
-"Nnormal",
-"Norda",
-"ON",
-"Osprey",
-"Patagonia",
-"Puma",
-"Ron Hill",
-"Salomon",
-"Saucony",
-"Scarpa",
-"The North Face",
-"YETI"
 ]
 },
 "Lost Art": {
@@ -16917,63 +17111,6 @@
 "Vans"
 ]
 },
-"Barkers": {
-"sale": [],
-"other": [
-"Accessories",
-"Boss",
-"Carhartt",
-"Clarins",
-"Crocs",
-"French Connection",
-"Lancome",
-"Molton Brown",
-"Paul Smith",
-"Polo Ralph Lauren",
-"Tom Ford"
-]
-},
-"Bop DJ": {
-"sale": [],
-"other": [
-"Accessories",
-"Adastra",
-"AIAIAI",
-"Allen & Heath",
-"AlphaTheta",
-"Audio Technica",
-"AV Link",
-"Beyerdynamic",
-"Boss",
-"Chord",
-"Citronic",
-"Denon DJ",
-"Electro-Voice",
-"Equinox",
-"Fender",
-"Hercules",
-"JBL",
-"Kanto",
-"Korg",
-"Laserworld",
-"Mackie",
-"Magma",
-"Native Instruments",
-"Numark",
-"Ortofon",
-"Pioneer DJ",
-"QTX",
-"RANE",
-"Reloop",
-"Rode",
-"Sennheiser",
-"Technics",
-"Teenage Engineering",
-"UDG",
-"Wolfmix",
-"YAMAHA"
-]
-},
 "Fragrance Samples UK": {
 "sale": [],
 "other": [
@@ -16991,56 +17128,6 @@
 "Tom Ford"
 ]
 },
-"Hillier Jewellers": {
-"sale": [],
-"other": [
-"Casio",
-"CITIZEN",
-"Gold",
-"G Shock",
-"HUGO BOSS",
-"Mondaine",
-"Oakley",
-"Ray-Ban",
-"Seiko",
-"Seiko Presage",
-"Tissot",
-"Tommy Hilfiger"
-]
-},
-"Banks Lyon": {
-"sale": [],
-"other": [
-"Accessories",
-"Cartier",
-"Garmin",
-"Georg Jensen",
-"Hamilton",
-"Longines",
-"TAG Heuer",
-"Tissot"
-]
-},
-"The Watch Source": {
-"sale": [],
-"other": [
-"Bell & Ross",
-"Cartier",
-"Longines",
-"Montblanc",
-"NOMOS Glashütte",
-"Oris",
-"TAG Heuer"
-]
-},
-"Satisfye": {
-"sale": [],
-"other": [
-"Accessories",
-"Nintendo",
-"Xbox"
-]
-},
 "Firestorm Games": {
 "sale": [],
 "other": [
@@ -17050,84 +17137,6 @@
 "Halloween",
 "LEGO",
 "Tonies"
-]
-},
-"Petit Bateau": {
-"sale": [],
-"other": [
-"Accessories",
-"GIFT",
-"Girl",
-"Jordan"
-]
-},
-"Smallable": {
-"sale": [],
-"other": [
-"Accessories",
-"BabyBjörn",
-"Bugaboo",
-"Jellycat",
-"Liewood",
-"Maileg",
-"Meri Meri",
-"Moulin Roty",
-"Veja"
-]
-},
-"Aden + Anais": {
-"sale": [],
-"other": [
-"Accessories",
-"DISNEY",
-"Girl",
-"Harry Potter"
-]
-},
-"Yoto": {
-"sale": [],
-"other": [
-"Accessories",
-"DISNEY",
-"Halloween",
-"Harry Potter"
-]
-},
-"PramWorld": {
-"sale": [],
-"other": [
-"Accessories",
-"BabyBjörn",
-"Bugaboo",
-"CuddleCo",
-"Cybex",
-"Ergobaby",
-"iCandy",
-"Joie",
-"Joolz",
-"Maxi-Cosi",
-"Snuz",
-"Stokke",
-"UPPAbaby"
-]
-},
-"Kiddies Kingdom": {
-"sale": [],
-"other": [
-"Bugaboo",
-"Cybex",
-"iCandy",
-"Maxi-Cosi",
-"Nuna"
-]
-},
-"Tu": {
-"sale": [],
-"other": [
-"DISNEY",
-"Grass & Air",
-"Harry Potter",
-"Oasis"
 ]
 },
 "Myriad": {
@@ -17153,23 +17162,6 @@
 "Apple",
 "Huawei",
 "Microsoft",
-"Samsung",
-"Sony"
-]
-},
-"UR": {
-"sale": [],
-"other": [
-"Accessories",
-"Google",
-"Samsung"
-]
-},
-"Mobile Fun": {
-"sale": [],
-"other": [
-"Apple",
-"Google",
 "Samsung",
 "Sony"
 ]
