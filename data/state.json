@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T08:55+00:00",
+ "checked": "2026-12-31T11:41+00:00",
  "summaries": {},
  "summed": null,
  "news": [
@@ -122,6 +122,46 @@
    "score": 60,
    "everyday": false,
    "baby": true
+  },
+  {
+   "at": "2026-12-31T11:41+00:00",
+   "shop": "Albam",
+   "text": "Extra 30% off. Extra 30% off. Code: EXTRA30",
+   "score": 65,
+   "everyday": false,
+   "baby": false
+  },
+  {
+   "at": "2026-12-31T11:41+00:00",
+   "shop": "Yards",
+   "text": "Further reductions. Up to 70% off",
+   "score": 27,
+   "everyday": false,
+   "baby": false
+  },
+  {
+   "at": "2026-12-31T11:41+00:00",
+   "shop": "Lyle & Scott",
+   "text": "Further reductions. Up to 50% off",
+   "score": 50,
+   "everyday": true,
+   "baby": false
+  },
+  {
+   "at": "2026-12-31T11:41+00:00",
+   "shop": "Spoke",
+   "text": "Now up to 50% off. Up to 50% off",
+   "score": 38,
+   "everyday": false,
+   "baby": false
+  },
+  {
+   "at": "2026-12-31T11:41+00:00",
+   "shop": "Jessops",
+   "text": "Sale on",
+   "score": 0,
+   "everyday": true,
+   "baby": false
   }
  ],
  "shops": {
@@ -304,23 +344,27 @@
      {
       "day": "2026-12-24",
       "what": "Extra 20% off"
+     },
+     {
+      "day": "2026-12-31",
+      "what": "Extra 30% off"
      }
     ],
     "best": {
      "depth": 50,
-     "extra": 20,
+     "extra": 30,
      "further": true
     },
     "misses": 0,
     "source": "banner",
     "up_to": null,
     "flat": null,
-    "extra": 20,
+    "extra": 30,
     "further": false,
     "name": "Winter sale",
     "ends": null,
     "codes": [
-     "EXTRA20"
+     "EXTRA30"
     ],
     "share": 95,
     "typical": 50,
@@ -571,13 +615,13 @@
     "since": "2026-12-24",
     "deeper": [],
     "best": {
-     "depth": 0,
+     "depth": 40,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": null,
+    "up_to": 40,
     "flat": null,
     "extra": null,
     "further": false,
@@ -589,11 +633,11 @@
     "ends_on": null,
     "sale_url": "https://www.kestin.co/collections/winter-sale",
     "deal": {
-     "title": "Tyndrum Jacket in Navy Jacquard Ripstop Cotton",
-     "off": 35,
-     "now": 195.0,
-     "was": 299.0,
-     "url": "https://www.kestin.co/products/tyndrum-jacket-gd-jacquard-ripstop-navy",
+     "title": "Linton Vest in Charcoal Recycled Nylon",
+     "off": 46,
+     "now": 130.0,
+     "was": 239.0,
+     "url": "https://www.kestin.co/products/linton-vest-wr-rc-nylon-82g-charcoal",
      "sizes": [
       "S",
       "M",
@@ -604,8 +648,8 @@
      "others": [
       {
        "title": "Moray Trouser in Olive Herringbone Wool Blend",
-       "off": 19,
-       "now": 185.0,
+       "off": 34,
+       "now": 150.0,
        "was": 229.0,
        "url": "https://www.kestin.co/products/moray-trouser-herringbone-wool-bl-olive",
        "sizes": [
@@ -616,7 +660,7 @@
       }
      ]
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0258/6001/4152/files/AW26-FINAL-11copy.jpg?v=1786967760"
+    "picture": "https://cdn.shopify.com/s/files/1/0258/6001/4152/files/AW26-FINAL-43copy.jpg?v=1786368589"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -695,19 +739,6 @@
        ]
       },
       {
-       "title": "Stussy Beach Ombre Plaid Shirt - Black",
-       "off": 50,
-       "now": 80.0,
-       "was": 160.0,
-       "url": "https://goodhoodstore.com/products/stussy-beach-ombre-plaid-shirt-black",
-       "sizes": [
-        "XS",
-        "S",
-        "M",
-        "L"
-       ]
-      },
-      {
        "title": "Sunflower Nylon Winter Field Jacket - Black",
        "off": 40,
        "now": 231.0,
@@ -718,6 +749,19 @@
         "M",
         "L",
         "XXL"
+       ]
+      },
+      {
+       "title": "Heresy Sixth Jacket - Off White",
+       "off": 40,
+       "now": 141.0,
+       "was": 235.0,
+       "url": "https://goodhoodstore.com/products/heresy-sixth-jacket-off-white",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "XL"
        ]
       }
      ]
@@ -983,19 +1027,24 @@
    "sale": {
     "started": null,
     "since": "2026-12-24",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-31",
+      "what": "Further reductions"
+     }
+    ],
     "best": {
      "depth": 70,
      "extra": 0,
-     "further": false
+     "further": true
     },
     "misses": 0,
     "source": "banner",
     "up_to": 70,
     "flat": null,
     "extra": null,
-    "further": false,
-    "name": "Winter sale",
+    "further": true,
+    "name": null,
     "ends": null,
     "codes": [],
     "share": 17,
@@ -1112,12 +1161,26 @@
     "sale_url": "https://www.stuartslondon.com/collections/sale",
     "deal": {
      "title": "Minnessak Just Travel Bag - Navy",
-     "off": 56,
-     "now": 99.0,
+     "off": 65,
+     "now": 79.0,
      "was": 225.0,
      "url": "https://www.stuartslondon.com/products/minnessak-just-travel-bag-navy",
      "sizes": [],
      "others": [
+      {
+       "title": "Flower Mountain Kotetsu Uni Suede Pigskin/Teddy - Military",
+       "off": 35,
+       "now": 149.0,
+       "was": 229.0,
+       "url": "https://www.stuartslondon.com/products/flower-mountain-kotetsu-uni-suede-pigskin-teddy-military",
+       "sizes": [
+        "UK7",
+        "UK8",
+        "UK9",
+        "UK10",
+        "UK11"
+       ]
+      },
       {
        "title": "Stuarts London The Mayfair Merino Polo - Midnight Blue",
        "off": 31,
@@ -1133,31 +1196,16 @@
        ]
       },
       {
-       "title": "Flower Mountain Kotetsu Uni Suede Pigskin/Teddy - Military",
-       "off": 30,
-       "now": 160.3,
-       "was": 229.0,
-       "url": "https://www.stuartslondon.com/products/flower-mountain-kotetsu-uni-suede-pigskin-teddy-military",
-       "sizes": [
-        "UK7",
-        "UK8",
-        "UK9",
-        "UK10",
-        "UK11"
-       ]
-      },
-      {
-       "title": "Sebago Milton Corduroy Trousers - White Natural",
-       "off": 20,
-       "now": 116.0,
-       "was": 145.0,
-       "url": "https://www.stuartslondon.com/products/sebago-milton-corduroy-trousers-white-natural",
+       "title": "Barbour x A.P.C Jeans - Denim",
+       "off": 31,
+       "now": 179.0,
+       "was": 259.0,
+       "url": "https://www.stuartslondon.com/products/barbour-x-a-p-c-jeans-denim",
        "sizes": [
         "W30",
         "W32",
         "W34",
-        "W36",
-        "W38"
+        "W36"
        ]
       }
      ]
@@ -1808,23 +1856,13 @@
        ]
       },
       {
-       "title": "Universal Works Aston Pant",
-       "off": 30,
-       "now": 104.95,
-       "was": 149.95,
-       "url": "https://www.urbanindustry.co.uk/products/universal-works-aston-pant-black-2260005",
-       "sizes": [
-        "W32",
-        "W34"
-       ]
-      },
-      {
        "title": "Nudie Jeans Rad Rufus Jeans",
        "off": 20,
        "now": 131.95,
        "was": 164.95,
        "url": "https://www.urbanindustry.co.uk/products/nudie-jeans-rad-rufus-jeans-raw-tracks",
        "sizes": [
+        "W32",
         "W34",
         "W36"
        ]
@@ -1866,7 +1904,7 @@
     "ends": null,
     "codes": [],
     "share": null,
-    "typical": 40,
+    "typical": 42,
     "ends_on": null,
     "sale_url": "https://www.endclothing.com/en-us/collections/sale",
     "deal": {
@@ -1962,7 +2000,7 @@
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 50,
+    "up_to": 30,
     "flat": null,
     "extra": null,
     "further": true,
@@ -2942,17 +2980,18 @@
      "sizes": [],
      "others": [
       {
-       "title": "Landau Leather Jacket in Chestnut",
+       "title": "Berez Merino Wool Knit in Natural Marl",
        "off": 40,
-       "now": 655.0,
-       "was": 1095.0,
-       "url": "https://www.studionicholson.com/products/landau-leather-jacket-in-chestnut",
+       "now": 390.0,
+       "was": 650.0,
+       "url": "https://www.studionicholson.com/products/berez-merino-wool-knit-natural-marl",
        "sizes": [
         "XS",
         "S",
         "M",
         "L",
-        "XL"
+        "XL",
+        "XXL"
        ]
       }
      ]
@@ -3378,13 +3417,13 @@
     "typical": 30,
     "sale_url": "https://www.offspring.co.uk/sale",
     "deal": {
-     "title": "HOKA MARNI Bondi B3LS Trainers Poinciana",
-     "off": 66,
-     "now": 128.0,
-     "was": 375.0,
-     "url": "https://www.offspring.co.uk/view/product/offspring_catalog/6/5439063765"
+     "title": "New Balance Abzorb 1890 Trainers Boysenberry Punch Yellow",
+     "off": 65,
+     "now": 52.0,
+     "was": 150.0,
+     "url": "https://www.offspring.co.uk/view/product/offspring_catalog/6/5476741022"
     },
-    "picture": "https://cdn.media.amplience.net/i/office/5439063765_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
+    "picture": "https://cdn.media.amplience.net/i/office/5476741022_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
    },
    "last_read": "2026-12-31"
   },
@@ -4224,8 +4263,8 @@
     "extra": null,
     "further": false,
     "name": "Boxing day sale",
-    "ends": null,
-    "ends_on": null,
+    "ends": "Today",
+    "ends_on": "2026-12-31",
     "codes": [
      "BD26"
     ],
@@ -5361,7 +5400,7 @@
     "typical": 22,
     "sale_url": "https://www.watches-of-switzerland.co.uk/c/SALE",
     "deal": null,
-    "picture": "https://content.thewosgroup.com/productimage/18970237/18970237_1.jpg?impolicy=lister&imwidth=298"
+    "picture": "https://content.thewosgroup.com/productimage/17331188/17331188_1.jpg?impolicy=lister&imwidth=298"
    },
    "last_read": "2026-12-31"
   },
@@ -5663,7 +5702,7 @@
     "typical": 40,
     "sale_url": "https://www.thefragranceshop.co.uk/sale/l",
     "deal": null,
-    "picture": "https://images.thefragranceshop.co.uk/products/40251---new.jpg?fm=webp"
+    "picture": "https://images.thefragranceshop.co.uk/products/8411061142257_1.jpg"
    },
    "last_read": "2026-12-31"
   },
@@ -6629,7 +6668,7 @@
     "typical": 55,
     "sale_url": "https://www.workingclassheroes.co.uk/male/onsale",
     "deal": null,
-    "picture": "https://www.workingclassheroes.co.uk/images/products/1/12/12001931398491128.jpg?width=440&height=440&quality=90&format=webp&bgcolor=ffffff&scale=both"
+    "picture": "https://www.workingclassheroes.co.uk/images/products/J/J2/j2007609-804.jpg?width=440&height=440&quality=90&format=webp&bgcolor=ffffff&scale=both"
    }
   },
   "Canopy": {
@@ -7063,33 +7102,19 @@
     "typical": 40,
     "sale_url": "https://fenwick.co.uk/collections/sale-men",
     "deal": {
-     "title": "1986 Larkee-Beex Tapered Fit Jeans",
+     "title": "Pima Cotton Polo T-Shirt",
      "off": 50,
-     "now": 72.5,
-     "was": 145.0,
-     "url": "https://fenwick.co.uk/products/diesel-larkee-beex-tapered-fit-jeans-black-00su1-0688h",
+     "now": 67.5,
+     "was": 135.0,
+     "url": "https://fenwick.co.uk/products/ralph-lauren-pima-cotton-polo-top-classic-camel-heather-710704319",
      "sizes": [
-      "W32",
-      "W33",
-      "W34",
-      "W36",
-      "W38"
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
      ],
      "others": [
-      {
-       "title": "Pima Cotton Polo T-Shirt",
-       "off": 50,
-       "now": 67.5,
-       "was": 135.0,
-       "url": "https://fenwick.co.uk/products/ralph-lauren-pima-cotton-polo-top-classic-camel-heather-710704319",
-       "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL"
-       ]
-      },
       {
        "title": "Lean Dean New Ink Jeans",
        "off": 30,
@@ -7105,7 +7130,7 @@
       }
      ]
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A624584_000_001.jpg?v=1750756742"
+    "picture": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A678962_000_001.jpg?v=1751462859"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -7229,7 +7254,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 33,
+    "typical": 35,
     "sale_url": "https://www.jdsports.co.uk/men/sale/",
     "deal": null,
     "picture": "https://i8.amplience.net/i/jpl/jd_806201_al?qlt=default&fmt=auto&sm=c&w=64&h=64"
@@ -8480,7 +8505,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 42,
+    "typical": 44,
     "sale_url": "https://www.humblebundle.com/humble-holiday-sale-2026",
     "deal": null,
     "picture": "https://www.humblebundle.com/_next/image?url=https%3A%2F%2Fhb-prd.imgix.net%2Fproduct-media%2F16652f77f246951609a7a089eb20bc52847721c2.jpg&w=3840&q=75"
@@ -8573,7 +8598,7 @@
     "ends_on": "2027-01-05",
     "codes": [],
     "share": null,
-    "typical": 40,
+    "typical": 42,
     "sale_url": "https://itch.io/games/on-sale",
     "deal": null,
     "picture": null
@@ -8655,12 +8680,12 @@
      "further": false
     },
     "misses": 0,
-    "source": "section",
+    "source": "banner",
     "up_to": null,
     "flat": null,
     "extra": null,
     "further": false,
-    "name": null,
+    "name": "New year sale",
     "ends": null,
     "ends_on": null,
     "codes": [],
@@ -9001,13 +9026,13 @@
     "typical": 17,
     "sale_url": "https://www.overclockers.co.uk/deals",
     "deal": {
-     "title": "Kingston FURY Beast EXPO/XMP RGB 32GB (2x16GB) DDR5 PC5-48000C36 6000MHz Dual Channel Kit",
+     "title": "ASUS TUF Gaming A16 NVIDIA RTX 5050 16GB 16 WUXGA 144Hz AMD Ryzen 7 260 Gaming L",
      "off": 25,
-     "now": 449.99,
-     "was": 599.99,
-     "url": "https://www.overclockers.co.uk/kingston-fury-beast-expo-xmp-rgb-32gb-2x16gb-ddr5-pc5-48000c36-6000mhz-dual-channel-kit/MEM-KNG-02961.html"
+     "now": 1199.99,
+     "was": 1599.95,
+     "url": "https://www.overclockers.co.uk/asus-tuf-gaming-a16-nvidia-rtx-5050-16gb-16-wuxga-144hz-amd-ryzen-7-260-gaming-l/LAP-ASU-09703.html"
     },
-    "picture": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw309cac59/images/data/product/3b/6548d6/9e16468e2e8518763c8918879ef58620334c42bf.jpg?sw=200"
+    "picture": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw6bbd9a5b/images/data/product/d8/2660eb/c5058c76332eb1e08d9d5e81985b215c6cce9168.jpg?sw=200"
    }
   },
   "Laptops Direct": {
@@ -9043,7 +9068,9 @@
      "url": "https://www.laptopsdirect.co.uk/hp-250r-g10-intel-core-7-24gb-ram-512gb-ssd-15.6-inch-windows-11-pro-laptop-d2xr8at/version.asp"
     },
     "picture": "https://www.laptopsdirect.co.uk/images/ld-big-sale-2026-120x120-roundel-sash-sticker.png"
-   }
+   },
+   "unread_since": "2026-12-31",
+   "reason": "sale page: HTTP 500"
   },
   "AWD-IT": {
    "last_read": "2026-12-31",
@@ -9068,10 +9095,10 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 16,
+    "typical": 14,
     "sale_url": "https://www.awd-it.co.uk/deals.html",
     "deal": null,
-    "picture": "https://www.awd-it.co.uk/media/catalog/product/r/e/refine_alcantara_dark_left-front_1818ac.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=426&width=426&canvas=426:426"
+    "picture": "https://www.awd-it.co.uk/media/catalog/product/e/c/ec16833614abe10380088fe610371c4f.png?optimize=high&bg-color=255,255,255&fit=bounds&height=426&width=426&canvas=426:426&format=jpeg"
    }
   },
   "Stormforce": {
@@ -9657,13 +9684,13 @@
     "typical": 71,
     "sale_url": "https://www.absolute-snow.co.uk/sale",
     "deal": {
-     "title": "Wispile Insulated Ski Snow Jacket",
+     "title": "Roof Tent Windbreaker",
      "off": 71,
-     "now": 114.95,
-     "was": 395.0,
-     "url": "https://www.absolute-snow.co.uk/rossignol-wispile-jacket-jackets-men?v=504558"
+     "now": 87.0,
+     "was": 299.0,
+     "url": "https://www.absolute-snow.co.uk/ventura-roof-tent-windbreaker-tents,-bivvys--extensions?v=561025"
     },
-    "picture": "https://cdn.absolute-snow.co.uk/900x900/Rossignol_Wispile_Jacket_Insulated_Snow_Jacket_Sports_Red_504533-1.jpg"
+    "picture": "https://cdn.absolute-snow.co.uk/900x900/impaawibtf1ozv5vaeyr.png"
    }
   },
   "Berghaus": {
@@ -9861,8 +9888,8 @@
       },
       {
        "title": "Tempest Waterproof Changing Robe - Fir Tree/ Black",
-       "off": 45,
-       "now": 82.47,
+       "off": 40,
+       "now": 89.97,
        "was": 149.95,
        "url": "https://www.passenger-clothing.com/products/tempest-recycled-waterproof-changing-robe-fir-tree-black",
        "sizes": [
@@ -12113,18 +12140,23 @@
    "sale": {
     "started": null,
     "since": "2026-12-28",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-31",
+      "what": "Further reductions"
+     }
+    ],
     "best": {
      "depth": 50,
      "extra": 0,
-     "further": false
+     "further": true
     },
     "misses": 0,
     "source": "banner",
     "up_to": 50,
-    "flat": null,
+    "flat": 50,
     "extra": null,
-    "further": false,
+    "further": true,
     "name": "Winter sale",
     "ends": null,
     "ends_on": null,
@@ -12203,13 +12235,13 @@
     "since": "2026-12-28",
     "deeper": [],
     "best": {
-     "depth": 0,
+     "depth": 25,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": null,
+    "up_to": 25,
     "flat": null,
     "extra": null,
     "further": false,
@@ -12369,16 +12401,16 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 34,
+    "typical": 33,
     "sale_url": "https://www.ssense.com/en-gb/men/sale",
     "deal": {
-     "title": "R13 Orange D'Arcy Flare Carpenter Trousers",
-     "off": 63,
-     "now": 290.0,
-     "was": 785.0,
+     "title": "VETEMENTS Black Embroidered Zip Up Hoodie",
+     "off": 62,
+     "now": 380.0,
+     "was": 1000.0,
      "url": null
     },
-    "picture": "https://img.ssensemedia.com/image/upload/b_white,c_lpad,g_south,ar_2:3/f_auto,c_limit,w_1920,q_85/262021M191003_1.jpg"
+    "picture": "https://img.ssensemedia.com/image/upload/b_white,c_lpad,g_south,ar_2:3/f_auto,c_limit,w_1920,q_85/262669M202019_1.jpg"
    }
   },
   "Aero Leather": {
@@ -12836,16 +12868,26 @@
        ]
       },
       {
-       "title": "Corby Shirt - Pink Marcie",
-       "off": 40,
-       "now": 90.0,
-       "was": 150.0,
-       "url": "https://frontiers-man.com/products/oliver-spencer-corby-shirt-pink-marcie",
+       "title": "1948 Crafter Vest - Blue Wabash Rinsed",
+       "off": 50,
+       "now": 98.0,
+       "was": 195.0,
+       "url": "https://frontiers-man.com/products/1948-crafter-vest-blue-wabash-rinsed",
+       "sizes": [
+        "M",
+        "XL"
+       ]
+      },
+      {
+       "title": "Carvalho Baggy Oversized Shirt - Black/Ecru Stripes",
+       "off": 30,
+       "now": 119.0,
+       "was": 170.0,
+       "url": "https://frontiers-man.com/products/la-paz-carvalho-baggy-oversized-shirt-black-ecru-stripes",
        "sizes": [
         "XS",
         "S",
-        "M",
-        "XL"
+        "M"
        ]
       }
      ]
@@ -13076,15 +13118,20 @@
    "sale": {
     "started": null,
     "since": "2026-12-28",
-    "deeper": [],
+    "deeper": [
+     {
+      "day": "2026-12-31",
+      "what": "Now up to 50% off"
+     }
+    ],
     "best": {
-     "depth": 30,
+     "depth": 50,
      "extra": 0,
      "further": false
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 30,
+    "up_to": 50,
     "flat": null,
     "extra": null,
     "further": false,
@@ -13093,7 +13140,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 30,
+    "typical": 50,
     "sale_url": "https://spoke-london.com/collections/sale",
     "deal": null,
     "picture": "https://edge.spoke-london.com/product_media/eyJfcmFpbHMiOnsiZGF0YSI6ODMwOSwicHVyIjoicHJvZHVjdF9tZWRpYSJ9fQ==--dabb5d4438977da803bb5f1c22a8cebbb55d05bb/03_Fridays_Dark_Navy_Model_Crop_Front.jpg?width=479&height=600&crop=center"
@@ -13272,18 +13319,12 @@
     "typical": 37,
     "sale_url": "https://www.neweracap.co.uk/collections/sale",
     "deal": {
-     "title": "NFL Generic Logo Black Crew Neck Sweater",
-     "off": 60,
-     "now": 23.0,
-     "was": 57.0,
-     "url": "https://www.neweracap.co.uk/products/nfl-generic-logo-black-crew-neck-sweater-60590539",
-     "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-     ],
+     "title": "Visa Cash App Racing Bulls Citrus Miami & Madrid Race Special Yellow 9FORTY Adjustable Cap",
+     "off": 61,
+     "now": 16.0,
+     "was": 41.0,
+     "url": "https://www.neweracap.co.uk/products/visa-cash-app-racing-bulls-citrus-miami-madrid-race-special-yellow-9forty-adjustable-cap-60958302",
+     "sizes": [],
      "others": [
       {
        "title": "New England Patriots NFL Dark Blue Crew Neck Sweater",
@@ -13302,7 +13343,7 @@
       }
      ]
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0584/9278/0618/files/60590539_3QL.jpg?v=1796119765"
+    "picture": "https://cdn.shopify.com/s/files/1/0584/9278/0618/files/60958302_3QL.jpg?v=1797587415"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -13597,14 +13638,20 @@
     "flat": null,
     "extra": null,
     "further": false,
-    "name": null,
+    "name": "Winter sale",
     "ends": null,
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": null,
-    "sale_url": "https://www.futureshop.co.uk/special-offers?fs_chip=on_sale",
-    "deal": null,
+    "typical": 20,
+    "sale_url": "https://www.futureshop.co.uk/special-offers/winter-sale",
+    "deal": {
+     "title": "WiiM Sound Smart Speaker - Winter Deal",
+     "off": 33,
+     "now": 165.83,
+     "was": 249.17,
+     "url": "https://www.futureshop.co.uk/wiim-sound-smart-speaker-winter-deal"
+    },
     "picture": "https://www.futureshop.co.uk/media/og_image/default/FutureShop_FullLogo_Blue.png"
    }
   },
@@ -13983,7 +14030,31 @@
   "Jessops": {
    "last_read": "2026-12-31",
    "upcoming": null,
-   "sale": null
+   "sale": {
+    "started": "2026-12-31",
+    "since": "2026-12-31",
+    "deeper": [],
+    "best": {
+     "depth": 0,
+     "extra": 0,
+     "further": false
+    },
+    "misses": 0,
+    "source": "section",
+    "up_to": null,
+    "flat": null,
+    "extra": null,
+    "further": false,
+    "name": null,
+    "ends": null,
+    "ends_on": null,
+    "codes": [],
+    "share": null,
+    "typical": null,
+    "sale_url": "https://www.jessops.com/c/offers/events/sale",
+    "deal": null,
+    "picture": null
+   }
   },
   "Focal": {
    "last_read": "2026-12-31",
@@ -14700,7 +14771,7 @@
      "further": false
     },
     "misses": 0,
-    "source": "section",
+    "source": "banner",
     "up_to": null,
     "flat": null,
     "extra": null,
@@ -16490,8 +16561,8 @@
     "deal": {
      "title": "Baseus Security X1 Pro Outdoor Dual Camera",
      "off": 55,
-     "now": 107.16,
-     "was": 238.15,
+     "now": 107.05,
+     "was": 237.9,
      "url": "https://uk.baseus.com/products/security-x1-pro-outdoor-dual-camera"
     },
     "picture": "https://uk.baseus.com/cdn/shop/files/Baseus_Security_X1_Pro_Outdoor_Dual_Camera_1_1200x.jpg?v=1769739043"
@@ -17597,11 +17668,11 @@
      ],
      "others": [
       {
-       "title": "JERRICK | CINDY MID USED",
+       "title": "JERRICK | LEWISBORO MID USED",
        "off": 20,
        "now": null,
        "was": null,
-       "url": "https://kingsofindigo.com/products/jerrick-cindy-mid-used",
+       "url": "https://kingsofindigo.com/products/jerrick-lewisboro-mid-used",
        "sizes": [
         "W28",
         "W29",
@@ -18499,8 +18570,7 @@
       "XS",
       "S",
       "M",
-      "L",
-      "XXL"
+      "L"
      ],
      "others": [
       {
@@ -18642,13 +18712,13 @@
     "typical": 47,
     "sale_url": "https://www.seasaltcornwall.com/sale/mens-all-sale",
     "deal": {
-     "title": "Men's Gweli Robe",
-     "off": 66,
-     "now": 25.95,
-     "was": 75.95,
-     "url": "https://www.seasaltcornwall.com/mens-gweli-robe#review-anchor"
+     "title": "Men's Fair Isle Walt Vest",
+     "off": 63,
+     "now": 29.95,
+     "was": 79.95,
+     "url": "https://www.seasaltcornwall.com/mens-walt-fair-isle-knit-vest#review-anchor"
     },
-    "picture": "https://res.cloudinary.com/seasalt-production/image/upload/c_lpad,dpr_1.0,f_auto,h_722,q_auto,w_481/v1/media/catalog/product/b/_/b_mn40960_39298_1.jpg?_i=AB"
+    "picture": "https://res.cloudinary.com/seasalt-production/image/upload/c_lpad,dpr_1.0,f_auto,h_722,q_auto,w_481/v1/media/catalog/product/b/_/b_mn40733_38520_1.jpg?_i=AB"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -19187,13 +19257,13 @@
     "typical": 40,
     "sale_url": "https://uk.gymshark.com/collections/last-chance/mens",
     "deal": {
-     "title": "Pumper Pants",
-     "off": 60,
-     "now": 18.0,
-     "was": 45.0,
-     "url": "https://uk.gymshark.com/products/gymshark-pumper-pants-pants-brown-aw26"
+     "title": "Crest Joggers",
+     "off": 70,
+     "now": 10.8,
+     "was": 36.0,
+     "url": "https://uk.gymshark.com/products/gymshark-crest-joggers-black-ss22"
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0098/8822/files/PumperPantGSEspressoBrownA6A3R_NDJ1_0176_3840x.jpg?v=1784658340"
+    "picture": "https://cdn.shopify.com/s/files/1/0098/8822/files/images-CrestJoggersBlackA2A4H_BBBB_1833_A_Edit_3840x.jpg?v=1754987153"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -19454,13 +19524,26 @@
     "typical": 30,
     "sale_url": "https://www.elyswimbledon.co.uk/collections/winter-sale-2026",
     "deal": {
-     "title": "The Lyndon Company Goose Feather & Down Duvet 13.5 Tog Single",
-     "off": 65,
-     "now": 63.0,
-     "was": 180.0,
-     "url": "https://www.elyswimbledon.co.uk/products/the-lyndon-company-goose-feather-down-duvet-13-5-tog-single",
+     "title": "ZWILLING Personal Blender In Black",
+     "off": 67,
+     "now": 19.99,
+     "was": 59.95,
+     "url": "https://www.elyswimbledon.co.uk/products/zwilling-personal-blender-in-black",
      "sizes": [],
      "others": [
+      {
+       "title": "GANT Sacker Rib Half-Zip Sweatshirt In Shadow Brown",
+       "off": 30,
+       "now": 91.0,
+       "was": 130.0,
+       "url": "https://www.elyswimbledon.co.uk/products/gant-sacker-rib-half-zip-sweatshirt-in-shadow-brown",
+       "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+       ]
+      },
       {
        "title": "Industrie The Tech Del Sur Hoodie In Water",
        "off": 30,
@@ -19476,7 +19559,7 @@
       }
      ]
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0267/6375/5605/files/the-lyndon-company-the-lyndon-company-goose-feather-down-duvet-13-5-tog-single-1218154219.png?v=1769448189"
+    "picture": "https://cdn.shopify.com/s/files/1/0267/6375/5605/files/zwilling-zwilling-personal-blender-in-black-1271393386.jpg?v=1796827974"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -19779,15 +19862,15 @@
     "typical": 13,
     "sale_url": "https://www.thediscdjstore.com/collections/sale",
     "deal": {
-     "title": "Native Instruments Komplete 26 Collectors Edition, Software Download",
-     "off": 54,
-     "now": 815.0,
-     "was": 1754.0,
-     "url": "https://www.thediscdjstore.com/products/native-instruments-komplete-26-collectors-edition-software-download",
+     "title": "Eventide Anthology 27 Bundle, Software Download",
+     "off": 51,
+     "now": 579.0,
+     "was": 1189.0,
+     "url": "https://www.thediscdjstore.com/products/eventide-anthology-download",
      "sizes": [],
      "others": []
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0588/4195/6430/files/native-instruments-komplete-26-collectors.jpg?v=1776077592"
+    "picture": "https://cdn.shopify.com/s/files/1/0588/4195/6430/files/eventide-anthology-27.jpg?v=1795001236"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -19809,7 +19892,7 @@
     },
     "misses": 0,
     "source": "banner",
-    "up_to": 75,
+    "up_to": 55,
     "flat": 80,
     "extra": null,
     "further": false,
@@ -19867,7 +19950,9 @@
   "Spillers Records": {
    "last_read": "2026-12-31",
    "upcoming": null,
-   "sale": null
+   "sale": null,
+   "unread_since": "2026-12-31",
+   "reason": "no connection (ConnectTimeout)"
   },
   "Ben's Collectors": {
    "last_read": "2026-12-31",
@@ -21140,13 +21225,12 @@
     "typical": 60,
     "sale_url": "https://welovefrugi.com/collections/outlet",
     "deal": {
-     "title": "Puddle Buster All In One",
+     "title": "Reversible Toasty Trail Jacket",
      "off": 70,
-     "now": 16.5,
-     "was": 55.0,
-     "url": "https://welovefrugi.com/products/puddle-buster-all-in-one",
+     "now": 17.4,
+     "was": 58.0,
+     "url": "https://welovefrugi.com/products/reversible-toasty-trail-jacket",
      "sizes": [
-      "B6",
       "B12",
       "B24",
       "B36"
@@ -21171,7 +21255,7 @@
       }
      ]
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0948/3187/0299/files/9418fedd79df33333b689a00e7d7a4a512b9242b_500415A2BBEE_1.jpg?v=1791816303"
+    "picture": "https://cdn.shopify.com/s/files/1/0948/3187/0299/files/6cc702575d40466c8dfdd298ea0a1b425e65de88_500041A6EXSZ_1.jpg?v=1782892537"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -21552,7 +21636,7 @@
     "typical": 50,
     "sale_url": "https://www.childrensalon.com/sale",
     "deal": null,
-    "picture": "https://www.childrensalon.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/p/a/patachou-girls-black-dress-with-ric-rac-accents-631393-915874721923b705a8aaca8e0d5bb694.jpg"
+    "picture": "https://www.childrensalon.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/p/a/paz-rodriguez-baby-girls-red-velvet-dress-with-floral-embroidery-631815-c4e4b6ed062b3b5d5b2991f72a3c3d04.jpg"
    },
    "feed": {
     "at": "2026-12-31T08:55+00:00",
@@ -22334,7 +22418,9 @@
     "at": "2026-12-31T08:55+00:00",
     "share": 50,
     "typical": 35
-   }
+   },
+   "unread_since": "2026-12-31",
+   "reason": "HTTP 500"
   },
   "Conscious Craft": {
    "last_read": "2026-12-31",
