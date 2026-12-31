@@ -299,7 +299,6 @@
   {"name": "Pop Trading", "type": "Menswear", "url": "https://poptradingcompany.com/", "feed": true},
   {"name": "Ami Paris", "type": "Menswear", "url": "https://www.amiparis.com/en-gb", "feed": true},
   {"name": "Acne Studios", "type": "Menswear", "url": "https://www.acnestudios.com/uk/en/home", "feed": false},
-  {"name": "Boss", "type": "Menswear", "url": "https://www.hugoboss.com/uk/", "feed": false},
   {"name": "Gant", "type": "Menswear", "url": "https://www.gant.co.uk/", "feed": false},
   {"name": "Grenfell", "type": "Menswear", "url": "https://www.grenfell.com/", "feed": true},
   {"name": "Orlebar Brown", "type": "Menswear", "url": "https://www.orlebarbrown.com/", "feed": true},
