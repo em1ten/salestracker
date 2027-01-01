@@ -12,6 +12,9 @@ on:
       page_only:
         description: Only republish the page from the saved results
         type: boolean
+      preview:
+        description: Also print screenshots of the page to the log
+        type: boolean
       test_alert:
         description: Also send a test alert
         type: boolean
@@ -60,6 +63,8 @@ jobs:
           FILE: ${{ inputs.check }}
       - if: inputs.page_only
         run: python scan.py --page
+      - if: inputs.preview
+        run: python preview.py
       - if: ${{ !inputs.check && !inputs.page_only }}
         run: python scan.py
         env:
