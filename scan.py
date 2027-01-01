@@ -56,7 +56,7 @@ def write_page(entries, shops, checked):
     shutil.copytree("static", "site", dirs_exist_ok=True)
     pictures.fetch_all(shops)
     names = {e["name"]: pictures.file_name(e["name"]) for e in entries}
-    pics = {name: f"pics/{file}" for name, file in names.items()
+    pics = {name: (f"pics/{file}", pictures.backdrop(pictures.FOLDER / file)) for name, file in names.items()
             if shops[name].get("sale") and (pictures.FOLDER / file).exists()}
     Path("site/index.html").write_text(page.build(entries, shops, checked, pics, read_brands()))
 

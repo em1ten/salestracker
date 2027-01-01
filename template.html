@@ -36,8 +36,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
 <style>
-:root { --gold: #ecc35c; --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #74263b; --fill: #d6d4cf; --top: #74263b; --big: #2d5562; --good: #dbc69c; --small: #c9d2bf; --soon: #cbc1d6; --light: #f5f1ec; --soft: #e3d9d6; color-scheme: light; }
-:root[data-theme=dark] { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #d58c9d; --fill: #2d2f33; --top: #82304a; --big: #2b5361; --good: #57482a; --small: #3a4634; --soon: #473d57; --light: #f5f1ec; --soft: #e6dcd9;  color-scheme: dark; }
+:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #74263b; --fill: #d6d4cf; --top: #74263b; --big: #74263b; --good: #2d5562; --small: #d6d4cf; --card: #f3f1ed; --light: #f5f1ec; --soft: #e3d9d6; color-scheme: light; }
+:root[data-theme=dark] { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #d58c9d; --fill: #2d2f33; --top: #82304a; --big: #8f3a53; --good: #2f5d6c; --small: #3a3c40; --card: #27292c; --light: #f5f1ec; --soft: #e6dcd9;  color-scheme: dark; }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body { background: var(--paper); color: var(--ink); font: 17px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -100,21 +100,25 @@ select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px;
 ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .head { grid-column: 1 / -1; font-size: 1.35rem; font-weight: 700; line-height: 1.2; padding: 26px 0 4px; }
 .head:first-child { padding-top: 8px; }
-.shop { position: relative; display: flex; flex-direction: column; background: var(--good); border-radius: 12px; overflow: hidden; }
-.photo { height: 124px; background: rgb(128 128 128 / .16); display: grid; place-items: center; overflow: hidden; }
-.photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; background: #fff; }
+.shop { position: relative; display: flex; flex-direction: column; background: var(--card); border-radius: 12px; overflow: hidden; }
+.photo { aspect-ratio: 1; background: rgb(128 128 128 / .16); display: grid; place-items: center; overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
+.photo .whole { object-fit: contain; }
 .art { width: 46px; height: 46px; stroke-width: 1.2; opacity: .45; }
-.cut { position: absolute; left: 0; top: 80px; background: inherit; border-radius: 0 12px 0 0; padding: 7px 12px 0 12px; font-size: 2.1rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; height: 45px; display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.cut { padding: 11px 12px 0; font-size: 2.1rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
 .cut small { font-size: .88rem; font-stretch: 100%; font-weight: 500; letter-spacing: 0; }
 .cut small:empty { display: none; }
-.what { display: flex; flex-direction: column; flex: 1; padding: 3px 12px 12px; }
+.what { display: flex; flex-direction: column; flex: 1; padding: 4px 12px 12px; }
 h2 { font-size: 1.15rem; font-weight: 700; line-height: 1.15; overflow-wrap: break-word; }
 a { color: inherit; text-decoration: none; }
 /* The whole tile opens the sale; the star, the example and the code sit above that link. */
 h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 @media (hover: hover) { .shop:hover h2, .deal:hover span { text-decoration: underline; text-underline-offset: 3px; } }
-.tags { display: flex; flex-wrap: wrap; gap: 0 10px; font-size: .92rem; margin-top: 4px; }
-.meter { font-weight: 600; white-space: nowrap; }
+.tags { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .92rem; margin-top: 6px; }
+.meter { font-size: .88rem; font-weight: 600; white-space: nowrap; border-radius: 6px; padding: 2px 8px 2px 7px; color: var(--light); }
+/* The only colour that means something: how big the sale is, always with its words. */
+.m3 { background: var(--big); } .m2 { background: var(--good); } .m1 { background: var(--small); color: var(--ink); }
+.b3 .cut { color: var(--accent); }
 .meter i { display: inline-block; width: 5px; margin-right: 2px; background: currentColor; opacity: .25; vertical-align: baseline; }
 .meter i:nth-child(1) { height: 6px; } .meter i:nth-child(2) { height: 9px; } .meter i:nth-child(3) { height: 12px; margin-right: 6px; }
 .m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
@@ -125,11 +129,9 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .what p { font-size: .95rem; line-height: 1.3; margin-top: 4px; }
 .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .pills b { background: var(--ink); color: var(--paper); font-size: .88rem; font-weight: 600; line-height: 1.25; border-radius: 5px; padding: 3px 8px; margin-top: 9px; }
-.b3 .meter { position: absolute; top: 9px; left: 9px; background: var(--gold); color: #2b2412; border-radius: 6px; padding: 3px 9px 3px 7px; font-size: .95rem; font-weight: 700; box-shadow: 0 1px 4px rgb(0 0 0 / .3); }
-.top .meter { font-size: 1.1rem; padding: 5px 12px 5px 9px; }
 .star { position: absolute; z-index: 1; top: 2px; right: 2px; width: 44px; height: 44px; background: none; border: 0; padding: 7px; }
 .star svg { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: var(--paper); color: var(--ink); display: block; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
-.hide { position: absolute; z-index: 1; top: 82px; right: 2px; width: 44px; height: 42px; background: none; border: 0; padding: 6px 7px; }
+.hide { position: absolute; z-index: 1; top: 2px; left: 2px; width: 44px; height: 42px; background: none; border: 0; padding: 6px 7px; }
 .hide svg { width: 30px; height: 30px; padding: 6px; border-radius: 50%; background: var(--paper); color: var(--quiet); display: block; }
 .what .brand { font-weight: 700; }
 #gone { position: fixed; z-index: 3; left: 16px; right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); max-width: 26rem; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; background: var(--ink); color: var(--paper); border-radius: 10px; padding: 4px 4px 4px 16px; box-shadow: 0 3px 14px rgb(0 0 0 / .35); }
@@ -140,22 +142,19 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
 .code b { overflow-wrap: anywhere; }
 .code span { color: var(--quiet); font-size: .9rem; }
 
-/* Each group has its own colour; the better the sale, the deeper it is. */
-.b3 { background: var(--big); color: var(--light); }
-.b3 .cut small, .b3 .tags { color: var(--soft); }
-.b3 .pills b { background: var(--light); color: #2b2d30; }
-.b1 { background: var(--small); }
-.soon { background: var(--soon); }
-.sale.b0 { background: var(--fill); }
 .off { background: none; box-shadow: inset 0 0 0 1px var(--line); }
 .off .cut, .off .photo { display: none; }
 .off .what { padding: 12px 14px; }
 .off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
 .off .star { top: 0; }
-.off .hide { top: auto; bottom: 0; }
+.off .hide { top: auto; left: auto; right: 2px; bottom: 0; }
+.soon .photo { aspect-ratio: auto; height: 92px; }
 .off .hide svg { background: none; }
 .off .what { padding-right: 42px; }
-.top { background: var(--top); }
+.top .photo { aspect-ratio: 4 / 3; }
+.top .cut { font-size: 3.2rem; }
+.sale:not(.top) .meter + .type span { display: none; }
+.sale:not(.top) .meter + .type .icon { margin: 0; }
 .names { grid-column: 1 / -1; }
 .names h3 { font-size: 1rem; font-weight: 600; color: var(--quiet); padding: 10px 0 2px; }
 .names div { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); column-gap: 20px; }
@@ -178,21 +177,10 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
   .tools .icon { display: none; }
   .tools small { font-size: .78rem; margin-left: 4px; }
   .top { grid-column: 1 / -1; }
-  .top .photo { height: 190px; }
-  .top .hide { top: 146px; }
-  .top .photo:has(svg) ~ .hide { top: 66px; }
-  .top .cut { top: 136px; height: 55px; font-size: 3rem; }
-  .top .photo:has(svg) { height: 110px; }
-  .top .photo:has(svg) + .cut { top: 56px; }
   .top h2 { font-size: 1.4rem; }
-  .sale:not(.top) .meter + .type span { display: none; }
-  .sale:not(.top) .meter + .type .icon { margin: 0; }
 }
 @media (min-width: 700px) {
   ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-  .top .photo { height: 230px; }
-  .top .hide { top: 186px; }
-  .top .cut { top: 172px; height: 59px; font-size: 3.4rem; }
   .top h2 { font-size: 1.45rem; }
 }
 @media (min-width: 1000px) {
@@ -285,6 +273,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <div id="gone" role="status" hidden><span></span><button>Undo</button></div>
 <div id="more" hidden><button id="whole"></button><button class="clear">Clear filters</button></div>
 <details><summary>How sales are rated</summary>
+<p>The small label on each tile is the rating: burgundy for a big sale, blue for a good one, grey for a small one. No label means there isn't enough detail to rate it.</p>
 <p>This page works out the rating itself. It isn't the shop's claim or a review of the shop.</p>
 <p>It starts from the typical discount on reduced items, adds any extra percentage off, then marks the sale down when less than half of the range is reduced. A shop's "up to 50%" counts as about 30% off when its real prices can't be read.</p>
 <p>The rating is only about the size of the sale. Which shops come first in each category is a separate choice: this page puts specialist and better quality shops ahead of high street chains and discount shops.</p>

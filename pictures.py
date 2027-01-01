@@ -10,7 +10,7 @@ from PIL import Image, ImageOps
 from reader import Shop
 
 FOLDER = Path("site/pics")
-SIZE = (420, 420)
+SIZE = (480, 480)
 
 
 def file_name(shop_name):
@@ -32,8 +32,20 @@ def shrink(data):
     return out.getvalue()
 
 
+def backdrop(path):
+    """The plain colour behind a product photo, or None for a photo that fills its frame."""
+    image = Image.open(path).convert("RGB")
+    wide, high = image.size
+    edge = [image.getpixel((x, y)) for x in (2, wide - 3) for y in range(0, high, 4)]
+    edge += [image.getpixel((x, 2)) for x in range(0, wide, 4)]
+    usual = tuple(sorted(channel)[len(edge) // 2] for channel in zip(*edge))
+    same = sum(max(abs(a - b) for a, b in zip(pixel, usual)) <= 16 for pixel in edge)
+    return "#%02x%02x%02x" % usual if same >= 0.8 * len(edge) else None
+
+
 def fetch(name, url):
-    if re.match(r"https?://cdn\.shopify\.com/|https?://[^/]+/cdn/shop/", url) and "width=" not in url:
+    if re.match(r"https?://cdn\.shopify\.com/|https?://[^/]+/cdn/shop/", url):
+        url = re.sub(r"(?<=[?&])(?:width|height|crop)=[^&]*&?", "", url).rstrip("?&")
         url += ("&" if "?" in url else "?") + f"width={SIZE[0]}"
     try:
         small = shrink(Shop().get(url.replace(" ", "%20")).content)

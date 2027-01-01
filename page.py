@@ -163,7 +163,9 @@ def row(entry, record, today, pic=None):
                     for c in codes)
     deal = example(sale["deal"]) if sale and sale.get("deal") else ""
     address = sale and sale.get("sale_url") or entry["url"]
-    photo = f'<img src="{escape(pic)}" alt="" loading="lazy">' if pic else icon(picture, "art")
+    # A product on a plain background is shown whole on that colour; any other photo fills the space.
+    photo = (f'<img src="{escape(pic[0])}"' + (f' class="whole" style="background:{pic[1]}"' if pic[1] else "") + ' alt="" loading="lazy">'
+             if pic else icon(picture, "art"))
     # What a visitor saw last time, so that the page can point out what has changed since.
     seen = escape(f"{depth_shown(sale) or 0}|{sale['extra'] or 0}|{','.join(sale['codes'])}") if sale else ""
     dates = ""
