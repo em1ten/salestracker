@@ -1,0 +1,482 @@
+[
+{
+"name": "Sainte Cellier",
+"type": "Fragrance",
+"url": "https://www.saintecellier.com/",
+"feed": true
+},
+{
+"name": "Jovoy Mayfair",
+"type": "Fragrance",
+"url": "https://jovoymayfair.com/",
+"feed": true
+},
+{
+"name": "Sensa Beauty",
+"type": "Fragrance",
+"url": "https://sensabeauty.com/",
+"feed": true
+},
+{
+"name": "Perfume Oasis",
+"type": "Fragrance",
+"url": "https://perfumeoasis.co.uk/",
+"feed": true
+},
+{
+"name": "Cosmetify",
+"type": "Fragrance",
+"url": "https://www.cosmetify.com/",
+"feed": true
+},
+{
+"name": "Avery Perfume Gallery",
+"type": "Fragrance",
+"url": "https://www.averyperfumegallery.com/",
+"feed": true
+},
+{
+"name": "Nose",
+"type": "Fragrance",
+"url": "https://nose.fr/en/",
+"feed": true
+},
+{
+"name": "First in Fragrance",
+"type": "Fragrance",
+"url": "https://www.ausliebezumduft.de/en/",
+"feed": true
+},
+{
+"name": "Essenza Nobile",
+"type": "Fragrance",
+"url": "https://www.essenza-nobile.com/",
+"feed": true
+},
+{
+"name": "Fiole",
+"type": "Fragrance",
+"url": "https://fiole.co.uk/",
+"feed": true
+},
+{
+"name": "Scentstore",
+"type": "Fragrance",
+"url": "https://www.scentstore.co.uk/",
+"feed": true
+},
+{
+"name": "Sniph",
+"type": "Fragrance",
+"url": "https://sniph.co.uk/",
+"feed": true
+},
+{
+"name": "Angela Flanders",
+"type": "Fragrance",
+"url": "https://angelaflanders-perfumer.com/",
+"feed": true
+},
+{
+"name": "St Giles",
+"type": "Fragrance",
+"url": "https://stgilesfragrance.com/",
+"feed": true
+},
+{
+"name": "Papillon",
+"type": "Fragrance",
+"url": "https://www.papillonperfumery.com/",
+"feed": true
+},
+{
+"name": "Beaufort London",
+"type": "Fragrance",
+"url": "https://www.beaufortlondon.com/",
+"feed": true
+},
+{
+"name": "Sarah Baker",
+"type": "Fragrance",
+"url": "https://www.sarahbakerperfumes.com/",
+"feed": true
+},
+{
+"name": "Ruth Mastenbroek",
+"type": "Fragrance",
+"url": "https://www.ruthmastenbroek.com/",
+"feed": true
+},
+{
+"name": "Rook Perfumes",
+"type": "Fragrance",
+"url": "https://www.rookperfumes.co.uk/",
+"feed": true
+},
+{
+"name": "Jorum Studio",
+"type": "Fragrance",
+"url": "https://jorumstudio.com/",
+"feed": true
+},
+{
+"name": "Ffern",
+"type": "Fragrance",
+"url": "https://ffern.co/",
+"feed": true
+},
+{
+"name": "Timothy Han",
+"type": "Fragrance",
+"url": "https://timothyhanedition.com/",
+"feed": true
+},
+{
+"name": "Gabar",
+"type": "Fragrance",
+"url": "https://gabarmyanmar.com/",
+"feed": true
+},
+{
+"name": "Stories Parfums",
+"type": "Fragrance",
+"url": "https://storiesparfums.com/",
+"feed": true
+},
+{
+"name": "The Perfumer's Story",
+"type": "Fragrance",
+"url": "https://theperfumersstory.com/",
+"feed": true
+},
+{
+"name": "Kingdom Scotland",
+"type": "Fragrance",
+"url": "https://kingdomscotland.com/",
+"feed": true
+},
+{
+"name": "Connock London",
+"type": "Fragrance",
+"url": "https://www.connocklondon.co.uk/",
+"feed": true
+},
+{
+"name": "Vyrao",
+"type": "Fragrance",
+"url": "https://vyrao.com/",
+"feed": true
+},
+{
+"name": "Bella Freud",
+"type": "Fragrance",
+"url": "https://bellafreud.com/",
+"feed": true
+},
+{
+"name": "Parterre",
+"type": "Fragrance",
+"url": "https://www.parterrefragrances.com/",
+"feed": true
+},
+{
+"name": "D.R. Harris",
+"type": "Fragrance",
+"url": "https://www.drharris.co.uk/",
+"feed": true
+},
+{
+"name": "Prosody London",
+"type": "Fragrance",
+"url": "https://prosodylondon.com/",
+"feed": true
+},
+{
+"name": "Cloon Keen",
+"type": "Fragrance",
+"url": "https://cloonkeen.com/",
+"feed": true
+},
+{
+"name": "Noteworthy Scents",
+"type": "Fragrance",
+"url": "https://noteworthyscents.com/",
+"feed": true
+},
+{
+"name": "To the Fairest",
+"type": "Fragrance",
+"url": "https://tothefairest.com/",
+"feed": true
+},
+{
+"name": "Carner Barcelona",
+"type": "Fragrance",
+"url": "https://www.carnerbarcelona.com/",
+"feed": true
+},
+{
+"name": "Memo Paris",
+"type": "Fragrance",
+"url": "https://uk.memoparis.com/",
+"feed": true
+},
+{
+"name": "Amouage",
+"type": "Fragrance",
+"url": "https://amouage.com/?country=GB",
+"feed": true
+},
+{
+"name": "Xerjoff",
+"type": "Fragrance",
+"url": "https://www.xerjoff.com/",
+"feed": true
+},
+{
+"name": "Initio",
+"type": "Fragrance",
+"url": "https://www.initioparfums.com/",
+"feed": true
+},
+{
+"name": "Ex Nihilo",
+"type": "Fragrance",
+"url": "https://www.ex-nihilo-paris.com/",
+"feed": true
+},
+{
+"name": "BDK Parfums",
+"type": "Fragrance",
+"url": "https://bdkparfums.com/?country=GB",
+"feed": true
+},
+{
+"name": "Maison Crivelli",
+"type": "Fragrance",
+"url": "https://maisoncrivelli.com/?country=GB",
+"feed": true
+},
+{
+"name": "Matiere Premiere",
+"type": "Fragrance",
+"url": "https://matiere-premiere.com/?country=GB",
+"feed": true
+},
+{
+"name": "Goldfield & Banks",
+"type": "Fragrance",
+"url": "https://goldfieldandbanks.com/?country=GB",
+"feed": true
+},
+{
+"name": "Nasomatto",
+"type": "Fragrance",
+"url": "https://nasomatto.com/",
+"feed": true
+},
+{
+"name": "Masque Milano",
+"type": "Fragrance",
+"url": "https://www.masquemilano.com/",
+"feed": true
+},
+{
+"name": "Zoologist",
+"type": "Fragrance",
+"url": "https://www.zoologistperfumes.com/?country=GB",
+"feed": true
+},
+{
+"name": "Imaginary Authors",
+"type": "Fragrance",
+"url": "https://imaginaryauthors.com/",
+"feed": true
+},
+{
+"name": "Arquiste",
+"type": "Fragrance",
+"url": "https://www.arquiste.com/?country=GB",
+"feed": true
+},
+{
+"name": "Kilian",
+"type": "Fragrance",
+"url": "https://www.bykilian.co.uk/",
+"feed": true
+},
+{
+"name": "Frederic Malle",
+"type": "Fragrance",
+"url": "https://www.fredericmalle.co.uk/",
+"feed": true
+},
+{
+"name": "Le Labo",
+"type": "Fragrance",
+"url": "https://www.lelabofragrances.com/",
+"feed": true
+},
+{
+"name": "L'Artisan Parfumeur",
+"type": "Fragrance",
+"url": "https://www.artisanparfumeur.com/uk/en/",
+"feed": true
+},
+{
+"name": "Serge Lutens",
+"type": "Fragrance",
+"url": "https://www.sergelutens.com/en/",
+"feed": true
+},
+{
+"name": "Goutal",
+"type": "Fragrance",
+"url": "https://www.goutalparis.com/",
+"feed": true
+},
+{
+"name": "Histoires de Parfums",
+"type": "Fragrance",
+"url": "https://www.histoiresdeparfums.com/",
+"feed": true
+},
+{
+"name": "Essential Parfums",
+"type": "Fragrance",
+"url": "https://essentialparfums.com/?country=GB",
+"feed": true
+},
+{
+"name": "Obvious",
+"type": "Fragrance",
+"url": "https://obviousparfums.com/?country=GB",
+"feed": true
+},
+{
+"name": "Fugazzi",
+"type": "Fragrance",
+"url": "https://fugazzifragrances.com/?country=GB",
+"feed": true
+},
+{
+"name": "19-69",
+"type": "Fragrance",
+"url": "https://www.19-69.com/",
+"feed": true
+},
+{
+"name": "Laboratorio Olfattivo",
+"type": "Fragrance",
+"url": "https://www.laboratorioolfattivo.com/",
+"feed": true
+},
+{
+"name": "Santa Maria Novella",
+"type": "Fragrance",
+"url": "https://uk.smnovella.com/",
+"feed": true
+},
+{
+"name": "Perris Monte Carlo",
+"type": "Fragrance",
+"url": "https://perrismontecarlo.com/",
+"feed": true
+},
+{
+"name": "Ormaie",
+"type": "Fragrance",
+"url": "https://ormaie.paris/?country=GB",
+"feed": true
+},
+{
+"name": "Tiziana Terenzi",
+"type": "Fragrance",
+"url": "https://www.tizianaterenzi.com/",
+"feed": true
+},
+{
+"name": "Marc-Antoine Barrois",
+"type": "Fragrance",
+"url": "https://marcantoinebarrois.com/",
+"feed": true
+},
+{
+"name": "Akro",
+"type": "Fragrance",
+"url": "https://akrofragrances.com/?country=GB",
+"feed": true
+},
+{
+"name": "Commodity",
+"type": "Fragrance",
+"url": "https://commodityfragrances.com/?country=GB",
+"feed": true
+},
+{
+"name": "Boy Smells",
+"type": "Fragrance",
+"url": "https://boysmells.com/?country=GB",
+"feed": true
+},
+{
+"name": "Heretic",
+"type": "Fragrance",
+"url": "https://hereticparfum.com/?country=GB",
+"feed": true
+},
+{
+"name": "Theodoros Kalotinis",
+"type": "Fragrance",
+"url": "https://www.theodoroskalotinis.com/",
+"feed": true
+},
+{
+"name": "Mizensir",
+"type": "Fragrance",
+"url": "https://www.mizensir.com/",
+"feed": true
+},
+{
+"name": "Tauer",
+"type": "Fragrance",
+"url": "https://www.tauerperfumes.com/",
+"feed": true
+},
+{
+"name": "Parle Moi de Parfum",
+"type": "Fragrance",
+"url": "https://parlemoideparfum.com/",
+"feed": true
+},
+{
+"name": "Maison Margiela Fragrances",
+"type": "Fragrance",
+"url": "https://www.maisonmargiela-fragrances.co.uk/",
+"feed": true
+},
+{
+"name": "Aroma Retail Harvey Nichols",
+"type": "Fragrance",
+"url": "https://www.harveynichols.com/",
+"feed": true
+},
+{
+"name": "Harry Lehmann",
+"type": "Fragrance",
+"url": "https://www.parfum-individual.de/",
+"feed": true
+},
+{
+"name": "Perfumer's Club Bohoboco",
+"type": "Fragrance",
+"url": "https://bohobocoperfume.com/",
+"feed": true
+},
+{
+"name": "Beautinow",
+"type": "Fragrance",
+"url": "https://www.beautinow.com/",
+"feed": true
+}
+]
