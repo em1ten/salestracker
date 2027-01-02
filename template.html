@@ -176,16 +176,29 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
   .tools button { flex: 1 1 auto; padding: 0 4px; font-size: .86rem; white-space: nowrap; }
   .tools .icon { display: none; }
   .tools small { font-size: .78rem; margin-left: 4px; }
-  .top { grid-column: 1 / -1; }
-  .top h2 { font-size: 1.4rem; }
+  /* The best one is wide and the other four sit in pairs below it. */
+  .first { grid-column: 1 / -1; }
+  .top:not(.first) .photo { aspect-ratio: 1; }
+  .top:not(.first) .cut { font-size: 2.1rem; }
+  .top:not(.first) .type span { display: none; }
+  .first h2 { font-size: 1.4rem; }
 }
 @media (min-width: 700px) {
   ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .top h2 { font-size: 1.45rem; }
 }
-@media (min-width: 1000px) {
+@media (min-width: 700px) and (max-width: 999px) {
   ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .top { grid-column: span 2; }
+  .shop { grid-column: span 2; }
+  .top.first, .top.first + .top { grid-column: span 3; }
+}
+@media (min-width: 1000px) {
+  /* Thirty narrow columns, so that a row holds six tiles or the five best. */
+  ul { grid-template-columns: repeat(30, minmax(0, 1fr)); }
+  .shop { grid-column: span 5; }
+  .top { grid-column: span 6; }
+  .top .photo { aspect-ratio: 1; }
+  .top .cut { font-size: 2.8rem; }
 }
 @media (max-width: 384px) { .tools small { display: none; } .types button { font-size: .72rem; } }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -360,7 +373,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     row.fresh = before === undefined ? row.dataset.changed && "New sale" : +oldDepth && +depth >= +oldDepth + 10 || +extra >= +oldExtra + 5 ? "Now deeper"
       : codes.split(",").some(code => code && !oldCodes.split(",").includes(code)) ? "New code" : "";
   }
-  const TOP = 3, FOLD = 12;
+  const TOP = 5, FOLD = 12;
   const apart = row => "apart" in row.dataset;
   const everyday = row => "everyday" in row.dataset;
   const unfolded = new Set();
@@ -461,10 +474,13 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     }
     const byType = view.sort === "type" && ["sale", "recent"].includes(view.show) && !searching;
     const grouped = !ahead && !searching && ["type", "best"].includes(view.sort);
-    // By category, the first three are the biggest sales at the good shops, unless one category was asked for.
+    // By category, the first five are the biggest sales at the good shops, unless one category was asked for.
     const best = !grouped || byType && view.types.length ? []
       : rows.filter(row => !row.hidden && section(row) === 2 && !(byType && everyday(row))).sort(sorts.best).slice(0, TOP);
-    for (const row of rows) row.classList.toggle("top", best.includes(row));
+    for (const row of rows) {
+      row.classList.toggle("top", best.includes(row));
+      row.classList.toggle("first", row === best[0]);
+    }
     const place = (heads, where) => heads.flatMap((head, n) => {
       const inside = rows.filter(row => !row.hidden && where(row) === n);
       if (!inside.length) return [];
