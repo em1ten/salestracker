@@ -30,9 +30,9 @@ CHALLENGE = re.compile(
     r"|robot or human|are you a robot|verify you are human)|px-captcha|/_incapsula_resource"
     r"|captcha-delivery\.com|cf-chl-", re.I)
 
-UP_TO = re.compile(r"\b(?:up ?to [-–]?([1-9]\d?)\s?% (?:off|discount)|save up ?to [-–]?([1-9]\d?)\s?%)", re.I)
+UP_TO = re.compile(r"\b(?:up ?to [-–]?([1-9]\d?)\s?%\*? (?:off|discount)|save up ?to [-–]?([1-9]\d?)\s?%)", re.I)
 EXTRA = re.compile(r"\b(?:extra|further|additional) (\d{1,2})\s?%", re.I)
-FLAT = re.compile(r"(?<!\d)(\d{1,2})\s?% off\b", re.I)
+FLAT = re.compile(r"(?<!\d)(?<!get one )(?<!get 1 )(\d{1,2})\s?%\*? off\b", re.I)
 FURTHER = re.compile(r"\bfurther (?:reductions|markdowns)\b", re.I)
 MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 MONTH = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"

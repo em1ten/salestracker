@@ -205,6 +205,8 @@ def test_example_deal_is_in_stock_and_hides_prices_without_tax():
     ("<p>CHRISTMAS SALE Ends 23 December · JANUARY SALE Ends 31 January</p>", {"on": True, "ends_on": "2027-01-31"}),
     ("<p>Our holiday sale ends today!</p>", {"on": True, "ends_on": "2026-12-27"}),
     ("<h2>Winter Sale</h2><p>90% Off or More</p>", {"on": True, "flat": None}),
+    ("<h2>Winter Sale</h2><p>Buy one get one 50% off</p>", {"on": True, "flat": None}),
+    ("<p>WINTER SALE UP TO 40%* OFF</p>", {"on": True, "up_to": 40, "flat": None}),
 ])
 def test_named_sales_and_their_last_day(html, expected):
     found = judge(html, date(2026, 12, 27))
