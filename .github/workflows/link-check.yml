@@ -1,0 +1,16 @@
+name: Link check
+on:
+  push:
+    branches: [claude/project-thread-h3r6qv]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -q -r requirements.txt
+      - run: python link_check.py
