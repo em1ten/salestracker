@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T22:03+00:00",
+ "checked": "2027-01-02T02:38+00:00",
  "summaries": {},
  "summed": null,
  "news": [
@@ -182,7 +182,7 @@
  ],
  "shops": {
   "Wax London": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -264,7 +264,7 @@
    }
   },
   "Oliver Spencer": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -356,7 +356,7 @@
    }
   },
   "Albam": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -445,7 +445,7 @@
    }
   },
   "Sunspel": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -475,34 +475,13 @@
     "ends_on": null,
     "sale_url": "https://www.sunspel.com/collections/sale-mens",
     "deal": {
-     "title": "Men's Boiled Wool Coat in Mole",
+     "title": "Men's Lightweight Travel Wool Blazer in Light Coffee Melange",
      "off": 50,
-     "now": 325.0,
-     "was": 650.0,
-     "url": "https://www.sunspel.com/products/mens-boiled-wool-coat-in-mole-mcoa7334-brgi",
-     "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-     ],
+     "now": 312.0,
+     "was": 625.0,
+     "url": "https://www.sunspel.com/products/mens-lightweight-travel-wool-blazer-in-light-coffee-melange-mjac7197-brfx",
+     "sizes": [],
      "others": [
-      {
-       "title": "Men's Linen Trouser in Dark Walnut",
-       "off": 45,
-       "now": 162.0,
-       "was": 295.0,
-       "url": "https://www.sunspel.com/products/mens-linen-trouser-in-dark-walnut-mtrs3130-brgw",
-       "sizes": [
-        "W30",
-        "W32",
-        "W34",
-        "W36",
-        "W38",
-        "W40"
-       ]
-      },
       {
        "title": "Men's Donegal Tweed Zip Jacket in Anthracite Melange",
        "off": 50,
@@ -516,6 +495,21 @@
         "L",
         "XL",
         "XXL"
+       ]
+      },
+      {
+       "title": "Men's Linen Trouser in Dark Walnut",
+       "off": 45,
+       "now": 162.0,
+       "was": 295.0,
+       "url": "https://www.sunspel.com/products/mens-linen-trouser-in-dark-walnut-mtrs3130-brgw",
+       "sizes": [
+        "W30",
+        "W32",
+        "W34",
+        "W36",
+        "W38",
+        "W40"
        ]
       },
       {
@@ -534,7 +528,7 @@
       }
      ]
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0636/5154/5319/files/mcoa7334-brgi-1.jpg?v=1751968981"
+    "picture": "https://cdn.shopify.com/s/files/1/0636/5154/5319/files/mjac7197-brfx-1_997cef66-b5e5-4949-8fce-58346637cab7.jpg?v=1753793194"
    },
    "feed": {
     "at": "2027-01-01T22:03+00:00",
@@ -543,7 +537,7 @@
    }
   },
   "Percival": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -557,10 +551,10 @@
     "misses": 0,
     "source": "banner",
     "up_to": 50,
-    "flat": 50,
+    "flat": 40,
     "extra": null,
     "further": false,
-    "name": "Boxing day sale",
+    "name": "Winter sale",
     "ends": null,
     "codes": [],
     "share": 39,
@@ -604,21 +598,6 @@
         "W36",
         "W38"
        ]
-      },
-      {
-       "title": "Kleman | Padror TH Shoe | Cognac",
-       "off": 35,
-       "now": 117.0,
-       "was": 180.0,
-       "url": "https://www.percivalclo.com/products/kleman-padror-th-cognac",
-       "sizes": [
-        "UK7",
-        "UK8",
-        "UK9",
-        "UK10",
-        "UK11",
-        "UK12"
-       ]
       }
      ]
     },
@@ -631,7 +610,7 @@
    }
   },
   "Kestin": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -790,7 +769,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0321/4373/6963/files/Sunflower_Winter_Field_Jacket_-_Khaki_b65166c5-4848-44ab-a545-f8cec8821ec4.jpg?v=1787223038"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 9,
@@ -800,7 +779,7 @@
   "Drake's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -808,7 +787,7 @@
    }
   },
   "Belstaff": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -959,7 +938,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0041/9548/3683/files/Trunk-Walbrook-Cotton-Suit-Jacket-Beige-1.jpg?v=1744121107"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 22,
@@ -967,7 +946,7 @@
    }
   },
   "Universal Works": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1044,7 +1023,7 @@
    }
   },
   "Yards": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1233,7 +1212,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0943/8307/9771/files/33_84670638-5e90-4165-b830-464f9a14cbf2.jpg?v=1777971734"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 25,
@@ -1241,7 +1220,7 @@
    }
   },
   "Jeanstore": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1346,7 +1325,7 @@
   "Son of a Stag": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -1438,7 +1417,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/2549/6314/files/Haversack-Military-Vest-Khaki-Vest-Clutch-Cafe-London.jpg?v=1696601059"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 2,
@@ -1446,7 +1425,7 @@
    }
   },
   "Label Menswear": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1464,11 +1443,11 @@
     "extra": null,
     "further": false,
     "name": "Winter sale",
-    "ends": "New Year's Day",
+    "ends": "15th January",
     "codes": [],
     "share": 99,
     "typical": 30,
-    "ends_on": "2027-01-01",
+    "ends_on": "2027-01-15",
     "sale_url": "https://label-menswear.com/collections/winter-sale",
     "deal": {
      "title": "C.P. Company Stretch Sateen Lens Cargo Pants in Fallen Rock - Beige",
@@ -1494,7 +1473,7 @@
    }
   },
   "AndSons": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1574,7 +1553,7 @@
    }
   },
   "Blacksmith": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -1649,7 +1628,7 @@
    }
   },
   "Service Works": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -1686,16 +1665,17 @@
      ],
      "others": [
       {
-       "title": "Seersucker Part Timer Shorts - Sage",
-       "off": 50,
-       "now": 32.5,
-       "was": 65.0,
-       "url": "https://serviceworks.xyz/products/seersucker-part-timer-shorts-sage",
+       "title": "Fine Cord Part Timer Pant - Burgundy",
+       "off": 30,
+       "now": 55.3,
+       "was": 79.0,
+       "url": "https://serviceworks.xyz/products/fine-cord-part-timer-pants-burgundy",
        "sizes": [
         "XS",
         "S",
         "M",
         "L",
+        "XL",
         "XXL"
        ]
       }
@@ -1710,7 +1690,7 @@
    }
   },
   "Peggs & Son": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-24",
@@ -1824,7 +1804,7 @@
    }
   },
   "Urban Industry": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -1911,7 +1891,7 @@
    }
   },
   "END.": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2028,7 +2008,7 @@
    }
   },
   "Selfridges": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2062,7 +2042,7 @@
    }
   },
   "Reiss": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2091,7 +2071,7 @@
    }
   },
   "AllSaints": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2151,12 +2131,10 @@
     "deal": null,
     "picture": "https://thecreamstore.com/wp-content/uploads/2025/03/Barbour-International-Inline-Overshirt-North-Sea-Blue-3-450x450.jpg"
    },
-   "last_read": "2027-01-01",
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "last_read": "2027-01-02"
   },
   "Paul Smith": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2189,12 +2167,10 @@
     "sale_url": "https://www.paulsmith.com/uk/sale",
     "deal": null,
     "picture": "https://assets.paulsmith.com/paul-smith-products/f_jpg,q_auto,ar_5:7,c_fill,w_900/v1787830243/STILL/M2R/M2R-322Y-W21511-68/M2R-322Y-W21511-68_10"
-   },
-   "unread_since": "2027-01-01",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "Liberty": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2261,10 +2237,10 @@
     },
     "picture": "https://rivetandhide.com/media/catalog/product/cache/770aa0164460ef5bb34077569dc550ec/2/0/20250227-jdo04187-edit-2.jpg"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Private White V.C.": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2311,7 +2287,7 @@
    }
   },
   "Folk": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2390,7 +2366,7 @@
   "Margaret Howell": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -2430,12 +2406,12 @@
     },
     "picture": "https://thebureaubelfast.s3-eu-west-1.amazonaws.com/products/listing/fb3c26c5f921f918af45dfeaebbcc920.jpg"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Dick's Edinburgh": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -2516,7 +2492,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/2219/2155/files/Corridor-Carpenter-Jean-Black_1_c2d945a4-e4ce-4974-9a71-bfe5d599eb59.jpg?v=1774360867"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 14,
@@ -2597,7 +2573,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0960/6738/7723/files/N55-0627-8109_01_packshot.jpg?v=1792416635"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 80,
@@ -2683,7 +2659,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0744/2966/1339/files/FalmouthTanWaxCalf1.jpg?v=1786376213"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 16,
@@ -2691,7 +2667,7 @@
    }
   },
   "Cheaney": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2726,7 +2702,7 @@
    }
   },
   "Grenson": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2760,7 +2736,7 @@
    }
   },
   "Herring Shoes": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2804,7 +2780,7 @@
   "Tricker's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -2812,7 +2788,7 @@
    }
   },
   "The Sporting Lodge": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -2934,7 +2910,7 @@
    }
   },
   "New & Lingwood": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3000,7 +2976,7 @@
    }
   },
   "Studio Nicholson": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3058,7 +3034,7 @@
    }
   },
   "Gloverall": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3106,7 +3082,7 @@
    }
   },
   "Barker": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3236,7 +3212,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0859/7028/8913/files/ASTORFLEX_SADELFLEX_ECRU_01.jpg?v=1724850118"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 13,
@@ -3244,7 +3220,7 @@
    }
   },
   "The Local Merchants": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3286,7 +3262,7 @@
    }
   },
   "Toast": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3311,21 +3287,30 @@
     "ends_on": null,
     "sale_url": "https://www.toa.st/collections/sale",
     "deal": {
-     "title": "Linen Cotton Crew Neck Sweater | Natural",
-     "off": 51,
-     "now": 110.0,
-     "was": 225.0,
-     "url": "https://www.toa.st/products/linen-cotton-crew-neck-sweater-natural",
-     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
-     ],
-     "others": []
+     "title": "Donegal Marl Snood | Granite Marl",
+     "off": 54,
+     "now": 30.0,
+     "was": 65.0,
+     "url": "https://www.toa.st/products/donegal-marl-snood-granite-marl",
+     "sizes": [],
+     "others": [
+      {
+       "title": "Linen Cotton Crew Neck Sweater | Natural",
+       "off": 51,
+       "now": 110.0,
+       "was": 225.0,
+       "url": "https://www.toa.st/products/linen-cotton-crew-neck-sweater-natural",
+       "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+       ]
+      }
+     ]
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0282/5050/5250/files/MKNWS16_natural_0.jpg?v=1770372610"
+    "picture": "https://cdn.shopify.com/s/files/1/0282/5050/5250/files/ASCVW26_granitemarl_0.jpg?v=1766578692"
    },
    "feed": {
     "at": "2027-01-01T22:03+00:00",
@@ -3334,7 +3319,7 @@
    }
   },
   "Loake": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -3369,7 +3354,7 @@
    }
   },
   "Footpatrol": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3398,7 +3383,7 @@
    }
   },
   "Consortium": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3465,10 +3450,10 @@
     },
     "picture": "https://cdn.media.amplience.net/i/office/5581368470_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Flatspot": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3510,7 +3495,7 @@
    }
   },
   "Natterjacks": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3576,7 +3561,7 @@
    }
   },
   "Sneakersnstuff": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3645,7 +3630,7 @@
    }
   },
   "Stepney Workers Club": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3687,7 +3672,7 @@
    }
   },
   "Crown Northampton": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -3763,7 +3748,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0519/4570/1549/files/Karhu-Mestari-Slip-On-EG-Tobacco-Tobacco-EG25003-L-3.jpg?v=1771946432"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 21,
@@ -3797,10 +3782,10 @@
     "deal": null,
     "picture": null
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Dr. Martens": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3904,7 +3889,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0849/2915/1197/files/S0-1022-GN-GGreenHi-ShineTasselLoaferwithLongFringe_1.jpg?v=1787528174"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 9,
@@ -3914,7 +3899,7 @@
   "Blundstone": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -3922,7 +3907,7 @@
    }
   },
   "Clarks Originals": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -3948,34 +3933,32 @@
     "sale_url": "https://www.clarks.com/en-gb/mens/mens-sale/m_sale_uk-c",
     "deal": null,
     "picture": "https://cdn.media.amplience.net/i/clarks/SaleFurthersIE?fmt=auto&img404=imageNotFound&w=2088&qlt=75"
-   },
-   "unread_since": "2027-01-01",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "R.M.Williams": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Sanders": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "William Lennon": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Padmore & Barnes": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Morjas": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Paraboot": {
    "upcoming": null,
@@ -4004,10 +3987,10 @@
     "deal": null,
     "picture": "https://790646cc.delivery.rocketcdn.me/wp-content/uploads/2024/04/DSCF2343-2-scaled.jpg"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Oliver Sweeney": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4077,7 +4060,7 @@
    }
   },
   "Duke + Dexter": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4171,7 +4154,7 @@
    }
   },
   "G.H.Bass": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -4213,7 +4196,7 @@
    }
   },
   "Goral": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4302,7 +4285,7 @@
    }
   },
   "Shipton & Heneage": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -4361,7 +4344,7 @@
   "A Fine Pair of Shoes": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 13,
@@ -4369,7 +4352,7 @@
    }
   },
   "Rough Trade": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4400,22 +4383,22 @@
   "Resident": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Honest Jon's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Piccadilly Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Banquet Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Stranger Than Paradise": {
    "upcoming": null,
@@ -4450,12 +4433,12 @@
     },
     "picture": "https://cdn.webshopapp.com/shops/252051/files/506469188/524x552x1/ume-bob-seger-the-silver-bullet-band-night-moves-r.jpg"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Jumbo Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Monorail Music": {
    "upcoming": null,
@@ -4492,7 +4475,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/1000/6088/9430/files/e9206c2c6dd483ec9768150bedbf0f40.jpg?v=1776426778"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 4,
@@ -4502,7 +4485,7 @@
   "Drift Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -4544,7 +4527,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/1565/5653/files/80579242-c690-4ffe-81b8-2e87c33fd7ab_00064728-9868-4797-ac77-13fa4c66d7d4.jpg?v=1770453850"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 4,
@@ -4554,7 +4537,7 @@
   "Sister Ray": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 2,
@@ -4596,7 +4579,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0165/3366/products/Celia-Hollander-sqaure.jpg?v=1666276154"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 10,
@@ -4606,7 +4589,7 @@
   "Recordstore": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 1,
@@ -4616,7 +4599,7 @@
   "World of Echo": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -4624,7 +4607,7 @@
    }
   },
   "Richer Sounds": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4679,7 +4662,7 @@
     "deal": null,
     "picture": null
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Peter Tyson": {
    "upcoming": null,
@@ -4714,17 +4697,17 @@
     },
     "picture": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/z/x/zx-c1-black-front-view.webp"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Audio Affair": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "KEF": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 3,
@@ -4734,20 +4717,20 @@
   "Bowers & Wilkins": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Rega": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Audio-Technica": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Sonos": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4778,12 +4761,12 @@
   "Bang & Olufsen": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Marshall": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "last_sale": {
     "started": null,
     "since": "2026-12-26",
@@ -4812,7 +4795,7 @@
    }
   },
   "Roberts": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4856,12 +4839,12 @@
   "Teenage Engineering": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Nothing": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "last_sale": {
     "started": null,
     "since": "2026-12-26",
@@ -4898,7 +4881,7 @@
   "Fairphone": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Keychron": {
    "upcoming": null,
@@ -4927,7 +4910,7 @@
     "deal": null,
     "picture": "http://www.keychron.uk/cdn/shop/files/keychron_logo_1200x628_5136b11f-6706-4b2e-bafe-131b28140add.jpg?crop=center&height=1200&v=1667786666&width=1200"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -4935,7 +4918,7 @@
    }
   },
   "Native Union": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -4979,12 +4962,12 @@
   "Peak Design": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Les Senteurs": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -4992,7 +4975,7 @@
    }
   },
   "Miller Harris": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5036,7 +5019,7 @@
   "Ormonde Jayne": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5044,7 +5027,7 @@
    }
   },
   "Floris": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5088,7 +5071,7 @@
   "Experimental Perfume Club": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 2,
@@ -5098,12 +5081,12 @@
   "4160 Tuesdays": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Perfumer H": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5113,7 +5096,7 @@
   "Escentric Molecules": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5123,7 +5106,7 @@
   "Shy Mimosa": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Roullier White": {
    "upcoming": null,
@@ -5160,7 +5143,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0799/7059/9239/files/cashmere-scarf-two-tone-waffle-various-colours-available-_3_-34007-p.jpg?v=1750858360"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 2,
@@ -5170,7 +5153,7 @@
   "Laboratory Perfumes": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5180,7 +5163,7 @@
   "Creed": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5188,7 +5171,7 @@
    }
   },
   "Molton Brown": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5225,7 +5208,7 @@
   "Czech & Speake": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 1,
@@ -5235,7 +5218,7 @@
   "Malin+Goetz": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5245,7 +5228,7 @@
   "Diptyque": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5255,12 +5238,12 @@
   "Christopher Ward": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Farer": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5305,7 +5288,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0564/6784/9378/files/18mm_Herb_Strap-Product-Card.png?v=1788265768"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 23,
@@ -5315,7 +5298,7 @@
   "Mr Jones Watches": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5325,7 +5308,7 @@
   "Fears": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5335,7 +5318,7 @@
   "Bremont": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5345,7 +5328,7 @@
   "Vertex": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5355,7 +5338,7 @@
   "anOrdain": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -5363,7 +5346,7 @@
    }
   },
   "Marloe": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-26",
@@ -5439,7 +5422,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0140/7218/4890/files/Sale_GMT_030_Flat.jpg?v=1798635336"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 7,
@@ -5481,7 +5464,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0609/1636/7523/products/watches-forzo-st19-drive-king-mechanical-green-dial-ss-b01-b-36716747980963.jpg?v=1784394473"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 17,
@@ -5510,15 +5493,15 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 24,
+    "typical": 25,
     "sale_url": "https://www.watches-of-switzerland.co.uk/c/SALE",
     "deal": null,
     "picture": "https://content.thewosgroup.com/productimage/17331188/17331188_1.jpg?impolicy=lister&imwidth=298"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Goldsmiths": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5568,15 +5551,15 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 13,
+    "typical": 40,
     "sale_url": "https://www.mappinandwebb.com/c/SALE",
     "deal": null,
-    "picture": "https://content.thewosgroup.com/productimage/47011130/47011130_1.jpg?impolicy=lister&imwidth=298"
+    "picture": "https://content.thewosgroup.com/productimage/12153724/12153724_1.jpg?impolicy=lister&imwidth=298"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Jura Watches": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5620,7 +5603,7 @@
    }
   },
   "C W Sellors": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5644,7 +5627,7 @@
     "further": false,
     "name": "Boxing day sale",
     "ends": "midnight",
-    "ends_on": "2027-01-01",
+    "ends_on": "2027-01-02",
     "codes": [
      "BOX15",
      "EXTRA10"
@@ -5670,7 +5653,7 @@
    }
   },
   "First Class Watches": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5707,7 +5690,7 @@
    }
   },
   "Just My Look": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5749,7 +5732,7 @@
    }
   },
   "Lookfantastic": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5821,10 +5804,10 @@
     "deal": null,
     "picture": "https://images.thefragranceshop.co.uk/products/8411061142257_1.jpg"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Allbeauty": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5866,7 +5849,7 @@
    }
   },
   "Escentual": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5910,7 +5893,7 @@
    }
   },
   "Space NK": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5945,7 +5928,7 @@
    }
   },
   "Cult Beauty": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -5988,7 +5971,7 @@
    }
   },
   "Perfume Click": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6017,7 +6000,7 @@
    }
   },
   "Beauty Flash": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6086,7 +6069,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0955/5469/9612/files/1757425502-63166900.jpg?v=1763398899"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 71,
@@ -6094,7 +6077,7 @@
    }
   },
   "Mankind": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6128,7 +6111,7 @@
   "Electimuss": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -6138,7 +6121,7 @@
   "Gallivant": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -6148,10 +6131,10 @@
   "Clive Christian": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "The Sound of Vinyl": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -6195,7 +6178,7 @@
    }
   },
   "Rarewaves": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6271,7 +6254,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0348/2704/2955/files/unnamed_10c24d74-7d48-4924-9b1f-17f62365e56b.jpg?v=1748532403"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 2,
@@ -6279,7 +6262,7 @@
    }
   },
   "Ninja Tune": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6308,7 +6291,7 @@
    }
   },
   "Flashback Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6337,7 +6320,7 @@
    }
   },
   "Bear Tree Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6413,7 +6396,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0841/2738/3884/files/9c9c63424ed7e8dead7ace416b369441.jpg?v=1729734488"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 5,
@@ -6423,12 +6406,12 @@
   "Action Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "uDiscover Music": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 2,
@@ -6438,7 +6421,7 @@
   "Proper Music": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 1,
@@ -6448,7 +6431,7 @@
   "Sound Knowledge": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 1,
@@ -6458,7 +6441,7 @@
   "Vinyl Tap": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -6468,17 +6451,17 @@
   "Clocktower Records": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Domino": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "RareVinyl": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -6488,7 +6471,7 @@
   "Vinyl Exchange": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -6528,12 +6511,10 @@
     },
     "picture": "https://pandvrecords.co.uk/wp-content/uploads/2025/12/Alt-artwork-Dinked-cover-300x300.jpg"
    },
-   "last_read": "2027-01-01",
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "last_read": "2027-01-02"
   },
   "On": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6594,10 +6575,10 @@
     },
     "picture": "https://cdn.media.amplience.net/i/carhartt_wip/I035397_3BA_XX-ST-01?%24ST%24=&w=3840&fmt=auto&qlt=default"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Nudie Jeans": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6652,7 +6633,7 @@
     "deal": null,
     "picture": "https://edwin-europe.com/media/catalog/product/cache/55780bc57e7e1f026cfce806bc69fb36/i/0/i034923_01_i9-st-01.jpg"
    },
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Triads": {
    "upcoming": null,
@@ -6687,11 +6668,11 @@
      "sizes": [],
      "others": [
       {
-       "title": "Ralph Lauren Bedford Leather-Suede Sneaker - Black/Gum",
-       "off": 50,
-       "now": 60.0,
-       "was": 120.0,
-       "url": "https://triadsclothing.co.uk/products/ralph-lauren-bedford-leather-suede-sneaker-black-gum",
+       "title": "Ralph Lauren Anders Shoe - Dirty Buck",
+       "off": 25,
+       "now": 150.0,
+       "was": 200.0,
+       "url": "https://triadsclothing.co.uk/products/ralph-lauren-anders-shoe-dirty-buck",
        "sizes": [
         "UK8",
         "UK9",
@@ -6752,7 +6733,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0661/2382/5375/files/1685459040_013051_COCUNUT.jpg?v=1685459255"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 90,
@@ -6760,7 +6741,7 @@
    }
   },
   "Working Class Heroes": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6784,7 +6765,7 @@
     "further": false,
     "name": null,
     "ends": "Midnight",
-    "ends_on": "2027-01-01",
+    "ends_on": "2027-01-02",
     "codes": [],
     "share": null,
     "typical": 55,
@@ -6796,10 +6777,10 @@
   "Canopy": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Finisterre": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -6837,8 +6818,7 @@
      "sizes": [
       "S",
       "M",
-      "L",
-      "XL"
+      "L"
      ],
      "others": [
       {
@@ -6932,7 +6912,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0267/6254/3149/files/ZZKC4251_205000_2009_F.jpg?v=1697828142"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 2,
@@ -6942,12 +6922,12 @@
   "Church's": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Mackintosh": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 0,
@@ -6955,7 +6935,7 @@
    }
   },
   "Couverture & The Garbstore": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7054,7 +7034,7 @@
    }
   },
   "Hifix": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7086,12 +7066,10 @@
      "url": "https://www.hifix.co.uk/product/polk-reserve-r600-floorstanding-speakers/"
     },
     "picture": "https://www.hifix.co.uk/wp-content/uploads/2023/12/products-49485-2_3.jpg"
-   },
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 202"
+   }
   },
   "Smart Home Sounds": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7122,10 +7100,10 @@
   "Audio T": {
    "upcoming": null,
    "sale": null,
-   "last_read": "2027-01-01"
+   "last_read": "2027-01-02"
   },
   "Bose": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "last_sale": {
@@ -7190,7 +7168,7 @@
     },
     "picture": "https://cdn.shopify.com/s/files/1/0110/7142/2560/files/202-024-N08_Straight_on.png?v=1765464810"
    },
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "feed": {
     "at": "2027-01-01T22:03+00:00",
     "share": 16,
@@ -7198,7 +7176,7 @@
    }
   },
   "Fenwick": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7255,6 +7233,20 @@
        ]
       },
       {
+       "title": "WF TRECK",
+       "off": 30,
+       "now": 76.0,
+       "was": 109.0,
+       "url": "https://fenwick.co.uk/products/dune-london-brown-wf-treck-1-41050749e15",
+       "sizes": [
+        "UK7",
+        "UK8",
+        "UK9",
+        "UK10",
+        "UK12"
+       ]
+      },
+      {
        "title": "Small Arch Logo Cotton Crewneck Sweatshirt Black",
        "off": 50,
        "now": 60.0,
@@ -7278,7 +7270,7 @@
    }
   },
   "size?": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7307,7 +7299,7 @@
    }
   },
   "Footasylum": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7333,12 +7325,10 @@
     "sale_url": "https://www.footasylum.com/sale/sale-mens/",
     "deal": null,
     "picture": "https://images.footasylum.com/images/products/productlistings/4104340.jpg"
-   },
-   "unread_since": "2027-01-01",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "Office": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7373,7 +7363,7 @@
    }
   },
   "JD Sports": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7402,7 +7392,7 @@
    }
   },
   "Foot Locker": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7424,14 +7414,14 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 44,
+    "typical": 43,
     "sale_url": "https://www.footlocker.co.uk/en/category/sale/men.html",
     "deal": null,
     "picture": "https://images.footlocker.com/is/image/FLEU/314217910604?wid=250&hei=250"
    }
   },
   "Kick Game": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7525,7 +7515,7 @@
    }
   },
   "Nike": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7560,7 +7550,7 @@
    }
   },
   "Puma": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7595,12 +7585,12 @@
    }
   },
   "Onitsuka Tiger": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Diadora": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7635,7 +7625,7 @@
    }
   },
   "Filling Pieces": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7698,7 +7688,7 @@
    }
   },
   "C.P. Company": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7733,7 +7723,7 @@
    }
   },
   "Samsøe Samsøe": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7762,7 +7752,7 @@
    }
   },
   "Maharishi": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7825,7 +7815,7 @@
    }
   },
   "Dover Street Market": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7867,7 +7857,7 @@
    }
   },
   "Camper": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7896,7 +7886,7 @@
    }
   },
   "Represent": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -7958,7 +7948,7 @@
    }
   },
   "Pretty Green": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8058,7 +8048,7 @@
    }
   },
   "Farah": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8146,7 +8136,7 @@
    }
   },
   "Original Penguin": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8237,7 +8227,7 @@
    }
   },
   "Picante": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8297,7 +8287,7 @@
    }
   },
   "Butter Goods": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8335,16 +8325,16 @@
      ],
      "others": [
       {
-       "title": "Solar Track Pants, Desert Camo",
-       "off": 42,
+       "title": "Camo Polo, Woodland",
+       "off": 36,
        "now": null,
        "was": null,
-       "url": "https://buttergoods.com/products/solar-track-pants-desert-camo-desert-camo-q326",
+       "url": "https://buttergoods.com/products/camo-polo-woodland-woodland-q326",
        "sizes": [
-        "XS",
         "S",
         "M",
         "L",
+        "XL",
         "XXL"
        ]
       },
@@ -8377,16 +8367,16 @@
        ]
       },
       {
-       "title": "Ripstop Work Jacket, Snow Camo",
+       "title": "Solar Track Pants, Desert Camo",
        "off": 42,
        "now": null,
        "was": null,
-       "url": "https://buttergoods.com/products/ripstop-work-jacket-snow-camo-snow-camo-q226dtc",
+       "url": "https://buttergoods.com/products/solar-track-pants-desert-camo-desert-camo-q326",
        "sizes": [
+        "XS",
         "S",
-        "M",
         "L",
-        "XL"
+        "XXL"
        ]
       }
      ]
@@ -8400,7 +8390,7 @@
    }
   },
   "District Vision": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8461,7 +8451,7 @@
    }
   },
   "Portuguese Flannel": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -8471,7 +8461,7 @@
    }
   },
   "Steam": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8500,7 +8490,7 @@
    }
   },
   "PlayStation": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8529,7 +8519,7 @@
    }
   },
   "Xbox": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8564,7 +8554,7 @@
    }
   },
   "Nintendo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "last_sale": {
@@ -8595,7 +8585,7 @@
    }
   },
   "GOG": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8624,7 +8614,7 @@
    }
   },
   "Humble": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8653,7 +8643,7 @@
    }
   },
   "Gamesplanet": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8688,7 +8678,7 @@
    }
   },
   "GamersGate": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8717,7 +8707,7 @@
    }
   },
   "itch.io": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8739,14 +8729,14 @@
     "ends_on": "2027-01-05",
     "codes": [],
     "share": null,
-    "typical": 48,
+    "typical": 35,
     "sale_url": "https://itch.io/games/on-sale",
     "deal": null,
     "picture": null
    }
   },
   "Battle.net": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8775,12 +8765,12 @@
    }
   },
   "EA": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Ubisoft": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8809,7 +8799,7 @@
    }
   },
   "The Game Collection": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8846,7 +8836,7 @@
    }
   },
   "ShopTo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8875,7 +8865,7 @@
    }
   },
   "Hit": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8912,7 +8902,7 @@
    }
   },
   "Fangamer": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8931,7 +8921,7 @@
     "further": false,
     "name": "Holiday sale",
     "ends": "today",
-    "ends_on": "2027-01-01",
+    "ends_on": "2027-01-02",
     "codes": [],
     "share": 4,
     "typical": 26,
@@ -8954,7 +8944,7 @@
    }
   },
   "Insert Coin": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -8983,7 +8973,7 @@
    }
   },
   "Limited Run Games": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -8993,7 +8983,7 @@
    }
   },
   "Super Rare Games": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -9003,7 +8993,7 @@
    }
   },
   "8BitDo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -9013,7 +9003,7 @@
    }
   },
   "Razer": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "last_sale": {
@@ -9044,7 +9034,7 @@
    }
   },
   "HP": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9073,7 +9063,7 @@
    }
   },
   "Lenovo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9102,7 +9092,7 @@
    }
   },
   "MSI": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9144,7 +9134,7 @@
    }
   },
   "Overclockers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9179,7 +9169,7 @@
    }
   },
   "Laptops Direct": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9214,7 +9204,7 @@
    }
   },
   "AWD-IT": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9243,7 +9233,7 @@
    }
   },
   "Stormforce": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9269,12 +9259,10 @@
     "sale_url": "https://www.stormforcegaming.co.uk/tag/boxing-day-sale-gaming-pcs/",
     "deal": null,
     "picture": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/12/CustomGamingPCs-Banner-Free-KandM-v2.webp"
-   },
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 202"
+   }
   },
   "Fierce PC": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9303,7 +9291,7 @@
    }
   },
   "CyberPower": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9332,7 +9320,7 @@
    }
   },
   "Logitech": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9372,7 +9360,7 @@
    }
   },
   "Glorious": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -9416,7 +9404,7 @@
    }
   },
   "Mechboards": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -9426,7 +9414,7 @@
    }
   },
   "Anker": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "last_sale": {
@@ -9457,7 +9445,7 @@
    }
   },
   "Ugreen": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9506,7 +9494,7 @@
    }
   },
   "Satechi": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9548,7 +9536,7 @@
    }
   },
   "Outdoor Clothing": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -9558,7 +9546,7 @@
    }
   },
   "Cotswold Outdoor": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9593,7 +9581,7 @@
    }
   },
   "Go Outdoors": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9622,7 +9610,7 @@
    }
   },
   "Blacks": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9651,7 +9639,7 @@
    }
   },
   "Alpinetrek": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "last_sale": {
@@ -9682,7 +9670,7 @@
    }
   },
   "Trekitt": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9711,7 +9699,7 @@
    }
   },
   "Ultralight Outdoor Gear": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9740,7 +9728,7 @@
    }
   },
   "Outside": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9772,12 +9760,10 @@
      "url": "https://www.outside.co.uk/products/arcteryx-m-alpha-gtx-jacket.html"
     },
     "picture": "https://www.outside.co.uk/media/catalog/product/cache/6513f3c02783578eb2f18ca6ed1ed18e/a/r/arcteryx-m-alpha-jacket-x000010932-023363-larch-dkgrey-00-w26.jpg"
-   },
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 403"
+   }
   },
   "Outdoor & Country": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9806,7 +9792,7 @@
    }
   },
   "Absolute Snow": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9841,7 +9827,7 @@
    }
   },
   "Berghaus": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9885,7 +9871,7 @@
    }
   },
   "Montane": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -9895,7 +9881,7 @@
    }
   },
   "Alpkit": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9953,7 +9939,7 @@
    }
   },
   "Paramo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -9982,7 +9968,7 @@
    }
   },
   "Passenger": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10058,7 +10044,7 @@
    }
   },
   "Barbour": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10093,7 +10079,7 @@
    }
   },
   "66 North": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10156,7 +10142,7 @@
    }
   },
   "Merrell": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10191,7 +10177,7 @@
    }
   },
   "Burrows & Hare": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10291,7 +10277,7 @@
    }
   },
   "American Classics": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10349,7 +10335,7 @@
    }
   },
   "Lewis Leathers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -10359,7 +10345,7 @@
    }
   },
   "Redcast Heritage": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10416,7 +10402,7 @@
    }
   },
   "Hawksmill Denim": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -10426,7 +10412,7 @@
    }
   },
   "Blackhorse Lane Ateliers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -10436,7 +10422,7 @@
    }
   },
   "Stan Ray": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10506,7 +10492,7 @@
    }
   },
   "Red Wing London": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -10516,7 +10502,7 @@
    }
   },
   "Yarmouth Oilskins": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -10526,7 +10512,7 @@
    }
   },
   "Paynter": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -10536,7 +10522,7 @@
    }
   },
   "Uskees": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10627,7 +10613,7 @@
    }
   },
   "Carrier Company": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10704,7 +10690,7 @@
    }
   },
   "M.C.Overalls": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10783,7 +10769,7 @@
    }
   },
   "Lavenham": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10844,7 +10830,7 @@
    }
   },
   "YMC": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -10919,7 +10905,7 @@
    }
   },
   "Community Clothing": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11016,7 +11002,7 @@
    }
   },
   "Outsiders Store": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11135,7 +11121,7 @@
    }
   },
   "Oi Polloi": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11250,7 +11236,7 @@
    }
   },
   "Mamnick": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11316,7 +11302,7 @@
    }
   },
   "Number Six": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11345,7 +11331,7 @@
    }
   },
   "Zoo Fashions": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11449,7 +11435,7 @@
    }
   },
   "Cruise": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11478,7 +11464,7 @@
    }
   },
   "Browns": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11545,7 +11531,7 @@
    }
   },
   "LN-CC": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11574,7 +11560,7 @@
    }
   },
   "Machine-A": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-30",
@@ -11608,7 +11594,7 @@
    }
   },
   "Layers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11663,7 +11649,7 @@
    }
   },
   "Story Mfg": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11727,7 +11713,7 @@
    }
   },
   "MKI Miyuki Zoku": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -11737,7 +11723,7 @@
    }
   },
   "Pop Trading": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11796,7 +11782,7 @@
    }
   },
   "Ami Paris": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11861,7 +11847,7 @@
    }
   },
   "Acne Studios": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11896,7 +11882,7 @@
    }
   },
   "Gant": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -11925,7 +11911,7 @@
    }
   },
   "Grenfell": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -11935,7 +11921,7 @@
    }
   },
   "Orlebar Brown": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12033,7 +12019,7 @@
    }
   },
   "Thom Sweeney": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -12043,7 +12029,7 @@
    }
   },
   "Richard James": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12130,7 +12116,7 @@
    }
   },
   "Casablanca": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12164,7 +12150,7 @@
    }
   },
   "Martine Rose": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -12174,7 +12160,7 @@
    }
   },
   "Wales Bonner": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12231,7 +12217,7 @@
    }
   },
   "JW Anderson": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12313,7 +12299,7 @@
    }
   },
   "Lyle & Scott": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12367,7 +12353,7 @@
    }
   },
   "Dawson Denim": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -12377,7 +12363,7 @@
    }
   },
   "Denham": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12406,7 +12392,7 @@
    }
   },
   "Idioma": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12466,7 +12452,7 @@
    }
   },
   "Hebtroco": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12512,7 +12498,7 @@
    }
   },
   "The Merchant Fox": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -12522,7 +12508,7 @@
    }
   },
   "Repertoire": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12557,7 +12543,7 @@
    }
   },
   "SSENSE": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12592,17 +12578,17 @@
    }
   },
   "Aero Leather": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Hiut Denim": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Derek Rose": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -12612,7 +12598,7 @@
    }
   },
   "2nd Academic": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12692,7 +12678,7 @@
    }
   },
   "Nepenthes London": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12751,7 +12737,7 @@
    }
   },
   "Envoy of Belfast": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12807,7 +12793,7 @@
    }
   },
   "Epitome of Edinburgh": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12883,7 +12869,7 @@
    }
   },
   "This Thing Of Ours": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -12997,7 +12983,7 @@
    }
   },
   "Frontiers Man": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13069,7 +13055,7 @@
    }
   },
   "Cordings": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-28",
@@ -13143,7 +13129,7 @@
    }
   },
   "Indigo & Cloth": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13234,7 +13220,7 @@
    }
   },
   "Anglo-Italian": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -13244,7 +13230,7 @@
    }
   },
   "Charles Tyrwhitt": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13281,7 +13267,7 @@
    }
   },
   "Spoke": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13315,7 +13301,7 @@
    }
   },
   "Moss": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13344,7 +13330,7 @@
    }
   },
   "Aries": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13398,7 +13384,7 @@
    }
   },
   "Patta": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13452,7 +13438,7 @@
    }
   },
   "Stüssy": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -13462,7 +13448,7 @@
    }
   },
   "New Era": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13520,7 +13506,7 @@
    }
   },
   "Allbirds": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13576,17 +13562,17 @@
    }
   },
   "Birkenstock": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Astorflex": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Raves From The Grave": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13618,12 +13604,10 @@
      "url": null
     },
     "picture": "https://ravesfromthegrave.com/wp-content/uploads/2026/03/YannTierson-OnTour2006-1-300x300.jpg"
-   },
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   }
   },
   "Tangled Parrot": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13665,7 +13649,7 @@
    }
   },
   "Longwell Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -13675,7 +13659,7 @@
    }
   },
   "Friendly Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -13685,7 +13669,7 @@
    }
   },
   "Andertons": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13714,12 +13698,12 @@
    }
   },
   "Gear4music": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Light in the Attic": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13761,7 +13745,7 @@
    }
   },
   "Dawsons": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -13771,27 +13755,27 @@
    }
   },
   "Fopp": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "VoxBox Music": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Warp Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "XL Recordings": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Futureshop": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13831,7 +13815,7 @@
    }
   },
   "Garmin": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13862,7 +13846,7 @@
    }
   },
   "Belkin": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13891,7 +13875,7 @@
    }
   },
   "Philips Hue": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "last_sale": {
@@ -13922,7 +13906,7 @@
    }
   },
   "Skullcandy": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -13964,7 +13948,7 @@
    }
   },
   "Moment": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14006,7 +13990,7 @@
    }
   },
   "Nomad": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14035,7 +14019,7 @@
    }
   },
   "Loop": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14069,7 +14053,7 @@
    }
   },
   "Mous": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14111,14 +14095,12 @@
    }
   },
   "Majority": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 202"
+   "sale": null
   },
   "HiFi Headphones": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14160,7 +14142,7 @@
    }
   },
   "Q Acoustics": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14170,7 +14152,7 @@
    }
   },
   "DJI": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14180,38 +14162,32 @@
    }
   },
   "Ruark": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "sale": null
   },
   "Audio Sanctuary": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "sale": null
   },
   "AV.com": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Analogue Seduction": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 503"
+   "sale": null
   },
   "Leica": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Jessops": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-31",
@@ -14240,17 +14216,17 @@
    }
   },
   "Focal": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Beyerdynamic": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Hyper": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14292,7 +14268,7 @@
    }
   },
   "Elgato": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14323,7 +14299,7 @@
    }
   },
   "Epomaker": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14365,7 +14341,7 @@
    }
   },
   "Minisforum": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14405,7 +14381,7 @@
    }
   },
   "Beelink": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14447,7 +14423,7 @@
    }
   },
   "GEEKOM": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14476,7 +14452,7 @@
    }
   },
   "Tier1": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14510,7 +14486,7 @@
    }
   },
   "Utopia": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14520,39 +14496,37 @@
    }
   },
   "Turtle Beach": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "noblechairs": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Back Market": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "no connection (ReadTimeout)"
+   "sale": null
   },
   "Palicomp": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Punch Technology": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Honor": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "AndaSeat": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-31",
@@ -14586,7 +14560,7 @@
    }
   },
   "Earl of East": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14632,7 +14606,7 @@
    }
   },
   "Bloom Perfumery": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14642,7 +14616,7 @@
    }
   },
   "Maya Njie": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14652,7 +14626,7 @@
    }
   },
   "Sana Jardin": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14662,7 +14636,7 @@
    }
   },
   "Vilhelm": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14672,7 +14646,7 @@
    }
   },
   "D.S. & Durga": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14682,7 +14656,7 @@
    }
   },
   "Bon Parfumeur": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14724,7 +14698,7 @@
    }
   },
   "Haeckels": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14734,7 +14708,7 @@
    }
   },
   "Tom Daxon": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14744,7 +14718,7 @@
    }
   },
   "Murdock London": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14786,7 +14760,7 @@
    }
   },
   "Truefitt & Hill": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14796,7 +14770,7 @@
    }
   },
   "Taylor of Old Bond Street": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14838,7 +14812,7 @@
    }
   },
   "Niche Beauty": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14872,7 +14846,7 @@
    }
   },
   "The Body Shop": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14914,22 +14888,22 @@
    }
   },
   "Acqua di Parma": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Geo F Trumper": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Trudon": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Juliette Has A Gun": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -14939,17 +14913,17 @@
    }
   },
   "Nishane": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Mancera": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Bulova": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -14984,7 +14958,7 @@
    }
   },
   "Timex": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15026,7 +15000,7 @@
    }
   },
   "Paulin": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15036,7 +15010,7 @@
    }
   },
   "Garrick": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15046,7 +15020,7 @@
    }
   },
   "Unimatic": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15056,7 +15030,7 @@
    }
   },
   "Braun": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15066,7 +15040,7 @@
    }
   },
   "Beaverbrooks": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15101,7 +15075,7 @@
    }
   },
   "Fraser Hart": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15130,7 +15104,7 @@
    }
   },
   "Berry's": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15170,7 +15144,7 @@
    }
   },
   "Watchnation": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15212,7 +15186,7 @@
    }
   },
   "Spinnaker": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15254,7 +15228,7 @@
    }
   },
   "AVI-8": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15296,7 +15270,7 @@
    }
   },
   "Sternglas": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15306,32 +15280,32 @@
    }
   },
   "Tissot": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Seiko": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Nomos": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Junghans": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Laco": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Numskull": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15373,7 +15347,7 @@
    }
   },
   "Zatu Games": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15415,7 +15389,7 @@
    }
   },
   "JSAUX": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15457,7 +15431,7 @@
    }
   },
   "Moza": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15499,7 +15473,7 @@
    }
   },
   "Magic Madhouse": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15528,7 +15502,7 @@
    }
   },
   "Square Enix": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15559,7 +15533,7 @@
    }
   },
   "Backbone": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15601,17 +15575,17 @@
    }
   },
   "Evercade": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Fanatec": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Xbox Gear": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15621,7 +15595,7 @@
    }
   },
   "M&S": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15650,7 +15624,7 @@
    }
   },
   "Hoopers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15684,7 +15658,7 @@
    }
   },
   "Jarrold": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15713,7 +15687,7 @@
    }
   },
   "Bradbeers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
@@ -15754,7 +15728,7 @@
    "reason": "feed: not a Shopify feed"
   },
   "Xiaomi": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15788,7 +15762,7 @@
    }
   },
   "Motorola": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15822,22 +15796,22 @@
    }
   },
   "Samsung": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Google": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "giffgaff": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Reboxed": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15847,7 +15821,7 @@
    }
   },
   "Envirofone": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15857,7 +15831,7 @@
    }
   },
   "The Big Phone Store": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15891,12 +15865,12 @@
    }
   },
   "4gadgets": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Handtec": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -15906,7 +15880,7 @@
    }
   },
   "Fonehouse": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15940,7 +15914,7 @@
    }
   },
   "Vodafone": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -15974,7 +15948,7 @@
    }
   },
   "Three": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16008,7 +15982,7 @@
    }
   },
   "O2": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16042,7 +16016,7 @@
    }
   },
   "Tesco Mobile": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-30",
@@ -16071,12 +16045,12 @@
    }
   },
   "Sky Mobile": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "OtterBox": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16118,7 +16092,7 @@
    }
   },
   "Quad Lock": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16128,7 +16102,7 @@
    }
   },
   "MOFT": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16170,7 +16144,7 @@
    }
   },
   "Ringke": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16212,7 +16186,7 @@
    }
   },
   "Electric Shop": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16254,7 +16228,7 @@
    }
   },
   "Euronics": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16288,7 +16262,7 @@
    }
   },
   "Amazfit": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16298,7 +16272,7 @@
    }
   },
   "Withings": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16376,17 +16350,17 @@
    "reason": "feed: HTTP 404"
   },
   "Polar": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Oura": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Soundcore": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16396,7 +16370,7 @@
    }
   },
   "EcoFlow": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16436,7 +16410,7 @@
    }
   },
   "Jackery": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16478,7 +16452,7 @@
    }
   },
   "Bluetti": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16518,7 +16492,7 @@
    }
   },
   "Wex Photo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16546,15 +16520,13 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T15:55+00:00",
+    "at": "2027-01-02T02:38+00:00",
     "share": null,
     "typical": null
-   },
-   "unread_since": "2027-01-01",
-   "reason": "robots.txt refused (HTTP 403)"
+   }
   },
   "Carmarthen Cameras": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16596,12 +16568,12 @@
    }
   },
   "Castle Cameras": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Analogue Wonderland": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16641,12 +16613,12 @@
    }
   },
   "Polaroid": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Sennheiser": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16656,7 +16628,7 @@
    }
   },
   "Grado": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16666,7 +16638,7 @@
    }
   },
   "Meze": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16676,7 +16648,7 @@
    }
   },
   "Shokz": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16718,7 +16690,7 @@
    }
   },
   "Wharfedale": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16728,7 +16700,7 @@
    }
   },
   "Baseus": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16768,7 +16740,7 @@
    }
   },
   "Twelve South": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16778,7 +16750,7 @@
    }
   },
   "Zens": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16820,7 +16792,7 @@
    }
   },
   "Courant": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16830,7 +16802,7 @@
    }
   },
   "Govee": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16870,7 +16842,7 @@
    }
   },
   "tado": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16904,12 +16876,12 @@
    }
   },
   "eufy": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Ring": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -16919,24 +16891,22 @@
    }
   },
   "Insta360": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "reMarkable": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Supernote": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "robots.txt refused (HTTP 503)"
+   "sale": null
   },
   "The Pi Hut": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -16978,7 +16948,7 @@
    }
   },
   "MyMemory": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17020,27 +16990,27 @@
    }
   },
   "Creality": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Jabra": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Edifier": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Henley Audio": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "BOOX": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17050,7 +17020,7 @@
    }
   },
   "Hoxton Macs": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17060,7 +17030,7 @@
    }
   },
   "HyperX": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17102,7 +17072,7 @@
    }
   },
   "Lofree": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17146,7 +17116,7 @@
    }
   },
   "GPD": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17180,7 +17150,7 @@
    }
   },
   "Microsoft": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17214,7 +17184,7 @@
    }
   },
   "Ducky": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17224,29 +17194,27 @@
    }
   },
   "Laptop Outlet": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Box": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Corsair": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "robots.txt refused (HTTP 403)"
+   "sale": null
   },
   "Wired2Fire": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Liquor Store": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17352,7 +17320,7 @@
    }
   },
   "Union 22": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17422,7 +17390,7 @@
    }
   },
   "Terraces": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17456,7 +17424,7 @@
    }
   },
   "Slam Jam": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17524,7 +17492,7 @@
    }
   },
   "Kafka": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17564,7 +17532,7 @@
    }
   },
   "Pockets": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17598,7 +17566,7 @@
    }
   },
   "Route One": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17643,7 +17611,7 @@
    }
   },
   "Note": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17750,7 +17718,7 @@
    }
   },
   "Lovenskate": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17760,7 +17728,7 @@
    }
   },
   "L.E.J": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17770,7 +17738,7 @@
    }
   },
   "Hawkwood Mercantile": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17780,7 +17748,7 @@
    }
   },
   "Arpenteur": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17790,7 +17758,7 @@
    }
   },
   "Armor-Lux": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17800,7 +17768,7 @@
    }
   },
   "Labour and Wait": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17810,7 +17778,7 @@
    }
   },
   "Old Town": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17820,7 +17788,7 @@
    }
   },
   "Iron Heart": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -17830,7 +17798,7 @@
    }
   },
   "Kings of Indigo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17867,11 +17835,11 @@
      ],
      "others": [
       {
-       "title": "JERRICK | CINDY MID USED",
+       "title": "JERRICK | LEWISBORO MID USED",
        "off": 20,
        "now": null,
        "was": null,
-       "url": "https://kingsofindigo.com/products/jerrick-cindy-mid-used",
+       "url": "https://kingsofindigo.com/products/jerrick-lewisboro-mid-used",
        "sizes": [
         "W28",
         "W29",
@@ -17895,7 +17863,7 @@
    }
   },
   "G-Star": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17929,7 +17897,7 @@
    }
   },
   "Tenue de Nîmes": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -17971,7 +17939,7 @@
    }
   },
   "Edward & James": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18077,7 +18045,7 @@
    }
   },
   "Robinson's Shoes": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18154,7 +18122,7 @@
    }
   },
   "Good News": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -18164,7 +18132,7 @@
    }
   },
   "Hudson": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18229,7 +18197,7 @@
    }
   },
   "Norman Walsh": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18271,7 +18239,7 @@
    }
   },
   "Saucony": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18305,7 +18273,7 @@
    }
   },
   "SportsShoes": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18339,7 +18307,7 @@
    }
   },
   "A Day's March": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18373,7 +18341,7 @@
    }
   },
   "Les Deux": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18407,7 +18375,7 @@
    }
   },
   "mfpen": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18441,7 +18409,7 @@
    }
   },
   "Berner Kühl": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18500,7 +18468,7 @@
    }
   },
   "Rains": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -18510,7 +18478,7 @@
    }
   },
   "Stutterheim": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18544,7 +18512,7 @@
    }
   },
   "Champion": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18578,7 +18546,7 @@
    }
   },
   "Ellesse": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18673,7 +18641,7 @@
    }
   },
   "Fila": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18735,7 +18703,7 @@
    }
   },
   "Crew Clothing": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18812,7 +18780,7 @@
    }
   },
   "Superdry": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18853,7 +18821,7 @@
    }
   },
   "Joules": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18892,7 +18860,7 @@
    }
   },
   "Seasalt": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18926,15 +18894,13 @@
     "picture": "https://res.cloudinary.com/seasalt-production/image/upload/c_lpad,dpr_1.0,f_auto,h_722,q_auto,w_481/v1/media/catalog/product/b/_/b_mn40733_38520_1.jpg?_i=AB"
    },
    "feed": {
-    "at": "2027-01-01T15:55+00:00",
+    "at": "2027-01-02T02:38+00:00",
     "share": null,
     "typical": 50
-   },
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 503"
+   }
   },
   "Peter Christian": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -18974,7 +18940,7 @@
    }
   },
   "Emma Willis": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -18984,7 +18950,7 @@
    }
   },
   "Budd": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19052,7 +19018,7 @@
    }
   },
   "Kent & Curwen": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -19062,7 +19028,7 @@
    }
   },
   "Jamieson's": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -19072,7 +19038,7 @@
    }
   },
   "N.Peal": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19135,7 +19101,7 @@
    }
   },
   "Pringle": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19193,7 +19159,7 @@
    }
   },
   "Begg x Co": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19266,7 +19232,7 @@
    }
   },
   "Snow Peak": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19328,7 +19294,7 @@
    }
   },
   "dryrobe": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -19338,7 +19304,7 @@
    }
   },
   "Cubitts": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -19348,7 +19314,7 @@
    }
   },
   "Finlay": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19390,7 +19356,7 @@
    }
   },
   "Taylor Morris": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19432,7 +19398,7 @@
    }
   },
   "Gymshark": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19479,7 +19445,7 @@
    }
   },
   "Tracksmith": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19513,7 +19479,7 @@
    }
   },
   "Satisfy": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -19523,7 +19489,7 @@
    }
   },
   "Reigning Champ": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19588,7 +19554,7 @@
    }
   },
   "CDLP": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19646,73 +19612,67 @@
    }
   },
   "Mammut": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Klättermusen": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Rapha": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Carmina": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Asket": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Vetra": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Tender": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "no connection (ConnectTimeout)"
+   "sale": null
   },
   "Robert Fuller": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Lost Art": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "5Pointz": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "sale": null
   },
   "Harvie & Hudson": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Harley of Scotland": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "sale": null
   },
   "Elys": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19780,7 +19740,7 @@
    }
   },
   "Barkers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19814,7 +19774,7 @@
    }
   },
   "Daniel of Windsor": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19871,7 +19831,7 @@
    }
   },
   "Cherry Red": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19915,7 +19875,7 @@
    }
   },
   "Specialist Subject": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -19957,7 +19917,7 @@
    }
   },
   "Redeye": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -19967,7 +19927,7 @@
    }
   },
   "DJ Kit": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20009,7 +19969,7 @@
    }
   },
   "Bop DJ": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20043,15 +20003,13 @@
     "picture": "https://www.bopdj.com/media/catalog/product/cache/c38a0f058ca0777fffcd1bca7613deda/g/e/genelec_8341awm_white_pair_1__38292.jpg"
    },
    "feed": {
-    "at": "2027-01-01T15:55+00:00",
+    "at": "2027-01-02T02:38+00:00",
     "share": null,
     "typical": 12
-   },
-   "unread_since": "2027-01-01",
-   "reason": "no connection (ConnectTimeout)"
+   }
   },
   "The Disc DJ Store": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20093,7 +20051,7 @@
    }
   },
   "Plugin Boutique": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20127,7 +20085,7 @@
    }
   },
   "Vinyl Underground": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20137,7 +20095,7 @@
    }
   },
   "Love Music": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20147,7 +20105,7 @@
    }
   },
   "Defected": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2027-01-01",
@@ -20189,34 +20147,32 @@
    }
   },
   "Kingbee Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Spillers Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "sale": null
   },
   "Ben's Collectors": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Ace Records": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Thomann": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Roja": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20258,7 +20214,7 @@
    }
   },
   "Jo Loves": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20268,7 +20224,7 @@
    }
   },
   "Atkinsons": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20278,7 +20234,7 @@
    }
   },
   "Boadicea the Victorious": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20288,7 +20244,7 @@
    }
   },
   "Pulse of Perfumery": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20298,7 +20254,7 @@
    }
   },
   "Scents Angel": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20340,7 +20296,7 @@
    }
   },
   "Content Beauty": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20407,7 +20363,7 @@
    }
   },
   "Parfums de Marly": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20417,7 +20373,7 @@
    }
   },
   "Etat Libre d'Orange": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20427,7 +20383,7 @@
    }
   },
   "Moth and Rabbit": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20437,7 +20393,7 @@
    }
   },
   "Thameen": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": "2026-12-31",
@@ -20473,15 +20429,13 @@
     "picture": "https://cdn.shopify.com/s/files/1/0710/5796/5334/products/Bottles_Hair_blue_heart_hair.webp?v=1676670480"
    },
    "feed": {
-    "at": "2027-01-01T15:55+00:00",
+    "at": "2027-01-02T02:38+00:00",
     "share": 25,
     "typical": 35
-   },
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   }
   },
   "Oh My Cream": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20523,7 +20477,7 @@
    }
   },
   "Abel": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20533,7 +20487,7 @@
    }
   },
   "Eight & Bob": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20543,24 +20497,22 @@
    }
   },
   "Grossmith": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Fragrance Samples UK": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "no connection (ConnectTimeout)"
+   "sale": null
   },
   "Montale": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Beaucroft": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20570,7 +20522,7 @@
    }
   },
   "Dan Henry": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20580,7 +20532,7 @@
    }
   },
   "Isotope": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20590,7 +20542,7 @@
    }
   },
   "Maen": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20600,7 +20552,7 @@
    }
   },
   "Nivada Grenchen": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20610,7 +20562,7 @@
    }
   },
   "RZE": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20620,7 +20572,7 @@
    }
   },
   "Serica": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20630,7 +20582,7 @@
    }
   },
   "Straum": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20640,7 +20592,7 @@
    }
   },
   "Venezianico": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20650,7 +20602,7 @@
    }
   },
   "Vulcain": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20660,7 +20612,7 @@
    }
   },
   "Zelos": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20670,7 +20622,7 @@
    }
   },
   "Vario": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20680,7 +20632,7 @@
    }
   },
   "Brew": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20690,7 +20642,7 @@
    }
   },
   "Bravur": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20700,7 +20652,7 @@
    }
   },
   "Rotary": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20710,7 +20662,7 @@
    }
   },
   "Hillier Jewellers": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20750,7 +20702,7 @@
    }
   },
   "Francis & Gaye": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20792,7 +20744,7 @@
    }
   },
   "Banks Lyon": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20832,7 +20784,7 @@
    }
   },
   "The Watch Source": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20866,7 +20818,7 @@
    }
   },
   "Beaubleu": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -20876,63 +20828,57 @@
    }
   },
   "Baltic": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Formex": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Furlan Marri": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Nezumi": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 202"
+   "sale": null
   },
   "Pinion": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 202"
+   "sale": null
   },
   "Schofield": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "almost no text without JavaScript (51 characters: Please wait while your request is being verified...)"
+   "sale": null
   },
   "Arken": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Accurist": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Sekonda": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Kuoe": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Voidu": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -20966,7 +20912,7 @@
    }
   },
   "Bethesda": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21014,7 +20960,7 @@
    }
   },
   "Sega": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21074,7 +21020,7 @@
    }
   },
   "Red Art Games": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21108,7 +21054,7 @@
    }
   },
   "Element Games": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21148,7 +21094,7 @@
    }
   },
   "Funstock": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -21158,12 +21104,12 @@
    }
   },
   "Scuf": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Satisfye": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -21173,22 +21119,22 @@
    }
   },
   "Rockstar": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Firestorm Games": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Next Level Racing": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Petit Bateau": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21222,7 +21168,7 @@
    }
   },
   "MORI": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21294,7 +21240,7 @@
    }
   },
   "Scandiborn": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21336,7 +21282,7 @@
    }
   },
   "Smallable": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21370,7 +21316,7 @@
    }
   },
   "Natural Baby Shower": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21414,7 +21360,7 @@
    }
   },
   "Mamas & Papas": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21456,7 +21402,7 @@
    }
   },
   "Frugi": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21525,7 +21471,7 @@
    }
   },
   "Trotters": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21606,7 +21552,7 @@
    }
   },
   "Rachel Riley": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21679,7 +21625,7 @@
    }
   },
   "Organic Zoo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21725,7 +21671,7 @@
    }
   },
   "Toby Tiger": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21799,7 +21745,7 @@
    }
   },
   "Boden": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21871,7 +21817,7 @@
    }
   },
   "Childrensalon": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21896,7 +21842,7 @@
     "typical": 50,
     "sale_url": "https://www.childrensalon.com/sale",
     "deal": null,
-    "picture": "https://www.childrensalon.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/p/a/patachou-girls-navy-blue-socks-with-red-tartan-bows-631417-b7137b9fa36d94c6c577eec076b19e6f.jpg"
+    "picture": "https://www.childrensalon.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/j/e/jessie-and-james-london-girls-tomato-red-neoprene-dress-with-laser-cut-flowers-635835-b714fc8a20e23b35a21aa6c7b2239f10.jpg"
    },
    "feed": {
     "at": "2027-01-01T22:03+00:00",
@@ -21905,7 +21851,7 @@
    }
   },
   "Childsplay": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -21981,7 +21927,7 @@
    }
   },
   "Start-Rite": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22021,7 +21967,7 @@
    }
   },
   "Bobux": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22063,7 +22009,7 @@
    }
   },
   "Happy Little Soles": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22110,7 +22056,7 @@
    }
   },
   "Bugaboo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22144,7 +22090,7 @@
    }
   },
   "Stokke": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22178,7 +22124,7 @@
    }
   },
   "Silver Cross": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22220,7 +22166,7 @@
    }
   },
   "BabyBjörn": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22254,7 +22200,7 @@
    }
   },
   "Izmi": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -22264,7 +22210,7 @@
    }
   },
   "Tutti Bambini": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22306,7 +22252,7 @@
    }
   },
   "Snuz": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22346,7 +22292,7 @@
    }
   },
   "Shnuggle": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22388,7 +22334,7 @@
    }
   },
   "Love to Dream": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22456,7 +22402,7 @@
    }
   },
   "Purflo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22498,7 +22444,7 @@
    }
   },
   "Aden + Anais": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -22508,7 +22454,7 @@
    }
   },
   "Tonies": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22548,7 +22494,7 @@
    }
   },
   "Yoto": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22582,7 +22528,7 @@
    }
   },
   "Micro Scooters": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22624,7 +22570,7 @@
    }
   },
   "Babipur": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22694,7 +22640,7 @@
    }
   },
   "Conscious Craft": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22736,7 +22682,7 @@
    }
   },
   "Great Little Trading Co": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22776,7 +22722,7 @@
    }
   },
   "Jaques of London": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22820,7 +22766,7 @@
    }
   },
   "Bigjigs": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22862,7 +22808,7 @@
    }
   },
   "PramWorld": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22898,7 +22844,7 @@
    }
   },
   "Kiddies Kingdom": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22938,7 +22884,7 @@
    }
   },
   "The Nursery Store": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -22972,7 +22918,7 @@
    }
   },
   "Tu": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23006,7 +22952,7 @@
    }
   },
   "Grass & Air": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -23016,7 +22962,7 @@
    }
   },
   "Dotty Fish": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23027,7 +22973,7 @@
      "extra": 0,
      "further": false
     },
-    "misses": 0,
+    "misses": 1,
     "source": "section",
     "up_to": null,
     "flat": null,
@@ -23050,7 +22996,7 @@
    }
   },
   "Hippychick": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23090,7 +23036,7 @@
    }
   },
   "Close Parent": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -23100,44 +23046,42 @@
    }
   },
   "Claude & Co": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Lovevery": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Jellycat": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Woom": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Myriad": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 401"
+   "sale": null
   },
   "Wicked Uncle": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "Mountain Buggy": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null
   },
   "2Game": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23166,7 +23110,7 @@
    }
   },
   "Reebelo": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "last_sale": {
@@ -23197,14 +23141,12 @@
    }
   },
   "Unlocked Mobiles": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
-   "sale": null,
-   "unread_since": "2027-01-01",
-   "reason": "HTTP 403"
+   "sale": null
   },
   "UR": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -23214,7 +23156,7 @@
    }
   },
   "Snakehive": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -23258,7 +23200,7 @@
    }
   },
   "Mobile Fun": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23298,7 +23240,7 @@
    }
   },
   "Ickle Bubba": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23340,7 +23282,7 @@
    }
   },
   "Cosatto": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23382,7 +23324,7 @@
    }
   },
   "Bababing": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
@@ -23392,7 +23334,7 @@
    }
   },
   "Kinderkraft": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23434,7 +23376,7 @@
    }
   },
   "DockATot": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": {
     "started": null,
@@ -23476,7 +23418,7 @@
    }
   },
   "Sophie la Girafe": {
-   "last_read": "2027-01-01",
+   "last_read": "2027-01-02",
    "upcoming": null,
    "sale": null,
    "feed": {
