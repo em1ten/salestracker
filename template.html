@@ -399,9 +399,9 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     }
     return [text("li", "Brands you follow", { className: "head" }), line];
   }
-  function names(rest, unfoldAll) {
+  function names(rest, unfoldAll, others) {
     const line = text("li", "", { className: "names" });
-    for (const [title, some] of [["More good shops", rest.filter(row => !everyday(row))], ["High street and discount shops", rest.filter(everyday)]]) {
+    for (const [title, some] of [[others ? "Other good shops, A to Z" : "More good shops", rest.filter(row => !everyday(row))], ["High street and discount shops", rest.filter(everyday)]]) {
       if (!some.length) continue;
       line.append(text("h3", title), sorted(some));
     }
@@ -474,7 +474,13 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       const fold = byType && inside.length <= 40 ? FOLD / 2 : FOLD;
       const unfoldAll = () => { unfolded.add(head); draw(); };
       if (!ahead && !filters.length && !searching && (n || !byType) && inside[0].matches(".sale") && !unfolded.has(head) && inside.length > fold + 3)
-        return [head, ...inside.slice(0, fold), names(inside.slice(fold), unfoldAll)];
+{
+        // By category, the best of the other good shops get tiles too, before the rest are named.
+        const more = byType ? inside.slice(fold, 2 * fold).filter(row => !everyday(row)) : [];
+        const rest = inside.slice(fold).filter(row => !more.includes(row));
+        return [head, ...inside.slice(0, fold), ...more.length ? [text("li", "More good shops", { className: "minor" }), ...more] : [],
+          ...rest.length ? [names(rest, unfoldAll, more.length > 0)] : []];
+      }
       const first = byType && n > 1 ? inside.findIndex(everyday) : -1;
       if (first < 1) return [head, ...inside];
       return [head, ...inside.slice(0, first), text("li", "High street and discount shops", { className: "minor" }), ...inside.slice(first)];
