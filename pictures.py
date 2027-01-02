@@ -40,7 +40,8 @@ def backdrop(path):
     edge += [image.getpixel((x, 2)) for x in range(0, wide, 4)]
     usual = tuple(sorted(channel)[len(edge) // 2] for channel in zip(*edge))
     same = sum(max(abs(a - b) for a, b in zip(pixel, usual)) <= 16 for pixel in edge)
-    return "#%02x%02x%02x" % usual if same >= 0.8 * len(edge) else None
+    # A wide banner often has words on it, so it is shown whole too.
+    return "#%02x%02x%02x" % usual if same >= 0.8 * len(edge) or wide >= 1.6 * high else None
 
 
 def fetch(name, url):
