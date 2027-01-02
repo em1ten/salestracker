@@ -159,7 +159,7 @@ def row(entry, record, today, pic=None):
     body = "".join(f"<p>{escape(line)}</p>" for line in lines)
     pills = "".join(f"<b>{icon('clock') if label.startswith('Ends') else ''}{escape(label)}</b>" for label in labels)
     chips = "".join(f'<button class="code" data-code="{escape(c)}" aria-label="Copy code {escape(c)}">'
-                    f'<b>{icon("tag")}{escape(c)}</b><span>Copy code</span></button>'
+                    f'<b>{icon("tag")}{escape(c)}</b><span>Copy</span></button>'
                     for c in codes)
     deal = example(sale["deal"]) if sale and sale.get("deal") else ""
     address = sale and sale.get("sale_url") or entry["url"]

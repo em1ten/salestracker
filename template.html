@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#e4e3e0">
+<meta name="theme-color" content="#fbfaf8">
 <title>On sale now</title>
 <script>
 // Set before the page draws, so that it never flashes the wrong colours.
@@ -15,7 +15,7 @@
   const apply = () => {
     const theme = chosen === "dark" || chosen === "light" ? chosen : device.matches ? "dark" : "light";
     document.documentElement.dataset.theme = theme;
-    document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#1d1e20" : "#e4e3e0";
+    document.querySelector("meta[name=theme-color]").content = theme === "dark" ? "#18181b" : "#fbfaf8";
     const button = document.getElementById("theme");
     if (button) button.ariaLabel = button.title = theme === "dark" ? "Light mode" : "Dark mode";
   };
@@ -34,46 +34,53 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
 <style>
-:root { --paper: #e4e3e0; --ink: #2b2d30; --quiet: #4f5255; --line: #c6c4bf; --accent: #74263b; --fill: #d6d4cf; --top: #74263b; --big: #74263b; --good: #2d5562; --small: #d6d4cf; --card: #f3f1ed; --light: #f5f1ec; --soft: #e3d9d6; color-scheme: light; }
-:root[data-theme=dark] { --paper: #1d1e20; --ink: #d6d5d2; --quiet: #a9aaab; --line: #3a3c40; --accent: #d58c9d; --fill: #2d2f33; --top: #82304a; --big: #8f3a53; --good: #2f5d6c; --small: #3a3c40; --card: #27292c; --light: #f5f1ec; --soft: #e6dcd9;  color-scheme: dark; }
-* { box-sizing: border-box; margin: 0; }
+:root { --paper: #fbfaf8; --ink: #26262a; --quiet: #5c5c62; --line: #dddad4; --accent: #74263b; --good: #2d5562; --fill: #eeebe6; --top: #74263b; --card: #fff; --light: #f8f4f0; color-scheme: light; }
+:root[data-theme=dark] { --paper: #18181b; --ink: #e6e5e3; --quiet: #adacb0; --line: #37373c; --accent: #e8a3b5; --good: #8fbccb; --fill: #2a2a2f; --top: #7c2f47; --card: #232327; color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; }
-body { background: var(--paper); color: var(--ink); font: 17px/1.4 Archivo, system-ui, -apple-system, "Segoe UI", sans-serif; }
-button, select { font: inherit; color: inherit; cursor: pointer; }
-.in { max-width: 76rem; margin: 0 auto; padding: 0 16px; }
-header { padding: 28px 0 12px; }
-h1 { font-size: 2.6rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
-.title { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+body { background: var(--paper); color: var(--ink); font: 16px/1.4 Figtree, system-ui, -apple-system, "Segoe UI", sans-serif; }
+button, select, input { font: inherit; color: inherit; }
+button, select { cursor: pointer; }
+/* Coloured shelves reach the edges of the screen; what is on them lines up with the rest. */
+.in, .shelfhead, .shelf ul, .grid { --side: max(16px, calc((100% - 82rem) / 2)); padding-left: var(--side); padding-right: var(--side); }
 svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .icon { width: 1.15em; height: 1.15em; margin-right: .4em; vertical-align: -.22em; }
-#theme { flex: none; background: var(--fill); border: 0; border-radius: 50%; width: 46px; height: 46px; padding: 11px; }
+
+header { padding: 22px 0 10px; }
+h1 { font-size: 2.1rem; font-weight: 800; line-height: 1.1; letter-spacing: -.035em; flex: 1; }
+.title { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+#search { width: 300px; font-size: 16px; background: var(--card); border: 1.5px solid var(--line); border-radius: 10px; min-height: 46px; padding: 0 14px; }
+#search::placeholder { color: var(--quiet); opacity: 1; }
+#theme { flex: none; background: none; border: 0; border-radius: 50%; width: 46px; height: 46px; padding: 11px; }
 #theme svg { width: 24px; height: 24px; display: block; }
 [data-theme=dark] .moon, :root:not([data-theme=dark]) .sun { display: none !important; }
-header p { margin-top: 8px; font-size: 1rem; color: var(--quiet); }
+header p { margin-top: 4px; color: var(--quiet); }
 header p b { font-weight: 600; color: var(--ink); }
-#old { background: var(--fill); color: var(--ink); padding: 8px 12px; border-radius: 4px; font-weight: 600; }
-.bar { position: sticky; top: 0; z-index: 2; background: var(--paper); border-bottom: 1px solid var(--line); }
-nav { display: flex; gap: clamp(12px, 4.4vw, 26px); }
-@media (max-width: 374px) { nav { font-size: .92rem; } nav button { font-size: inherit; } }
-nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--quiet); font-weight: 600; min-height: 48px; padding: 3px 0 0; white-space: nowrap; }
-nav button[aria-pressed=true] { color: var(--ink); border-color: var(--accent); }
-nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
+#old { background: var(--fill); color: var(--ink); padding: 8px 12px; border-radius: 6px; font-weight: 600; }
+
+.bar { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--line); }
 .bar .in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; column-gap: 24px; }
-#panel, #filtered { width: 100%; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.types { width: 100%; padding: 8px 0 10px; }
-.chips button { flex: none; background: var(--fill); border: 0; border-radius: 20px; min-height: 40px; padding: 0 15px; font-size: .95rem; font-weight: 500; }
+nav { display: flex; gap: clamp(12px, 4.4vw, 24px); }
+nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: var(--quiet); font-weight: 600; min-height: 46px; padding: 3px 0 0; white-space: nowrap; }
+nav button[aria-pressed=true] { color: var(--ink); border-color: var(--accent); }
+nav small { font-size: .82rem; font-weight: 500; margin-left: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips button { flex: none; background: none; border: 0; border-radius: 10px; min-height: 44px; padding: 0 12px; font-size: .97rem; font-weight: 600; }
+.chips small { font-size: .85rem; font-weight: 500; margin-left: 6px; color: var(--quiet); }
 .chips button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
-.chips small { font-size: .85rem; margin-left: 6px; opacity: .75; }
-.head small { font-size: 1rem; font-weight: 500; color: var(--quiet); margin-left: 8px; }
-#panel { max-height: 58vh; overflow-y: auto; padding: 2px 0 12px; }
+.chips button[aria-pressed=true] small { color: inherit; }
+.chips .empty:not([aria-pressed=true]) { opacity: .6; }
+.types { order: -1; width: 100%; justify-content: space-between; gap: 4px; padding: 6px 0; }
+.types button { background: var(--tint); }
+.types button:first-child { margin-left: 0; }
+#panel, #filtered { width: 100%; }
+#panel { max-height: 58vh; overflow-y: auto; padding: 6px 0 12px; }
 #panel fieldset { border: 0; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 6px; }
 #panel legend { font-size: .92rem; font-weight: 600; padding: 4px 0 6px; }
-#panel button { background: var(--fill); border: 0; border-radius: 9px; min-height: 42px; padding: 0 13px; font-size: .95rem; font-weight: 500; }
+#panel button { background: var(--fill); border: 0; border-radius: 9px; min-height: 44px; padding: 0 13px; font-size: .95rem; font-weight: 500; }
 #panel button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
-#panel fieldset[hidden] { display: none; }
 .sizes label { display: flex; align-items: center; gap: 6px; background: var(--fill); border-radius: 9px; padding: 0 0 0 13px; font-size: .95rem; }
 .sizes select { background: none; padding-right: 8px; }
 .sizes option { background: var(--paper); }
@@ -81,131 +88,153 @@ nav small { font-size: .8rem; font-weight: 500; margin-left: 4px; }
 #alerts a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 9px; background: var(--fill); font-weight: 600; }
 #panel .done { width: 100%; font-weight: 600; background: var(--top); color: var(--light); }
 @media (min-width: 700px) { #panel { display: flex; flex-wrap: wrap; gap: 4px 34px; align-items: end; } #panel .done { width: auto; margin-bottom: 10px; } }
-.chips .empty:not([aria-pressed=true]) { opacity: .55; }
-#filtered { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--top); color: var(--light); border-radius: 10px; padding: 4px 4px 4px 14px; margin-bottom: 10px; line-height: 1.25; }
-#filtered button { flex: none; background: var(--light); color: #2b2d30; border: 0; border-radius: 7px; min-height: 44px; padding: 0 16px; font-weight: 600; }
-#search { width: 100%; font: inherit; color: inherit; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 14px; margin-top: 14px; }
-#search::placeholder { color: var(--quiet); opacity: 1; }
-#follow { background: var(--fill); border: 0; border-radius: 10px; min-height: 44px; padding: 0 16px; margin-top: 8px; font-weight: 600; }
-#items input { font: inherit; font-size: 16px; color: inherit; background: var(--fill); border: 0; border-radius: 9px; min-height: 42px; padding: 0 12px; min-width: 0; }
+#items input { font-size: 16px; background: var(--fill); border: 0; border-radius: 9px; min-height: 44px; padding: 0 12px; }
 #link { flex: 1 1 100%; } #itemsize { flex: 1 1 8rem; }
 #items div { width: 100%; display: flex; flex-wrap: wrap; gap: 6px; }
 #items div button { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #items p, #brandlist p { font-size: .95rem; color: var(--quiet); }
-#more { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 22px; }
-#more button { background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 18px; font-weight: 600; }
-.sort label { margin-left: auto; }
-.sort { display: flex; justify-content: space-between; align-items: center; color: var(--quiet); font-size: .95rem; padding-top: 10px; }
-select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px; min-height: 44px; }
-ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.head { grid-column: 1 / -1; font-size: 1.35rem; font-weight: 700; line-height: 1.2; padding: 26px 0 4px; }
-.head:first-child { padding-top: 8px; }
-.shop { position: relative; display: flex; flex-direction: column; background: var(--card); border-radius: 12px; overflow: hidden; }
-.photo { position: relative; aspect-ratio: 1; background: rgb(128 128 128 / .16); display: grid; place-items: center; overflow: hidden; }
-.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
-.photo .whole { object-fit: contain; }
-.art { width: 46px; height: 46px; stroke-width: 1.2; opacity: .45; }
-.cut { padding: 11px 12px 0; font-size: 2.1rem; font-stretch: 75%; font-weight: 700; line-height: 1; letter-spacing: -.02em; display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
-.cut small { font-size: .88rem; font-stretch: 100%; font-weight: 500; letter-spacing: 0; }
-.cut small:empty { display: none; }
-.what { display: flex; flex-direction: column; flex: 1; padding: 4px 12px 12px; }
-h2 { font-size: 1.15rem; font-weight: 700; line-height: 1.15; overflow-wrap: break-word; }
-a { color: inherit; text-decoration: none; }
-/* The whole tile opens the sale; the star, the example and the code sit above that link. */
-h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 12px; }
-@media (hover: hover) { .shop:hover h2, .deal:hover span { text-decoration: underline; text-underline-offset: 3px; } }
-.tags { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .92rem; margin-top: 6px; }
-.meter { font-size: .88rem; font-weight: 600; white-space: nowrap; border-radius: 6px; padding: 2px 8px 2px 7px; color: var(--light); }
-/* The only colour that means something: how big the sale is, always with its words. */
-.m3 { background: var(--big); } .m2 { background: var(--good); } .m1 { background: var(--small); color: var(--ink); }
-.b3 .cut { color: var(--accent); }
-.meter i { display: inline-block; width: 5px; margin-right: 2px; background: currentColor; opacity: .25; vertical-align: baseline; }
-.meter i:nth-child(1) { height: 6px; } .meter i:nth-child(2) { height: 9px; } .meter i:nth-child(3) { height: 12px; margin-right: 6px; }
-.m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
-.what .deal { position: relative; z-index: 1; display: block; margin-top: auto; padding-top: 9px; font-size: .92rem; line-height: 1.3; }
-.deal span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.deal s { opacity: .75; margin-left: 4px; }
-.deal i { font-style: normal; font-weight: 600; white-space: nowrap; }
-.what p { font-size: .95rem; line-height: 1.3; margin-top: 4px; }
-.pills { display: flex; flex-wrap: wrap; gap: 6px; }
-.pills b { background: var(--ink); color: var(--paper); font-size: .88rem; font-weight: 600; line-height: 1.25; border-radius: 5px; padding: 3px 8px; margin-top: 9px; }
-.star { position: absolute; z-index: 1; top: 2px; right: 2px; width: 44px; height: 44px; background: none; border: 0; padding: 7px; }
-.star svg { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: var(--paper); color: var(--ink); display: block; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
-.hide { position: absolute; z-index: 1; top: 2px; left: 2px; width: 44px; height: 42px; background: none; border: 0; padding: 6px 7px; }
-.hide svg { width: 30px; height: 30px; padding: 6px; border-radius: 50%; background: var(--paper); color: var(--quiet); display: block; }
-.what .brand { font-weight: 700; }
-#gone { position: fixed; z-index: 3; left: 16px; right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); max-width: 26rem; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; background: var(--ink); color: var(--paper); border-radius: 10px; padding: 4px 4px 4px 16px; box-shadow: 0 3px 14px rgb(0 0 0 / .35); }
-#gone[hidden] { display: none; }
-#gone button { background: none; border: 0; font-weight: 700; min-height: 44px; padding: 0 16px; text-decoration: underline; text-underline-offset: 3px; }
-.star[aria-pressed=true] svg { fill: currentColor; opacity: 1; }
-.code { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 8px; width: 100%; background: var(--paper); color: var(--ink); border: 1.5px dashed var(--accent); border-radius: 6px; min-height: 48px; padding: 4px 10px; margin-top: 10px; }
-.code b { overflow-wrap: anywhere; }
-.code span { color: var(--quiet); font-size: .9rem; }
+#filtered { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--top); color: var(--light); border-radius: 10px; padding: 4px 4px 4px 14px; margin-bottom: 8px; line-height: 1.25; }
+#filtered button { flex: none; background: var(--light); color: #26262a; border: 0; border-radius: 7px; min-height: 44px; padding: 0 16px; font-weight: 600; }
 
-.off { background: none; box-shadow: inset 0 0 0 1px var(--line); }
-.off .cut, .off .photo { display: none; }
-.off .what { padding: 12px 14px; }
-.off h2 { font-size: 1.05rem; font-weight: 600; padding-right: 32px; }
-.off .star { top: 0; }
-.off .hide { top: auto; left: auto; right: 2px; bottom: 0; }
-.soon .photo { aspect-ratio: auto; height: 92px; }
-.off .hide svg { background: none; }
-.off .what { padding-right: 42px; }
-.top .photo { aspect-ratio: 4 / 3; }
-.top .cut { font-size: 3.2rem; }
-.sale:not(.top) .meter + .type span { display: none; }
-.sale:not(.top) .meter + .type .icon { margin: 0; }
-.names { grid-column: 1 / -1; }
-.names h3 { font-size: 1rem; font-weight: 600; color: var(--quiet); padding: 10px 0 2px; }
-.names div { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); column-gap: 20px; }
-.names a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; padding: 5px 0; border-bottom: 1px solid var(--line); font-weight: 600; line-height: 1.15; }
-.names a span { flex: none; font-size: .9rem; font-weight: 500; color: var(--quiet); }
-.names a .name { flex: 1 1 0; min-width: min-content; font-size: inherit; font-weight: 600; color: inherit; }
-.names a b { color: var(--ink); font-weight: 700; }
-@media (hover: hover) { .names a:hover { color: var(--accent); } }
-.minor { grid-column: 1 / -1; font-size: 1rem; font-weight: 600; color: var(--quiet); padding: 10px 0 0; }
-.names .more { margin-top: 12px; }
-.more { width: 100%; font-size: 1.05rem; background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; font-weight: 600; }
-@media (max-width: 699px) {
-  /* The types come first, so that they can scroll away while the tabs stay (see the script). */
-  .types { order: -1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; padding: 4px 0 6px; }
-  .types button { border-radius: 10px; min-height: 54px; padding: 5px 0; font-size: .76rem; line-height: 1.2; white-space: nowrap; }
-  .types .icon { display: block; width: 21px; height: 21px; margin: 0 auto 3px; }
-  .types small { display: block; font-size: .74rem; margin: 0; }
-  .tools { width: 100%; flex-wrap: nowrap; gap: 6px; padding: 8px 0 10px; }
-  .tools button { flex: 1 1 auto; padding: 0 4px; font-size: .86rem; white-space: nowrap; }
-  .tools .icon { display: none; }
-  .tools small { font-size: .78rem; margin-left: 4px; }
-  /* The best one is wide and the other four sit in pairs below it. */
-  .first { grid-column: 1 / -1; }
-  .top:not(.first) .photo { aspect-ratio: 1; }
-  .top:not(.first) .cut { font-size: 2.1rem; }
-  .top:not(.first) .type span { display: none; }
-  .first h2 { font-size: 1.4rem; }
-}
-@media (min-width: 700px) {
-  ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-  .top h2 { font-size: 1.45rem; }
-}
-@media (min-width: 700px) and (max-width: 999px) {
-  ul { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .shop { grid-column: span 2; }
-  .top.first, .top.first + .top { grid-column: span 3; }
-}
-@media (min-width: 1000px) {
-  /* Thirty narrow columns, so that a row holds six tiles or the five best. */
-  ul { grid-template-columns: repeat(30, minmax(0, 1fr)); }
-  .shop { grid-column: span 5; }
-  .top { grid-column: span 6; }
-  .top .photo { aspect-ratio: 1; }
-  .top .cut { font-size: 2.8rem; }
-}
-@media (max-width: 384px) { .tools small { display: none; } .types button { font-size: .72rem; } }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sort { display: flex; justify-content: space-between; align-items: center; color: var(--quiet); font-size: .95rem; padding-top: 6px; }
+.sort label { margin-left: auto; }
+select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px; min-height: 44px; }
+#follow { background: var(--fill); border: 0; border-radius: 10px; min-height: 44px; padding: 0 16px; margin-top: 12px; font-weight: 600; }
 #moment { padding-top: 16px; max-width: 60ch; }
 #none { color: var(--quiet); padding: 32px 0; }
-details { font-size: 1rem; padding: 26px 0 56px; }
-summary { color: var(--ink); font-weight: 600; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+#more { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 22px; }
+#more button, .more { background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 18px; font-weight: 600; }
+
+/* Each category keeps one quiet colour, on its button and its shelf, to find your way by. */
+[data-kind], .types button { --tint: var(--paper); }
+.types button, section[data-kind]:is([data-kind=Menswear], [data-kind=Tech], [data-kind=Music], [data-kind=Fragrance], [data-kind=Watches], [data-kind=Games], [data-kind=Computers], [data-kind=Phones], [data-kind="Department store"], [data-kind=Baby]) { --tint: color-mix(in oklab, hsl(var(--h, 30) 42% 52%) 19%, var(--paper)); }
+:is([data-kind=Menswear], [data-type=Menswear]) { --h: 215; } :is([data-kind=Tech], [data-type=Tech]) { --h: 190; }
+:is([data-kind=Music], [data-type=Music]) { --h: 280; } :is([data-kind=Fragrance], [data-type=Fragrance]) { --h: 330; }
+:is([data-kind=Watches], [data-type=Watches]) { --h: 38; } :is([data-kind=Games], [data-type=Games]) { --h: 130; }
+:is([data-kind=Computers], [data-type=Computers]) { --h: 170; } :is([data-kind=Phones], [data-type=Phones]) { --h: 245; }
+:is([data-kind="Department store"], [data-type="Department store"]) { --h: 15; } :is([data-kind=Baby], [data-type=Baby]) { --h: 55; }
+section { background: var(--tint, var(--paper)); padding: 22px 0 26px; }
+.shelfhead { display: flex; align-items: center; gap: 4px 12px; padding-bottom: 12px; }
+.shelfhead h2 { font-size: 1.7rem; font-weight: 800; letter-spacing: -.025em; line-height: 1.15; }
+.shelfhead .icon { width: .95em; height: .95em; margin-right: .3em; vertical-align: -.1em; }
+[data-kind=recent] .new { display: none; }
+.shelfhead small { flex: 1; white-space: nowrap; font-size: 1rem; color: var(--quiet); padding-top: .3em; }
+.all { background: none; border: 0; min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
+.arrow { width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--card); padding: 10px; }
+.arrow:disabled { opacity: .4; cursor: default; }
+.arrow svg { display: block; width: 24px; height: 24px; }
+ul { list-style: none; padding: 0; }
+.shelf ul { display: flex; gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-left: var(--side); scrollbar-width: none; }
+.shelf ul::-webkit-scrollbar { display: none; }
+.shelf li { flex: 0 0 212px; scroll-snap-align: start; }
+.rest button { width: 100%; height: 100%; min-height: 200px; border: 0; border-radius: 14px; background: var(--card); font-weight: 700; font-size: 1.1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(186px, 1fr)); gap: 14px; }
+.head, .minor, .names { grid-column: 1 / -1; }
+.head { font-size: 1.7rem; font-weight: 800; letter-spacing: -.025em; line-height: 1.15; padding: 22px 0 0; }
+.head:first-child { padding-top: 0; }
+.head small { font-size: 1rem; font-weight: 500; letter-spacing: 0; color: var(--quiet); margin-left: 10px; }
+.minor { font-weight: 600; color: var(--quiet); padding-top: 12px; }
+
+.shop { position: relative; display: flex; flex-direction: column; background: var(--card); border-radius: 14px; overflow: hidden; }
+.photo { position: relative; aspect-ratio: 1; background: color-mix(in srgb, var(--tint, var(--paper)) 55%, var(--card)); display: grid; place-items: center; overflow: hidden; }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
+.photo .whole { object-fit: contain; }
+.art { width: 50px; height: 50px; stroke-width: 1.1; opacity: .5; }
+.cut { padding: 11px 13px 0; font-size: 1.8rem; font-weight: 800; line-height: 1; letter-spacing: -.04em; display: flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.cut small { font-size: .9rem; font-weight: 500; letter-spacing: 0; }
+.cut small:empty { display: none; }
+.b3 .cut { color: var(--accent); }
+.what { display: flex; flex-direction: column; flex: 1; padding: 4px 13px 13px; }
+.what h2 { font-size: 1.08rem; font-weight: 700; line-height: 1.2; overflow-wrap: break-word; }
+a { color: inherit; text-decoration: none; }
+/* The whole tile opens the sale; the star, the example and the code sit above that link. */
+h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+@media (hover: hover) { .shop:hover h2, .deal:hover span { text-decoration: underline; text-underline-offset: 3px; } }
+.tags { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: .9rem; margin-top: 4px; }
+.tags .type { color: var(--quiet); }
+[data-kind]:not([data-kind=""], [data-kind=best], [data-kind=fresh], [data-kind=recent]) .type, .tags .type span { display: none; }
+.tags .type .icon { margin: 0; }
+.off .tags .type span { display: inline; }
+/* How big the sale is, always with its words. */
+.meter { font-weight: 600; white-space: nowrap; }
+.m3 { color: var(--accent); } .m2 { color: var(--good); } .m1 { color: var(--quiet); }
+.meter i { display: inline-block; width: 4px; margin-right: 2px; background: currentColor; opacity: .25; vertical-align: baseline; }
+.meter i:nth-child(1) { height: 5px; } .meter i:nth-child(2) { height: 8px; } .meter i:nth-child(3) { height: 11px; margin-right: 6px; }
+.m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
+.what p { font-size: .92rem; line-height: 1.3; margin-top: 4px; color: var(--quiet); }
+.what .brand { font-weight: 700; color: var(--ink); }
+.what .deal { position: relative; z-index: 1; display: block; margin-top: 6px; font-size: .92rem; line-height: 1.3; color: var(--quiet); }
+.deal span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.deal b { color: var(--ink); }
+.deal s { opacity: .8; margin-left: 4px; }
+.deal i { font-style: normal; font-weight: 600; white-space: nowrap; }
+.pills { display: flex; flex-wrap: wrap; gap: 2px 10px; }
+.pills b { color: var(--accent); font-size: .9rem; font-weight: 700; line-height: 1.25; margin-top: 7px; }
+/* On a shelf a tile keeps to one line of facts, and only when it has no example. */
+.shelf .what:has(.deal) > p:not(.deal), .shelf .what > p ~ p:not(.deal) { display: none; }
+.star, .hide { position: absolute; z-index: 1; top: 2px; width: 44px; height: 44px; background: none; border: 0; padding: 6px; }
+.star { right: 2px; } .hide { left: 2px; }
+.star svg, .hide svg { width: 32px; height: 32px; padding: 6px; border-radius: 50%; background: var(--paper); display: block; }
+.hide svg { color: var(--quiet); }
+.star[aria-pressed=true] svg { fill: currentColor; }
+.code { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 8px; width: 100%; background: none; border: 1.5px dashed var(--accent); border-radius: 8px; min-height: 44px; padding: 3px 10px; margin-top: 10px; font-size: .95rem; }
+.code b { overflow-wrap: anywhere; text-align: left; }
+.code span { color: var(--quiet); font-size: .88rem; }
+
+.off { box-shadow: inset 0 0 0 1px var(--line); background: none; }
+.off .cut, .off .photo { display: none; }
+.off .what { padding: 12px 44px 12px 14px; }
+.off .star { top: 0; }
+.off .hide { top: auto; left: auto; right: 2px; bottom: 0; }
+.off .hide svg { background: none; }
+.soon .photo { aspect-ratio: auto; height: 92px; }
+.names h3 { font-size: 1rem; font-weight: 600; color: var(--quiet); padding: 10px 0 2px; }
+.names div { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); column-gap: 20px; }
+.names a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; padding: 5px 0; border-bottom: 1px solid var(--line); line-height: 1.15; }
+.names a span { flex: none; font-size: .9rem; color: var(--quiet); }
+.names a .name { flex: 1 1 0; min-width: min-content; font-size: inherit; font-weight: 600; color: inherit; }
+.names a b { color: var(--ink); }
+@media (hover: hover) { .names a:hover { color: var(--accent); } }
+.more { width: 100%; margin-top: 12px; }
+#gone { position: fixed; z-index: 5; left: 16px; right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); max-width: 26rem; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; background: var(--ink); color: var(--paper); border-radius: 10px; padding: 4px 4px 4px 16px; box-shadow: 0 3px 14px rgb(0 0 0 / .35); }
+#gone button { background: none; border: 0; font-weight: 700; min-height: 44px; padding: 0 16px; text-decoration: underline; text-underline-offset: 3px; }
+
+[data-kind=best] .shelfhead h2 { font-size: 2rem; }
+@media (min-width: 1000px) {
+  /* The five best share the whole width. */
+  [data-kind=best] li { flex: 1 1 0; }
+  [data-kind=best] .arrow { display: none; }
+  [data-kind=best] .cut { font-size: 2.4rem; }
+}
+@media (min-width: 1000px) and (max-width: 1400px) { .types button { padding: 0 9px; font-size: .92rem; } .types .icon { margin-right: .3em; } .types small { margin-left: 4px; font-size: .82rem; } }
+@media (max-width: 1199px) { .types { justify-content: flex-start; } }
+@media (max-width: 999px) { .shelf[data-kind=best] li { flex-basis: 244px; } [data-kind=best] .cut { font-size: 2.3rem; } }
+@media (max-width: 699px) {
+  header { padding-top: 16px; }
+  #search { order: 3; width: 100%; }
+  header p { margin-top: 8px; font-size: .95rem; }
+  /* The types can scroll away while the tabs stay (see the script). */
+  .types { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; padding: 4px 0 6px; }
+  .types button { min-height: 56px; padding: 5px 0; font-size: .8rem; letter-spacing: -.01em; line-height: 1.2; white-space: nowrap; }
+  .types .icon { display: block; width: 21px; height: 21px; margin: 0 auto 2px; }
+  .types small { display: none; }
+  .tools { width: 100%; flex-wrap: nowrap; gap: 6px; padding: 8px 0; }
+  .tools button { flex: 1 1 auto; background: var(--fill); padding: 0 4px; font-size: .88rem; white-space: nowrap; }
+  .tools .icon { display: none; }
+  .tools small { font-size: .8rem; margin-left: 4px; }
+  .shelfhead h2, .head { font-size: 1.45rem; }
+  .shelfhead small { font-size: .94rem; }
+  .arrow { display: none; }
+  .shelf ul { gap: 10px; }
+  .shelf li { flex-basis: 166px; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .cut { font-size: 1.65rem; }
+}
+@media (max-width: 384px) { .tools small { display: none; } .types button { font-size: .74rem; } nav { font-size: .94rem; } }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.shelf .shop:focus-within:has(a:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
+details { padding: 26px 0 56px; }
+summary { font-weight: 600; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
 details p { margin-bottom: 10px; max-width: 60ch; }
 [hidden] { display: none !important; }
 </style>
@@ -229,12 +258,14 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <symbol id="clock" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7.5V12l3 2"/></symbol>
 <symbol id="calendar" viewBox="0 0 24 24"><path d="M4 5.5h16v15H4zM4 10h16M8 3v4.5M16 3v4.5"/></symbol>
 <symbol id="hide" viewBox="0 0 24 24"><path d="M3 12s3.300-6 9-6 9 6 9 6-3.300 6-9 6-9-6-9-6zM4 20 20 4"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.500 6.500"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M9.500 5.500 16 12l-6.500 6.500"/></symbol>
 <symbol id="star" viewBox="0 0 24 24"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></symbol>
 <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></symbol>
 <symbol id="sun" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
 </svg>
 <header><div class="in">
-<div class="title"><h1>On sale now</h1><button id="theme" aria-label="Dark mode"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button></div>
+<div class="title"><h1>On sale now</h1><input id="search" type="search" placeholder="Find a shop or brand" aria-label="Find a shop or brand" autocomplete="off" hidden><button id="theme" aria-label="Dark mode"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button></div>
 <p><b>{{on}} of {{total}} shops.</b> Checked {{checked}}.</p>
 <p id="old" hidden>These results are more than a day old, so some may be out of date.</p>
 </div></header>
@@ -272,16 +303,18 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 </div>
 <div id="filtered" hidden><span id="filters" role="status"></span><button class="clear">Clear</button></div>
 </div></div>
-<main class="in">
+<main>
+<div class="in">
 <p id="moment" hidden>{{moment}}</p>
-<input id="search" type="search" placeholder="Find a shop or brand" aria-label="Find a shop or brand" autocomplete="off" hidden>
 <button id="follow" hidden></button>
 <div class="sort"><span id="count" aria-live="polite"></span>
 <label>Sort <select id="sort"><option value="type">By category</option><option value="best">Best sales</option><option value="depth">Biggest discount</option><option value="share">Most of the shop</option><option value="new">Newest</option><option value="ending">Ending soonest</option><option value="name">A to Z</option></select></label>
 </div>
-<ul>
+</div>
+<div id="list"><ul>
 {{rows}}
-</ul>
+</ul></div>
+<div class="in">
 <p id="none" hidden></p>
 <div id="gone" role="status" hidden><span></span><button>Undo</button></div>
 <div id="more" hidden><button id="whole"></button><button class="clear">Clear filters</button></div>
@@ -294,13 +327,14 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <p>It relies on the "was" prices that shops give, so a shop that inflates them will rate too high.</p>
 <p>A sale with no start date was already on when tracking began on {{first}}.</p>
 </details>
+</div>
 </main>
 <script type="application/json" id="brands">{{brands}}</script>
 <script>
 {
   const $ = id => document.getElementById(id);
-  const list = document.querySelector("ul");
-  const rows = [...list.children];
+  const list = $("list");
+  const rows = [...list.firstElementChild.children];
   for (const row of rows) row.classList.add("shop");
   const panel = $("panel");
   const tabs = [...document.querySelectorAll("nav button")];
@@ -373,7 +407,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     row.fresh = before === undefined ? row.dataset.changed && "New sale" : +oldDepth && +depth >= +oldDepth + 10 || +extra >= +oldExtra + 5 ? "Now deeper"
       : codes.split(",").some(code => code && !oldCodes.split(",").includes(code)) ? "New code" : "";
   }
-  const TOP = 5, FOLD = 12;
+  const TOP = 5, FOLD = 12, SHELF = 24;
   const apart = row => "apart" in row.dataset;
   const everyday = row => "everyday" in row.dataset;
   const unfolded = new Set();
@@ -381,9 +415,9 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     Object.assign(document.createElement("li"), { className: "head", textContent: title }));
   const sections = headings(["New since your last visit", "Best right now", "More big sales", "Good sales", "Smaller sales", "Not enough detail to rate", "Starting soon", "No sale right now"]);
   const comingSections = headings(["Starting soon", "Ending this week", "No sale yet"]);
-  // One section for each category, between what is new or best and the shops with no sale.
+  // Unless another order is chosen, each category has a shelf of its own, below the best and the new.
   const kinds = types.map(b => b.dataset.type);
-  const typeSections = headings(["New since your last visit", "Best right now", ...kinds]);
+  const typeSections = headings(["Best right now", "New since your last visit", ...kinds]);
   const section = row => row.classList.contains("off") ? 7 : row.classList.contains("soon") ? 6
     : row.fresh ? 0 : [5, 4, 3, 2][row.dataset.bars];
   const group = row => row.classList.contains("sale") ? 0 : row.classList.contains("soon") ? 1 : 2;
@@ -412,9 +446,9 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     }
     return [text("li", "Brands you follow", { className: "head" }), line];
   }
-  function names(rest, unfoldAll, others) {
+  function names(rest, unfoldAll) {
     const line = text("li", "", { className: "names" });
-    for (const [title, some] of [[others ? "Other good shops, A to Z" : "More good shops", rest.filter(row => !everyday(row))], ["High street and discount shops", rest.filter(everyday)]]) {
+    for (const [title, some] of [["More good shops", rest.filter(row => !everyday(row))], ["High street and discount shops", rest.filter(everyday)]]) {
       if (!some.length) continue;
       line.append(text("h3", title), sorted(some));
     }
@@ -422,6 +456,50 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     more.addEventListener("click", unfoldAll);
     line.append(more);
     return line;
+  }
+  // One shelf: a heading, a way to see the whole category, and a row of tiles to swipe through.
+  const shelves = new Map();
+  function shelf(key, title, inside, total, seeAll) {
+    if (!shelves.has(key)) {
+      const box = document.createElement("section"), head = text("div", "", { className: "shelfhead" }), row = document.createElement("ul");
+      box.className = "shelf";
+      box.dataset.kind = key;
+      const name = text("h2", title), count = document.createElement("small"), all = text("button", "See all", { className: "all" });
+      const sign = types.find(b => b.dataset.type === key)?.querySelector("svg");
+      if (sign) name.prepend(sign.cloneNode(true));
+      const arrows = ["left", "right"].map(way => {
+        const arrow = text("button", "", { className: "arrow", ariaLabel: `${title}: ${way === "left" ? "back" : "more"}` });
+        arrow.innerHTML = `<svg aria-hidden="true"><use href="#${way}"/></svg>`;
+        arrow.addEventListener("click", () => row.scrollBy({ left: (way === "left" ? -.8 : .8) * row.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
+        return arrow;
+      });
+      const ends = () => {
+        arrows[0].disabled = row.scrollLeft < 4;
+        arrows[1].disabled = row.scrollLeft + row.clientWidth > row.scrollWidth - 4;
+      };
+      row.addEventListener("scroll", ends, { passive: true });
+      new ResizeObserver(ends).observe(row);
+      head.append(name, count, all, ...arrows);
+      box.append(head, row);
+      shelves.set(key, { box, row, count, all, ends });
+    }
+    const { box, row, count, all, ends } = shelves.get(key);
+    const at = row.scrollLeft, shown = inside.slice(0, SHELF);
+    count.textContent = !seeAll ? "" : kinds.includes(key) ? `${total} on sale` : total;
+    all.hidden = !seeAll;
+    all.onclick = seeAll;
+    all.ariaLabel = `See all in ${title}`;
+    const last = document.createElement("li");
+    if (seeAll && inside.length > SHELF) {
+      const more = text("button", `See all ${total}`);
+      more.addEventListener("click", seeAll);
+      last.className = "rest";
+      last.append(more);
+      shown.push(last);
+    }
+    row.replaceChildren(...shown);
+    // Put back where it was, once it is on the page again.
+    return [box, () => { row.scrollLeft = at; ends(); }];
   }
   const sorts = {
     type: (a, b) => group(a) - group(b) || everyday(a) - everyday(b) || b.dataset.score - a.dataset.score || byName(a, b),
@@ -476,7 +554,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     const grouped = !ahead && !searching && ["type", "best"].includes(view.sort);
     // By category, the first five are the biggest sales at the good shops, unless one category was asked for.
     const best = !grouped || byType && view.types.length ? []
-      : rows.filter(row => !row.hidden && section(row) === 2 && !(byType && everyday(row))).sort(sorts.best).slice(0, TOP);
+      : rows.filter(row => !row.hidden && row.dataset.bars === "3" && !(byType && everyday(row))).sort(sorts.best).slice(0, TOP);
     for (const row of rows) {
       row.classList.toggle("top", best.includes(row));
       row.classList.toggle("first", row === best[0]);
@@ -487,32 +565,49 @@ details p { margin-bottom: 10px; max-width: 60ch; }
       head.dataset.title ??= head.textContent;
       head.replaceChildren(head.dataset.title, Object.assign(document.createElement("small"), { textContent: inside.length }));
       // A long run of weaker sales is folded, so that the page stays quick to look through.
-      const fold = byType && inside.length <= 40 ? FOLD / 2 : FOLD;
       const unfoldAll = () => { unfolded.add(head); draw(); };
-      if (!ahead && !filters.length && !searching && (n || !byType) && inside[0].matches(".sale") && !unfolded.has(head) && inside.length > fold + 3)
-{
-        // By category, the best of the other good shops get tiles too, before the rest are named.
-        const more = byType ? inside.slice(fold, 2 * fold).filter(row => !everyday(row)) : [];
-        const rest = inside.slice(fold).filter(row => !more.includes(row));
-        return [head, ...inside.slice(0, fold), ...more.length ? [text("li", "More good shops", { className: "minor" }), ...more] : [],
-          ...rest.length ? [names(rest, unfoldAll, more.length > 0)] : []];
+      if (!ahead && !filters.length && !searching && inside[0].matches(".sale") && !unfolded.has(head) && inside.length > FOLD + 3) {
+        return [head, ...inside.slice(0, FOLD), names(inside.slice(FOLD), unfoldAll)];
       }
       const first = byType && n > 1 ? inside.findIndex(everyday) : -1;
       if (first < 1) return [head, ...inside];
       return [head, ...inside.slice(0, first), text("li", "High street and discount shops", { className: "minor" }), ...inside.slice(first)];
     });
-    list.replaceChildren(...ahead ? place(comingSections, coming)
-      : byType ? place(typeSections, row => row.fresh && !view.types.length ? 0 : best.includes(row) ? 1 : 2 + kinds.indexOf(row.dataset.type))
+    const front = view.show === "sale" && !filters.length && !searching;
+    const onShelves = byType && view.show === "sale" && view.types.length !== 1 && shown > SHELF;
+    // Baby shops are not in the lists or counts above, but their shelf comes last.
+    for (const row of rows) if (front && onShelves && apart(row) && inTab.sale(row) && !gone.has(row.dataset.name)) row.hidden = false;
+    const restore = [];
+    if (onShelves) {
+      const visible = rows.filter(row => !row.hidden), rest = visible.filter(row => !best.includes(row));
+      const fresh = rest.filter(row => row.fresh && !apart(row)), news = fresh.length ? fresh : rest.filter(row => recent(row) && !apart(row)).sort(sorts.new);
+      const put = (...given) => { const [box, back] = shelf(...given); restore.push(back); return box; };
+      list.replaceChildren(
+        ...best.length ? [put("best", "Best right now", best)] : [],
+        ...news.length ? [fresh.length ? put("fresh", "New since your last visit", news, news.length, news.length > SHELF && (() => change({ when: "new" })))
+          : put("recent", "New in the last {{recent}} days", news, news.length, news.length > SHELF && (() => change({ when: "new" })))] : [],
+        ...kinds.flatMap(kind => {
+          const inside = visible.filter(row => row.dataset.type === kind), left = inside.filter(row => !best.includes(row) && !news.includes(row));
+          return inside.length ? [put(kind, kind, left.length ? left : inside, inside.length, () => change({ types: [kind] }))] : [];
+        }));
+    } else {
+      const box = document.createElement("section"), tiles = document.createElement("ul");
+      tiles.className = "grid";
+      box.dataset.kind = view.types.length === 1 ? view.types[0] : "";
+      box.append(tiles);
+      list.replaceChildren(box);
+      tiles.replaceChildren(...ahead ? place(comingSections, coming)
+      : byType ? place(typeSections, row => best.includes(row) ? 0 : row.fresh && !view.types.length ? 1 : 2 + kinds.indexOf(row.dataset.type))
       : grouped ? place(sections, row => best.includes(row) ? 1 : section(row))
       : rows.filter(row => !row.hidden));
-    if (following.length && grouped && view.show === "sale" && !filters.length) list.prepend(...brandList());
-    const babies = rows.filter(row => apart(row) && row.classList.contains("sale") && !gone.has(row.dataset.name)).length;
-    if (babies && view.show === "sale" && !filters.length && !searching) {
-      const line = text("li", "", { className: "names" }), more = text("button", `Baby shops: ${babies} on sale`, { className: "more" });
-      more.addEventListener("click", () => change({ types: ["Baby"] }));
-      line.append(more);
-      list.append(line);
     }
+    if (following.length && grouped && front) {
+      const box = document.createElement("section"), lines = text("ul", "", { className: "grid" });
+      lines.append(...brandList());
+      box.append(lines);
+      list.prepend(box);
+    }
+    for (const back of restore) back();
     // A search for a brand offers to follow it.
     const brand = searching.length > 2 ? stock.names.filter((_, n) => brandKeys[n].startsWith(searching)).sort((a, b) => a.length - b.length)[0] : null;
     $("follow").hidden = !brand;
@@ -657,7 +752,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
     Object.assign(view, choice);
     draw();
     const top = document.querySelector("header").offsetHeight;
-    if (scrollY > top) scrollTo(0, top);
+    if (scrollY > top) scrollTo({ top, behavior: "instant" });
   }
   for (const b of tabs) b.addEventListener("click", () => {
     $("search").value = wanted = "";
@@ -681,7 +776,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
   $("search").addEventListener("input", e => { wanted = e.target.value; draw(); });
   for (const row of rows) {
     const fresh = row.fresh || (recent(row) ? "New" : "");
-    if (fresh) row.querySelector(".pills").insertAdjacentHTML("afterbegin", `<b>${fresh}</b>`);
+    if (fresh) row.querySelector(".pills").insertAdjacentHTML("afterbegin", `<b class="new">${fresh}</b>`);
     const last = [...row.querySelectorAll(".pills b")].find(pill => pill.textContent.startsWith("Ends"));
     const tomorrow = new Date(Date.now() + 864e5).toLocaleDateString("sv");
     if (last && row.dataset.ends <= tomorrow) last.lastChild.textContent = row.dataset.ends < today ? "Due to have ended" : row.dataset.ends === today ? "Ends today" : "Ends tomorrow";

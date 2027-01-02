@@ -19,7 +19,6 @@ import page
 import pictures
 import tracker
 import watch
-from designs import build as trial
 from notify import my_list
 from rating import rate
 from reader import read
@@ -60,7 +59,6 @@ def write_page(entries, shops, checked):
     pics = {name: (f"pics/{file}", pictures.backdrop(pictures.FOLDER / file)) for name, file in names.items()
             if shops[name].get("sale") and (pictures.FOLDER / file).exists()}
     Path("site/index.html").write_text(page.build(entries, shops, checked, pics, read_brands()))
-    trial.build(entries, shops, checked, pics, "site")
 
 
 def is_strong(entry, sale):
