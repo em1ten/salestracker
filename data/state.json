@@ -1,48 +1,8 @@
 {
- "checked": "2027-01-02T02:38+00:00",
+ "checked": "2027-01-02T09:36+00:00",
  "summaries": {},
  "summed": null,
  "news": [
-  {
-   "at": "2026-12-31T03:49+00:00",
-   "shop": "AndaSeat",
-   "text": "Sale on",
-   "score": 0,
-   "everyday": false,
-   "baby": false
-  },
-  {
-   "at": "2026-12-31T08:55+00:00",
-   "shop": "AllSaints",
-   "text": "Now up to 50% off. Up to 50% off, extra 20% off",
-   "score": 39,
-   "everyday": false,
-   "baby": false
-  },
-  {
-   "at": "2026-12-31T08:55+00:00",
-   "shop": "Joules",
-   "text": "Now up to 50% off. Up to 50% off",
-   "score": 22,
-   "everyday": true,
-   "baby": false
-  },
-  {
-   "at": "2026-12-31T08:55+00:00",
-   "shop": "Thameen",
-   "text": "Sale on",
-   "score": 23,
-   "everyday": false,
-   "baby": false
-  },
-  {
-   "at": "2026-12-31T08:55+00:00",
-   "shop": "Frugi",
-   "text": "Now up to 70% off. Up to 70% off",
-   "score": 60,
-   "everyday": false,
-   "baby": true
-  },
   {
    "at": "2026-12-31T11:41+00:00",
    "shop": "Albam",
@@ -258,7 +218,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0575/9575/6709/files/didcot-taupe-and-ecru-diamond-lace-short-sleeve-shirt.jpg?v=1771624110"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 55,
     "typical": 35
    }
@@ -350,7 +310,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0272/3338/6538/files/Lambeth_Jacket_Regent_Charcoal_Flat_Shot_1.jpg?v=1795779812"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 66,
     "typical": 50
    }
@@ -439,7 +399,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1429/1636/files/DERBYSEERSUCKERFRONT.jpg?v=1778163755"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 95,
     "typical": 50
    }
@@ -531,7 +491,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0636/5154/5319/files/mjac7197-brfx-1_997cef66-b5e5-4949-8fce-58346637cab7.jpg?v=1753793194"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 85,
     "typical": 30
    }
@@ -557,7 +517,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 39,
+    "share": 46,
     "typical": 40,
     "ends_on": null,
     "sale_url": "https://www.percivalclo.com/collections/sale",
@@ -604,8 +564,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/1479/8488/files/PERCIVAL_MENSWEAR__3_1fd571f5-8976-4d4f-86df-99f5d5ed7a38.jpg?v=1774449598"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 39,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 46,
     "typical": 40
    }
   },
@@ -665,7 +625,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0258/6001/4152/files/AW26-FINAL-43copy.jpg?v=1786368589"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 34,
     "typical": 40
    }
@@ -771,7 +731,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 9,
     "typical": 40
    }
@@ -781,7 +741,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -812,7 +772,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 34,
+    "share": 33,
     "typical": 30,
     "ends_on": null,
     "sale_url": "https://belstaff.com/collections/mens-sale",
@@ -873,8 +833,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0653/1504/5470/files/WATCH_CREWNECK_JUMPER_BLACK-102937BLACK_1.jpg?v=1780246550"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 34,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 33,
     "typical": 30
    }
   },
@@ -940,7 +900,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 22,
     "typical": 50
    }
@@ -966,8 +926,8 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 37,
-    "typical": 39,
+    "share": 42,
+    "typical": 38,
     "ends_on": null,
     "sale_url": "https://universalworks.com/pages/sale",
     "deal": {
@@ -984,17 +944,16 @@
      ],
      "others": [
       {
-       "title": "Navy Slub Sateen Loose Fatigue Pant",
-       "off": 29,
-       "now": 135.0,
-       "was": 190.0,
-       "url": "https://universalworks.com/products/navy-slub-sateen-loose-fatigue-pant",
+       "title": "Navy Lucca Suiting Military Chino",
+       "off": 40,
+       "now": 99.0,
+       "was": 165.0,
+       "url": "https://universalworks.com/products/navy-lucca-suiting-military-chino",
        "sizes": [
         "W28",
         "W30",
         "W32",
         "W34",
-        "W36",
         "W38"
        ]
       },
@@ -1011,15 +970,28 @@
         "XL",
         "XXL"
        ]
+      },
+      {
+       "title": "Black Brushed Moleskin Pleated Track Pant",
+       "off": 40,
+       "now": 99.0,
+       "was": 165.0,
+       "url": "https://universalworks.com/products/black-brushed-moleskin-pleated-track-pant",
+       "sizes": [
+        "W30",
+        "W32",
+        "W34",
+        "W36"
+       ]
       }
      ]
     },
     "picture": "https://cdn.shopify.com/s/files/1/1831/8429/files/p32080_reworked-jean-cloth-indigo_1_82dc4597-4c04-470b-8f85-1c3d27c382af.jpg?v=1774521000"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 37,
-    "typical": 39
+    "at": "2027-01-02T09:36+00:00",
+    "share": 42,
+    "typical": 38
    }
   },
   "Yards": {
@@ -1130,7 +1102,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0423/7875/6245/files/NEWClothingtemplate_0041_ST95ECOMMERCE-SPLODCutoouts0038-JpegFullSize6000long.jpg?v=1785837970"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 40
    }
@@ -1157,7 +1129,7 @@
     "ends_on": null,
     "codes": [],
     "share": 25,
-    "typical": 31,
+    "typical": 30,
     "sale_url": "https://www.stuartslondon.com/collections/sale",
     "deal": {
      "title": "Minnessak Just Travel Bag - Navy",
@@ -1207,6 +1179,19 @@
         "W34",
         "W36"
        ]
+      },
+      {
+       "title": "Sebago Milton Corduroy Trousers - Dark Blue",
+       "off": 20,
+       "now": 116.0,
+       "was": 145.0,
+       "url": "https://www.stuartslondon.com/products/sebago-milton-corduroy-trousers-dark-blue",
+       "sizes": [
+        "W30",
+        "W32",
+        "W36",
+        "W38"
+       ]
       }
      ]
     },
@@ -1214,9 +1199,9 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 25,
-    "typical": 31
+    "typical": 30
    }
   },
   "Jeanstore": {
@@ -1317,7 +1302,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/2577/9994/files/120139831_567e1205-dae9-48ec-a54b-6fa88ecf4616.jpg?v=1777470235"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 58,
     "typical": 25
    }
@@ -1327,7 +1312,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -1419,7 +1404,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 30
    }
@@ -1467,7 +1452,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0269/5433/4306/files/21CMPA090A005529G356.1.H1.jpg?v=1788357809"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 99,
     "typical": 30
    }
@@ -1547,7 +1532,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1330/2573/files/1SwimshortLegendLSMOBILE.jpg?v=1777631285"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 41,
     "typical": 26
    }
@@ -1622,7 +1607,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1242/5594/files/LinedWorkJacket-Ecru-1_490f1e1e-d5c2-4081-b4ec-bb9e0e9566cc.jpg?v=1763997248"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 53,
     "typical": 30
    }
@@ -1649,7 +1634,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 63,
+    "share": 62,
     "typical": 30,
     "sale_url": "https://serviceworks.xyz/collections/sale",
     "deal": {
@@ -1684,8 +1669,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0301/2031/2916/files/Suit-Seersucker-Sage-01.jpg?v=1770287771"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 63,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 62,
     "typical": 30
    }
   },
@@ -1798,7 +1783,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0754/2292/5113/files/N04A9611.jpg?v=1783946029"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 61,
     "typical": 20
    }
@@ -1824,7 +1809,7 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 82,
+    "share": 81,
     "typical": 22,
     "ends_on": null,
     "sale_url": "https://www.urbanindustry.co.uk/collections/sale",
@@ -1885,8 +1870,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/1213/2346/files/mellow-clo-amble-jacket-onyx-grey-2261114_01_portrait.jpg?v=1797693597"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 82,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 81,
     "typical": 22
    }
   },
@@ -1932,54 +1917,6 @@
      ],
      "others": [
       {
-       "title": "Nike Air Max 90 Sneaker",
-       "off": 40,
-       "now": null,
-       "was": null,
-       "url": "https://www.endclothing.com/products/nike-air-max-iii-20-sneaker-iw6365-001",
-       "sizes": [
-        "UK5",
-        "UK5.5",
-        "UK6",
-        "UK6.5",
-        "UK7",
-        "UK7.5",
-        "UK8",
-        "UK8.5",
-        "UK9",
-        "UK9.5",
-        "UK10",
-        "UK11",
-        "UK11.5",
-        "UK12"
-       ]
-      },
-      {
-       "title": "Carhartt WIP Landon Loose Tapered Jeans",
-       "off": 45,
-       "now": null,
-       "was": null,
-       "url": "https://www.endclothing.com/products/carhartt-wip-landon-loose-tapered-jeans-i030468-0160",
-       "sizes": [
-        "W30",
-        "W34",
-        "W36"
-       ]
-      },
-      {
-       "title": "MKI Uniform Zip Hoodie",
-       "off": 50,
-       "now": null,
-       "was": null,
-       "url": "https://www.endclothing.com/products/mki-uniform-zip-hoodie-mki-uniziphood-pigblk",
-       "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-       ]
-      },
-      {
        "title": "adidas Spezial Manchester United FC SL83 Sneaker",
        "off": 40,
        "now": null,
@@ -2000,6 +1937,47 @@
         "UK11.5",
         "UK12",
         "UK12.5"
+       ]
+      },
+      {
+       "title": "Carhartt WIP Landon Loose Tapered Jeans",
+       "off": 45,
+       "now": null,
+       "was": null,
+       "url": "https://www.endclothing.com/products/carhartt-wip-landon-loose-tapered-jeans-i030468-0160",
+       "sizes": [
+        "W30",
+        "W34",
+        "W36"
+       ]
+      },
+      {
+       "title": "Birkenstock Naples Wrapped",
+       "off": 50,
+       "now": null,
+       "was": null,
+       "url": "https://www.endclothing.com/products/birkenstock-naples-wrapped-leve-1029672",
+       "sizes": [
+        "UK5",
+        "UK5.5",
+        "UK7",
+        "UK7.5",
+        "UK8",
+        "UK9",
+        "UK9.5"
+       ]
+      },
+      {
+       "title": "MKI Uniform Zip Hoodie",
+       "off": 50,
+       "now": null,
+       "was": null,
+       "url": "https://www.endclothing.com/products/mki-uniform-zip-hoodie-mki-uniziphood-pigblk",
+       "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
        ]
       }
      ]
@@ -2157,7 +2135,7 @@
     "extra": 15,
     "further": false,
     "name": "Winter sale",
-    "ends": "Sunday",
+    "ends": "Tomorrow",
     "codes": [
      "EXTRA15"
     ],
@@ -2195,11 +2173,11 @@
     "ends_on": null,
     "sale_url": "https://www.libertylondon.com/uk/department/sale/",
     "deal": {
-     "title": "Iphis Mini Marlborough Cross-Body Tote Bag",
-     "off": 53,
-     "now": 200.0,
-     "was": 425.0,
-     "url": "https://www.libertylondon.com/uk/iphis-mini-marlborough-cross-body-tote-bag-000773728.html"
+     "title": "Glastonbury Silk Gala Maxi Dress",
+     "off": 52,
+     "now": 240.0,
+     "was": 495.0,
+     "url": "https://www.libertylondon.com/uk/glastonbury-silk-gala-maxi%C2%A0dress-000872653.html"
     },
     "picture": "https://cdn.media.amplience.net/i/liberty/261224-PDP-Banner-Sale-Cardholder-Desktop.png?fmt=auto"
    }
@@ -2281,7 +2259,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0042/4266/9632/files/THEDIPLOMAT_INDIGOINK_0098_05.02.26.jpg?v=1772107464"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 53,
     "typical": 40
    }
@@ -2358,7 +2336,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1010/6206/files/FOLK-RELAXEDFITSHIRT-SILVERTEXTUREDCHECK-208_f0edf4d9-38b3-406a-91db-7381dab24b45.jpg?v=1770990826"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 55,
     "typical": 33
    }
@@ -2368,7 +2346,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -2413,7 +2391,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -2494,7 +2472,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 14,
     "typical": 50
    }
@@ -2575,7 +2553,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 80,
     "typical": 30
    }
@@ -2661,7 +2639,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 24
    }
@@ -2756,7 +2734,7 @@
     "name": null,
     "ends": null,
     "codes": [],
-    "share": 57,
+    "share": 56,
     "typical": 45,
     "ends_on": null,
     "sale_url": "https://herringshoes.co.uk/collections/sale",
@@ -2772,8 +2750,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0931/9147/1433/files/wildsmith_model_8_in_conker_calf_1.jpg?v=1785852350"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 57,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 56,
     "typical": 45
    }
   },
@@ -2782,7 +2760,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -2904,7 +2882,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0600/7789/9946/files/AdidasTerrexAgravicSpeedTrailRunningShoesPulseBlueCoreBlackSemiImpactOrange.jpg?v=1774618509"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 5,
     "typical": 34
    }
@@ -2970,7 +2948,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0663/4055/2854/files/1321261-AW25-mens-KhakiCottonDrawstringTrousers-Hero.jpg?v=1776265143"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 20,
     "typical": 30
    }
@@ -3028,7 +3006,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1070/4650/files/HOBOTYPE2SN-764PALMELLATOLEATHERELEPHANT_2807.jpg?v=1731337673"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 45,
     "typical": 40
    }
@@ -3076,7 +3054,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0086/5114/5274/files/MJ1003_GRAPHIC_TOP_GREY_FRONT.jpg?v=1784755389"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 12,
     "typical": 38
    }
@@ -3135,7 +3113,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0046/9139/4658/products/McClean_382986_CedarCalfPaisleyLaser.png?v=1758195007"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 70,
     "typical": 40
    }
@@ -3214,7 +3192,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 13,
     "typical": 40
    }
@@ -3256,7 +3234,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0566/6868/4420/files/Doppiaa_AW25_4.jpg?v=1767627917"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 15,
     "typical": 70
    }
@@ -3282,39 +3260,30 @@
     "name": "Winter sale",
     "ends": null,
     "codes": [],
-    "share": 57,
+    "share": 56,
     "typical": 40,
     "ends_on": null,
     "sale_url": "https://www.toa.st/collections/sale",
     "deal": {
-     "title": "Donegal Marl Snood | Granite Marl",
-     "off": 54,
-     "now": 30.0,
-     "was": 65.0,
-     "url": "https://www.toa.st/products/donegal-marl-snood-granite-marl",
-     "sizes": [],
-     "others": [
-      {
-       "title": "Linen Cotton Crew Neck Sweater | Natural",
-       "off": 51,
-       "now": 110.0,
-       "was": 225.0,
-       "url": "https://www.toa.st/products/linen-cotton-crew-neck-sweater-natural",
-       "sizes": [
-        "XS",
-        "S",
-        "M",
-        "L",
-        "XL"
-       ]
-      }
-     ]
+     "title": "Linen Cotton Crew Neck Sweater | Natural",
+     "off": 51,
+     "now": 110.0,
+     "was": 225.0,
+     "url": "https://www.toa.st/products/linen-cotton-crew-neck-sweater-natural",
+     "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+     ],
+     "others": []
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0282/5050/5250/files/ASCVW26_granitemarl_0.jpg?v=1766578692"
+    "picture": "https://cdn.shopify.com/s/files/1/0282/5050/5250/files/MKNWS16_natural_0.jpg?v=1770372610"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 57,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 56,
     "typical": 40
    }
   },
@@ -3442,13 +3411,13 @@
     "typical": 30,
     "sale_url": "https://www.offspring.co.uk/sale",
     "deal": {
-     "title": "adidas BW Army Decon Trainers Active Green Ftwr White Gum",
-     "off": 66,
-     "now": 44.0,
-     "was": 130.0,
-     "url": "https://www.offspring.co.uk/view/product/offspring_catalog/6/5581368470"
+     "title": "Nike T90 Shox Trainers Black Anthracite Anthracite Off Noir",
+     "off": 72,
+     "now": 38.0,
+     "was": 135.0,
+     "url": "https://www.offspring.co.uk/view/product/offspring_catalog/6/5544558740"
     },
-    "picture": "https://cdn.media.amplience.net/i/office/5581368470_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
+    "picture": "https://cdn.media.amplience.net/i/office/5544558740_ls.jpg?$picture$&w=456&h=489&fmt=auto&qlt=default"
    },
    "last_read": "2027-01-02"
   },
@@ -3474,7 +3443,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 34,
+    "share": 33,
     "typical": 25,
     "sale_url": "https://www.flatspot.com/collections/sale",
     "deal": {
@@ -3489,8 +3458,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/1202/6102/files/and-wander-x-maison-kitsune-nordic-border-insulation-jacket-light-beige-1_3816d911-c17b-4496-8f06-c77c10cb8814.jpg?v=1762270977"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 34,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 33,
     "typical": 25
    }
   },
@@ -3555,7 +3524,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0982/8719/0400/files/1729520759-90682700.jpg?v=1784834381"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 50
    }
@@ -3624,7 +3593,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0939/9055/1893/files/KI3647_01.jpg?v=1788184734"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 32,
     "typical": 20
    }
@@ -3655,18 +3624,18 @@
     "typical": 60,
     "sale_url": "https://stepneyworkersclub.com/collections/sale",
     "deal": {
-     "title": "OM1c - Dellow Omni - Calf Leather - White",
+     "title": "OM1b - Dellow Omni - Silk Suede - Black",
      "off": 60,
      "now": 100.0,
      "was": 250.0,
-     "url": "https://stepneyworkersclub.com/products/omni-dellow-calf-leather-white",
+     "url": "https://stepneyworkersclub.com/products/omni-dellow-silk-suede-black",
      "sizes": [],
      "others": []
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0739/0003/2316/files/OM01500OMNIDELLOWCALFLEATHERWHITEMain.jpg?v=1756220075"
+    "picture": "https://cdn.shopify.com/s/files/1/0739/0003/2316/files/OM01015OMNIDELLOWSILKSUEDEBLACKMain.jpg?v=1756219587"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 99,
     "typical": 60
    }
@@ -3708,7 +3677,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1579/9205/files/IMG_1357.png?v=1797513785"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 26,
     "typical": 20
    }
@@ -3738,19 +3707,19 @@
     "typical": 40,
     "sale_url": "https://karhu.com/collections/mens-running-sale",
     "deal": {
-     "title": "KARHU X ENGINEERED GARMENTS MESTARI SLIP–ON - TOBACCO / TOBACCO",
-     "off": 25,
+     "title": "MESTARI 76 - TEA / LICHEN",
+     "off": 40,
      "now": null,
      "was": null,
-     "url": "https://karhu.com/products/karhu-x-engineered-garments-mestari-slip-on-tobacco-tobacco",
+     "url": "https://karhu.com/products/karhu-mestari-76-tea-lichen",
      "sizes": [],
      "others": []
     },
-    "picture": "https://cdn.shopify.com/s/files/1/0519/4570/1549/files/Karhu-Mestari-Slip-On-EG-Tobacco-Tobacco-EG25003-L-3.jpg?v=1771946432"
+    "picture": "https://cdn.shopify.com/s/files/1/0519/4570/1549/files/Karhu-Mestari-Tea-Lichen-F805098-1_55a0bce1-7343-41c3-81c2-414a4b61df63.jpg?v=1770649411"
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 21,
     "typical": 40
    }
@@ -3891,7 +3860,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 9,
     "typical": 25
    }
@@ -3901,7 +3870,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -4012,7 +3981,7 @@
     "ends_on": null,
     "codes": [],
     "share": 58,
-    "typical": 42,
+    "typical": 43,
     "sale_url": "https://www.oliversweeney.com/collections/sale",
     "deal": {
      "title": "Videmonte Chocolate",
@@ -4054,9 +4023,9 @@
     "picture": "https://cdn.shopify.com/s/files/1/0521/9693/3824/files/VIDESDCHO-1.jpg?v=1785494729"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 58,
-    "typical": 42
+    "typical": 43
    }
   },
   "Duke + Dexter": {
@@ -4138,7 +4107,6 @@
         "UK8",
         "UK9",
         "UK10",
-        "UK11",
         "UK12",
         "UK13"
        ]
@@ -4148,7 +4116,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1279/7839/files/WildeMapleNubuckLugLoafer-Men_s-2.jpg?v=1790940135"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 66,
     "typical": 41
    }
@@ -4190,7 +4158,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0589/4936/9956/files/BAZ5K569-000-SIDE.jpg?v=1755594544"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 38,
     "typical": 30
    }
@@ -4279,7 +4247,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0102/1345/7984/files/P1-Brown.jpg?v=1760096816"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 30
    }
@@ -4336,7 +4304,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0795/3544/0056/files/p-budapest-blk-commando-stud-side.jpg?v=1736442359"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 5,
     "typical": 31
    }
@@ -4346,7 +4314,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 13,
     "typical": 33
    }
@@ -4477,7 +4445,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 38
    }
@@ -4487,7 +4455,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -4529,7 +4497,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 33
    }
@@ -4539,7 +4507,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 37
    }
@@ -4581,7 +4549,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 10,
     "typical": 38
    }
@@ -4591,7 +4559,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 28
    }
@@ -4601,7 +4569,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -4709,7 +4677,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 3,
     "typical": 29
    }
@@ -4831,7 +4799,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1088/6126/0121/files/b1cedc0c2ec1bd20feaf1e1fbd1fb8ce7f25b3ab_1__card_kgOmdPR6.png?v=1792686608"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 20,
     "typical": 22
    }
@@ -4912,7 +4880,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -4954,7 +4922,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0066/9050/4822/products/RecycleIcon_ipad_folio_black_13_pencil.png?v=1697611915"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 40,
     "typical": 30
    }
@@ -4969,7 +4937,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 10
    }
@@ -5011,7 +4979,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0028/4606/4709/files/Le_Jasmin.png?v=1766176729"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 39,
     "typical": 40
    }
@@ -5021,7 +4989,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5063,7 +5031,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0250/8482/1600/files/MalmaisonEncoreEDP100mlBottlecopy.png?v=1792508661"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 24,
     "typical": 50
    }
@@ -5073,7 +5041,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 10
    }
@@ -5088,7 +5056,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5098,7 +5066,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5145,7 +5113,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 31
    }
@@ -5155,7 +5123,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5165,7 +5133,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5210,7 +5178,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 20
    }
@@ -5220,7 +5188,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5230,7 +5198,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5245,7 +5213,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5290,7 +5258,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 23,
     "typical": 17
    }
@@ -5300,7 +5268,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5310,7 +5278,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5320,7 +5288,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5330,7 +5298,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5340,7 +5308,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -5382,7 +5350,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1166/8658/files/M310_PORT_RIDGEDSILICONE_RED.png?v=1779196680"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 18,
     "typical": 49
    }
@@ -5424,7 +5392,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 7,
     "typical": 50
    }
@@ -5466,7 +5434,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 17,
     "typical": 44
    }
@@ -5597,7 +5565,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0125/7792/files/190341-1_df9c00f5-7614-467c-a397-0f1ddc9d4e77.webp?v=1797858622"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 25
    }
@@ -5647,7 +5615,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0248/7892/files/Shaun_Leane_Hook_Yellow_Gold_Vermeil_Cufflinks_HT032.YVNACOS..jpg?v=1758054969"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 40
    }
@@ -5726,7 +5694,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0844/3861/4342/files/MON0065.png?v=1756720377"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 81,
     "typical": 27
    }
@@ -5843,7 +5811,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0648/0121/0518/files/3326.jpg?v=1755875385"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 90,
     "typical": 27
    }
@@ -5887,7 +5855,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0853/1863/1748/files/110_alabaster.png?v=1729190624"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 43,
     "typical": 25
    }
@@ -6071,7 +6039,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 71,
     "typical": 34
    }
@@ -6113,7 +6081,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -6123,7 +6091,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -6138,7 +6106,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 37
    },
@@ -6214,7 +6182,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0092/7504/8033/products/stand_10286830_jpg.jpg?v=1705474720"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 16
    }
@@ -6256,7 +6224,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 21
    }
@@ -6356,7 +6324,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0932/6872/products/ScreenShot2021-09-14at11.34.58.png?v=1631615721"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 32,
     "typical": 30
    }
@@ -6398,7 +6366,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 5,
     "typical": 17
    }
@@ -6413,7 +6381,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 30
    }
@@ -6423,7 +6391,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 13
    }
@@ -6433,7 +6401,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 22
    }
@@ -6443,7 +6411,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -6463,7 +6431,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -6473,7 +6441,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -6603,7 +6571,7 @@
     "typical": 30,
     "sale_url": "https://www.nudiejeans.com/en-GB/selection/sale-men",
     "deal": null,
-    "picture": "https://nudie.centracdn.net/client/dynamic/images/9162_12f64c8511-160985b01_blake-zip-jacket-leather-black-11-lifestyle-2400.jpg"
+    "picture": "https://nudie.centracdn.net/client/dynamic/images/8830_6b4796d2b9-160950b83_conny-denim-jacket-dry-streaky-3-2400.jpg"
    }
   },
   "Edwin": {
@@ -6735,7 +6703,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 90,
     "typical": 50
    }
@@ -6844,7 +6812,6 @@
        "url": "https://finisterre.com/products/mens-recycled-nimbus-hooded-jacket-black",
        "sizes": [
         "XS",
-        "L",
         "XL",
         "XXL"
        ]
@@ -6854,7 +6821,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1074/5128/files/5mm-backzip-mens-back.jpg?v=1727953347"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 40,
     "typical": 40
    }
@@ -6914,7 +6881,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 50
    }
@@ -6929,7 +6896,7 @@
    "sale": null,
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -7028,7 +6995,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0552/9269/0532/files/TOMAS_GITTINS_TDR_JACKET-1.jpg?v=1769439338"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 36,
     "typical": 50
    }
@@ -7170,7 +7137,7 @@
    },
    "last_read": "2027-01-02",
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 40
    }
@@ -7202,7 +7169,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 40,
+    "share": 41,
     "typical": 41,
     "sale_url": "https://fenwick.co.uk/collections/sale-men",
     "deal": {
@@ -7264,8 +7231,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A678962_000_001.jpg?v=1751462859"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 40,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 41,
     "typical": 41
    }
   },
@@ -7385,7 +7352,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 33,
+    "typical": 34,
     "sale_url": "https://www.jdsports.co.uk/men/sale/",
     "deal": null,
     "picture": "https://i8.amplience.net/i/jpl/jd_806201_al?qlt=default&fmt=auto&sm=c&w=64&h=64"
@@ -7414,7 +7381,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 43,
+    "typical": 44,
     "sale_url": "https://www.footlocker.co.uk/en/category/sale/men.html",
     "deal": null,
     "picture": "https://images.footlocker.com/is/image/FLEU/314217910604?wid=250&hei=250"
@@ -7442,7 +7409,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 51,
+    "share": 50,
     "typical": 42,
     "sale_url": "https://www.kickgame.co.uk/collections/clearance-sale",
     "deal": {
@@ -7509,8 +7476,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0255/9429/8467/files/RHINESTONESHOOT0484.jpg?v=1773309376"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 51,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 50,
     "typical": 42
    }
   },
@@ -7619,9 +7586,9 @@
      "off": 30,
      "now": 140.0,
      "was": 200.0,
-     "url": "https://www.diadora.com/en/gb/b.560_used/201.182032_C9457.html"
+     "url": "https://www.diadora.com/en/gb/b.560_used/201.182032_D0467.html"
     },
-    "picture": "https://www.diadora.com/dw/image/v2/BBPK_PRD/on/demandware.static/-/Sites-diadora-master/default/dw200a011b/images/hover/201.182032_C9457_50_HO.jpg?sw=480"
+    "picture": "https://www.diadora.com/dw/image/v2/BBPK_PRD/on/demandware.static/-/Sites-diadora-master/default/dw4b9e200f/images/hover/201.182032_D0467_50_HO.jpg?sw=480"
    }
   },
   "Filling Pieces": {
@@ -7682,7 +7649,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1809/9621/files/AW26-Zip_Hoodie_Chrome_Trophy_Black_Back.jpg?v=1784302971"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 51,
     "typical": 30
    }
@@ -7809,7 +7776,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/2384/8447/files/7357_black_10.jpg?v=1777479575"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 45,
     "typical": 40
    }
@@ -7851,7 +7818,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0487/8188/5596/files/RICK_OWENS_11000000380878_9735.jpg?v=1743004103"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 9,
     "typical": 40
    }
@@ -7942,7 +7909,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/KLT1S0dpM_FpIQWCOUPHcDR69B1j46MFDlgTUxhYqK0.jpg?v=1730823755"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 91,
     "typical": 55
    }
@@ -8042,7 +8009,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0635/6638/1254/files/G26Q4MUOUT489-BLACK-01.jpg?v=1790866158"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 100,
     "typical": 60
    }
@@ -8130,7 +8097,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0021/1514/1731/files/f4rsg050_468.jpg?v=1773833198"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 60,
     "typical": 50
    }
@@ -8157,7 +8124,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 58,
+    "share": 57,
     "typical": 50,
     "sale_url": "https://www.originalpenguin.co.uk/collections/sale?internal=mainnav",
     "deal": {
@@ -8221,8 +8188,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0056/1263/4215/files/22704000.jpg?v=1729788201"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 58,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 57,
     "typical": 50
    }
   },
@@ -8281,7 +8248,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0544/2227/4221/files/SS25-D1--1_1c00f1eb-d3ff-476c-b76d-7907c689446e.jpg?v=1749829130"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 34,
     "typical": 60
    }
@@ -8308,8 +8275,8 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 11,
-    "typical": 41,
+    "share": 20,
+    "typical": 39,
     "sale_url": "https://buttergoods.com/collections/sale",
     "deal": {
      "title": "Alpine Denim Jeans, Distressed Faded Blue",
@@ -8325,14 +8292,14 @@
      ],
      "others": [
       {
-       "title": "Camo Polo, Woodland",
-       "off": 36,
+       "title": "Diamond Sweatpants, Black",
+       "off": 30,
        "now": null,
        "was": null,
-       "url": "https://buttergoods.com/products/camo-polo-woodland-woodland-q326",
+       "url": "https://buttergoods.com/products/diamond-sweatpants-black-black-umbro26",
        "sizes": [
+        "XS",
         "S",
-        "M",
         "L",
         "XL",
         "XXL"
@@ -8367,16 +8334,15 @@
        ]
       },
       {
-       "title": "Solar Track Pants, Desert Camo",
-       "off": 42,
+       "title": "Garage Zip-Thru Hood, Faded Charcoal",
+       "off": 53,
        "now": null,
        "was": null,
-       "url": "https://buttergoods.com/products/solar-track-pants-desert-camo-desert-camo-q326",
+       "url": "https://buttergoods.com/products/garage-zip-thru-hood-faded-charcoal-q425-d2",
        "sizes": [
-        "XS",
         "S",
-        "L",
-        "XXL"
+        "M",
+        "L"
        ]
       }
      ]
@@ -8384,9 +8350,9 @@
     "picture": "https://cdn.shopify.com/s/files/1/1428/9764/files/AlpineDenimJeansDistressedFadedBlue1_587c10d7-5eac-44b0-a26b-78b30f21cedc.jpg_v_1769662303.png?v=1776411814"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 11,
-    "typical": 41
+    "at": "2027-01-02T09:36+00:00",
+    "share": 20,
+    "typical": 39
    }
   },
   "District Vision": {
@@ -8445,7 +8411,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0464/6148/5224/files/DV0082-B_BLK_01_FW25.jpg?v=1752183100"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 21,
     "typical": 30
    }
@@ -8455,7 +8421,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -8486,7 +8452,7 @@
     "typical": 40,
     "sale_url": "https://store.steampowered.com/search/?specials=1&cc=gb&l=english",
     "deal": null,
-    "picture": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813"
+    "picture": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/590e0988a2fb79f44d3e31e41fd4949eb76abc41/capsule_231x87.jpg?t=1794474878"
    }
   },
   "PlayStation": {
@@ -8636,7 +8602,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 42,
+    "typical": 40,
     "sale_url": "https://www.humblebundle.com/humble-holiday-sale-2026",
     "deal": null,
     "picture": "https://www.humblebundle.com/_next/image?url=https%3A%2F%2Fhb-prd.imgix.net%2Fproduct-media%2F16652f77f246951609a7a089eb20bc52847721c2.jpg&w=3840&q=75"
@@ -8729,7 +8695,7 @@
     "ends_on": "2027-01-05",
     "codes": [],
     "share": null,
-    "typical": 35,
+    "typical": 42,
     "sale_url": "https://itch.io/games/on-sale",
     "deal": null,
     "picture": null
@@ -8938,7 +8904,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0570/8280/6468/files/product_blast-corps_vinyl_designview.png?v=1725563790"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 26
    }
@@ -8977,7 +8943,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 7,
     "typical": 33
    }
@@ -8987,7 +8953,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 3,
     "typical": 8
    }
@@ -8997,7 +8963,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 11,
     "typical": 16
    }
@@ -9128,7 +9094,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0714/4164/5637/files/1024_249652dd-abdf-4cc6-a9a2-2f2cdb259330.png?v=1773764338"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 28,
     "typical": 13
    }
@@ -9364,7 +9330,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 5,
     "typical": 31
    },
@@ -9408,7 +9374,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 12,
     "typical": 40
    }
@@ -9488,7 +9454,7 @@
     "picture": "https://uk.ugreen.com/cdn/shop/files/71-mcG5t3KL.png?v=1773134658&width=400"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 49,
     "typical": 27
    }
@@ -9530,7 +9496,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1520/4366/products/type-c-pro-hub-adapter-hubs-satechi-space-gray-289028.jpg?v=1762439545"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 14,
     "typical": 37
    }
@@ -9540,7 +9506,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 95,
     "typical": 28
    }
@@ -9575,9 +9541,9 @@
      "off": 40,
      "now": 129.0,
      "was": 215.0,
-     "url": "https://www.cotswoldoutdoor.com/p/the-north-face-mens-quest-triclimate-3-in-1-jacket-B12AA90129.html?colour=6833"
+     "url": "https://www.cotswoldoutdoor.com/p/the-north-face-mens-quest-triclimate-3-in-1-jacket-B12AA90129.html?colour=143"
     },
-    "picture": "https://productimage001.cotswoldoutdoor.com/productimages/swatch/b12aa901292954.jpg"
+    "picture": "https://productimage001.cotswoldoutdoor.com/productimages/swatch/b12aa901296060.jpg"
    }
   },
   "Go Outdoors": {
@@ -9875,7 +9841,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 9,
     "typical": 30
    }
@@ -9933,7 +9899,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0253/1626/1993/products/ultra120e.jpg?v=1796047764"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 38,
     "typical": 24
    }
@@ -10029,6 +9995,7 @@
         "XS",
         "S",
         "M",
+        "L",
         "XL",
         "XXL"
        ]
@@ -10038,7 +10005,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0203/9296/files/06gi-X8ni1lw8Bz8i4zN3PXDlKorh_V9GkizHjMIg1U.jpg?v=1758035792"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 84,
     "typical": 30
    }
@@ -10136,7 +10103,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0626/4645/2301/files/E11457-900-Model-Ajpg_ac9427ae-0958-4929-8431-77e86379f065.png?v=1788184631"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 35
    }
@@ -10167,13 +10134,13 @@
     "typical": 40,
     "sale_url": "https://www.merrell.com/UK/en_GB/outlet/",
     "deal": {
-     "title": "Men's Bryce Radius Mid GORE-TEX®",
+     "title": "Men's SpeedArc Surge BOA®",
      "off": 50,
-     "now": 80.0,
-     "was": 160.0,
-     "url": "https://www.merrell.com/UK/en_GB/bryce-radius-mid-gore-tex/47591M.html?dwvar_47591M_color=J500103"
+     "now": 120.0,
+     "was": 240.0,
+     "url": "https://www.merrell.com/UK/en_GB/speedarc-surge-boa/59772M.html?dwvar_59772M_color=J00003547"
     },
-    "picture": "https://thekit.wolverineworldwide.com/match/media_lookup/MRLM-J500103-062525-F20-000/?preset=dw-medium"
+    "picture": "https://thekit.wolverineworldwide.com/match/media_lookup/MRLM-J00003547-070925-S26-000/?preset=dw-medium"
    }
   },
   "Burrows & Hare": {
@@ -10271,7 +10238,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1038/5760/files/Burrows_Hare2810240412.jpg?v=1730308713"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 36,
     "typical": 35
    }
@@ -10329,7 +10296,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1342/3945/files/parkanavy.jpg?v=1689169902"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 15,
     "typical": 27
    }
@@ -10339,7 +10306,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -10396,7 +10363,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/2941/6840/files/Buddy-Optical-Sony-Brown-Tort-Smoke.jpg?v=1699556140"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 18
    }
@@ -10406,7 +10373,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -10416,7 +10383,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -10486,7 +10453,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/2425/1015/files/RAINPROOFDOWNJACKET_NUGGET-1_1.jpg?v=1753778887"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 100,
     "typical": 50
    }
@@ -10496,7 +10463,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -10506,7 +10473,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -10516,7 +10483,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -10607,7 +10574,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0047/6921/8632/files/3053-midnight-blue-chalet-blouson-jacket-front.jpg?v=1787211565"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 60,
     "typical": 50
    }
@@ -10684,7 +10651,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/2491/6872/files/CubanShirtPeach_1.jpg?v=1744284745"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 6,
     "typical": 55
    }
@@ -10763,7 +10730,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0516/1674/3619/products/Untitleddesign_8.png?v=1680544526"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 40
    }
@@ -10824,7 +10791,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0659/6267/2384/products/EDIT12_2dd07050-23ef-41aa-a3bd-92c461bbb932.jpg?v=1679328351"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 50,
     "typical": 40
    }
@@ -10899,7 +10866,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0748/5377/7726/files/P2AMO_NAVY_01.jpg?v=1774525570"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 48,
     "typical": 40
    }
@@ -10996,7 +10963,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/2530/3930/files/Mens_Slim-Stretch-Chino_Bottle-Green_Full-Body-Front.jpg?v=1710149288"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 22,
     "typical": 50
    }
@@ -11023,7 +10990,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 49,
+    "share": 48,
     "typical": 20,
     "sale_url": "https://www.outsidersstore.com/collections/sale",
     "deal": {
@@ -11115,8 +11082,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0718/9145/2185/files/876517931_1.jpg?v=1762334673"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 49,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 48,
     "typical": 20
    }
   },
@@ -11230,7 +11197,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0491/9773/files/Polo_Ralph_Lauren_Classic_Fit_Madras_Popover_Shirt_Cream_Navy_Multi_876902_Front_1__2800x2800_q90_qc1.webp?v=1792181354"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 12,
     "typical": 38
    }
@@ -11296,7 +11263,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0176/7702/files/DSCF2588_main.jpg?v=1753440088"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 45,
     "typical": 48
    }
@@ -11429,7 +11396,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0332/9533/files/givenchy-blue-monogram-72-varsity-jacket-1155180928.jpg?v=1744235352"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 41,
     "typical": 50
    }
@@ -11525,7 +11492,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0883/3702/3240/files/33268034_68978244_2048.webp?v=1781173569"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 45
    }
@@ -11588,7 +11555,7 @@
     "picture": "http://www.machine-a.com/cdn/shop/files/MA_2000X2000_1db8818e-9510-437b-b207-448e77af406b.png?v=1767854714"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -11643,7 +11610,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0067/9772/1673/files/22291065_52161003_2048.jpg?v=1721731610"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 80,
     "typical": 60
    }
@@ -11707,7 +11674,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1004/1966/files/PIPER_JUMPER_KNIT_GROW_WITH_THE_FLOW_FALL4.jpg?v=1761670586"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 29,
     "typical": 50
    }
@@ -11717,7 +11684,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -11776,7 +11743,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0859/3598/0892/files/04.1pop-trading-company-suede-jacket-brown.jpg?v=1756916340"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 57,
     "typical": 30
    }
@@ -11841,7 +11808,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0774/7865/8352/files/UJK952.LH0068.jpg?v=1795626960"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 40
    }
@@ -11915,7 +11882,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -12001,7 +11968,6 @@
        "sizes": [
         "W28",
         "W30",
-        "W34",
         "W36",
         "W38",
         "W40",
@@ -12013,7 +11979,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0679/6564/9115/files/ORLEBAR-BROWN-MAITAN-CORONARIA-BRODERIE-NIGHT-IRIS_280688_FRONT_OB_bddfa93c-5bbb-427e-bb94-6bfc6de92191.jpg?v=1749127722"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 62,
     "typical": 50
    }
@@ -12023,7 +11989,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -12110,7 +12076,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0560/0539/4493/files/st120-57093-1.webp?v=1775830908"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 56,
     "typical": 51
    }
@@ -12144,7 +12110,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0076/1341/5506/files/Stacked_Logo_-_Square-3.png?v=1645613325"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -12154,7 +12120,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -12211,7 +12177,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0030/4955/4009/files/MA26CO01-WO02-891_UNISEX.jpg?v=1780322941"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 32,
     "typical": 50
    }
@@ -12293,7 +12259,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0674/5938/3396/files/20250426_JWA_STILL_LIFE_LD_00_TEST_415_50ccbaa0-64cd-47d4-b3d8-151ba9a67c88.jpg?v=1758016962"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 24,
     "typical": 50
    }
@@ -12347,7 +12313,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0653/9404/9274/files/mens-jackets-2830106.jpg?v=1792781178"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 53,
     "typical": 50
    }
@@ -12357,7 +12323,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -12446,7 +12412,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0166/5888/files/Fernweh-Grey-Front-Update.jpg?v=1753287101"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 53,
     "typical": 21
    }
@@ -12492,7 +12458,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0944/4956/6074/files/HebTroCo-Mistle_Jacket-Navy_Twill-Cecil-01-2.webp?v=1796136237"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 19,
     "typical": 24
    }
@@ -12502,7 +12468,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -12565,16 +12531,16 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 35,
+    "typical": 34,
     "sale_url": "https://www.ssense.com/en-gb/men/sale",
     "deal": {
-     "title": "Lanvin Purple Curb Metallic Technical Fabric Sneakers",
-     "off": 60,
-     "now": 432.0,
-     "was": 1080.0,
+     "title": "LU'U DAN Black Double-Deck Denim Jeans",
+     "off": 65,
+     "now": 362.0,
+     "was": 1035.0,
      "url": null
     },
-    "picture": "https://img.ssensemedia.com/image/upload/b_white,c_lpad,g_south,ar_2:3/f_auto,c_limit,w_1920,q_85/262254M237004_1.jpg"
+    "picture": "https://img.ssensemedia.com/image/upload/b_white,c_lpad,g_south,ar_2:3/f_auto,c_limit,w_1920,q_85/262331M186007_1.jpg"
    }
   },
   "Aero Leather": {
@@ -12592,7 +12558,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -12672,7 +12638,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0609/9710/7955/files/Screenshot2025-08-12at14.13.12.png?v=1755012557"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 16
    }
@@ -12731,7 +12697,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0463/8313/6933/files/TY103_A-Leopard_1.jpg?v=1789403693"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 55,
     "typical": 30
    }
@@ -12758,7 +12724,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 38,
+    "share": 37,
     "typical": 30,
     "sale_url": "https://envoyofbelfast.com/collections/sale",
     "deal": {
@@ -12787,8 +12753,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0872/2632/files/dressstraight2.jpg?v=1775573869"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 38,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 37,
     "typical": 30
    }
   },
@@ -12863,7 +12829,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0919/7928/4818/files/7N3A2677.webp?v=1760541199"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 21,
     "typical": 30
    }
@@ -12977,7 +12943,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0142/2662/0470/files/20260914_12159.jpg?v=1789582856"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 53,
     "typical": 31
    }
@@ -13049,7 +13015,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0555/4778/9598/files/MJ123-2864-FLAX-12671_1920x2560_crop_centercopy.jpg?v=1776420313"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 37,
     "typical": 30
    }
@@ -13123,7 +13089,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1020/4495/9062/files/RN057_TNBGE_a.jpg?v=1793619853"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 86,
     "typical": 10
    }
@@ -13214,7 +13180,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0199/6816/files/Kitchen-Pant-Dobby-1.jpg?v=1712594726"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 29,
     "typical": 30
    }
@@ -13224,7 +13190,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -13378,7 +13344,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0208/0184/7345/files/AR20015.05_MEOWHARISHI_EMBROIDERED_HOODIE_BLACK_L_112_EDITED.png?v=1777540015"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 59,
     "typical": 40
    }
@@ -13432,7 +13398,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0018/7793/4115/files/JR4369_1.jpg?v=1783084840"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 36,
     "typical": 48
    }
@@ -13442,7 +13408,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -13470,7 +13436,7 @@
     "ends_on": null,
     "codes": [],
     "share": 38,
-    "typical": 36,
+    "typical": 38,
     "sale_url": "https://www.neweracap.co.uk/collections/sale",
     "deal": {
      "title": "Visa Cash App Racing Bulls Citrus Miami & Madrid Race Special Yellow 9FORTY Adjustable Cap",
@@ -13500,9 +13466,9 @@
     "picture": "https://cdn.shopify.com/s/files/1/0584/9278/0618/files/60958302_3QL.jpg?v=1797587415"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 38,
-    "typical": 36
+    "typical": 38
    }
   },
   "Allbirds": {
@@ -13556,7 +13522,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0074/1307/1990/files/A11106_24Q2_Trail-Runner-SWT-Medium-Grey-Medium-Grey-Rugged-Khaki_PDP_LEFT__1.png?v=1750997212"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 65,
     "typical": 30
    }
@@ -13643,7 +13609,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0018/7881/8916/products/Divisive_Cover-FINAL.jpg?v=1668428340"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 7,
     "typical": 11
    }
@@ -13653,7 +13619,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -13663,7 +13629,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -13739,7 +13705,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0080/6417/2096/files/3701627800703.jpg?v=1750757633"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 9,
     "typical": 41
    }
@@ -13749,7 +13715,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 5,
     "typical": 8
    }
@@ -13942,7 +13908,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0840/4284/2389/files/terrain_buy_box_black_1_04d32dca-883a-4e67-98ef-f617d350a457.png?v=1712343985"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 22,
     "typical": 40
    }
@@ -13984,7 +13950,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0823/9713/5163/files/bd7603b72ab47dfd8b0ed4bfa8b7fd3e51320d07-3280x3280.png?v=1785967318"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 89,
     "typical": 28
    }
@@ -14047,7 +14013,7 @@
     "picture": "http://www.loopearplugs.com/cdn/shop/files/New_thumbnail.png?v=1790062121"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14089,7 +14055,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0019/8338/1562/files/i17_Pro_Product_Gallery_Mullberry_Collection_Page_Silver.jpg?v=1765463005"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 69,
     "typical": 10
    }
@@ -14136,7 +14102,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/SIVGANightingaleWithCable_5.webp?v=1758707117"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 30,
     "typical": 34
    }
@@ -14146,7 +14112,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 3,
     "typical": 48
    }
@@ -14156,7 +14122,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 26
    }
@@ -14262,7 +14228,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0872/6416/files/40gbps-docking-station-ssd-enclosure-bundle-8896715.webp?v=1762811768"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 23,
     "typical": 34
    }
@@ -14320,7 +14286,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 16,
+    "share": 15,
     "typical": 30,
     "sale_url": "https://epomaker.com/pages/epomaker-xmas-eoy-sale-2026",
     "deal": {
@@ -14335,8 +14301,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0280/3931/5529/files/IMG_7744.png?v=1746609221"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 16,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 15,
     "typical": 30
    }
   },
@@ -14375,7 +14341,7 @@
     "picture": "https://www.minisforum.uk/cdn/shop/files/minisforum-ms-s1-max-mini-pc-1.png?v=1788158734&width=900"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 94,
     "typical": 20
    }
@@ -14417,7 +14383,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0505/1360/8884/files/EQR7.webp?v=1781676837"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 94,
     "typical": 20
    }
@@ -14480,7 +14446,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0632/8880/3540/files/Tier1-03.png?height=628&pad_color=fff&v=1665057119&width=1200"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 19,
     "typical": 16
    }
@@ -14490,7 +14456,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14554,7 +14520,7 @@
     "picture": "https://www.andaseat.co.uk/cdn/shop/files/anda_seat_logo_1220_x_628.png?v=1727770923"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14564,7 +14530,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 10
    },
@@ -14610,7 +14576,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 100,
     "typical": 20
    }
@@ -14620,7 +14586,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14630,7 +14596,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14640,7 +14606,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14650,7 +14616,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 15
    }
@@ -14692,7 +14658,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0092/3775/7988/files/Duo_bougie_diffuseur_b544236d-f926-47e9-b0d9-194162c4716a.jpg?v=1722033801"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 11
    }
@@ -14702,7 +14668,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 7,
     "typical": 10
    }
@@ -14712,7 +14678,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14754,7 +14720,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0435/8452/0350/files/41.webp?v=1754923585"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 71,
     "typical": 20
    }
@@ -14764,7 +14730,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -14806,7 +14772,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0068/2311/6903/products/00018mediumgrey-2.jpg?v=1670339709"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 18,
     "typical": 25
    }
@@ -14882,7 +14848,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0840/6679/5785/files/1017364_REAL_YOU_PEPTALK_LIPSTICK_BULLET_REFILL_BRONZE_INADQPS197_a34783e8-9432-4418-a344-f37c4e9c826c.jpg?v=1736263914"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 25,
     "typical": 16
    }
@@ -14907,7 +14873,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 6
    }
@@ -14994,7 +14960,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0663/2842/8761/files/TW2V70300.png?v=1788228919"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 22,
     "typical": 30
    }
@@ -15004,7 +14970,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -15014,7 +14980,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -15024,7 +14990,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -15034,7 +15000,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 3,
     "typical": 50
    }
@@ -15062,7 +15028,7 @@
     "ends_on": null,
     "codes": [],
     "share": null,
-    "typical": 25,
+    "typical": 24,
     "sale_url": "https://www.beaverbrooks.co.uk/sale",
     "deal": {
      "title": "Hearts On Fire",
@@ -15130,15 +15096,15 @@
     "sale_url": "https://www.berrysjewellers.co.uk/pages/winter-sale",
     "deal": {
      "title": "Timepieces of distinction",
-     "off": 29,
-     "now": 6995.0,
-     "was": 9900.0,
-     "url": "https://www.berrysjewellers.co.uk/products/panerai-submersible-blu-notte-automatic-watch-pam01068"
+     "off": 25,
+     "now": 19500.0,
+     "was": 26000.0,
+     "url": "https://www.berrysjewellers.co.uk/products/iwc-pilots-apxgp-f1-film-edition-strap-watch-iw378009"
     },
-    "picture": "https://www.berrysjewellers.co.uk/cdn/shop/files/panerai-luminor-44mm-blue-dial-automatic-chronograph-bracelet-watch-pam01110-72726588457342.jpg?v=1737379126&width=650"
+    "picture": "https://www.berrysjewellers.co.uk/cdn/shop/files/iwc-schaffhausen-portugieser-annual-calendar-44mm-18ct-red-gold-silver-dial-strap-watch-iw503504-72727517004158.png?v=1737376451&width=650"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 47,
     "typical": 14
    }
@@ -15180,7 +15146,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0951/3720/2517/files/image491958069.jpg?v=1789131045"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 59,
     "typical": 26
    }
@@ -15222,7 +15188,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0573/7569/files/SP-5098-22-Q.png?v=1751599615"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 59,
     "typical": 40
    }
@@ -15264,7 +15230,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0360/4209/products/AV-4080-04-Q.png?v=1660549553"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 56,
     "typical": 37
    }
@@ -15274,7 +15240,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -15341,7 +15307,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0030/4227/9494/files/TMNT_OilDiffuser_PL_Hi-Res_1.jpg?v=1749548460"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 44,
     "typical": 28
    }
@@ -15368,7 +15334,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 69,
+    "share": 68,
     "typical": 14,
     "sale_url": "https://zatu.com/collections/sale",
     "deal": {
@@ -15383,8 +15349,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0916/9970/8282/files/Sanctuary-The-Keepers-Era-Lands-of-Dusk.jpg?v=1760979367"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 69,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 68,
     "typical": 14
    }
   },
@@ -15425,7 +15391,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0517/0367/7081/files/PC0116-Shock-Absorbent-Storage-Case-for-Switch-2-black-1.png?v=1756892628"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 65,
     "typical": 25
    }
@@ -15467,7 +15433,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0937/0802/6176/files/R9_V3-1.webp?v=1754983260"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 62,
     "typical": 14
    }
@@ -15544,7 +15510,7 @@
      "extra": 0,
      "further": false
     },
-    "misses": 0,
+    "misses": 1,
     "source": "feed",
     "up_to": null,
     "flat": null,
@@ -15569,8 +15535,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0365/6355/0340/files/backbone_pro_carousel_1_ab9abf9b-48da-4f9a-83d6-ae8e7ba833e6.png?v=1784917416"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 10,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 9,
     "typical": 12
    }
   },
@@ -15589,7 +15555,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -15652,7 +15618,7 @@
     "picture": "http://hoopersstores.com/cdn/shop/files/HOOPERS-DEPARTMENT-STORES-PAGE-LOGO.jpg?v=1683900572"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -15756,7 +15722,7 @@
     "picture": "https://i01.appmifile.com/webfile/globalimg/mobile/logo/mi.png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -15790,7 +15756,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -15815,7 +15781,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 96,
     "typical": 49
    }
@@ -15825,7 +15791,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -15859,7 +15825,7 @@
     "picture": "https://www.thebigphonestore.co.uk/bigphonestore-cover-image.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -15874,7 +15840,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 7,
     "typical": 8
    }
@@ -15908,7 +15874,7 @@
     "picture": "https://www.fonehouse.co.uk/images/og-image.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -15942,7 +15908,7 @@
     "picture": "https://images.vodafone.co.uk/gbnnsauqav4t/7fX2y8G8dNZJWBiTFWN5H5/f43f103875dc947fbe84ad3b65bcbda2/Graph-default-image.webp"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -15976,7 +15942,7 @@
     "picture": "https://www.three.co.uk/content/dam/threedigital/new-dam-structure-temp/brand/logo/aem-thumbnail-logo.png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -16010,7 +15976,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -16086,7 +16052,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0636/0370/3911/files/multi-mount-power-bank-magsafe-future-1.jpg?v=1773854420"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 100,
     "typical": 20
    }
@@ -16096,7 +16062,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 57
    }
@@ -16138,7 +16104,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0096/9890/2101/products/78-80_1800x1800_360c1527-9442-4751-842e-e3ee08b69020.jpg?v=1610101187"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 100,
     "typical": 50
    }
@@ -16180,7 +16146,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1352/5175/files/ONYX_BK_GLASS_f8272c8b-7753-418b-8db9-e80a4e944d0e.jpg?v=1762205201"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 40,
     "typical": 15
    }
@@ -16208,7 +16174,7 @@
     "ends_on": null,
     "codes": [],
     "share": 50,
-    "typical": 14,
+    "typical": 13,
     "sale_url": "https://www.electricshop.com/pages/winter-sale-2026",
     "deal": {
      "title": "JBL 4309 High Performance Studio Monitor Bookshelf Speakers in Walnut",
@@ -16222,9 +16188,9 @@
     "picture": "https://cdn.shopify.com/s/files/1/0636/8224/8931/files/jbl-4309-high-performance-bookshelf-speakers-pair-walnut-walnut-1200163749.webp?v=1761680028"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 50,
-    "typical": 14
+    "typical": 13
    }
   },
   "Euronics": {
@@ -16256,7 +16222,7 @@
     "picture": "https://www.euronics.co.uk/medias/EuronicsBlueBackgroundLandscapeLogo.jpg?context=bWFzdGVyfGltYWdlc3wxNjczNzh8aW1hZ2UvanBlZ3xpbWFnZXMvaDE5L2gwOC85MDE5NDYxMjA2MDQ2LmpwZ3xiYTRlZmMwY2M0MTQxNmY2ZDQ5NzE0NDAyZDc4OWNlZmYyNjg5MDFiMGFkODE4ODY4YWVjNzNjN2UwMWJiMWY1"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -16266,7 +16232,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 3,
     "typical": 44
    }
@@ -16308,7 +16274,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0978/0169/9702/files/body-comp-black-small.jpg?v=1782229031"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 17
    }
@@ -16364,7 +16330,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -16404,7 +16370,7 @@
     "picture": "https://uk.ecoflow.com/cdn/shop/files/Rectangle_61436.png?v=1795427112&width=240"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 38,
     "typical": 22
    }
@@ -16446,7 +16412,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0569/8116/0124/files/Explorer2000Plusv2PortablePowerStationwithHandle_frontview.webp?v=1791616757"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 44,
     "typical": 23
    }
@@ -16486,7 +16452,7 @@
     "picture": "https://www.bluettipower.co.uk/cdn/shop/files/Elite_400_SORA_501.webp?v=1776910840&width=1280"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 23,
     "typical": 12
    }
@@ -16520,7 +16486,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-02T02:38+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -16562,7 +16528,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0554/9657/3025/files/Westcott-Optical-Spot-by-Lindsay-Adler-Bowens-Mount-4760B-Product-Photo-1.webp?v=1744361052"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 19,
     "typical": 16
    }
@@ -16607,7 +16573,7 @@
     "picture": "https://analoguewonderland.co.uk/cdn/shop/products/instax-mini-scan-adapter-scanning-mask-426612.jpg?v=1646649955&width=1200"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 20
    }
@@ -16622,7 +16588,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 43,
     "typical": 41
    }
@@ -16632,7 +16598,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -16642,7 +16608,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 18
    }
@@ -16652,7 +16618,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 40
    },
@@ -16694,7 +16660,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -16727,14 +16693,14 @@
     "deal": {
      "title": "Baseus Security X1 Pro Outdoor Dual Camera",
      "off": 55,
-     "now": 106.96,
-     "was": 237.69,
+     "now": 106.99,
+     "was": 237.76,
      "url": "https://uk.baseus.com/products/security-x1-pro-outdoor-dual-camera"
     },
     "picture": "https://uk.baseus.com/cdn/shop/files/Baseus_Security_X1_Pro_Outdoor_Dual_Camera_1_1200x.jpg?v=1769739043"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 73,
     "typical": 32
    }
@@ -16744,7 +16710,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 14,
     "typical": 50
    }
@@ -16786,7 +16752,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0937/3758/2924/files/1._ZEDC24W_front.webp?v=1749734031"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 77,
     "typical": 28
    }
@@ -16796,7 +16762,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -16836,7 +16802,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0560/4730/4877/files/H7038_96ft_eab29f3f-9d0d-4cf0-aff5-3eb73d5cb805.png?v=1752719214&width=100&height=100&crop=center"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 25
    }
@@ -16870,7 +16836,7 @@
     "picture": "https://images.ctfassets.net/rro4wewtydcy/6Tkw2Pdj9U4fzAQwV0IUqv/dca5c343f23bf25c4c080982749f1545/tado_logo__1_.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -16885,7 +16851,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 31,
     "typical": 11
    }
@@ -16942,7 +16908,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0176/3274/products/real-time-clock-tinyshield-tiny-circuits-tiny-0012-7008739622974.jpg?v=1646231416"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 20
    }
@@ -16984,7 +16950,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0958/4925/1143/files/Targus-1_2.jpg?v=1773085788"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 28,
     "typical": 34
    }
@@ -17014,7 +16980,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 31,
     "typical": 7
    }
@@ -17024,7 +16990,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -17066,7 +17032,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0514/0270/3004/files/fox_24_flat_jetblack_catalog_transparentbg_front_4501958.jpg?v=1796522636"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 25,
     "typical": 38
    }
@@ -17076,7 +17042,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 11,
     "typical": 14
    },
@@ -17144,7 +17110,7 @@
     "picture": "https://assets.droix.net/variants/6a/gpd-logo-e25feb0a-b747-41a5-8038-1cf1a1816d45.63232113-w160.webp"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 15
    }
@@ -17178,7 +17144,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -17188,7 +17154,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -17314,7 +17280,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0351/2634/5859/files/1-35_083b209e-524f-4405-b012-05debbb64470.jpg?v=1770724939"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 56,
     "typical": 30
    }
@@ -17384,7 +17350,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1818/9909/files/DSC_7602.jpg?v=1791961314"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 92,
     "typical": 35
    }
@@ -17418,7 +17384,7 @@
     "picture": "https://dz3aw12iizk17.cloudfront.net/cache/catalog/latest-outerwear-MI-10.08.26-400x400.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 30
    }
@@ -17486,7 +17452,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0576/7705/4136/files/CommeDesGar_C3_A7onsHommePlus-Clothing-Blazers-Men_27sJacketBlack-PR-J008-W261-20260921145210_1.jpg?v=1790002349"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 32,
     "typical": 40
    }
@@ -17526,7 +17492,7 @@
     "picture": "https://www.kafkamercantile.com/images/products/large/1796312463s2_6376.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 30
    }
@@ -17560,7 +17526,7 @@
     "picture": "http://www.pockets.co.uk/cdn/shop/files/pockets-social-save.png?v=1772549040"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -17605,7 +17571,7 @@
     "picture": "https://www.routeone.co.uk/cdn/shop/files/001178464.jpg?v=1736179605&width=180"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 31,
     "typical": 29
    }
@@ -17712,7 +17678,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0072/5152/5679/files/HUF-_0000_PACIFIC-WORK-JACKET_BLUE_JK00498_BLUE_01_1200x_8eeef2a3-d358-42c4-ad33-51a43b1c786a.jpg?v=1773925953"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 18,
     "typical": 50
    }
@@ -17722,7 +17688,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 27
    }
@@ -17732,7 +17698,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -17742,7 +17708,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -17752,7 +17718,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -17762,7 +17728,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -17772,7 +17738,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 21
    }
@@ -17782,7 +17748,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -17792,7 +17758,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 3,
     "typical": 8
    }
@@ -17835,11 +17801,11 @@
      ],
      "others": [
       {
-       "title": "JERRICK | LEWISBORO MID USED",
+       "title": "JERRICK | CINDY MID USED",
        "off": 20,
        "now": null,
        "was": null,
-       "url": "https://kingsofindigo.com/products/jerrick-lewisboro-mid-used",
+       "url": "https://kingsofindigo.com/products/jerrick-cindy-mid-used",
        "sizes": [
         "W28",
         "W29",
@@ -17857,7 +17823,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0564/5097/3773/files/K250750003_7676_1.jpg?v=1756711145"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 11,
     "typical": 20
    }
@@ -17891,7 +17857,7 @@
     "picture": "https://media.g-star.com/i/gstar/DRESSUP_HP_EN_UNI_1680x754?fmt=auto&w=1680&upscale=false"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -17933,7 +17899,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0247/0854/6624/files/CORPSDOWNJKTBLACK1_68736653-1b90-448d-87c7-0339e0e8f286.jpg?v=1772628892"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 40
    }
@@ -18039,7 +18005,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1018/3596/4763/files/trickers-ilkley-pediwear-v13.jpg?v=1793620020"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 30,
     "typical": 40
    }
@@ -18116,7 +18082,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0665/4748/2781/files/Mens-Barker-Calder-Boots-414986F-Chocolate-Burnished-Suede.jpg?v=1754657409"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 33,
     "typical": 20
    }
@@ -18126,7 +18092,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 100,
     "typical": 30
    }
@@ -18191,7 +18157,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0698/3804/5465/files/Winslow_Black_Side.jpg?v=1782227751"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 93,
     "typical": 40
    }
@@ -18233,7 +18199,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0913/9830/8125/files/walsh-ernest-off-white-brown-side-aligned.jpg?v=1798239015"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 55,
     "typical": 50
    }
@@ -18267,7 +18233,7 @@
     "picture": "https://thekit.wolverineworldwide.com/transform/a2150c50-7781-452a-b33a-7ffd8a4587f9/logo-persistent_Saucony?io=transform:fit,width:500,height:500&format=png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -18301,7 +18267,7 @@
     "picture": "https://www.sportsshoes.com/images/sportsshoes-logo.png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -18335,7 +18301,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -18369,7 +18335,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0518/5568/7845/files/24162314_1003375_100-Black_0653.webp?v=1790586635"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 30
    }
@@ -18403,7 +18369,7 @@
     "picture": "http://mfpen.com/cdn/shop/files/logo_93dd46e1-a570-45f3-b982-e05c6413e1e8.png?v=1727965669"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -18462,7 +18428,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0414/3395/6501/files/251230_BERNER_KUHL_ECOM_10_0259.jpg?v=1787573347"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 38,
     "typical": 30
    }
@@ -18472,7 +18438,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -18506,7 +18472,7 @@
     "picture": "https://stutterheim.com/media/products/stockholm-matte-winter-coat-green-women/2506_655f4cf24f-stockholm_winter_matte_green_women_1231-800x.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 30
    }
@@ -18540,7 +18506,7 @@
     "picture": "https://www.championstore.com/cdn/shop/files/CHPEU_221548_BS501_Full_Crop_933d0571-3498-448e-8a3b-00a7df2d6904.jpg?format=pjpg&height=560&v=1792101101"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 30
    }
@@ -18635,7 +18601,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0733/8085/5901/files/6-34619-Y1.jpg?v=1789127379"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 90,
     "typical": 50
    }
@@ -18697,7 +18663,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0271/3973/5629/files/BENJAMIN-SS25MH005-977_26.jpg?v=1740137722"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 55,
     "typical": 50
    }
@@ -18774,7 +18740,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0947/3130/5302/files/MAC109_HRTDKNAVY_764dd10a-5f0e-497d-a6ee-d2c1507edb05.jpg?v=1792676063"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 70,
     "typical": 51
    }
@@ -18815,7 +18781,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -18854,7 +18820,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -18894,7 +18860,7 @@
     "picture": "https://res.cloudinary.com/seasalt-production/image/upload/c_lpad,dpr_1.0,f_auto,h_722,q_auto,w_481/v1/media/catalog/product/b/_/b_mn40733_38520_1.jpg?_i=AB"
    },
    "feed": {
-    "at": "2027-01-02T02:38+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 50
    }
@@ -18934,7 +18900,7 @@
     "picture": "https://www.peterchristian.co.uk/_next/image/?url=https%3A%2F%2Fcdn11.bigcommerce.com%2Fs-2fhihzl616%2Fimages%2Fstencil%2F720w%2Fproducts%2F7003%2F27541%2FBlue-Canvas-Blazer-MJ94-Front__35152.1757499990.jpg&w=3840&q=70"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 11
    }
@@ -18944,7 +18910,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -19012,7 +18978,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0807/9265/0048/files/b10775_green_stud.jpg?v=1694171304"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 18,
     "typical": 30
    }
@@ -19022,7 +18988,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -19032,7 +18998,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -19095,7 +19061,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0498/3262/4292/files/AW26_NPG000132R_GMS_1.jpg?v=1784541107"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 31,
     "typical": 30
    }
@@ -19153,7 +19119,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1428/1228/products/BGG081-green-2.jpg?v=1568740349"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 34,
     "typical": 50
    }
@@ -19226,7 +19192,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0559/3333/7655/files/Craig-Sweater-College-Red-Medium-Front-Edit.jpg?v=1747931140"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 63,
     "typical": 38
    }
@@ -19288,7 +19254,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0056/2583/9650/files/25.11.7sp_1_00310.jpg?v=1789723285"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 42,
     "typical": 40
    }
@@ -19298,7 +19264,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 18
    }
@@ -19308,7 +19274,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -19350,7 +19316,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0285/4217/3281/files/Front_View_Finlay_Archer_Cinnamon_Brown_Sunglasses-Photoroom_a901dec7-2098-465a-9121-87a5b759b43d.jpg?v=1740697915"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 24,
     "typical": 30
    }
@@ -19392,7 +19358,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/2375/6461/products/32056-C19_1_96104f82-9ebf-4c0b-ac6f-ab06612018e4.jpg?v=1691440404"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 100,
     "typical": 25
    }
@@ -19439,7 +19405,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0098/8822/files/PumperPantGSEspressoBrownA6A3R_NDJ1_0176_3840x.jpg?v=1784658340"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 40
    }
@@ -19473,7 +19439,7 @@
     "picture": "https://www.datocms-assets.com/24486/1632739926-android-chrome-512x512.png?auto=format&fit=max&w=1200?fit=crop&w=1080&h=1080"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -19483,7 +19449,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -19548,7 +19514,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1499/3122/files/FW25_RC-4309_CANTEEN_JACKET_off_jp_5dbf3dd1-40fb-4577-b768-1480e80d6f6f.jpg?v=1755125182"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 38,
     "typical": 40
    }
@@ -19606,7 +19572,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0277/1019/3735/files/short-sleeve-pyjama-shirt-872984.jpg?v=1727350503"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 32,
     "typical": 40
    }
@@ -19734,7 +19700,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0267/6375/5605/files/zwilling-zwilling-personal-blender-in-black-1271393386.jpg?v=1796827974"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 34,
     "typical": 30
    }
@@ -19768,7 +19734,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -19825,7 +19791,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0956/0175/4458/files/image_41.jpg?v=1797337353"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 30
    }
@@ -19869,7 +19835,7 @@
     "picture": "https://www.cherryred.co.uk/media/catalog/product/j/b/jbsb.png?quality=80&bg-color=255,255,255&fit=bounds&height=259&width=259&canvas=259:259"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 54
    }
@@ -19911,7 +19877,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0418/9775/4780/products/bay-faction-self-titled-lp-vinyl-782323.jpg?v=1736164823"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": 32
    }
@@ -19921,7 +19887,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -19963,7 +19929,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0843/2320/5453/files/LAL-SLIMPAR-710-HEX-B_1747816745.png?v=1750171072"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 13
    }
@@ -20003,7 +19969,7 @@
     "picture": "https://www.bopdj.com/media/catalog/product/cache/c38a0f058ca0777fffcd1bca7613deda/g/e/genelec_8341awm_white_pair_1__38292.jpg"
    },
    "feed": {
-    "at": "2027-01-02T02:38+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 12
    }
@@ -20045,7 +20011,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0588/4195/6430/files/soundtoys-5-bundle-box.jpg?v=1758886077"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 65,
     "typical": 12
    }
@@ -20079,7 +20045,7 @@
     "picture": "https://banners.pluginboutique.com/s3vmcqe98ekhe3d6nx6m4fwxheqy"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 50
    }
@@ -20089,7 +20055,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20099,7 +20065,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20127,7 +20093,7 @@
     "ends_on": null,
     "codes": [],
     "share": 10,
-    "typical": 29,
+    "typical": 28,
     "sale_url": "https://store.defected.com/collections/ny27-january-crate-sale",
     "deal": {
      "title": "K4B Records Classics Volume 1",
@@ -20141,9 +20107,9 @@
     "picture": "https://cdn.shopify.com/s/files/1/0683/9006/0320/files/4TTF_K4B_VINYL_001.jpg?v=1795103188"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 10,
-    "typical": 29
+    "typical": 28
    }
   },
   "Kingbee Records": {
@@ -20208,7 +20174,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0554/4702/7869/files/isola-sol-parfum-roja-parfums-351194.jpg?v=1756742018"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 15,
     "typical": 16
    }
@@ -20218,7 +20184,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20228,7 +20194,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20238,7 +20204,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20248,7 +20214,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 53
    }
@@ -20275,8 +20241,8 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 63,
-    "typical": 38,
+    "share": 64,
+    "typical": 39,
     "sale_url": "https://www.scentsangel.com/pages/sale",
     "deal": {
      "title": "Precious Liquid Sweet Tonka Eau de parfum",
@@ -20290,9 +20256,9 @@
     "picture": "https://cdn.shopify.com/s/files/1/0455/0914/8823/files/PreciousLiquidSweetTonka_7867aca6-0d76-48a6-8785-dcb6ffb4c1e7.png?v=1759118721"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 63,
-    "typical": 38
+    "at": "2027-01-02T09:36+00:00",
+    "share": 64,
+    "typical": 39
    }
   },
   "Content Beauty": {
@@ -20357,7 +20323,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1237/0074/products/Taylor_Thomas-Flat-Talitha-Blackbird-1.jpg?v=1547565435"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 10,
     "typical": 64
    }
@@ -20367,7 +20333,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20377,7 +20343,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20387,7 +20353,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20429,7 +20395,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0710/5796/5334/products/Bottles_Hair_blue_heart_hair.webp?v=1676670480"
    },
    "feed": {
-    "at": "2027-01-02T02:38+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 25,
     "typical": 35
    }
@@ -20471,7 +20437,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0555/4071/1596/files/Firming-Eye-Mask_RudolphCare.jpg?v=1682500457"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 25,
     "typical": 40
    }
@@ -20481,7 +20447,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20491,7 +20457,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20516,7 +20482,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20526,7 +20492,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20536,7 +20502,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20546,7 +20512,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20556,7 +20522,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20566,7 +20532,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 28
    }
@@ -20576,7 +20542,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20586,7 +20552,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20596,7 +20562,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20606,7 +20572,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20616,7 +20582,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20626,7 +20592,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20636,7 +20602,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 45
    }
@@ -20646,7 +20612,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20656,7 +20622,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 13,
     "typical": 33
    }
@@ -20696,7 +20662,7 @@
     "picture": "https://www.hillierjewellers.co.uk/images/mens-stainless-steel-newport-watch-p15359-27152_thumb.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 17
    }
@@ -20738,7 +20704,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0926/5276/5450/files/garmin-marq-athlete-gen-2-carbon-edition-smartwatch-p46770-84851_image.jpg?v=1781652444"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 17,
     "typical": 20
    }
@@ -20778,7 +20744,7 @@
     "picture": "https://www.bankslyon.co.uk/wp-content/uploads/2023/01/451cx1170cx-heron-min.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 25
    }
@@ -20812,7 +20778,7 @@
     "picture": "https://www.thewatchsource.co.uk/images/watches/L4-921-2-11-2_brand (1)_main.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 15
    }
@@ -20822,7 +20788,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -20906,7 +20872,7 @@
     "picture": "https://static.voidu.com/cdn-cgi/image/format=auto/images/thumbs/0187211_mad-max-standard-edition.png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 85
    }
@@ -20954,7 +20920,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/3045/2256/files/BTH-FalloutNukaWorldGeyserVarsityJacket-GridImage-2_3-1333x2000-3.jpg?v=1785916553"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 75,
     "typical": 10
    }
@@ -20981,7 +20947,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 68,
+    "share": 67,
     "typical": 15,
     "sale_url": "https://shop.sega.com/collections/sale",
     "deal": {
@@ -21014,8 +20980,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0727/4643/4617/files/Sonic-35th-VarsityJacket-GridImage-600x900-1.jpg?v=1781877625"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 68,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 67,
     "typical": 15
    }
   },
@@ -21048,7 +21014,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -21088,7 +21054,7 @@
     "picture": "https://elementgames.co.uk/images/green-button-small.png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 25
    }
@@ -21098,7 +21064,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 20
    }
@@ -21113,7 +21079,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 64,
     "typical": 41
    }
@@ -21162,7 +21128,7 @@
     "picture": "https://www.petit-bateau.co.uk/on/demandware.static/Sites-PB_UK-Site/-/default/dwf23a535c/images/logo-petit-bateau.svg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 40
    }
@@ -21234,7 +21200,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0672/6617/files/1_ZS401TK_Teddy_Bear_Borg_Dungarees_Ecru_58210.jpg?v=1786987761"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 79,
     "typical": 30
    }
@@ -21276,7 +21242,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1257/2223/files/Kikadu-Christmas-Garland-Product-1.png?v=1787914804"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 15,
     "typical": 15
    }
@@ -21310,7 +21276,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -21354,7 +21320,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0690/1977/products/joolz-geo3-carrycot-sage-green.jpg?v=1699444368"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 57,
     "typical": 20
    }
@@ -21381,7 +21347,7 @@
     "ends": null,
     "ends_on": null,
     "codes": [],
-    "share": 45,
+    "share": 44,
     "typical": 20,
     "sale_url": "https://www.mamasandpapas.com/collections/baby-sale-offers-and-bundles",
     "deal": {
@@ -21396,8 +21362,8 @@
     "picture": "https://cdn.shopify.com/s/files/1/0414/6023/6453/files/mamas-papas-playmats-gyms-my-first-playmat-gym-grey-cream-63761997300049.jpg?v=1729665438"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
-    "share": 45,
+    "at": "2027-01-02T09:36+00:00",
+    "share": 44,
     "typical": 20
    }
   },
@@ -21465,7 +21431,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0948/3187/0299/files/6cc702575d40466c8dfdd298ea0a1b425e65de88_500041A6EXSZ_1.jpg?v=1782892537"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 70,
     "typical": 60
    }
@@ -21546,7 +21512,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0004/0245/6582/files/NIGHTWEAR-COUNTRY-BUNNIES-PYJAMAS-PINK-COUNTRY-BUNNIES-A.jpg?v=1789386331"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 45,
     "typical": 50
    }
@@ -21619,7 +21585,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0087/3952/0574/files/CBSEACPK07_A.jpg?v=1754486821"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 47,
     "typical": 68
    }
@@ -21665,7 +21631,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0008/7208/7615/files/13DMPDesertMidnightSweatpantsFront.jpg?v=1755620593"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 11,
     "typical": 30
    }
@@ -21739,7 +21705,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0263/9292/0127/files/pjsnowtree01-organic-christmas-tree-print-pyjamas-8651693.jpg?v=1767082755"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 18,
     "typical": 23
    }
@@ -21811,7 +21777,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0631/2126/0753/files/26uwin_y2835_brm_6ecd3d88-b775-4daf-b194-55d9ed43ae31.jpg?v=1786976101"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 25,
     "typical": 40
    }
@@ -21842,10 +21808,10 @@
     "typical": 50,
     "sale_url": "https://www.childrensalon.com/sale",
     "deal": null,
-    "picture": "https://www.childrensalon.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/j/e/jessie-and-james-london-girls-tomato-red-neoprene-dress-with-laser-cut-flowers-635835-b714fc8a20e23b35a21aa6c7b2239f10.jpg"
+    "picture": "https://www.childrensalon.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/p/e/petit-bateau-girls-pink-collared-long-sleeve-top-632210-b4a748258857d990f3fee0c8b85f54be.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 50
    }
@@ -21921,7 +21887,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0675/1004/2838/files/PHIOS010-10_1.jpg?v=1722579140"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 47,
     "typical": 41
    }
@@ -21961,7 +21927,7 @@
     "picture": "https://cdn11.bigcommerce.com/s-g1v9ypd527/images/stencil/500x500/products/1416/12400/1731_7a__54650.1757329597.jpg?c=2"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 66
    }
@@ -22003,7 +21969,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0852/4264/2717/files/BQ10775VT4LE_2.jpg?v=1789667507"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 55,
     "typical": 40
    }
@@ -22050,7 +22016,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0926/3700/4160/files/115431-05-side.jpg?v=1787128443"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 26,
     "typical": 40
    }
@@ -22084,7 +22050,7 @@
     "picture": "https://www.bugaboo.com/on/demandware.static/-/Library-Sites-BugabooSharedLibrary/en_GB/v1798778740737/Bugaboo_Logo_Black.png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -22118,7 +22084,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -22160,7 +22126,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0850/1821/4728/files/Tide-Sage-Ultimate-360-Family-Bundle-Plinth-Lunar-Oatmeal-Carousel.jpg?v=1795703629"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 50,
     "typical": 21
    }
@@ -22194,7 +22160,7 @@
     "picture": "https://a.storyblok.com/f/187315/209x210/67f69daf94/powder-pink.jpg/m/32x32/smart/m/24x24/smart/filters:quality(80)"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 15
    }
@@ -22204,7 +22170,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -22246,7 +22212,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0892/1923/6165/files/Nati-Ocean-Lifestyle-Stand-View.jpg?v=1779108006"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 96,
     "typical": 21
    }
@@ -22286,7 +22252,7 @@
     "picture": "https://www.snuz.co.uk/cdn/shop/files/snuz-snuzkot-wardrobe-snuzkot-wardrobe-skandi-oak-1220754558.jpg?v=1771349739&width=800"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 13,
     "typical": 23
    }
@@ -22328,7 +22294,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0323/4889/7412/products/Air-Cot-Side-Image-min-600x600.jpg?v=1658492967"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 72,
     "typical": 16
    }
@@ -22396,7 +22362,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0661/7726/9957/files/96e878c5403d8ec8a448bf326cf271b144c4beec.jpg?v=1790743270"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 68,
     "typical": 26
    }
@@ -22438,7 +22404,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0926/8124/0910/files/Storybook_Nutmeg_2.5TOG_Cuddle_Lifestyle.png?v=1797344009"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 31,
     "typical": 46
    }
@@ -22448,7 +22414,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 8,
     "typical": 30
    }
@@ -22488,7 +22454,7 @@
     "picture": "https://res.cloudinary.com/tonies/image/fetch/f_auto,q_auto,b_rgb:ffffff,w_128,h_96/https://images.cdn.europe-west1.gcp.commercetools.com/3b0dd326-e471-4c81-b93e-7cd0db90e1b0/10000670-50002135-b-v3t7mjH1.png"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 20
    }
@@ -22522,7 +22488,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -22564,7 +22530,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0907/0261/0777/files/MXT27PNK_1.jpg?v=1782480971"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 16,
     "typical": 7
    }
@@ -22634,7 +22600,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0781/4044/0901/files/LGR-yellow-gold-recycled-waterproof-3-in-1-coat.webp?v=1787170676"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 50,
     "typical": 35
    }
@@ -22676,7 +22642,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0662/8383/files/candylab-donut-shack-7501.jpg?v=1718830026"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 8,
     "typical": 23
    }
@@ -22716,7 +22682,7 @@
     "picture": "https://www.gltc.co.uk/cdn/shop/files/cloud-grey.jpg?v=1750258608&width=40"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 92,
     "typical": 25
    }
@@ -22760,7 +22726,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0035/0715/9129/files/glitter-bugs-foil-art-jaques-london.png?v=1796745526"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 96,
     "typical": 24
    }
@@ -22802,7 +22768,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0555/3297/8210/files/LMP3.jpg?v=1795441606"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 25,
     "typical": 30
    }
@@ -22838,7 +22804,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -22878,7 +22844,7 @@
     "picture": "https://www.kiddies-kingdom.com/294626-large_default/joie-i-spin-360-i-size-group-0-1-car-seat-oak-exclusive-to-kiddies-kingdom.webp"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 40
    }
@@ -22912,7 +22878,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -22946,7 +22912,7 @@
     "picture": null
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": null
    }
@@ -22956,7 +22922,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 42,
     "typical": 60
    }
@@ -22993,7 +22959,9 @@
     "at": "2027-01-01T22:03+00:00",
     "share": null,
     "typical": null
-   }
+   },
+   "unread_since": "2027-01-02",
+   "reason": "feed: HTTP 404"
   },
   "Hippychick": {
    "last_read": "2027-01-02",
@@ -23030,7 +22998,7 @@
     "picture": "https://www.hippychick.com/wp-content/uploads/2023/09/CW5059339489187-335x335.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 50
    }
@@ -23040,7 +23008,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 2,
     "typical": 50
    }
@@ -23150,7 +23118,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
@@ -23160,7 +23128,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 1,
     "typical": 44
    },
@@ -23234,7 +23202,7 @@
     "picture": "https://images.mobilefun.co.uk/graphics/300pixelp/76663.jpg"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": null,
     "typical": 68
    }
@@ -23276,7 +23244,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0680/1820/9052/files/IBLI-DriftGlidingCrib-Sept23-01-WallpaperV2-square-comprssed.jpg?v=1737283189"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 41,
     "typical": 20
    }
@@ -23318,7 +23286,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0413/6098/2167/files/WOW_XL_EVERYTHING_BUNDLE_BUREAU-ROTATING-BASE-tandem_mode.jpg?v=1740655426"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 4,
     "typical": 24
    }
@@ -23328,7 +23296,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 73,
     "typical": 22
    }
@@ -23370,7 +23338,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/1124/8084/6162/files/1-XRIDER-2-I-SIZE-GREY-KCXRID02GRY0000-PL.jpg?v=1794839180"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 44,
     "typical": 10
    }
@@ -23412,7 +23380,7 @@
     "picture": "https://cdn.shopify.com/s/files/1/0832/0352/2906/files/653140_01_1110x_1110x_13f38176-cbb1-4ce7-81e3-603b38f96385.webp?v=1726742986"
    },
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 72,
     "typical": 50
    }
@@ -23422,7 +23390,7 @@
    "upcoming": null,
    "sale": null,
    "feed": {
-    "at": "2027-01-01T22:03+00:00",
+    "at": "2027-01-02T09:36+00:00",
     "share": 0,
     "typical": null
    }
