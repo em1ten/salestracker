@@ -36,8 +36,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap">
 <style>
-:root { --paper: #fbfaf8; --ink: #26262a; --quiet: #5c5c62; --line: #dddad4; --accent: #74263b; --good: #2d5562; --fill: #eeebe6; --top: #74263b; --card: #fff; --light: #f8f4f0; color-scheme: light; }
-:root[data-theme=dark] { --paper: #18181b; --ink: #e6e5e3; --quiet: #adacb0; --line: #37373c; --accent: #e8a3b5; --good: #8fbccb; --fill: #2a2a2f; --top: #7c2f47; --card: #232327; color-scheme: dark; }
+:root { --paper: #fbfaf8; --ink: #26262a; --quiet: #5c5c62; --line: #dddad4; --accent: #74263b; --good: #2d5562; --fill: #eeebe6; --top: #74263b; --card: #fff; --light: #f8f4f0; --ground: #f0ede8; --blank: #e2ded7; color-scheme: light; }
+:root[data-theme=dark] { --paper: #18181b; --ink: #e6e5e3; --quiet: #adacb0; --line: #37373c; --accent: #e8a3b5; --good: #8fbccb; --fill: #2a2a2f; --top: #7c2f47; --card: #29292e; --ground: #1e1e22; --blank: #333339; color-scheme: dark; }
 * { box-sizing: border-box; margin: 0; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; }
 body { background: var(--paper); color: var(--ink); font: 16px/1.4 Figtree, system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -73,8 +73,6 @@ nav small { font-size: .82rem; font-weight: 500; margin-left: 4px; }
 .chips button[aria-pressed=true] small { color: inherit; }
 .chips .empty:not([aria-pressed=true]) { opacity: .6; }
 .types { order: -1; width: 100%; justify-content: space-between; gap: 4px; padding: 6px 0; }
-.types button { background: var(--tint); }
-.types button:first-child { margin-left: 0; }
 #panel, #filtered { width: 100%; }
 #panel { max-height: 58vh; overflow-y: auto; padding: 6px 0 12px; }
 #panel fieldset { border: 0; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 6px; }
@@ -105,15 +103,29 @@ select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px;
 #more { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 22px; }
 #more button, .more { background: var(--fill); border: 0; border-radius: 10px; min-height: 48px; padding: 0 18px; font-weight: 600; }
 
-/* Each category keeps one quiet colour, on its button and its shelf, to find your way by. */
-[data-kind], .types button { --tint: var(--paper); }
-.types button, section[data-kind]:is([data-kind=Menswear], [data-kind=Tech], [data-kind=Music], [data-kind=Fragrance], [data-kind=Watches], [data-kind=Games], [data-kind=Computers], [data-kind=Phones], [data-kind="Department store"], [data-kind=Baby]) { --tint: color-mix(in oklab, hsl(var(--h, 30) 42% 52%) 19%, var(--paper)); }
-:is([data-kind=Menswear], [data-type=Menswear]) { --h: 215; } :is([data-kind=Tech], [data-type=Tech]) { --h: 190; }
-:is([data-kind=Music], [data-type=Music]) { --h: 280; } :is([data-kind=Fragrance], [data-type=Fragrance]) { --h: 330; }
-:is([data-kind=Watches], [data-type=Watches]) { --h: 38; } :is([data-kind=Games], [data-type=Games]) { --h: 130; }
-:is([data-kind=Computers], [data-type=Computers]) { --h: 170; } :is([data-kind=Phones], [data-type=Phones]) { --h: 245; }
-:is([data-kind="Department store"], [data-type="Department store"]) { --h: 15; } :is([data-kind=Baby], [data-type=Baby]) { --h: 55; }
-section { background: var(--tint, var(--paper)); padding: 22px 0 26px; }
+/* Each category keeps one deep colour, on its button and the strip above its shops, to find your way by. */
+:is([data-kind=Menswear], [data-type=Menswear]) { --deep: #2b4162; }
+:is([data-kind=Tech], [data-type=Tech]) { --deep: #1f5c63; }
+:is([data-kind=Fragrance], [data-type=Fragrance]) { --deep: #6b3550; }
+:is([data-kind=Watches], [data-type=Watches]) { --deep: #7a5a22; }
+:is([data-kind=Music], [data-type=Music]) { --deep: #51407a; }
+:is([data-kind=Games], [data-type=Games]) { --deep: #35603f; }
+:is([data-kind=Computers], [data-type=Computers]) { --deep: #45525c; }
+:is([data-kind=Phones], [data-type=Phones]) { --deep: #2f5d8a; }
+:is([data-kind="Department store"], [data-type="Department store"]) { --deep: #84482f; }
+:is([data-kind=Baby], [data-type=Baby]) { --deep: #666327; }
+.types button { background: var(--deep, var(--ink)); color: var(--light); }
+.types button small { color: inherit; opacity: .85; }
+/* Once one is chosen, the others step back. */
+.types:has([aria-pressed=true]) button:not([aria-pressed=true]) { background: var(--fill); color: var(--ink); }
+.types button[aria-pressed=true] { background: var(--deep, var(--ink)); color: var(--light); }
+section { padding: 22px 0 26px; }
+section[data-kind]:not([data-kind=""], [data-kind=best], [data-kind=fresh], [data-kind=recent]) { --strip: var(--deep, var(--top)); background: var(--ground); padding-top: 0; }
+[data-kind]:not([data-kind=""], [data-kind=best], [data-kind=fresh], [data-kind=recent]) .shelfhead { background: var(--strip); color: var(--light); padding-top: 8px; padding-bottom: 8px; margin-bottom: 16px; }
+[data-kind]:not([data-kind=""], [data-kind=best], [data-kind=fresh], [data-kind=recent]) .shelfhead small, [data-kind]:not([data-kind=""], [data-kind=best], [data-kind=fresh], [data-kind=recent]) .head small { color: inherit; opacity: .85; }
+[data-kind]:not([data-kind=""], [data-kind=best], [data-kind=fresh], [data-kind=recent]) .arrow { background: rgb(255 255 255 / .16); }
+/* The strip of a single category reaches the edges of the screen as well. */
+[data-kind]:not([data-kind=""], [data-kind=best], [data-kind=fresh], [data-kind=recent]) .head { color: var(--light); padding: 14px 0 12px; border-image: conic-gradient(var(--strip) 0 0) fill 0 / 0 / 0 100vw; }
 .shelfhead { display: flex; align-items: center; gap: 4px 12px; padding-bottom: 12px; }
 .shelfhead h2 { font-size: 1.7rem; font-weight: 800; letter-spacing: -.025em; line-height: 1.15; }
 .shelfhead .icon { width: .95em; height: .95em; margin-right: .3em; vertical-align: -.1em; }
@@ -136,10 +148,11 @@ ul { list-style: none; padding: 0; }
 .minor { font-weight: 600; color: var(--quiet); padding-top: 12px; }
 
 .shop { position: relative; display: flex; flex-direction: column; background: var(--card); border-radius: 14px; overflow: hidden; }
-.photo { position: relative; aspect-ratio: 1; background: color-mix(in srgb, var(--tint, var(--paper)) 55%, var(--card)); display: grid; place-items: center; overflow: hidden; }
+.photo { position: relative; aspect-ratio: 1; background: var(--blank); display: grid; place-items: center; overflow: hidden; }
 .photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
 .photo .whole { object-fit: contain; }
-.art { width: 50px; height: 50px; stroke-width: 1.1; opacity: .5; }
+.art { width: 50px; height: 50px; stroke-width: 1.1; opacity: .55; color: var(--deep, var(--quiet)); }
+[data-theme=dark] .art { color: var(--quiet); }
 .cut { padding: 11px 13px 0; font-size: 1.8rem; font-weight: 800; line-height: 1; letter-spacing: -.04em; display: flex; align-items: baseline; gap: 5px; white-space: nowrap; }
 .cut small { font-size: .9rem; font-weight: 500; letter-spacing: 0; }
 .cut small:empty { display: none; }
