@@ -31,16 +31,17 @@
   });
 }
 </script>
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="alternate icon" href="touch.png">
+<link rel="apple-touch-icon" href="touch.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
 <style>
 :root { --paper: #fff; --ink: #26262a; --quiet: #5c5c62; --line: #e0deda; --accent: #74263b; --good: #2d5562; --fill: #eeebe6; --top: #74263b; --card: #fff; --light: #f8f4f0; --blank: #f1efeb; color-scheme: light; }
 :root[data-theme=dark] { --paper: #18181b; --ink: #e6e5e3; --quiet: #adacb0; --line: #37373c; --accent: #e8a3b5; --good: #8fbccb; --fill: #2a2a2f; --top: #7c2f47; --card: #29292e; --blank: #2c2c31; color-scheme: dark; }
 * { box-sizing: border-box; margin: 0; min-width: 0; }
 html { -webkit-text-size-adjust: 100%; }
-body { background: var(--paper); color: var(--ink); font: 16px/1.4 "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+body { letter-spacing: -.011em; background: var(--paper); color: var(--ink); font: 16px/1.4 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
 button, select, input { font: inherit; color: inherit; }
 button, select { cursor: pointer; }
 /* Coloured shelves reach the edges of the screen; what is on them lines up with the rest. */
@@ -51,6 +52,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 header { padding: 22px 0 10px; }
 h1 { font-size: 2.1rem; font-weight: 600; line-height: 1.1; letter-spacing: -.03em; flex: 1; }
 .title { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.logo { flex: none; display: block; }
 #search { width: 300px; font-size: 16px; background: var(--card); border: 1.5px solid var(--line); border-radius: 10px; min-height: 46px; padding: 0 14px; }
 #search::placeholder { color: var(--quiet); opacity: 1; }
 #theme { flex: none; background: none; border: 0; border-radius: 50%; width: 46px; height: 46px; padding: 11px; }
@@ -115,8 +117,8 @@ select { background: var(--paper); border: 0; font-weight: 600; font-size: 16px;
 :is([data-kind="Department store"], [data-type="Department store"]) { --deep: #84482f; }
 :is([data-kind=Baby], [data-type=Baby]) { --deep: #666327; }
 [data-kind], [data-type] { --tone: var(--deep); }
-[data-theme=dark] :is([data-kind], [data-type]) { --tone: color-mix(in oklab, var(--deep) 58%, white); }
-.types button { border: 1px solid var(--line); border-radius: 8px; }
+[data-theme=dark] :is([data-kind], [data-type]) { --tone: color-mix(in oklab, var(--deep) 48%, white); }
+.types button { border: 1px solid var(--line); border-radius: 8px; font-size: .9rem; font-weight: 500; letter-spacing: -.015em; }
 .types .icon { color: var(--tone); }
 .types button[aria-pressed=true] { background: none; color: var(--tone); border-color: var(--tone); box-shadow: inset 0 0 0 1px var(--tone); }
 .types button[aria-pressed=true] small { color: inherit; }
@@ -133,7 +135,7 @@ section + section { border-top: 1px solid var(--line); }
 .shelfhead h2 { font-size: 1.7rem; font-weight: 600; letter-spacing: -.025em; line-height: 1.15; }
 .shelfhead .icon { width: .95em; height: .95em; margin-right: .3em; vertical-align: -.1em; }
 [data-kind=recent] .new { display: none; }
-.all { background: none; border: 0; min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
+.all { background: none; border: 0; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
 .arrow { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: none; padding: 10px; }
 .arrow:disabled { opacity: .4; cursor: default; }
 .arrow svg { display: block; width: 24px; height: 24px; }
@@ -141,7 +143,7 @@ ul { list-style: none; padding: 0; }
 .shelf ul { display: flex; gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-left: var(--side); scrollbar-width: none; }
 .shelf ul::-webkit-scrollbar { display: none; }
 .shelf li { flex: 0 0 212px; scroll-snap-align: start; }
-.rest button { width: 100%; height: 100%; min-height: 200px; border: 1px solid var(--line); border-radius: 8px; background: none; font-weight: 700; font-size: 1.1rem; }
+.rest button { width: 100%; height: 100%; min-height: 200px; border: 1px solid var(--line); border-radius: 8px; background: none; font-weight: 600; font-size: 1.1rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(186px, 1fr)); gap: 14px; }
 .head, .minor, .names { grid-column: 1 / -1; }
 .head { font-size: 1.7rem; font-weight: 600; letter-spacing: -.025em; line-height: 1.15; padding: 22px 0 0; }
@@ -162,7 +164,7 @@ ul { list-style: none; padding: 0; }
 .cut small:empty { display: none; }
 .b3 .cut { color: var(--accent); }
 .what { display: flex; flex-direction: column; flex: 1; padding: 4px 13px 13px; }
-.what h2 { font-size: 1.08rem; font-weight: 700; line-height: 1.2; overflow-wrap: break-word; }
+.what h2 { font-size: 1.08rem; font-weight: 600; line-height: 1.2; overflow-wrap: break-word; }
 a { color: inherit; text-decoration: none; }
 /* The whole tile opens the sale; the star, the example and the code sit above that link. */
 h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
@@ -179,14 +181,14 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
 .meter i:nth-child(1) { height: 5px; } .meter i:nth-child(2) { height: 8px; } .meter i:nth-child(3) { height: 11px; margin-right: 6px; }
 .m1 i:nth-child(1), .m2 i:nth-child(-n+2), .m3 i { opacity: 1; }
 .what p { font-size: .92rem; line-height: 1.3; margin-top: 4px; color: var(--quiet); }
-.what .brand { font-weight: 700; color: var(--ink); }
+.what .brand { font-weight: 600; color: var(--ink); }
 .what .deal { position: relative; z-index: 1; display: block; margin-top: 6px; font-size: .92rem; line-height: 1.3; color: var(--quiet); }
 .deal span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .deal b { color: var(--ink); }
 .deal s { opacity: .8; margin-left: 4px; }
 .deal i { font-style: normal; font-weight: 600; white-space: nowrap; }
 .pills { display: flex; flex-wrap: wrap; gap: 2px 10px; }
-.pills b { color: var(--accent); font-size: .9rem; font-weight: 700; line-height: 1.25; margin-top: 7px; }
+.pills b { color: var(--accent); font-size: .9rem; font-weight: 600; line-height: 1.25; margin-top: 7px; }
 /* On a shelf a tile keeps to one line of facts, and only when it has no example. */
 .shelf .shop:not(.pick) .what:has(.deal) > p:not(.deal, .stocks), .shelf .shop:not(.pick) .what > p:not(.stocks) ~ p:not(.deal) { display: none; }
 /* The best of a category: wide, outlined in the category's colour, with room for all its facts. */
@@ -226,7 +228,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
 @media (hover: hover) { .names a:hover { color: var(--accent); } }
 .more { width: 100%; margin-top: 12px; }
 #gone { position: fixed; z-index: 5; left: 16px; right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); max-width: 26rem; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; background: var(--ink); color: var(--paper); border-radius: 10px; padding: 4px 4px 4px 16px; box-shadow: 0 3px 14px rgb(0 0 0 / .35); }
-#gone button { background: none; border: 0; font-weight: 700; min-height: 44px; padding: 0 16px; text-decoration: underline; text-underline-offset: 3px; }
+#gone button { background: none; border: 0; font-weight: 600; min-height: 44px; padding: 0 16px; text-decoration: underline; text-underline-offset: 3px; }
 
 [data-kind=best] .shelfhead h2 { font-size: 2rem; }
 @media (min-width: 1000px) {
@@ -241,10 +243,10 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
 @media (max-width: 699px) {
   header { padding-top: 16px; }
   #search { order: 3; width: 100%; }
-  header p { margin-top: 8px; font-size: .95rem; }
+  header p { margin-top: 8px; font-size: .88rem; }
   /* The types can scroll away while the tabs stay (see the script). */
   .types { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; padding: 4px 0 6px; }
-  .types button { min-height: 56px; padding: 5px 0; font-size: .74rem; letter-spacing: -.02em; line-height: 1.2; white-space: nowrap; }
+  .types button { min-height: 56px; padding: 5px 0; font-size: .72rem; letter-spacing: -.03em; line-height: 1.2; white-space: nowrap; }
   .types .icon { display: block; width: 21px; height: 21px; margin: 0 auto 2px; }
   .types small { display: none; }
   .tools { width: 100%; flex-wrap: nowrap; gap: 6px; padding: 8px 0; }
@@ -261,7 +263,7 @@ h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 8px; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .cut { font-size: 1.65rem; }
 }
-@media (max-width: 384px) { .tools small { display: none; } .types { gap: 3px; } .types button { font-size: .72rem; } nav { font-size: .94rem; } }
+@media (max-width: 384px) { .tools small { display: none; } .types { gap: 3px; } .types button { font-size: .69rem; } nav { font-size: .94rem; } }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .shelf .shop:focus-within:has(a:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
 details { padding: 26px 0 56px; }
@@ -296,7 +298,7 @@ details p { margin-bottom: 10px; max-width: 60ch; }
 <symbol id="sun" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
 </svg>
 <header><div class="in">
-<div class="title"><h1>On sale now</h1><input id="search" type="search" placeholder="Find a shop or brand" aria-label="Find a shop or brand" autocomplete="off" hidden><button id="theme" aria-label="Dark mode"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button></div>
+<div class="title"><img class="logo" src="logo.svg" alt="" width="38" height="38"><h1>On sale now</h1><input id="search" type="search" placeholder="Find a shop or brand" aria-label="Find a shop or brand" autocomplete="off" hidden><button id="theme" aria-label="Dark mode"><svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg></button></div>
 <p><b>{{on}} of {{total}} shops.</b> Checked {{checked}}.</p>
 <p id="old" hidden>These results are more than a day old, so some may be out of date.</p>
 </div></header>
