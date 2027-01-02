@@ -13,10 +13,10 @@ from rating import rate
 
 RECENT_DAYS = 3
 OLD_DAYS = 7
-TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance": "bottle", "Games": "gamepad", "Computers": "laptop", "Phones": "phone", "Baby": "baby",
+TYPE_ICONS = {"Menswear": "shirt", "Music": "record", "Tech": "headphones", "Fragrance & skincare": "bottle", "Games": "gamepad", "Computers": "laptop", "Phones": "phone", "Baby": "baby",
               "Watches": "watch", "Department store": "store"}
 APART = ("Baby",)  # shown only when asked for, so that these never crowd out the rest
-SHORTER = {"Department store": "Dept stores"}  # to fit the bar
+SHORTER = {"Department store": "Dept stores", "Fragrance & skincare": "Scent & skin"}  # to fit the bar
 
 
 def icon(name, css="icon"):
@@ -157,6 +157,8 @@ def row(entry, record, today, pic=None):
     name, shown = escape(entry["name"]), escape(entry.get("label", entry["name"]))
     picture = entry.get("icon") or TYPE_ICONS.get(entry["type"], "tag")
     body = "".join(f"<p>{escape(line)}</p>" for line in lines)
+    if entry.get("stocks") and sale:
+        body = f'<p class="stocks">Stocks {escape(entry["stocks"])}</p>{body}'
     pills = "".join(f"<b>{icon('clock') if label.startswith('Ends') else ''}{escape(label)}</b>" for label in labels)
     chips = "".join(f'<button class="code" data-code="{escape(c)}" aria-label="Copy code {escape(c)}">'
                     f'<b>{icon("tag")}{escape(c)}</b><span>Copy</span></button>'
@@ -176,7 +178,7 @@ def row(entry, record, today, pic=None):
     elif kind == "off" and "last_read" in record and not record.get("last_sale"):
         dates = " data-waiting"
     return (f'<li class="{kind} b{bars}"{dates} data-name="{name}" data-type="{escape(entry["type"])}" data-score="{score}"'
-            f' data-bars="{bars}" data-depth="{biggest(sale) if sale else 0}" data-share="{sale and sale["share"] or 0}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}{" data-everyday" if entry.get("everyday") else ""}{" data-apart" if entry["type"] in APART else ""}>'
+            f' data-bars="{bars}" data-depth="{biggest(sale) if sale else 0}" data-share="{sale and sale["share"] or 0}" data-changed="{day}" data-seen="{seen}"{" data-has-code" if codes else ""}{" data-everyday" if entry.get("everyday") else ""}{" data-leads" if entry.get("stocks") else ""}{" data-apart" if entry["type"] in APART else ""}>'
             f'<div class="photo">{photo}</div><div class="cut"><small>{icon("calendar") if kind == "soon" else ""}{escape(small)}</small>{escape(big)}</div>'
             f'<div class="what"><h2><a href="{escape(address)}" target="_blank" rel="noreferrer">{shown}</a></h2>'
             f'<div class="tags">{meter}<span class="type">{icon(picture)}<span>{escape(entry["type"])}</span></span></div>{body}{deal}'

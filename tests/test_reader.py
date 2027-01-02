@@ -226,3 +226,7 @@ def test_a_free_size_is_never_the_example():
     item = product("80", "100", handle="jacket", images=[])
     item["variants"].append({"price": "0.00", "compare_at_price": None, "available": True})
     assert reader.pick_deal([item], "https://shop.example/", "GBP")["now"] == 80
+
+
+def test_a_code_named_for_a_first_order_is_left_out():
+    assert judge("<p>Save 15% off with code FIRST15</p><p>Extra 10% off sale with code EXTRA10</p>")["codes"] == ["EXTRA10"]

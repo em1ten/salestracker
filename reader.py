@@ -77,6 +77,7 @@ ONE_PRODUCT = re.compile(r"\boff any\b", re.I)
 OFF_RRP = re.compile(r"\boff (?:the )?RRP\b", re.I)
 NOT_CODES = {"ALL", "AND", "APPLIED", "BELOW", "CHECKOUT", "FOR", "NEEDED", "NECESSARY", "REQUIRED",
              "THE", "WITH", "YOUR"}
+FIRST_ORDER_CODE = re.compile(r"FIRST(?!S)|WELCOME|NEWBIE|HELLO")
 
 JEWELLERY = re.compile(r"\b(?:jewellery|diamonds?|rings|necklaces|earrings)\b", re.I)
 WATCHES = re.compile(r"\bwatch(?:es)?\b", re.I)
@@ -156,6 +157,8 @@ class Shop:
                 continue
             if response.status_code != 200:
                 raise Unreadable(f"HTTP {response.status_code}")
+            if "charset" not in response.headers.get("Content-Type", "charset"):
+                response.encoding = response.apparent_encoding  # or else "™" comes out as "â¢"
             return response
         raise Unreadable("redirects too often")
 
@@ -330,7 +333,7 @@ def find_codes(soup):
         if PERSONAL_OFFER.search(around) or ONE_PRODUCT.search(around) or JEWELLERY.search(around) and not WATCHES.search(around) or not re.search(r"%|\boff\b|\bsale\b", around, re.I):
             continue
         for code in CODE.findall(around):
-            if code not in NOT_CODES and len(codes) < 3:
+            if code not in NOT_CODES and not FIRST_ORDER_CODE.match(code) and len(codes) < 3:
                 codes.setdefault(code, around)
     return codes
 
