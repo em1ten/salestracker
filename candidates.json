@@ -1,386 +1,416 @@
 [
 {
-"name": "Sainte Cellier",
+"name": "Medik8",
 "type": "Fragrance",
-"url": "https://saintecellier.com/en-gb",
+"url": "https://www.medik8.com/",
 "feed": true
 },
 {
-"name": "Sainte Cellier B",
+"name": "Murad",
 "type": "Fragrance",
-"url": "https://saintecellier.com/?country=GB",
+"url": "https://www.murad.co.uk/",
 "feed": true
 },
 {
-"name": "Seescents",
+"name": "Paula's Choice",
 "type": "Fragrance",
-"url": "https://seescents.com/?country=GB",
+"url": "https://www.paulaschoice.co.uk/",
 "feed": true
 },
 {
-"name": "Mr Porter",
+"name": "The Ordinary",
 "type": "Fragrance",
-"url": "https://www.mrporter.com/en-gb/",
+"url": "https://theordinary.com/en-gb/",
 "feed": true
 },
 {
-"name": "Net-a-Porter",
+"name": "Drunk Elephant",
 "type": "Fragrance",
-"url": "https://www.net-a-porter.com/en-gb/",
+"url": "https://www.drunkelephant.co.uk/",
 "feed": true
 },
 {
-"name": "Harvey Nichols",
+"name": "Tatcha",
 "type": "Fragrance",
-"url": "https://www.harveynichols.com/",
+"url": "https://www.tatcha.co.uk/",
 "feed": true
 },
 {
-"name": "Flannels",
+"name": "Dr. Barbara Sturm",
 "type": "Fragrance",
-"url": "https://www.flannels.com/beauty",
+"url": "https://uk.drsturm.com/",
 "feed": true
 },
 {
-"name": "Brown Thomas",
+"name": "Augustinus Bader",
 "type": "Fragrance",
-"url": "https://www.brownthomas.com/",
+"url": "https://augustinusbader.com/uk/en/",
 "feed": true
 },
 {
-"name": "Voisins",
+"name": "Sunday Riley",
 "type": "Fragrance",
-"url": "https://www.voisins.com/",
+"url": "https://sundayriley.com/?country=GB",
 "feed": true
 },
 {
-"name": "24S",
+"name": "SkinCeuticals",
 "type": "Fragrance",
-"url": "https://www.24s.com/en-gb/",
+"url": "https://www.skinceuticals.co.uk/",
 "feed": true
 },
 {
-"name": "LuisaViaRoma",
+"name": "Dermalogica",
 "type": "Fragrance",
-"url": "https://www.luisaviaroma.com/en-gb/",
+"url": "https://www.dermalogica.co.uk/",
 "feed": true
 },
 {
-"name": "Bath & Unwind",
+"name": "Caudalie",
 "type": "Fragrance",
-"url": "https://www.bathandunwind.com/",
+"url": "https://uk.caudalie.com/",
 "feed": true
 },
 {
-"name": "Victoria Health",
+"name": "Clarins",
 "type": "Fragrance",
-"url": "https://www.victoriahealth.com/",
+"url": "https://www.clarins.co.uk/",
 "feed": true
 },
 {
-"name": "Tom Ford Beauty",
+"name": "Liz Earle",
 "type": "Fragrance",
-"url": "https://www.tomfordbeauty.co.uk/",
+"url": "https://uk.lizearle.com/",
 "feed": true
 },
 {
-"name": "Maison Francis Kurkdjian",
+"name": "Pai Skincare",
 "type": "Fragrance",
-"url": "https://www.franciskurkdjian.com/gb-en/",
+"url": "https://www.paiskincare.com/?country=GB",
 "feed": true
 },
 {
-"name": "Loewe Perfumes",
+"name": "Oskia",
 "type": "Fragrance",
-"url": "https://www.perfumesloewe.com/gb/en/",
+"url": "https://www.oskiaskincare.com/",
 "feed": true
 },
 {
-"name": "Byredo",
+"name": "Votary",
 "type": "Fragrance",
-"url": "https://www.byredo.com/uk_en/",
+"url": "https://www.votary.co.uk/",
 "feed": true
 },
 {
-"name": "Penhaligon's",
+"name": "Emma Hardie",
 "type": "Fragrance",
-"url": "https://www.penhaligons.com/uk/en",
+"url": "https://www.emmahardie.com/",
 "feed": true
 },
 {
-"name": "Noble Isle",
+"name": "Eve Lom",
 "type": "Fragrance",
-"url": "https://www.nobleisle.com/",
+"url": "https://www.evelom.com/?country=GB",
 "feed": true
 },
 {
-"name": "Noble Isle B",
+"name": "Trinny London",
 "type": "Fragrance",
-"url": "https://nobleisle.com/?country=GB",
+"url": "https://trinnylondon.com/uk",
 "feed": true
 },
 {
-"name": "Cowshed",
+"name": "Beauty Pie",
 "type": "Fragrance",
-"url": "https://www.cowshed.com/",
+"url": "https://www.beautypie.com/",
 "feed": true
 },
 {
-"name": "ESPA",
+"name": "Grown Alchemist",
 "type": "Fragrance",
-"url": "https://www.espaskincare.com/",
+"url": "https://www.grownalchemist.com/?country=GB",
 "feed": true
 },
 {
-"name": "Rituals",
+"name": "Horace",
 "type": "Fragrance",
-"url": "https://www.rituals.com/en-gb/home",
+"url": "https://horace.co/en-gb/",
 "feed": true
 },
 {
-"name": "L'Occitane",
+"name": "Typology",
 "type": "Fragrance",
-"url": "https://uk.loccitane.com/",
+"url": "https://www.typology.com/en-gb/",
 "feed": true
 },
 {
-"name": "Neal's Yard Remedies",
+"name": "Facetheory",
 "type": "Fragrance",
-"url": "https://www.nealsyardremedies.com/",
+"url": "https://facetheory.com/?country=GB",
 "feed": true
 },
 {
-"name": "Bamford Body",
+"name": "Sarah Chapman",
 "type": "Fragrance",
-"url": "https://www.bamford.com/",
+"url": "https://www.sarahchapman.com/",
 "feed": true
 },
 {
-"name": "L:A Bruket",
+"name": "Zelens",
 "type": "Fragrance",
-"url": "https://labruket.com/?country=GB",
+"url": "https://zelens.com/?country=GB",
 "feed": true
 },
 {
-"name": "Ortigia",
+"name": "Omorovicza",
 "type": "Fragrance",
-"url": "https://www.ortigiasicilia.com/",
+"url": "https://www.omorovicza.co.uk/",
 "feed": true
 },
 {
-"name": "Elemis",
+"name": "111Skin",
 "type": "Fragrance",
-"url": "https://uk.elemis.com/",
+"url": "https://111skin.com/?country=GB",
 "feed": true
 },
 {
-"name": "Aromatherapy Associates",
+"name": "Evolve Beauty",
 "type": "Fragrance",
-"url": "https://www.aromatherapyassociates.com/?country=GB",
+"url": "https://evolvebeauty.co.uk/",
 "feed": true
 },
 {
-"name": "Salt & Stone",
+"name": "Antipodes",
 "type": "Fragrance",
-"url": "https://saltandstone.com/?country=GB",
+"url": "https://www.antipodesnature.co.uk/",
 "feed": true
 },
 {
-"name": "Bramley",
+"name": "Ultra Violette",
 "type": "Fragrance",
-"url": "https://bramleyproducts.co.uk/",
+"url": "https://ultraviolette.co.uk/",
 "feed": true
 },
 {
-"name": "Lush",
+"name": "Patricks",
 "type": "Fragrance",
-"url": "https://www.lush.com/uk/en",
+"url": "https://patricks.co.uk/",
 "feed": true
 },
 {
-"name": "Susanne Kaufmann",
+"name": "Jack Black",
 "type": "Fragrance",
-"url": "https://www.susannekaufmann.com/?country=GB",
+"url": "https://www.getjackblack.com/",
 "feed": true
 },
 {
-"name": "Land & Water",
+"name": "Face the Future",
 "type": "Fragrance",
-"url": "https://landandwater.co.uk/",
+"url": "https://www.facethefuture.co.uk/",
 "feed": true
 },
 {
-"name": "Austin Austin",
+"name": "Beauty Bay",
 "type": "Fragrance",
-"url": "https://www.austinaustinorganic.com/",
+"url": "https://www.beautybay.com/",
 "feed": true
 },
 {
-"name": "Kiehl's",
+"name": "CurrentBody",
 "type": "Fragrance",
-"url": "https://www.kiehls.co.uk/",
+"url": "https://www.currentbody.com/",
 "feed": true
 },
 {
-"name": "Arran",
+"name": "Dermacare Direct",
 "type": "Fragrance",
-"url": "https://www.arran.com/",
+"url": "https://www.dermacaredirect.co.uk/",
 "feed": true
 },
 {
-"name": "Scottish Fine Soaps",
+"name": "Skin City",
 "type": "Fragrance",
-"url": "https://www.scottishfinesoaps.com/",
+"url": "https://www.skincity.com/en-gb/",
+"feed": true
+},
+{
+"name": "Green People",
+"type": "Fragrance",
+"url": "https://www.greenpeople.co.uk/",
+"feed": true
+},
+{
+"name": "Weleda",
+"type": "Fragrance",
+"url": "https://www.weleda.co.uk/",
+"feed": true
+},
+{
+"name": "Nuxe",
+"type": "Fragrance",
+"url": "https://uk.nuxe.com/",
+"feed": true
+},
+{
+"name": "Tata Harper",
+"type": "Fragrance",
+"url": "https://www.tataharperskincare.com/?country=GB",
+"feed": true
+},
+{
+"name": "FaceGym",
+"type": "Fragrance",
+"url": "https://facegym.com/",
+"feed": true
+},
+{
+"name": "Aesop",
+"type": "Fragrance",
+"url": "https://www.aesop.com/uk/",
+"feed": true
+},
+{
+"name": "Origins",
+"type": "Fragrance",
+"url": "https://www.origins.co.uk/",
+"feed": true
+},
+{
+"name": "La Mer",
+"type": "Fragrance",
+"url": "https://www.cremedelamer.co.uk/",
+"feed": true
+},
+{
+"name": "Shiseido",
+"type": "Fragrance",
+"url": "https://www.shiseido.co.uk/",
+"feed": true
+},
+{
+"name": "Darphin",
+"type": "Fragrance",
+"url": "https://www.darphin.co.uk/",
+"feed": true
+},
+{
+"name": "Rodial",
+"type": "Fragrance",
+"url": "https://www.rodial.com/",
+"feed": true
+},
+{
+"name": "Alpha-H",
+"type": "Fragrance",
+"url": "https://www.alpha-h.com/?country=GB",
+"feed": true
+},
+{
+"name": "U Beauty",
+"type": "Fragrance",
+"url": "https://ubeauty.com/?country=GB",
+"feed": true
+},
+{
+"name": "Allies of Skin",
+"type": "Fragrance",
+"url": "https://uk.allies.shop/",
+"feed": true
+},
+{
+"name": "Herbivore",
+"type": "Fragrance",
+"url": "https://www.herbivorebotanicals.com/?country=GB",
+"feed": true
+},
+{
+"name": "Nuori",
+"type": "Fragrance",
+"url": "https://nuori.com/?country=GB",
+"feed": true
+},
+{
+"name": "Tropic Skincare",
+"type": "Fragrance",
+"url": "https://tropicskincare.com/",
+"feed": true
+},
+{
+"name": "Skin Rocks",
+"type": "Fragrance",
+"url": "https://skinrocks.com/",
+"feed": true
+},
+{
+"name": "Dr Dennis Gross",
+"type": "Fragrance",
+"url": "https://drdennisgross.co.uk/",
+"feed": true
+},
+{
+"name": "Kora Organics",
+"type": "Fragrance",
+"url": "https://koraorganics.com/?country=GB",
+"feed": true
+},
+{
+"name": "Merci Handy Irene Forte",
+"type": "Fragrance",
+"url": "https://ireneforteskincare.com/",
+"feed": true
+},
+{
+"name": "Ila",
+"type": "Fragrance",
+"url": "https://www.ilaspa.com/",
+"feed": true
+},
+{
+"name": "Seed to Skin",
+"type": "Fragrance",
+"url": "https://www.seedtoskin.com/",
+"feed": true
+},
+{
+"name": "Beauty & the Boutique",
+"type": "Fragrance",
+"url": "https://beautyandtheboutique.tv/",
+"feed": true
+},
+{
+"name": "Gentlemen's Grooming Clinic",
+"type": "Fragrance",
+"url": "https://www.thegroomingclinic.com/",
+"feed": true
+},
+{
+"name": "Ortigia UK",
+"type": "Fragrance",
+"url": "https://www.ortigia.co.uk/",
 "feed": true
 },
 {
 "name": "Floral Street",
 "type": "Fragrance",
-"url": "https://www.floralstreet.com/",
+"url": "https://www.floralstreet.com/?country=GB",
 "feed": true
 },
 {
-"name": "Temple Spa",
+"name": "Scottish Fine Soaps",
 "type": "Fragrance",
-"url": "https://www.templespa.com/",
+"url": "https://www.scottishfinesoaps.com/?country=GB",
 "feed": true
 },
 {
-"name": "Wildsmith",
+"name": "Sainte Cellier",
 "type": "Fragrance",
-"url": "https://www.wildsmithskin.com/",
+"url": "https://saintecellier.com/?country=GB&currency=GBP",
 "feed": true
 },
 {
-"name": "Verden",
+"name": "L:A Bruket",
 "type": "Fragrance",
-"url": "https://www.verdenworld.com/",
-"feed": true
-},
-{
-"name": "Compagnie de Provence",
-"type": "Fragrance",
-"url": "https://www.compagniedeprovence.com/en/",
-"feed": true
-},
-{
-"name": "100 Acres",
-"type": "Fragrance",
-"url": "https://100acres.co.uk/",
-"feed": true
-},
-{
-"name": "REN",
-"type": "Fragrance",
-"url": "https://www.renskincare.com/",
-"feed": true
-},
-{
-"name": "Necessaire",
-"type": "Fragrance",
-"url": "https://necessaire.com/?country=GB",
-"feed": true
-},
-{
-"name": "Skandinavisk",
-"type": "Fragrance",
-"url": "https://skandinavisk.com/?country=GB",
-"feed": true
-},
-{
-"name": "Meraki",
-"type": "Fragrance",
-"url": "https://www.meraki.eu/",
-"feed": true
-},
-{
-"name": "Stoney Clove Bath House",
-"type": "Fragrance",
-"url": "https://www.bathhouse.co.uk/",
-"feed": true
-},
-{
-"name": "Evermore London",
-"type": "Fragrance",
-"url": "https://www.evermorelondon.com/",
-"feed": true
-},
-{
-"name": "Anatome",
-"type": "Fragrance",
-"url": "https://anatome.co/",
-"feed": true
-},
-{
-"name": "The Nue Co",
-"type": "Fragrance",
-"url": "https://www.thenueco.com/?country=GB",
-"feed": true
-},
-{
-"name": "Sisley",
-"type": "Fragrance",
-"url": "https://www.sisley-paris.com/en-GB/",
-"feed": true
-},
-{
-"name": "Fortnum & Mason",
-"type": "Fragrance",
-"url": "https://www.fortnumandmason.com/",
-"feed": true
-},
-{
-"name": "Jovoy",
-"type": "Fragrance",
-"url": "https://www.jovoyparis.com/en/",
-"feed": true
-},
-{
-"name": "Perfume Lounge",
-"type": "Fragrance",
-"url": "https://www.perfumelounge.eu/",
-"feed": true
-},
-{
-"name": "Ulster: Frasers",
-"type": "Fragrance",
-"url": "https://www.frasers.com/beauty",
-"feed": true
-},
-{
-"name": "Morleys",
-"type": "Fragrance",
-"url": "https://www.morleysstores.co.uk/",
-"feed": true
-},
-{
-"name": "Camp Hopson",
-"type": "Fragrance",
-"url": "https://www.camphopson.co.uk/",
-"feed": true
-},
-{
-"name": "Brora Bentalls",
-"type": "Fragrance",
-"url": "https://www.bentalls.co.uk/",
-"feed": true
-},
-{
-"name": "Harrods",
-"type": "Fragrance",
-"url": "https://www.harrods.com/en-gb/",
-"feed": true
-},
-{
-"name": "John Lewis",
-"type": "Fragrance",
-"url": "https://www.johnlewis.com/",
-"feed": true
-},
-{
-"name": "Sephora",
-"type": "Fragrance",
-"url": "https://www.sephora.co.uk/",
+"url": "https://www.labruket.com/en-gb",
 "feed": true
 }
 ]
