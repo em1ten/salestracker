@@ -716,7 +716,7 @@
   {"name": "Kinderkraft", "type": "Baby", "url": "https://kinderkraft.co.uk/", "feed": "rating"},
   {"name": "DockATot", "type": "Baby", "url": "https://www.dockatot.co.uk/", "feed": "rating"},
   {"name": "Sophie la Girafe", "type": "Baby", "url": "https://www.sophielagirafe.co.uk/", "feed": "rating"},
-  {"name": "Seescents", "type": "Fragrance & skincare", "url": "https://seescents.com/?country=GB", "feed": "rating", "stocks": "Penhaligon's"},
+  {"name": "Seescents", "type": "Fragrance & skincare", "url": "https://seescents.com/?country=GB", "feed": "rating", "stocks": "Tom Ford, Creed, Frederic Malle"},
   {"name": "Bath & Unwind", "type": "Fragrance & skincare", "url": "https://www.bathandunwind.com/", "feed": true},
   {"name": "Noble Isle", "type": "Fragrance & skincare", "url": "https://www.nobleisle.com/", "feed": true},
   {"name": "Cowshed", "type": "Fragrance & skincare", "url": "https://www.cowshed.com/", "feed": true},
